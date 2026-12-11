@@ -1,0 +1,8 @@
+/* E-ink: greyscale, frames and icons carry the lane. */
+.ol1n-box { border-radius: 4px; padding: .4em .8em; margin: 1em 0; page-break-inside: avoid; }
+.ol1n-box > p:first-child img { height: 1.3em; vertical-align: middle; }
+.ol1n-hood { border: 2px solid #000; }
+.ol1n-mission { border: 2px dashed #000; }
+.ol1n-unlock { border: 2px dotted #000; }
+.ol1n-play, .ol1n-video { border: 1px solid #555; }
+pre, code { font-family: monospace; white-space: pre-wrap; word-break: normal; }

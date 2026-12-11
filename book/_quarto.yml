@@ -1,0 +1,33 @@
+project:
+  type: book
+  output-dir: _book
+
+lang: cs
+
+book:
+  title: "Rok ohnivého koně"
+  subtitle: "pracovní podtitul (navrhne F3)"
+  author: "Ol1n"
+  date: "2026-12-11"
+  chapters:
+    - index.qmd
+    - chapters/00-spike.qmd
+
+filters:
+  - ol1n-blocks
+
+format:
+  html:
+    theme: cosmo
+    css: assets/web/ol1n.css
+    include-after-body: assets/web/ol1n.html
+    code-copy: true
+  typst:
+    keep-typ: true
+    mainfont: "Libertinus Serif"
+    include-in-header: assets/print/header.typ
+    template-partials:
+      - assets/print/typst-show.typ
+  epub:
+    css: assets/epub/ol1n.css
+    epub-cover-image: assets/cover.svg

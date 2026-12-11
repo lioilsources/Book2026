@@ -1,0 +1,4 @@
+# Úvod {.unnumbered}
+
+Pracovní verze knihy *Rok ohnivého koně*. Zatím obsahuje jen ukázkovou kapitolu z fáze F0,
+která ověřuje, že všechny bloky projdou do webu, tisku i e-inku.

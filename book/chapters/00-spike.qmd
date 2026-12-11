@@ -1,0 +1,44 @@
+# Ukázková kapitola: všechny bloky {#sec-spike}
+
+> Technická ukázka z fáze F0. Text, čísla i odkazy jsou zástupné, nejde o obsah knihy.
+
+::: {.diary data="00-spike" from="2025-12-24" to="2026-02-17" commits="ukázkových 280"}
+:::
+
+## Příběh
+
+Pod stromečkem stála krabice. Ukázkový odstavec dětského pruhu má krátké věty.
+Termín jako [agent]{.term} by při prvním výskytu odkazoval do slovníčku.
+
+::: {.play slug="doodlebugs"}
+Hra se spustí v prohlížeči do deseti sekund.
+:::
+
+::: {.video id="SPIKE000000" frames="frames/spike-1.svg,frames/spike-2.svg,frames/spike-3.svg"}
+Krátké video z prvního týdne.
+:::
+
+::: {.hood}
+Ukázka kódu pro vývojáře, nejvýš 25 řádků a 60 znaků na řádek:
+
+```go
+func level(n, max int) int {
+	if n <= 0 || max <= 0 {
+		return 0
+	}
+	return min(4, 1+(n*4-1)/max)
+}
+```
+:::
+
+::: {.unlock skill="plán před kódem" tool="bookharvest"}
+Posun ve stromu dovedností.
+:::
+
+## Průšvih
+
+Co se rozbilo a jak se to řešilo (zástupný text).
+
+::: {.mission stars="2"}
+Napiš zadání své hry jednou větou.
+:::

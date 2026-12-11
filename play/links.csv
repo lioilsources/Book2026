@@ -1,0 +1,5 @@
+# Every printed QR points to olin.now/k/<id>; this table decides where it goes (KNIHA_PLAN §5.6).
+# id carries the chapter number. Rows marked "spike" are F0 placeholders, replace before F7.
+id,kind,ref,target,chapter,note
+00-play-doodlebugs,play,doodlebugs,https://olin.now/play/doodlebugs/,00,spike placeholder
+00-video-spike,video,SPIKE000000,https://www.youtube.com/@lioilsocial,00,spike placeholder

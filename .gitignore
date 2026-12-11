@@ -1,0 +1,35 @@
+# devconv:start
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.jks
+key.properties
+.DS_Store
+.claude/settings.local.json
+CLAUDE.local.md
+bin/
+*.test
+*.out
+# devconv:end
+
+# Book2026: tools live in bin/ (overrides the Go template)
+!bin/
+# Local toolchain (Quarto tarball) and runtime data
+.tools/
+run/
+# Raw data never goes to git (KNIHA_PLAN §10)
+data/raw/
+data/inbox/
+data/media/
+data/private_names.txt
+# Quarto build outputs
+book/_book/
+book/.quarto/
+book/**/*_files/
+# Generated at build by bookharvest (qr, diary) and Quarto (keep-typ)
+book/assets/qr/
+book/assets/diary/
+book/index.typ
+book/site_libs/

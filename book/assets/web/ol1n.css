@@ -1,0 +1,15 @@
+/* Lanes differ by icon and frame style, not colour alone (KNIHA_PLAN §4.4 rule 7). */
+.ol1n-box { border-radius: 6px; padding: .6rem 1rem; margin: 1.2rem 0; }
+.ol1n-box > p:first-child img, .ol1n-icon { height: 1.4em; vertical-align: middle; margin-right: .3em; }
+.ol1n-hood { border: 2px solid #333; background: #f7f7f9; }
+.ol1n-hood > summary { cursor: pointer; }
+.ol1n-mission { border: 2px dashed #333; background: #fffbea; }
+.ol1n-unlock { border: 2px dotted #333; animation: ol1n-pop .6s ease-out; }
+@keyframes ol1n-pop { from { transform: scale(.94); opacity: 0; } to { transform: none; opacity: 1; } }
+.ol1n-play, .ol1n-video { border: 1px solid #888; }
+.ol1n-play-btn { font-size: 1.1rem; padding: .5rem 1rem; border-radius: 6px; border: 2px solid #333; background: #fff; cursor: pointer; }
+.ol1n-play-stage iframe { width: 100%; aspect-ratio: 16/10; border: 0; }
+.ol1n-video-embed iframe { width: 100%; aspect-ratio: 16/9; border: 0; }
+.ol1n-diary-strip svg { max-width: 100%; height: auto; }
+.ol1n-diary-strip rect:hover { stroke: #000; stroke-width: 1.2; }
+.ol1n-done { display: block; margin: .4rem 0; }

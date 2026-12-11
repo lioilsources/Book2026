@@ -1,0 +1,365 @@
+# Základ tabulky aliasů pro krok link (KNIHA_PLAN.md §6.3). Vygenerováno z frontmatteru paměti Claude 2026-12-11.
+- name: "3d-printed-business-cards"
+  memory_file: "areas/3d-printed-business-cards.md"
+  aliases: ["VIZITKY_PLAN.md", "vizitky", "3D vizitky"]
+  description: "Ol1n's new project — gold 3D-printed business cards (credit-card format) on his Prusa with a raised QR traced by marker; VIZITKY_PLAN.md handoff exists"
+- name: "agenttune"
+  memory_file: "areas/agenttune.md"
+  aliases: ["AGENTTUNE_PLAN.md", "agenttune", "fine-tune coding agent", "evoluční smyčka Spark"]
+  description: "AgentTune — Ol1n's new project (Nov 2026): closed loop fine-tuning a local coding agent on his DGX Spark from his Claude Code sessions; AGENTTUNE_PLAN.md handoff exists"
+- name: "ai-security-pentest"
+  memory_file: "areas/ai-security-pentest.md"
+  aliases: ["pentest", "AI boosted IT security", "IT security expert", "security služba"]
+  description: "Ol1n's exploration (Nov 2026) of an AI-boosted IT security / pentest offering — idea from a friend, the scope he is interested in"
+- name: "ailineage"
+  memory_file: "areas/ailineage.md"
+  aliases: ["AILINEAGE_PLAN.md", "SPEC_PLAN.md", "rodokmen AI artefaktů", "AI lineage", "ailineage"]
+  description: "AILineage — Ol1n's new open-source project: legally recognizable lineage/provenance for AI artifacts (prompt-hash commitment, parents chain, signed manifest), to be integrated into his stack and standardized; AILINEAGE_PLAN.md, SPEC_PLAN.md, ROADMAP.md handoffs exist"
+- name: "aistack"
+  memory_file: "areas/aistack.md"
+  aliases: ["lioilsources/AiStack"]
+  description: "Modular Go inference stack with gateway, controller-manager, job queue"
+- name: "areas/analytics-dashboard"
+  memory_file: "areas/analytics-dashboard.md"
+  aliases: ["ANALYTICS_PLAN.md", "metriky dashboard", "QR attribution", "analytics dashboard"]
+  description: "Ol1n's planned daily metrics dashboard for all his production apps (Apple + Google) with QR-code attribution; ANALYTICS_PLAN.md handoff exists"
+- name: "anime-story-videos"
+  memory_file: "areas/anime-story-videos.md"
+  aliases: ["anime příběhy", "dětské příběhy videa", "story videos"]
+  description: "Ol1n's plan to animate his anime characters into ~1-min children's story videos using his comfyui.ol1n.com video service"
+- name: "audiophile-asio-player"
+  memory_file: "areas/audiophile-asio-player.md"
+  aliases: ["AUDIOPLAYER_PLAN.md", "ASIO přehrávač", "audiofilský přehrávač", "Ol1nPlay"]
+  description: "Ol1n's new project — bit-perfect ASIO-only music player for Windows 11 (Audirvana-like, no volume/EQ/stream), with mobile remote; AUDIOPLAYER_PLAN.md handoff exists"
+- name: "aukrofy-simulation"
+  memory_file: "areas/aukrofy-simulation.md"
+  aliases: ["AukrofySimulation", "Aukrofy"]
+  description: "AukrofySimulation — Ol1n's Go penny-auction simulation project"
+- name: "behanek"
+  memory_file: "areas/behanek.md"
+  aliases: ["Běhánek", "BEHANEK_PLAN.md", "RUN_PLAN.md", "běžecká appka", "running app", "Běháček"]
+  description: "Běhánek — Ol1n's new minimalist running app (Oct 2026) for a runner friend; Flutter, local-only, voice pacer; BEHANEK_PLAN.md handoff exists"
+- name: "bipolar-monitor"
+  memory_file: "areas/bipolar-monitor.md"
+  aliases: ["BiPolarMonitor", "BipolarMonitor", "lioilsources/BiPolarMonitor", "mood monitor"]
+  description: "BiPolarMonitor — Ol1n's mood-monitoring app project (Flutter + FastAPI, OpenFace); public repo lioilsources/BiPolarMonitor"
+- name: "cafe-posters"
+  memory_file: "areas/cafe-posters.md"
+  aliases: ["POSTER_PLAN.md", "plakáty do kavárny", "kavárna plakáty", "QR plakát", "QR sheet"]
+  description: "Ol1n's colour A4 poster series for a coffee shop presenting his apps (store + olin.now) by category; POSTER_PLAN.md handoff exists"
+- name: "cesky-dabing"
+  memory_file: "areas/cesky-dabing.md"
+  aliases: ["Český dabing", "DABING_PLAN.md", "AI dabing", "dabing seriálů", "CeskyDabing"]
+  description: "Český dabing — Ol1n's new project (Oct 2026): local AI dubbing of kids' series EN→CS — Go orchestrator on Mac Mini M2, Python workers on Spark, JODA storage; DABING_PLAN.md handoff exists"
+- name: "chemomat"
+  memory_file: "areas/chemomat.md"
+  aliases: ["ChemoMat", "CHEMOMAT_PLAN.md", "CHEMOMAT_DECISIONS_PLAN.md", "chemická factory hra", "Lexikon Kouzel", "chemie pro děti", "Alchymio"]
+  description: "Ol1n's new kids' chemistry factory game (Nov 2026) — Mindustry/Factorio-like, LAB table, Lexikon Kouzel; CHEMOMAT_PLAN.md handoff exists"
+- name: "chess-factions"
+  memory_file: "areas/chess-factions.md"
+  aliases: ["FRAKCE_PLAN.md", "frakce figurek", "šachové frakce", "faction skin packs"]
+  description: "Ol1n's chess-like piece sets as two factions (good vs evil armies instead of black/white), flux-dev art; FRAKCE_PLAN.md handoff exists"
+- name: "cloud-blast-game"
+  memory_file: "areas/cloud-blast-game.md"
+  aliases: ["PUFF_PLAN.md", "Puff"]
+  description: "Ol1n's new Flutter physics game concept — hold to inflate an air cloud, drag, release to blast flying geometric objects; neon minimalist style"
+- name: "cra-dell-ai-offer"
+  memory_file: "areas/cra-dell-ai-offer.md"
+  aliases: ["CRA nabídka", "Dell nabídka", "České Radiokomunikace", "Radiokomunikace AI", "T-Mobile sandbox", "T-Mobile nabídka", "GPUaaS sandbox", "T-Mobile Business Cloud", "TMOBILE_SANDBOX_PROVISION_PLAN.md", "L40S_USECASES_PLAN.md", "L40S_USECASES_PLAN_2.md", "PSP_PLAN.md"]
+  description: "Ol1n's pitches to CRA, Dell CZ and T-Mobile CZ (one-month L40S GPUaaS sandbox, Oct 2026); L40S use-case plans incl. psp.cz open data (PSP_PLAN.md)"
+- name: "cute-kid-fonts"
+  memory_file: "areas/cute-kid-fonts.md"
+  aliases: ["cute_kid_fonts", "CUTEKIDFONTS_PLAN.md", "dětské fonty", "kids typography"]
+  description: "CuteKidFonts — Ol1n's shared Dart typography package (cute_kid_fonts) for his kids' Flutter/Flame apps; CUTEKIDFONTS_PLAN.md handoff exists"
+- name: "dance-character-video"
+  memory_file: "areas/dance-character-video.md"
+  aliases: ["DANCE_PLAN.md", "dance on song", "taneční video postava"]
+  description: "Ol1n's new product idea — site where you upload your own dance video with music and a chosen character performs it; DANCE_PLAN.md handoff exists"
+- name: "deskovky-pro-dva"
+  memory_file: "areas/deskovky-pro-dva.md"
+  aliases: ["NAPROTI_PLAN.md", "Naproti", "deskovky pro dva", "hry pro dva na jednom screenu", "50 her pro dva"]
+  description: "Ol1n's new project (Nov 2026) — mobile app with 50 board/card/dice/physics games for two on one screen, players opposite each other, for kids; NAPROTI_PLAN.md handoff (working name Naproti)"
+- name: "discord-bot"
+  memory_file: "areas/discord-bot.md"
+  aliases: ["Ol1nBot", "Discord bot", "DISCORD_BOT_PLAN.md"]
+  description: "Ol1n's planned Discord bot for his own Discord server — deploys, store releases, metrics, weekly GitHub changelog, milestone announcements; DISCORD_BOT_PLAN.md handoff exists"
+- name: "djfy"
+  memory_file: "areas/djfy.md"
+  aliases: ["DJFY_PLAN.md", "DJ_DECK", "DJ_DECK_PLAN.md", "DJ appka"]
+  description: "DJfy — Ol1n's DJ/party-queue app (successor of DJ_DECK) aimed at the Spotify Jam/Sonos gap; DJFY_PLAN.md handoff exists"
+- name: "doggiowars"
+  memory_file: "areas/doggiowars.md"
+  aliases: ["terrain-fetch", "Babylon.js engine"]
+  description: "DoggioWars — Ol1n's Luanti game (earlier filed as Roblox with real-world mountain terrain); weighing own Babylon.js engine for horizon tilt/6DoF"
+- name: "dual-pane-file-manager"
+  memory_file: "areas/dual-pane-file-manager.md"
+  aliases: ["Finder nové generace", "dvoupanelový průzkumník", "Norton Commander nástupce", "drag-first file manager", "Commander", "COMMANDER_PLAN.md", "COMMANDER_WEB_PLAN.md", "COMMANDER_ACTIONS_PLAN.md"]
+  description: "Commander (working name) — Ol1n's two-panel pure-drag file manager for beginners, Rust, Linux/macOS/Windows; COMMANDER_PLAN.md + olin.now page plan exist"
+- name: "duolingocards"
+  memory_file: "areas/duolingocards.md"
+  aliases: ["Lexify", "DuolingoCards", "lioilsources/DuolingoCards"]
+  description: "DuolingoCards / Lexify — multilingual educational flashcard app with two-phase AI pipeline"
+- name: "emotional-filter-apps"
+  memory_file: "areas/emotional-filter-apps.md"
+  aliases: ["Stress Life", "Death of Pill", "The Pill", "Strážce", "STRAZCE_PLAN.md", "PILL_PLAN.md", "emoční filtr", "emotional filter"]
+  description: "Strážce / Stress Life / The Pill — Ol1n's new app idea (Nov 2026): anti-stress filter rewriting incoming messages + outgoing hate coach for couples/moms, \"Zombie pill\" senior tier; PILL_PLAN.md handoff exists (replaced STRAZCE_PLAN.md)"
+- name: "face-avatar-app"
+  memory_file: "areas/face-avatar-app.md"
+  aliases: []
+  description: "Face avatar Flutter app with ComfyUI SDXL backend and identity preservation"
+- name: "fantasycharacter"
+  memory_file: "areas/fantasycharacter.md"
+  aliases: ["FantasyCharacter"]
+  description: "FantasyCharacter — Ol1n's planned 2D-image-to-animated-3D-character pipeline using Mixamo-style animations, extending UGC Factory"
+- name: "finetune"
+  memory_file: "areas/finetune.md"
+  aliases: ["FineTune project", "FinetuneGallery", "finetune-gallery", "lioilsources/FinetuneGallery"]
+  description: "FineTune — Ol1n's project that generates images and stores per-image generation metadata; feeds the StyleMap widget"
+- name: "fuse-card-game"
+  memory_file: "areas/fuse-card-game.md"
+  aliases: ["speed card game", "výbušná koťátka hra", "Fuse", "Kittens", "lioilsources/Kittens", "fuse_core"]
+  description: "Ol1n's new mobile speed card game (Exploding Kittens-like) with Apple local peer-to-peer multiplayer — concept and core design choices"
+- name: "hajanek"
+  memory_file: "areas/hajanek.md"
+  aliases: ["Hajánek", "HAJANEK_PLAN.md", "SLEEPTALES_PLAN.md", "meditace na spaní pro děti", "usínací meditace"]
+  description: "Hajánek — Ol1n's new mobile app project (Oct 2026): sleep meditations for kids from fairy tales, ambient sound jukebox, parent voice cloning; HAJANEK_PLAN.md handoff exists"
+- name: "handwritten-stickers"
+  memory_file: "areas/handwritten-stickers.md"
+  aliases: ["HandWrittenStickers", "lioilsources/HandWrittenStickers", "glyph_extractor", "vázané písmo", "ručně psané samolepky"]
+  description: "HandWrittenStickers — Ol1n's Go+Flutter app turning handwriting into digital stickers; public repo lioilsources/HandWrittenStickers"
+- name: "hostguard"
+  memory_file: "areas/hostguard.md"
+  aliases: ["HOSTGUARD_PLAN.md", "HostGuard", "hostguard", "pády Sparku", "hlídání Sparku"]
+  description: "HostGuard (working name) — plan (Dec 2026) to find out why Ol1n's DGX Spark crashes and keep it reachable; HOSTGUARD_PLAN.md handoff exists"
+- name: "immunorun"
+  memory_file: "areas/immunorun.md"
+  aliases: ["IMMUNORUN"]
+  description: "Flutter/Flame immunology roguelike with electron-microscope shader aesthetic"
+- name: "interactive-webtoon"
+  memory_file: "areas/interactive-webtoon.md"
+  aliases: ["WEBTOON_PLAN.md", "webtoon", "Toonfork", "manga generátor", "nekonečný příběh"]
+  description: "Ol1n's new project — AI-generated vertical-scroll webtoon extension of Ol1nLLM with reader-driven infinite episodes and author-as-DM worlds; WEBTOON_PLAN.md handoff exists"
+- name: "kaceny-moorhuhn-remake"
+  memory_file: "areas/kaceny-moorhuhn-remake.md"
+  aliases: ["Kačeny", "KACENY_PLAN.md", "Moorhuhn remake", "kačeny hra"]
+  description: "Kačeny — Ol1n's new mobile portrait remake of the Moorhuhn principle (tap shooting, ducks fly top-down); KACENY_PLAN.md handoff exists"
+- name: "kiran"
+  memory_file: "areas/kiran.md"
+  aliases: ["lioilsources/Kiran"]
+  description: "Flutter vertical shooter game with ComfyUI asset pipeline"
+- name: "kosmomat"
+  memory_file: "areas/kosmomat.md"
+  aliases: ["KosmoMat", "KOSMOMAT_PLAN.md", "AstroMat", "EzoMat", "vědecká astro appka", "encyklopedie vesmíru"]
+  description: "Ol1n's new app (Nov 2026) — science cosmology encyclopedia, companion to his horoscope app AstroMat/EzoMat, idea lineage; KOSMOMAT_PLAN.md exists"
+- name: "lan-screen-hub"
+  memory_file: "areas/lan-screen-hub.md"
+  aliases: ["ROZHLEDNA_PLAN.md", "Rozhledna", "hub obrazovek", "screen hub", "LAN hub screenů"]
+  description: "Ol1n's new project (Nov 2026) — LAN hub of his computers' screens/windows, tiling + remote control; ROZHLEDNA_PLAN.md handoff (working name)"
+- name: "leads-from-public-procurement"
+  memory_file: "areas/leads-from-public-procurement.md"
+  aliases: ["LEADS_PLAN.md", "leadscout", "veřejné zakázky leady", "registr smluv leady"]
+  description: "Ol1n's planned project — mining Czech public procurement / Registr smluv open data for B2B leads and use cases for olin.now/business; LEADS_PLAN.md exists"
+- name: "luanti-building-game"
+  memory_file: "areas/luanti-building-game.md"
+  aliases: ["CHATBRIDGE_PLAN.md"]
+  description: "Luanti-based mobile building game with Twitch chat integration bridge"
+- name: "matriky-fetch"
+  memory_file: "areas/matriky-fetch.md"
+  aliases: ["MATRIKY_DOWNLOAD_PLAN.md", "genealogy-matriky"]
+  description: "genealogy-matriky — Czech archive record downloader, OCR pipeline and family tree; also Ol1n's ML learning project (ML_PLAN.md)"
+- name: "meme-shorts"
+  memory_file: "areas/meme-shorts.md"
+  aliases: ["MEME_SHORTS_PLAN.md", "memečka shorts", "meme videa"]
+  description: "Ol1n's planned project — turning static memes into short vertical videos with his own characters via his ComfyUI stack; MEME_SHORTS_PLAN.md handoff exists"
+- name: "merch-print-eshop"
+  memory_file: "areas/merch-print-eshop.md"
+  aliases: ["tisky na trička", "merch eshop", "potisk triček", "Slop Market", "Ol1n/slop Market", "Ai Slop Market"]
+  description: "Ol1n/slop Market (Ai Slop Market) — prints of his AI-generated images on t-shirts, underwear, wallpapers, car wraps etc.; releasing Nov 2026"
+- name: "metropole-city-driving-game"
+  memory_file: "areas/metropole-city-driving-game.md"
+  aliases: ["METROPOLE_PLAN.md", "METROPOLE_DUALSTACK_PLAN.md", "METROPOLE_TERRAIN_PLAN.md", "METROPOLE_NATURE_PLAN.md", "METROPOLE_FLOW_PLAN.md", "GTA po metropolích", "jízda po metropolích s minihrami", "GTT", "Mini-Games Arena"]
+  description: "Metropole / GTT — Ol1n's vibe-coded GTA-style driving game in real metropolises (NYC, Prague, Tokyo), TikTok-like minigame hub, Mini-Games Arena on olin.now; METROPOLE plans"
+- name: "mirrorbooth"
+  memory_file: "areas/mirrorbooth.md"
+  aliases: ["MirrorBooth", "Mirror Booth", "lioilsources/MirrorBooth", "MirrorBooth: Symmetric Face"]
+  description: "MirrorBooth — Ol1n's symmetric-face mirror app (Flutter); Google Play launch on his \"A+B\" org account"
+- name: "mutant-coop-card-game"
+  memory_file: "areas/mutant-coop-card-game.md"
+  aliases: ["coop karetní hra", "mutant game", "herbář hra", "Mutants", "lioilsources/Mutants", "mutant_core"]
+  description: "Ol1n's second mobile card game — coop for kids, players throw animal-part cards to assemble a new mutant creature saved to a \"herbář\"/bestiary; same speed + Apple local P2P multiplayer requirements as [[fuse-card-game]]"
+- name: "ol1n-pass"
+  memory_file: "areas/ol1n-pass.md"
+  aliases: ["PASS_PLAN.md", "Ol1n Pass", "kup vše balíček", "all-apps pass"]
+  description: "Ol1n Pass — Ol1n's planned one-time $49 purchase unlocking all his apps (App Store + Google Play), incl. future ones; PASS_PLAN.md handoff exists"
+- name: "ol1n-superapp"
+  memory_file: "areas/ol1n-superapp.md"
+  aliases: ["Ol1nSuperApp"]
+  description: "Unified Flutter/Go shell for AI, media, and download management"
+- name: "ol1nllm-app"
+  memory_file: "areas/ol1nllm-app.md"
+  aliases: ["Ol1nLLM", "OL1NLLM_APP_LAB_PLAN.md"]
+  description: "Ol1nLLM — Ol1n's planned mobile app over his home LLM stack, with a \"Lab\" section for image experiments (first: realistic eyes)"
+- name: "openclaw-promo-bot"
+  memory_file: "areas/openclaw-promo-bot.md"
+  aliases: ["OpenClaw", "promo bot", "OpenClaw promo"]
+  description: "Ol1n's planned OpenClaw agent on the DGX Spark to automate promo for his published apps (posting, monitoring, notifications)"
+- name: "orbitrontactics"
+  memory_file: "areas/orbitrontactics.md"
+  aliases: ["OrbitronTactics", "Orbitron", "Archion", "jiné šachy", "lioilsources/OrbitronTactics"]
+  description: "OrbitronTactics (being renamed Archion) — Ol1n's Flutter 2-player chess variant; repo lioilsources/OrbitronTactics"
+- name: "papanek"
+  memory_file: "areas/papanek.md"
+  aliases: ["Papánek", "PAPANEK_PLAN.md", "recepty appka", "vaření appka", "spíž appka"]
+  description: "Papánek — Ol1n's new mobile cooking app (Oct 2026): pantry-aware recipe picker for beginners, cuisine categories, RAG, comic-style art; PAPANEK_PLAN.md handoff exists"
+- name: "party-kokpit"
+  memory_file: "areas/party-kokpit.md"
+  aliases: ["PARTYKOKPIT_PLAN.md", "Party kokpit", "PartyKokpit", "party live show", "live show plátno"]
+  description: "Party kokpit — Ol1n's new project (Nov 2026): web app mashing up his artwork projects into a live show on a big screen; PARTYKOKPIT_PLAN.md handoff exists"
+- name: "photomemories-app"
+  memory_file: "areas/photomemories-app.md"
+  aliases: ["PhotoMemories", "PhotoMemories app", "PHOTOMEMORIES_PLAN.md"]
+  description: "PhotoMemories — Ol1n's new mobile app idea: on arriving at a place you've been before, it filters your photos by GPS and orders them by date"
+- name: "pmtracker"
+  memory_file: "areas/pmtracker.md"
+  aliases: ["lioilsources/PMTracker"]
+  description: "PMTracker — Ol1n's time-tracking app project; being pitched to an investor"
+- name: "portfolio-micro-investment"
+  memory_file: "areas/portfolio-micro-investment.md"
+  aliases: ["mikroinvestice", "investice do appek", "drobní investoři", "revenue split nabídka"]
+  description: "Ol1n's plan (Oct 2026) to offer acquaintances / small investors a stake in one of his ~80 portfolio projects — he develops it, revenue split"
+- name: "pravdomer"
+  memory_file: "areas/pravdomer.md"
+  aliases: ["PRAVDOMER_PLAN.md", "Pravdoměr", "Pravdomat", "deepfake appka", "detektor deepfakes", "teplota článků"]
+  description: "Ol1n's new app idea (Nov 2026) — deepfake detection, emotion/\"teplota\" tagging of articles/posts/images/videos, article comparison with sources; PRAVDOMER_PLAN.md handoff exists"
+- name: "predavka"
+  memory_file: "areas/predavka.md"
+  aliases: ["PREDAVKA_PLAN.md", "kuchyň restaurace", "restaurant kitchen system", "chytrý reproduktor na předávce"]
+  description: "Předávka — Ol1n's new project idea: calm kitchen↔floor coordination for restaurants (voice speaker on the pass, floor ETA display, kitchen order queue); PREDAVKA_PLAN.md handoff exists"
+- name: "princesschess"
+  memory_file: "areas/princesschess.md"
+  aliases: ["PrincessChess", "ChessPrincesses", "Chess4Princesses", "lioilsources/Chess4Princesses", "Šachové království", "PRINCESSCHESS_PLAN.md", "PRINCESSCHESS_LESSONS.md", "princeznovské šachy", "šachy pro dceru"]
+  description: "PrincessChess — Ol1n's new Flutter kids' chess-teaching app for his 5-year-old daughter (lessons, battle animations, character armies); PRINCESSCHESS_PLAN.md handoff exists"
+- name: "rattleramp-skate-game"
+  memory_file: "areas/rattleramp-skate-game.md"
+  aliases: ["RATTLERAMP_PLAN.md", "U Chřestýše", "U rampa hra", "skate hra pro bar", "SkateparkUChřestýše", "ChrestysSkatepark", "lioilsources/ChrestysSkatepark"]
+  description: "RattleRamp — Ol1n's new tablet skate half-pipe game for his local bar U Chřestýše near the skate park; RATTLERAMP_PLAN.md handoff exists"
+- name: "realeyes-lora"
+  memory_file: "areas/realeyes-lora.md"
+  aliases: ["realeyes", "eyes LoRA", "EYES_TRAINING_PLAN.md", "EYES_COMFY_SPARK_PLAN.md"]
+  description: "Ol1n's first model fine-tuning effort — LoRA for realistic eyes on drawn/anime characters, trained and run via ComfyUI on the Spark"
+- name: "roblox-market"
+  memory_file: "areas/roblox-market.md"
+  aliases: ["ROBLOXMARKET_PLAN.md", "Roblox market", "market.ol1n.com"]
+  description: "Roblox Market — Ol1n's new project (Oct 2026): selling his UGC Factory 3D models for money/crypto/free on his own Shopify-like market; ROBLOXMARKET_PLAN.md handoff exists"
+- name: "roomscan-speaker-app"
+  memory_file: "areas/roomscan-speaker-app.md"
+  aliases: ["ROOMSCAN_PLAN.md", "reprobedny app", "speaker app"]
+  description: "App for a friend who builds loudspeakers — component-graph upload/crossover idea, then room-acoustics phone-mic mapping plan (ROOMSCAN_PLAN.md)"
+- name: "rymomat"
+  memory_file: "areas/rymomat.md"
+  aliases: ["RYMOMAT_PLAN.md", "RymoMat", "RýmoMat", "rýmovací editor", "editor básní"]
+  description: "RymoMat — Ol1n's new project (Nov 2026) for a poet friend: mobile poem editor with realtime rhyme suggestions; RYMOMAT_PLAN.md handoff exists"
+- name: "seznamka-mimozemstani"
+  memory_file: "areas/seznamka-mimozemstani.md"
+  aliases: ["SEZNAMKA_PLAN.md", "01-GPS.md", "seznamka", "Seznamka pro Mimozemšťany", "mimozemšťani seznamka", "dating app", "MIMO"]
+  description: "Seznamka pro Mimozemšťany — Ol1n's new dating app/service idea (Nov 2026) built on MirrorBooth, HandWrittenStickers and BiPolarMonitor; SEZNAMKA_PLAN.md handoff exists"
+- name: "shop-eshop"
+  memory_file: "areas/shop-eshop.md"
+  aliases: ["shop.ol1n.com"]
+  description: "Shopify-style chatbot e-shop at shop.ol1n.com"
+- name: "spark-for-agencies"
+  memory_file: "areas/spark-for-agencies.md"
+  aliases: ["Spark pro agentury", "Spark as a service", "PR agentury nabídka"]
+  description: "Ol1n's business idea — selling PR agencies a turnkey DGX Spark setup with his own AI infrastructure for on-prem image/video/audio generation"
+- name: "store-ops"
+  memory_file: "areas/store-ops.md"
+  aliases: ["STORE_PLAN.md", "store-ops", "ASO plán", "store problémy appek", "LIVEOPS_PLAN.md", "LIVEOPS_DECISIONS_PLAN.md", "liveops", "promo strategie appek"]
+  description: "Ol1n's store hygiene/ASO and recurring promo (events, seasonal packs, rating prompt, usage metrics) for his store apps; STORE_PLAN.md, LIVEOPS_PLAN.md"
+- name: "storyteller-app"
+  memory_file: "areas/storyteller-app.md"
+  aliases: ["Pohádkomat", "vyprávěcí appka", "pohádky pro rodiče", "STORYTELLER_PLAN.md", "STORYTELLER_OFFLINE_PLAN.md", "STORYTELLER_MODELS_PLAN.md", "STORYTELLER_RAG_PLAN.md", "STORYTELLER_MONETIZATION_PLAN.md"]
+  description: "Ol1n's new app idea — helps parents tell fairy tales to kids; spinnable globe picks a country per story phase, live hints, flux-schnell art; STORYTELLER_PLAN.md handoff exists"
+- name: "style-map-widget"
+  memory_file: "areas/style-map-widget.md"
+  aliases: ["STYLEMAP_PLAN.md", "StyleMap", "style explorer", "styly widget"]
+  description: "Ol1n's new project — mobile widget to browse thousands of same-motif images in different styles by finger (map/pad/wheel/scrub); STYLEMAP_PLAN.md handoff exists"
+- name: "swarmbattle"
+  memory_file: "areas/swarmbattle.md"
+  aliases: ["SwarmBattle"]
+  description: "SwarmBattle — Ol1n's own project/setup with his local models; read when he mentions SwarmBattle or agent roles on local models"
+- name: "swypekids"
+  memory_file: "areas/swypekids.md"
+  aliases: ["SwypeKids", "lioilsources/SwypeKids"]
+  description: "SwypeKids — Ol1n's Flutter kids' reading game (swipe across a picture keyboard); App Store decisions"
+- name: "terrareality"
+  memory_file: "areas/terrareality.md"
+  aliases: ["TerraReality", "01-scope.md", "02-plan.md", "pronájmy V4", "Visegrádská 4 pronájmy", "APIFY_PLAN.md", "lioilsources/terrareality"]
+  description: "TerraReality — Ol1n's project for a cross-border rental management and listing platform across the Visegrád 4 (CZ first); scope/plan docs exist"
+- name: "tlumocnik"
+  memory_file: "areas/tlumocnik.md"
+  aliases: ["TLUMOCNIK_PLAN.md", "simultánní překladač", "překladač appka", "translator app"]
+  description: "Tlumočník — Ol1n's new simultaneous-translator app (Oct 2026): phone between two speakers, auto language detection, server ASR→MT→TTS; TLUMOCNIK_PLAN.md handoff exists"
+- name: "trading-bot"
+  memory_file: "areas/trading-bot.md"
+  aliases: ["TRADINGBOT_PLAN.md", "Trading Bot", "trading bot", "predikce kurzu ze zpráv"]
+  description: "Trading Bot — Ol1n's new project (Dec 2026): non-trading news→price prediction loop for USD/JPY, USD/CNY, gold and precious metals; big LLM on Spark; TRADINGBOT_PLAN.md"
+- name: "tsumiki-bot"
+  memory_file: "areas/tsumiki-bot.md"
+  aliases: ["Tsumiki", "Tsumiki bot", "karta Tsumiki"]
+  description: "Tsumiki bot — Ol1n's bot with \"cards\" (job types) for AI video generation; single-character driving-video card exists, couple-video card planned"
+- name: "uberjobs"
+  memory_file: "areas/uberjobs.md"
+  aliases: ["MegaJob", "UberJobs", "MEGAJOB_PLAN.md", "MEGAJOB_WEB_PLAN.md", "UBERJOBS_PLAN.md", "UBERJOBS_ARCHITEKT_PLAN.md", "platforma pro řemeslníky", "nástroj pro architekty"]
+  description: "MegaJob (formerly UberJobs) — Ol1n's project (Nov 2026): tool for renovation \"architekti\" and craftsmen shifts plus direct customer flow, Prague; MEGAJOB_PLAN.md, olin.now page plan"
+- name: "ugc-business"
+  memory_file: "areas/ugc-business.md"
+  aliases: ["ugc-backend", "ugc_studio", "UGC Factory"]
+  description: "Roblox UGC business for 3D game assets — four-service architecture"
+- name: "vibe-coder-book"
+  memory_file: "areas/vibe-coder-book.md"
+  aliases: ["KNIHA_PLAN.md", "kniha", "vibe coder kniha", "e-book o vibe codingu", "log od Sparku", "Rok ohnivého koně"]
+  description: "Rok ohnivého koně — Ol1n's book (Dec 2026): printed PDF + interactive e-book on his year with DGX Spark and Claude Code; KNIHA_PLAN.md exists"
+- name: "vibe-coding-service"
+  memory_file: "areas/vibe-coding-service.md"
+  aliases: ["vibe coding as a service"]
+  description: "Ol1n's new venture — offering customers vibe-coding of their own mobile app with Claude, with TestFlight/Play delivery"
+- name: "vllm-gb10-contrib"
+  memory_file: "areas/vllm-gb10-contrib.md"
+  aliases: ["vLLM contribution", "vLLM fork", "GB10 upstream"]
+  description: "Ol1n's effort to contribute to vLLM upstream in C++, focused on Blackwell GB10 / DGX Spark (sm_121) support — goal and status"
+- name: "vlna"
+  memory_file: "areas/vlna.md"
+  aliases: ["VLNA_PLAN.md", "Vlna", "BestBet", "sázecí appka", "emocionální sázecí appka", "sázková appka", "hokejový model"]
+  description: "Vlna (pracovní název) — Ol1n's new \"emoční sázecí appka\" (Nov 2026): momentum/absence probability model, hockey first, okrajové ligy; VLNA_PLAN.md handoff exists"
+- name: "volley"
+  memory_file: "areas/volley.md"
+  aliases: ["VOLLEY_PLAN.md", "FotballSimulator", "FootballSimulator", "lioilsources/FotballSimulator", "volley simulator"]
+  description: "FotballSimulator — Ol1n's Godot football volley-kick simulator with physics-accurate ball dynamics; public repo lioilsources/FotballSimulator"
+- name: "wordpress-to-static-service"
+  memory_file: "areas/wordpress-to-static-service.md"
+  aliases: ["jasservis", "WordPress migrace", "static web správa přes Issues", "GHPAGES_MIGRATION_PLAN.md", "pi-alpha migrace", "heliograf migrace"]
+  description: "Ol1n's static-site migration service — WordPress→GitHub Pages (jasservis), now also pi-alpha.org/heliograf.org/sun.smilingtree.cz migration (GHPAGES_MIGRATION_PLAN.md); Issues+@claude editing"
+- name: "dev-workflow"
+  memory_file: "topics/dev-workflow.md"
+  aliases: ["Director", "agent hub", "Claude Code workflow"]
+  description: "How Ol1n builds software — favorite stack, Claude Code Director session and agent hub, Remote Control, plan-first workflow, PromoClown/PromoHub"
+- name: "experimental-projects"
+  memory_file: "topics/experimental-projects.md"
+  aliases: []
+  description: "Ol1n's experimental and conceptual project threads"
+- name: "flutter-apps"
+  memory_file: "topics/flutter-apps.md"
+  aliases: []
+  description: "Various smaller Flutter/game app projects in different stages"
+- name: "infrastructure"
+  memory_file: "topics/infrastructure.md"
+  aliases: []
+  description: "Ol1n's home/self-hosted infrastructure — DGX Spark, JODA NAS, Mac Mini M2, Cloudflare Tunnel, vLLM, Spark broker, Grafana monitoring"
+- name: "interests"
+  memory_file: "topics/interests.md"
+  aliases: []
+  description: "Ol1n's creative and technical interests"
+- name: "recent-work"
+  memory_file: "topics/recent-work.md"
+  aliases: []
+  description: "Recent work items not tracked as their own project areas"

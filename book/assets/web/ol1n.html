@@ -1,0 +1,17 @@
+<script>
+// Load a playable build only on demand (no iframe until the reader asks).
+function ol1nPlay(btn) {
+  const stage = btn.parentElement;
+  const f = document.createElement('iframe');
+  f.src = stage.dataset.src; f.loading = 'lazy'; f.allow = 'fullscreen; gamepad';
+  stage.replaceChildren(f);
+}
+// Missions remember their state per page.
+function ol1nMission(cb) {
+  const key = 'ol1n-mission:' + location.pathname + ':' + [...document.querySelectorAll('.ol1n-done input')].indexOf(cb);
+  localStorage.setItem(key, cb.checked ? '1' : '');
+}
+document.querySelectorAll('.ol1n-done input').forEach((cb, i) => {
+  cb.checked = !!localStorage.getItem('ol1n-mission:' + location.pathname + ':' + i);
+});
+</script>
