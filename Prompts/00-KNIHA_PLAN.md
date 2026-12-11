@@ -387,7 +387,7 @@ Pravidla:
 | Mrtvé odkazy v tištěné knize | Redirecty přes `links.csv` |
 | Rozsah se rozplizne | Uzávěrka dat D2; další rok = Ročník 2 |
 
-## 10. Struktura repa `Kniha` (soukromé do vydání)
+## 10. Struktura repa `Kniha` (= `Book2026`, veřejné od 2026-12-11)
 
 ```
 Kniha/

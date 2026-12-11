@@ -1,6 +1,6 @@
 # Book2026 — kniha „Rok ohnivého koně"
 
-<!-- Max 80 řádků. Soukromé repo do vydání; přesto žádné LAN IP, domovské cesty ani ID. -->
+<!-- Max 80 řádků. VEŘEJNÉ repo: žádné LAN IP, domovské cesty, ID, e-maily ani jména soukromých rep. -->
 
 ## Účel
 Kniha-deník o prvním roce se Sparkem a Claude Code (Vánoce 2025 → 2026-12-24). Jeden zdroj (Quarto) → tisk PDF (Typst), EPUB, web olin.now/kniha. Plán: `Prompts/00-KNIHA_PLAN.md` (repo „Kniha" z plánu = tohle repo).
