@@ -1,0 +1,117 @@
+{
+  "repo": "doodlebugs-revival",
+  "one_liner": "2D multiplayerová letecká bitva z WWI s lokálním a WiFi hráním",
+  "kid_liner": "2D multiplayerová arkádová letecká bitva z první světové války s lokálním i síťovým hráním",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2023-07-15",
+    "last": "2026-09-04",
+    "active_weeks": 28
+  },
+  "stack": [
+    "Unity 6000.3.13f1",
+    "Unity Netcode for GameObjects",
+    "Unity Input System",
+    "ParrelSync",
+    "Fastlane",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2023-07-15",
+      "sha": "1ddbaa1054",
+      "what": "Aktualizace na Unity 2022.3.4.f1",
+      "why_interesting": "Zahájení aktivního vývoje vlastního repozitáře po importu kódu z jiného projektu."
+    },
+    {
+      "date": "2023-08-27",
+      "sha": "80a207db0e",
+      "what": "Aktualizace TextMesh Pro",
+      "why_interesting": "Zavedení podpory pro pokročilý text v UI, což je klíčové pro HUD a menu."
+    },
+    {
+      "date": "2023-08-27",
+      "sha": "8e94c07bd1",
+      "what": "Host-client mode network movement",
+      "why_interesting": "Založení síťové architektury pro multiplayer, oddělení logiky hostitele a klienta."
+    },
+    {
+      "date": "2025-12-09",
+      "sha": "1dcb3a37fc",
+      "what": "WIP fix shooting networking by gpt-5",
+      "why_interesting": "Použití AI asistenta k řešení komplexních problémů se synchronizací střelby v síti."
+    },
+    {
+      "date": "2025-12-26",
+      "sha": "4b3728092d",
+      "what": "[CLAUDE] Make game playable on local desktops for 2 players (#1)",
+      "why_interesting": "Zavedení lokálního multiplayeru pro dva hráče na jednom počítači, zásadní milník pro hratelnost."
+    },
+    {
+      "date": "2025-12-30",
+      "sha": "9b0c96853c",
+      "what": "iOs build succeeded under XCode 26 and Unity 6",
+      "why_interesting": "První úspěšná kompilace pro iOS, otevření cesty k mobilním platformám."
+    }
+  ],
+  "skills": [
+    "Unity",
+    "C#",
+    "Multiplayer Networking",
+    "iOS/Android Build",
+    "GitHub Actions"
+  ],
+  "toolkit_used": [
+    "Unity",
+    "C#",
+    "Git",
+    "GitHub Actions",
+    "Fastlane",
+    "Xcode",
+    "ParrelSync"
+  ],
+  "toolkit_born": [
+    "Unity: 2020-11-02",
+    "Android: 2025-12-30",
+    "GitHub Actions: 2026-04-10",
+    "fastlane: 2026-07-27"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Lokální multiplayer od 2025-12-26, síťový od 2023-08-27"
+  },
+  "snippet_candidates": [
+    {
+      "path": "Assets/Doodlebugs/Scripts/PlayerController.cs",
+      "why": "Nejvíce commitů (52), klíčový pro ovládání letounu."
+    },
+    {
+      "path": "Assets/Doodlebugs/Scripts/UI/GameHUD.cs",
+      "why": "Vysoký počet commitů (35), klíčový pro uživatelské rozhraní a zpětnou vazbu."
+    }
+  ],
+  "quotes": [
+    "update to Unity 2022.3.4.f1",
+    "host-client mode network movement",
+    "Make game playable on local desktops for 2 players (#1)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'poslední push: 2026-12-10', ale nejnovější commit je z 2026-09-04?",
+    "Kdo je 'Happy Coder' zmíněný v commitu a6b1dc7711?",
+    "Jaký byl přesný důvod pro nahrazení fotografií reálných značek v mapách?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "841b2541d5c4dac6832b08abb28368116cc7b5c8aca9164a47cb1207f865a6a2",
+    "created": "2026-12-11T14:09:51Z",
+    "attempts": 2,
+    "in_tokens": 17997,
+    "out_tokens": 2827,
+    "seconds": 61.625538208
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "repo": "StoreMetrics",
+  "one_liner": "Denní collector metrik z App Store, Google Play a Cloudflare pro domácí server s podporou anonymní telemetrie.",
+  "kid_liner": "store-metrics",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-14",
+    "last": "2026-11-19",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Go",
+    "Postgres",
+    "Docker",
+    "Caddy",
+    "Cloudflare"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-14",
+      "sha": "36ebda71b3",
+      "what": "store-metrics: daily App Store + Google Play metrics collector",
+      "why_interesting": "Založení repozitáře a implementace základního sběru metrik z App Store a Google Play. Vytvoření 19 souborů pro Go binárku, konfiguraci a databázi."
+    },
+    {
+      "date": "2026-11-15",
+      "sha": "046939f833",
+      "what": "Měření: příjemce událostí (protokol v1), klíče, uchování a report",
+      "why_interesting": "Implementace endpointu pro anonymní telemetrii z aplikací. Zavedení protokolu v1, validace vstupů, bezpečnostní pravidla (žádné IP) a uložení do schématu telemetry."
+    },
+    {
+      "date": "2026-11-15",
+      "sha": "ac94c8b824",
+      "what": "deploy: set the tunnel origin via TUNNEL_URL",
+      "why_interesting": "Konfigurace Cloudflare Tunnel pro směrování provozu na telemetrický service. Změna 2 souborů v deploy konfiguraci."
+    },
+    {
+      "date": "2026-11-15",
+      "sha": "34cefb6f2e",
+      "what": "deploy: raise caddy memory limit to 48 MB",
+      "why_interesting": "Optimalizace zdrojů pro Caddy reverse proxy, které obsluhuje telemetrii. Zvýšení limitu paměti na 48 MB."
+    },
+    {
+      "date": "2026-11-19",
+      "sha": "605e3c3cd5",
+      "what": "Prodeje Google Play a metriky webů z Cloudflare",
+      "why_interesting": "Rozšíření sběru dat o detailní prodejní reporty z Google Play a webové metriky z Cloudflare (zóny, návštěvy). Implementace 9 nových souborů."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Postgres",
+    "Docker Compose",
+    "Systemd",
+    "Cloudflare Tunnel",
+    "Caddy"
+  ],
+  "toolkit_used": [
+    "2026-11-14"
+  ],
+  "toolkit_born": [
+    "2026-11-14"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Repozitář je nástroj pro sběr metrik, nikoliv hra."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje kompletní dokumentaci architektury, protokolu telemetrie a nasazení."
+    },
+    {
+      "path": "internal/telemetry/protocol.go",
+      "why": "Implementace klíčových pravidel validace protokolu v1."
+    }
+  ],
+  "quotes": [
+    "store-metrics: daily App Store + Google Play metrics collector",
+    "Měření: příjemce událostí (protokol v1), klíče, uchování a report",
+    "deploy: set the tunnel origin via TUNNEL_URL"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'poslední push: 2026-12-10', ale poslední commit je z 2026-11-19?",
+    "Jaké konkrétní změny v souborech obsahují 'statistiky +/-', které nejsou k dispozici?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "c22d9009bdb0e6a870ebed47e33f34e61948103536d710dd15ffe58df5a0b75f",
+    "created": "2026-12-11T14:10:28Z",
+    "attempts": 1,
+    "in_tokens": 2994,
+    "out_tokens": 1174,
+    "seconds": 37.00653725
+  }
+}

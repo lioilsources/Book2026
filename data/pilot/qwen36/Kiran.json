@@ -1,0 +1,112 @@
+{
+  "repo": "Kiran",
+  "one_liner": "Cross-platform 2D vertical-scrolling space shooter s roguelike smyčkou, portovaný z TyrianVB, využívající Flutter, Flame a AI pipeline pro generování assetů.",
+  "kid_liner": "Kiran",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-03-02",
+    "last": "2026-12-08",
+    "active_weeks": 42
+  },
+  "stack": [
+    "Flutter",
+    "Flame",
+    "Go",
+    "GLSL",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-03-02",
+      "sha": "3c695454a8",
+      "what": "Initial commit - original TyrianVB files",
+      "why_interesting": "Založení repozitáře přenosem původního kódu TyrianVB."
+    },
+    {
+      "date": "2026-03-03",
+      "sha": "d52b81a42f",
+      "what": "Port TyrianVB to Flutter/Flame for Android/iOS",
+      "why_interesting": "Základní přechod na moderní stack (Flutter/Flame) pro mobilní platformy."
+    },
+    {
+      "date": "2026-03-16",
+      "sha": "4675c670bb",
+      "what": "feat: skin system — pipeline, 12 skins, selector UI",
+      "why_interesting": "Implementace dynamického vizuálního systému skinů a nástrojů pro jejich generování."
+    },
+    {
+      "date": "2026-03-21",
+      "sha": "bd34e256cb",
+      "what": "init desktop landscape mode",
+      "why_interesting": "Rozšíření podpory na desktopová zařízení s orientací na výšku."
+    },
+    {
+      "date": "2026-04-01",
+      "sha": "5fd39ed2ca",
+      "what": "Add project documentation: README, CHANGELOG, GALLERY, CLAUDE, SKINS",
+      "why_interesting": "Dokumentace projektu a nastavení kontextu pro AI asistenta (CLAUDE.md)."
+    },
+    {
+      "date": "2026-04-10",
+      "sha": "4dcff066df",
+      "what": "ci: add GitHub Actions release workflow for all platforms",
+      "why_interesting": "Automatizace vydávání na všechny podporované platformy."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Dart",
+    "Flame Engine",
+    "Go",
+    "GLSL Shaders",
+    "CI/CD (GitHub Actions, fastlane)",
+    "AI Asset Generation (ComfyUI, Flux, ElevenLabs)"
+  ],
+  "toolkit_used": [
+    "2026-03-03",
+    "2026-03-16",
+    "2026-04-10"
+  ],
+  "toolkit_born": [
+    "2026-03-03",
+    "2026-03-16",
+    "2026-04-10"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Hra je plně funkční na iOS, Androidu, Windows, Linuxu a macOS."
+  },
+  "snippet_candidates": [
+    {
+      "path": "tyrian_mobile/lib/game/tyrian_game.dart",
+      "why": "Hlavní herní smyčka a logika."
+    },
+    {
+      "path": "pipeline/internal/generator/prompts.go",
+      "why": "Logika generování vizuálních assetů pomocí AI."
+    }
+  ],
+  "quotes": [
+    "Initial commit - original TyrianVB files",
+    "Port TyrianVB to Flutter/Flame for Android/iOS",
+    "feat: skin system — pipeline, 12 skins, selector UI"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v popisu uvedeno '—' a chybí podrobnější popis?",
+    "Jaký je přesný význam '0 cizích' commitů v kontextu 389 commitů s Co-Authored-By?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "935080b1f771ef123b7f8cc6cd3fb1beebe252f8c0714f7733e40f0872b07779",
+    "created": "2026-12-11T14:09:44Z",
+    "attempts": 1,
+    "in_tokens": 10186,
+    "out_tokens": 1192,
+    "seconds": 30.676325625
+  }
+}

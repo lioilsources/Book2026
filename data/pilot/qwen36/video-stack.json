@@ -1,0 +1,117 @@
+{
+  "repo": "video-stack",
+  "one_liner": "ComfyUI video stack na DGX Spark — Wan 2.2, workflow knihovna, benchmarky",
+  "kid_liner": "video-stack",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-07-31",
+    "last": "2026-11-17",
+    "active_weeks": 18
+  },
+  "stack": [
+    "python",
+    "comfyui",
+    "wan-2.2",
+    "ltx-2.3",
+    "dgx-spark"
+  ],
+  "beats": [
+    {
+      "date": "2026-07-31",
+      "sha": "8f2a3df2e2",
+      "what": "Phase 0: environment audit (read-only)",
+      "why_interesting": "Zahajovací audit prostředí pro video stack na DGX Spark."
+    },
+    {
+      "date": "2026-07-31",
+      "sha": "af9b3acdbf",
+      "what": "Phase 1: SageAttention 2.2.0, launch flags, Wan nodes",
+      "why_interesting": "Základní optimalizace a integrace Wan uzlů."
+    },
+    {
+      "date": "2026-08-01",
+      "sha": "7ab8860dd8",
+      "what": "Phase 2: Wan 2.2 models (Tier A+B), TI2V-5B baseline 164 s @ 480p/33f",
+      "why_interesting": "Implementace základního benchmarku a modelů Wan 2.2."
+    },
+    {
+      "date": "2026-08-01",
+      "sha": "24dd6e5317",
+      "what": "Phase 3: workflow library + 12-run benchmark matrix (0 failures)",
+      "why_interesting": "Vytvoření knihovny workflow a úspěšný benchmark."
+    },
+    {
+      "date": "2026-08-01",
+      "sha": "cac4548cef",
+      "what": "Store workflows as bare API node maps, wrap at POST time",
+      "why_interesting": "Klíčová změna formátu workflow na API mapy pro efektivnější zpracování."
+    },
+    {
+      "date": "2026-08-01",
+      "sha": "94b4865ae2",
+      "what": "Tier D: fun_control verified (v2v driving video works), camera+vace workflows staged",
+      "why_interesting": "Ověření ovládání videa pomocí kostry (fun_control)."
+    }
+  ],
+  "skills": [
+    "python",
+    "comfyui",
+    "wan-2.2",
+    "benchmarking",
+    "workflow-automation"
+  ],
+  "toolkit_used": [
+    "comfyui",
+    "ffmpeg",
+    "rife",
+    "mmaudio",
+    "vllm"
+  ],
+  "toolkit_born": [
+    "validate.py",
+    "api2ui.py",
+    "bin/spark-video",
+    "serve.py"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "ComfyUI video stack na DGX Spark"
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Popis projektu a metadata"
+    },
+    {
+      "path": "validate.py",
+      "why": "Nástroj pro validaci workflow"
+    },
+    {
+      "path": "serve.py",
+      "why": "Job server pro aplikaci"
+    }
+  ],
+  "quotes": [
+    "Phase 0: environment audit (read-only)",
+    "Phase 1: SageAttention 2.2.0, launch flags, Wan nodes",
+    "Phase 2: Wan 2.2 models (Tier A+B), TI2V-5B baseline 164 s @ 480p/33f"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl zvolen formát API node maps místo UI formátu jako primární storage?",
+    "Jaké byly konkrétní výsledky benchmarku z Phase 3?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "919ad88473389bbc591444d38f04f8438e86a22ebf9075c0b0ed849ffdad0898",
+    "created": "2026-12-11T14:10:50Z",
+    "attempts": 1,
+    "in_tokens": 9336,
+    "out_tokens": 1160,
+    "seconds": 35.499532458
+  }
+}

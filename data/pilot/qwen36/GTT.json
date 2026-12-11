@@ -1,0 +1,118 @@
+{
+  "repo": "GTT",
+  "one_liner": "Grand Theft Turbo – hra na výšku ovládaná jedním palcem: ježdění po skutečných městech (Flutter + webový klient v Babylon.js)",
+  "kid_liner": "GTT",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-21",
+    "last": "2026-12-11",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Flutter",
+    "Babylon.js",
+    "Go",
+    "Dart",
+    "TypeScript"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-21",
+      "sha": "83fcb14c7c",
+      "what": "Založení repozitáře a spuštění vývoje: citypack pipeline, 2.5D world engine, drive core a aplikace.",
+      "why_interesting": "První commit, který definuje architekturu projektu (sdílená vrstva, herní engine, CLI nástroje). Zároveň se objevují plány pro dual-stack klienty (web + Flutter)."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "a49d4a1236",
+      "what": "Implementace minihier (Kuličky, Čára, Nohejbal) a weather module (déšť, mlha, mokré silnice).",
+      "why_interesting": "Rozšíření herního obsahu o minihry a zavedení dynamického počasí, což zvyšuje vizuální komplexitu a realističnost jízdy."
+    },
+    {
+      "date": "2026-11-23",
+      "sha": "607bb2c02e",
+      "what": "Parita funkcí F-044 a F-026 a přidání 40 aut pro NYC s vlastními tvary pro každou třídu.",
+      "why_interesting": "Důraz na vizuální paritu mezi klienty a rozšíření vozového parku o detailní grafiku, což je klíčové pro hratelnost a estetiku."
+    },
+    {
+      "date": "2026-11-29",
+      "sha": "e3c8c87785",
+      "what": "Zavedení sdílené vrstvy pro multiplayer 'Spolu' (specs/coop.md, coop.proto).",
+      "why_interesting": "Zásadní změna architektury směrem k online multiplayeru, včetně definice protokolu a ekonomiky hry."
+    },
+    {
+      "date": "2026-12-02",
+      "sha": "4d5690cb96",
+      "what": "Úprava fyziky jízdy (drive v4) pro snadnější 180 stupňové otáčky a přidání tlačítka ruční brzdy.",
+      "why_interesting": "Vylepšení ovladatelnosti auta, které řeší specifické požadavky na manévrování ve městě a zlepšuje plynulost jízdy."
+    },
+    {
+      "date": "2026-12-06",
+      "sha": "9feb6ee862",
+      "what": "Dokončení optimalizace kvality obrazu a diagnostiky pro web (MSAA, DPR, substeps).",
+      "why_interesting": "Technické vylepšení webového klienta pro lepší výkon a vizuální kvalitu na různých zařízeních, včetně ladění pro CI GPU."
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Go",
+    "TypeScript",
+    "Flutter",
+    "Babylon.js",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Babylon.js",
+    "Docker",
+    "GitHub Actions",
+    "Vite"
+  ],
+  "toolkit_born": [
+    "citypack",
+    "metro CLI"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Hra je plně hratelná s 15 městy, 48 minihrami a 58 auty. Testy procházejí na 100%."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje hlavní popis projektu, seznam technologií a návod na spuštění."
+    },
+    {
+      "path": "Prompts/00-METROPOLE_PLAN.md",
+      "why": "Základní plán projektu definující vizi a architekturu."
+    },
+    {
+      "path": "docs/metro.md",
+      "why": "Dokumentace sdílené vrstvy mezi klienty."
+    }
+  ],
+  "quotes": [
+    "M0: citypack pipeline, 2.5D world engine, drive core and app",
+    "shared: Spolu S0 shared layer (specs/coop.md v1, coop.proto, tuning coop, vectors)",
+    "shared: gamepad v2 and drive v8 - throttle on R2, stick boost/handbrake, new mapping"
+  ],
+  "related": [],
+  "open_questions": [
+    "Jaké jsou konkrétní technické detaily implementace 'Spolu' multiplayeru na serverové straně?",
+    "Proč je vybrán právě Babylon.js pro webový klient a jaké má výhody oproti jiným enginům v tomto kontextu?",
+    "Jak probíhá synchronizace dat mezi Flutter klientem a webovým klientem v reálném čase?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "3991ee8df0e8a36284aa38a5835ad1b560ed92f918386df7a75647d1f5c08c98",
+    "created": "2026-12-11T14:09:16Z",
+    "attempts": 1,
+    "in_tokens": 12789,
+    "out_tokens": 1485,
+    "seconds": 26.146903000000002
+  }
+}

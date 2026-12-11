@@ -1,0 +1,94 @@
+{
+  "repo": "pico8-hollow-vibe",
+  "one_liner": "Plošinovka pro PICO-8 vznikající v reálném čase během interaktivních session s dětmi a AI asistentem.",
+  "kid_liner": "Vibe-coding PICO-8 plošinovka inspirovaná Hollow Knight/Dead Cells — postavená s dětmi na 2h session",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-08-14",
+    "last": "2026-11-17",
+    "active_weeks": 2
+  },
+  "stack": [
+    "lua",
+    "pico-8"
+  ],
+  "beats": [
+    {
+      "date": "2026-08-14",
+      "sha": "0463dc49dc",
+      "what": "Initial scaffold: vibe-coding session plan, handheld sync pipeline",
+      "why_interesting": "Založení repozitáře a struktury pro specifický workflow (vibe-coding s dětmi). Implementace pipeline pro synchronizaci na handheldy od začátku."
+    },
+    {
+      "date": "2026-08-14",
+      "sha": "ac7e4ab132",
+      "what": "docs: add Session 2 plan (bosses, weapons, music) + backlog",
+      "why_interesting": "Rychlé iterativní plánování obsahu (bossi, zbraně, hudba) přímo v dokumentaci jako součást vývojového procesu."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "b704feb271",
+      "what": "chore(conventions): add settings, gitignore block, CLAUDE.md, placeholder handheld IPs",
+      "why_interesting": "Doplnění technické infrastruktury a konvencí (CLAUDE.md, IP adresy pro handheldy) až po měsíci, což naznačuje postupné dozrávání projektu."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "e214f1bc16",
+      "what": "Merge pull request #1 from lioilsources/chore/conventions",
+      "why_interesting": "Sloučení změn konvencí, pravděpodobně výsledek spolupráce nebo externího přispěvatele (lioilsources)."
+    }
+  ],
+  "skills": [
+    "lua",
+    "pico-8",
+    "game-dev",
+    "collaborative-coding"
+  ],
+  "toolkit_used": [
+    "git",
+    "pico-8",
+    "claude-code"
+  ],
+  "toolkit_born": [
+    "pico-8",
+    "claude-code"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Hra je spustitelná v PICO-8 emulátoru, hlavní soubor je ninja.p8."
+  },
+  "snippet_candidates": [
+    {
+      "path": "ninja.p8",
+      "why": "Hlavní herní soubor (cart), pravděpodobně obsahuje veškerou logiku a grafiku."
+    },
+    {
+      "path": "scripts/push_to_carts.sh",
+      "why": "Skript pro nasazení na fyzická zařízení, ukazuje unikátní deployment workflow."
+    }
+  ],
+  "quotes": [
+    "Initial scaffold: vibe-coding session plan, handheld sync pipeline",
+    "docs: add Session 2 plan (bosses, weapons, music) + backlog",
+    "chore(conventions): add settings, gitignore block, CLAUDE.md, placeholder handheld IPs"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč mezi commity není vidět samotný vývoj herní logiky (ninja.p8), pouze dokumentace a skripty?",
+    "Kdo je 'lioilsources' a jaký byl kontext merge requestu #1?",
+    "Jak probíhá konkrétní 'vibe-coding' interakce mezi dospělým, dětmi a Claude Code?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "9b60388001fbbd49d2e3c1ec8788e7a25a740102edfdcb848bf97fe812ddbd3a",
+    "created": "2026-12-11T14:10:21Z",
+    "attempts": 1,
+    "in_tokens": 1281,
+    "out_tokens": 1125,
+    "seconds": 36.69069625
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "repo": "Kaceny",
+  "one_liner": "Mobilní arcade střílečka na kačeny (Flutter/Flame) s AI generovanou grafikou, IAP a plánovanou web verzí (Babylon.js).",
+  "kid_liner": "Kaceny",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-29",
+    "last": "2026-11-23",
+    "active_weeks": 5
+  },
+  "stack": [
+    "Flutter",
+    "Flame",
+    "Dart",
+    "Babylon.js",
+    "Node.js",
+    "TypeScript"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-29",
+      "sha": "431b4cf16e",
+      "what": "Vytvoření projektu Kačeny (Flutter + Flame, portrait shooter)",
+      "why_interesting": "Založení herního projektu s jasným zaměřením na mobilní portrait orientaci a specifický herní engine (Flame). Implementace základní architektury pro střílečku na čas."
+    },
+    {
+      "date": "2026-10-30",
+      "sha": "ff27f863aa",
+      "what": "Implementace systému skinů: 112 AI-generovaných kachen, picker a animace",
+      "why_interesting": "Integrace AI generované grafiky (Wan 2.2) přímo do herního procesu. Vytvoření dynamického systému pro výběr vizuálních stylů a animací křídel, což je pro arcade hru klíčové pro udržení zájmu."
+    },
+    {
+      "date": "2026-11-06",
+      "sha": "3ee89d0dd6",
+      "what": "Příprava na vydání: lokalizace do 8 jazyků a nastavení IAP (in-app purchases)",
+      "why_interesting": "Rychlý přesun od vývoje k produkci. Implementace monetizační vrstvy (skin packs jako nákupy) a globální lokalizace, což vyžaduje komplexní správu zdrojů a UI adaptace."
+    },
+    {
+      "date": "2026-11-07",
+      "sha": "b0a6c658a6",
+      "what": "Nastavení distribuční pipeline (align-project.sh) a CI úprav",
+      "why_interesting": "Automatizace procesu nasazování na App Store a Google Play. Zavedení skriptů pro synchronizaci projektu a konfigurace CI pro testování HUD golden testů, což zvyšuje spolehlivost vydání."
+    },
+    {
+      "date": "2026-11-23",
+      "sha": "38453af283",
+      "what": "Web verze: Audit a spike s Babylon.js",
+      "why_interesting": "Rozšíření platformy mimo mobilní zařízení. Přechod z Flutter/Flame na WebGL/Babylon.js pro web verzi vyžaduje významnou změnu technického stacku a přepsání herní logiky pro 3D/2D renderování v prohlížeči."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Flame",
+    "Dart",
+    "AI Asset Generation",
+    "In-App Purchases",
+    "Babylon.js",
+    "CI/CD"
+  ],
+  "toolkit_used": [
+    "Wan 2.2 (AI video generation)",
+    "Fastlane",
+    "GitHub Actions"
+  ],
+  "toolkit_born": [
+    "tool/asc_store.py",
+    "tool/play_store.py"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Hra je plně funkční na iOS/Android od 2026-10-30, web verze je ve fázi prototypu."
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/config/game_config.dart",
+      "why": "Centrální konfigurace herních parametrů (hitbox, latency, spawner), klíčová pro ladění herního zážitku."
+    },
+    {
+      "path": "Prompts/00-KACENY_PLAN.md",
+      "why": "Detailní specifikace herních mechanik, včetně přesného popisu hitbox logiky a input handlingu, což je pro arcade hru kritické."
+    }
+  ],
+  "quotes": [
+    "Kačeny v1: Flutter+Flame portrait duck shooter",
+    "Skins: 112 AI-generated duck + background styles, picker, first animated ducks",
+    "Store release prep: 8 languages, skin packs as in-app purchases, store listing"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl zvolen Babylon.js pro web verzi místo Flutter Web nebo jiného engine?",
+    "Jaké jsou konkrétní technické překážky při portování Flame logiky do Babylon.js?",
+    "Byly AI generované assety (Wan 2.2) licenčně ověřeny pro komerční použití?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "f79d2fc6dc3d22a9293aec8cbc4692ef7bf2708eab5d43058fdb4e8362ed7db3",
+    "created": "2026-12-11T14:09:13Z",
+    "attempts": 1,
+    "in_tokens": 4319,
+    "out_tokens": 1374,
+    "seconds": 23.717106916
+  }
+}

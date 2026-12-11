@@ -1,0 +1,128 @@
+{
+  "repo": "Ol1nLLM",
+  "one_liner": "Flutter chatová aplikace s podporou více backendů (Ollama, NIM, ComfyUI) a Image Studio pro generování obrázků.",
+  "kid_liner": "Ol1nLLM",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-04-07",
+    "last": "2026-12-10",
+    "active_weeks": 40
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Python",
+    "Docker",
+    "GitHub Actions",
+    "ComfyUI",
+    "Cloudflare Access"
+  ],
+  "beats": [
+    {
+      "date": "2026-04-07",
+      "sha": "e02c2daea3",
+      "what": "Vytvoření projektu Ol1nLLM jako nové Flutter aplikace pro chat s LLM.",
+      "why_interesting": "Založení repozitáře a počáteční nastavení architektury chatové aplikace."
+    },
+    {
+      "date": "2026-04-07",
+      "sha": "569942a40d",
+      "what": "Oprava Android odpovědí, timeoutů, chybového UI a CI buildu.",
+      "why_interesting": "Rychlé řešení kritických chyb v prvním týdnu, včetně integrace s CI."
+    },
+    {
+      "date": "2026-04-07",
+      "sha": "cd0513ad47",
+      "what": "Oprava workflow pro Android build v CI.",
+      "why_interesting": "Zajištění automatizace buildů od samého začátku."
+    },
+    {
+      "date": "2026-04-08",
+      "sha": "03d543fe13",
+      "what": "Oprava černé obrazovky na Androidu a přidání manuálního spouštění release workflow.",
+      "why_interesting": "Řešení vizuální chyby na cílovém zařízení a rozšíření CI o manuální trigger."
+    },
+    {
+      "date": "2026-04-08",
+      "sha": "e67e1f5864",
+      "what": "Oprava viditelnosti kurzoru AI na AMOLED displejích Androidu.",
+      "why_interesting": "Detailní UI fix specifický pro typy displejů."
+    },
+    {
+      "date": "2026-04-08",
+      "sha": "03af42b4a5",
+      "what": "Robustnější zpracování chyb a použití Cronet HTTP pro Android 16.",
+      "why_interesting": "Přizpůsobení novým verzím Androidu a zlepšení stability síťových volání."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Python",
+    "Docker",
+    "CI/CD",
+    "Image Generation (ComfyUI, FLUX, Stable Diffusion)",
+    "LLM Integration"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Python",
+    "Docker",
+    "GitHub Actions",
+    "Makefile",
+    "SvelteKit",
+    "Vite"
+  ],
+  "toolkit_born": [
+    "2026-04-07",
+    "2026-06-03",
+    "2026-08-26",
+    "2026-11-27"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Repozitář obsahuje komplexní Flutter aplikaci s rozsáhlým backendem pro generování obrázků (ComfyUI) a chatu."
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/screens/image_studio_screen.dart",
+      "why": "Nejvíce commitů (60), klíčová součást Image Studio."
+    },
+    {
+      "path": "tools/lab/README.md",
+      "why": "Vysoký počet commitů (38), dokumentace experimentálního labu."
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "Vysoký počet commitů (86), pravděpodobně obsahuje instrukce pro AI asistenta."
+    }
+  ],
+  "quotes": [
+    "Initial Flutter chat app for llm-lab",
+    "fix: Android response, timeout, error UI, CI build",
+    "migrate: Ollama → NIM/LiteLLM backend (OpenAI-compatible API)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je popis v metadatech prázdný (—)?",
+    "Kdo je autor commitu e02c2daea3 (Initial Flutter chat app...)?",
+    "Jaký je přesný význam 'v okně knihy 433 vlastních' v kontextu celkového počtu commitů?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "fefcce2f2f1f4fe92f29ff08d201097a23ad146f5e32baa047666778ba8ca939",
+    "created": "2026-12-11T14:10:14Z",
+    "attempts": 1,
+    "in_tokens": 11330,
+    "out_tokens": 1359,
+    "seconds": 40.529697167
+  }
+}
