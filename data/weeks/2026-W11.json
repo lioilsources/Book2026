@@ -1,0 +1,52 @@
+{
+  "week": "2026-W11",
+  "from": "2026-03-09",
+  "to": "2026-03-15",
+  "commits": 5,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 4
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "SwypeKids"
+  ],
+  "top_subjects": [
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-03-15",
+      "sha": "0881d8a8fa",
+      "subject": "fix client desync"
+    },
+    {
+      "repo": "SwypeKids",
+      "date": "2026-03-15",
+      "sha": "f7664c9f35",
+      "subject": "real swype behaviour"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-03-13",
+      "sha": "2bcdd80a9a",
+      "subject": "optimize foreground"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-03-13",
+      "sha": "db67eb474c",
+      "subject": "replace PolygonCollider2D foreground with destructible tile system"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-03-09",
+      "sha": "e43b551b88",
+      "subject": "nyc background with central park paralax foreground"
+    }
+  ]
+}

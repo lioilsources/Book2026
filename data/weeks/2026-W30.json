@@ -1,0 +1,148 @@
+{
+  "week": "2026-W30",
+  "from": "2026-07-20",
+  "to": "2026-07-26",
+  "commits": 34,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "Kiran",
+      "commits": 11
+    },
+    {
+      "repo": "DoggioWars",
+      "commits": 4
+    },
+    {
+      "repo": "MangaPrompts",
+      "commits": 3
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 3
+    },
+    {
+      "repo": "Shopify",
+      "commits": 3
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 3
+    },
+    {
+      "repo": "AukrofySimulation",
+      "commits": 2
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 2
+    },
+    {
+      "repo": "Distribution",
+      "commits": 1
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 1
+    },
+    {
+      "repo": "PoetryStream",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "Shopify"
+  ],
+  "top_subjects": [
+    {
+      "repo": "Kiran",
+      "date": "2026-07-26",
+      "sha": "857aedb6fe",
+      "subject": "chore(assets): bake comcenter_bg for the remaining 13 skins"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-07-24",
+      "sha": "c8532cdb6f",
+      "subject": "Native gamepad support (Xbox / PS4 DualShock)"
+    },
+    {
+      "repo": "MangaPrompts",
+      "date": "2026-07-21",
+      "sha": "310b2a0194",
+      "subject": "fix: desktop release builds (Linux icon + Windows gal coroutine)"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-07-25",
+      "sha": "6a7b25b288",
+      "subject": "feat: Image Studio — img2img drží pózu ze zdroje přes depth ControlNet"
+    },
+    {
+      "repo": "Shopify",
+      "date": "2026-07-22",
+      "sha": "65035d5adf",
+      "subject": "Fix embeddings call for LiteLLM: explicit encoding_format=float"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-07-24",
+      "sha": "8be1084d60",
+      "subject": "Add Kirian + MirrorBooth iOS raw screenshots; install ffmpeg on CI"
+    },
+    {
+      "repo": "AukrofySimulation",
+      "date": "2026-07-22",
+      "sha": "e9b4792f64",
+      "subject": "SSH deploy targety pro NAS a SPARK s klíči spravovanými z macu"
+    },
+    {
+      "repo": "SwypeKids",
+      "date": "2026-07-20",
+      "sha": "e05a42ef56",
+      "subject": "chore: bump v2.1.1"
+    },
+    {
+      "repo": "Distribution",
+      "date": "2026-07-21",
+      "sha": "272cee8f46",
+      "subject": "docs: register MangaPrompts in the app registry"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-07-23",
+      "sha": "336ac996eb",
+      "subject": "Add GitHub Pages site: landing, privacy policy, support page"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-07-23",
+      "sha": "175c386477",
+      "subject": "release: v2.1.0 — Google Play Billing Library 8.0.0"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-07-26",
+      "sha": "d6f4af7fae",
+      "subject": "chore(assets): rododendron boss sprites across all skins + atlas regen"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-07-24",
+      "sha": "6eef730580",
+      "subject": "Phase D: Richer world — bigger islands, 12 biomes, tunnels, volcanoes, damage"
+    },
+    {
+      "repo": "MangaPrompts",
+      "date": "2026-07-21",
+      "sha": "94ce6b16a8",
+      "subject": "fix: commit empty secrets.dart so the app compiles on CI/fresh checkout"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-07-24",
+      "sha": "1bf2d20b16",
+      "subject": "chore: bump v1.0.8"
+    }
+  ]
+}

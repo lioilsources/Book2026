@@ -1,0 +1,113 @@
+{
+  "week": "2026-W01",
+  "from": "2025-12-29",
+  "to": "2026-01-04",
+  "commits": 30,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 30
+    }
+  ],
+  "first_tech": [
+    {
+      "id": "android",
+      "label": "Android",
+      "repo": "doodlebugs-revival",
+      "date": "2025-12-30T19:47:01+01:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-04",
+      "sha": "103757b54b",
+      "subject": "v0.2.0-alpha"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-04",
+      "sha": "b07cd24c09",
+      "subject": "late README update"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-03",
+      "sha": "38ea220440",
+      "subject": "use the same teleport patern as for plane"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-03",
+      "sha": "aa3b75760b",
+      "subject": "remove vscode files"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-03",
+      "sha": "737ecbe7aa",
+      "subject": "different approach to fix visibility during transport"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-03",
+      "sha": "62e412fd71",
+      "subject": "ignore vscode folder"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-03",
+      "sha": "137b90c26e",
+      "subject": "fix visibility sync race"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-03",
+      "sha": "2b86b9f4be",
+      "subject": "fix cloud visibility during teleport from right to left border on client"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-03",
+      "sha": "bd044c15df",
+      "subject": "dynamic clouds"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-03",
+      "sha": "bc2f6eaa2a",
+      "subject": "reset timer and stats on client join"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-03",
+      "sha": "f5914a40dc",
+      "subject": "fix client timer"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-03",
+      "sha": "b9ca5a4c55",
+      "subject": "add speed, score and time hud"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-03",
+      "sha": "4d4f3e04a6",
+      "subject": "add velocity icrease/decrease on gyro Y"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-03",
+      "sha": "6dd899ad31",
+      "subject": "switch gyro controls from Y -\u003e X to enable casual phone holding"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-02",
+      "sha": "ed9355625b",
+      "subject": "fix bullets not showing on client"
+    }
+  ]
+}

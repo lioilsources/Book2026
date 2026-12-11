@@ -1,0 +1,124 @@
+{
+  "week": "2026-W33",
+  "from": "2026-08-10",
+  "to": "2026-08-16",
+  "commits": 66,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "Kiran",
+      "commits": 29
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 25
+    },
+    {
+      "repo": "DoggioWars",
+      "commits": 9
+    },
+    {
+      "repo": "pico8-hollow-vibe",
+      "commits": 2
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "pico8-hollow-vibe"
+  ],
+  "top_subjects": [
+    {
+      "repo": "Kiran",
+      "date": "2026-08-15",
+      "sha": "cb556371c7",
+      "subject": "docs: VB6 parity narrowed to stats; bump v2.4.0"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-08-16",
+      "sha": "9a841a3f11",
+      "subject": "chore: bump v1.4.0"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-08-14",
+      "sha": "2217f4bf1e",
+      "subject": "Absolute links in the README so they survive outside the repo (#17)"
+    },
+    {
+      "repo": "pico8-hollow-vibe",
+      "date": "2026-08-14",
+      "sha": "ac7e4ab132",
+      "subject": "docs: add Session 2 plan (bosses, weapons, music) + backlog"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-08-11",
+      "sha": "eafe5dab70",
+      "subject": "DoggioWars is a standalone game now, not a mod (#1)"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-08-15",
+      "sha": "ee5547adb4",
+      "subject": "feat(save): v2 save format, level-keyed achievements, protocol bump"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-08-16",
+      "sha": "d303c1dc13",
+      "subject": "feat: Image Studio — tři nové SDXL modely (NoobAI, WAI, Animagine)"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-08-14",
+      "sha": "06046f0438",
+      "subject": "English user-facing strings, with Czech moved to a translation file (#16)"
+    },
+    {
+      "repo": "pico8-hollow-vibe",
+      "date": "2026-08-14",
+      "sha": "0463dc49dc",
+      "subject": "Initial scaffold: vibe-coding session plan, handheld sync pipeline"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-08-15",
+      "sha": "03ab6a50d4",
+      "subject": "feat(sector): 18 hand-authored minute parts, three per level"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-08-16",
+      "sha": "79ce463a1f",
+      "subject": "chore: bump v1.3.4"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-08-11",
+      "sha": "8a1ec5427d",
+      "subject": "Rename the gameplay mod to dw_core so ContentDB will take the package (#15)"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-08-15",
+      "sha": "d275a43958",
+      "subject": "refactor(sector): parts become table rows with their own builders"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-08-16",
+      "sha": "e2fafd0add",
+      "subject": "fix: Image Studio — 3D výsledek jde dotáhnout i po selhání stahování"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-08-11",
+      "sha": "5f63477c03",
+      "subject": "Package the game folder as doggiowars_game"
+    }
+  ]
+}

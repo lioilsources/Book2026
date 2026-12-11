@@ -1,0 +1,185 @@
+{
+  "week": "2026-W35",
+  "from": "2026-08-24",
+  "to": "2026-08-30",
+  "commits": 241,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "video-stack",
+      "commits": 60
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 41
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 31
+    },
+    {
+      "repo": "MangaPrompts",
+      "commits": 25
+    },
+    {
+      "repo": "Kiran",
+      "commits": 16
+    },
+    {
+      "repo": "UGCFactory",
+      "commits": 14
+    },
+    {
+      "repo": "status-collector",
+      "commits": 11
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 8
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "commits": 7
+    },
+    {
+      "repo": "DoggioWars",
+      "commits": 5
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 5
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 3
+    },
+    {
+      "repo": "AiStack",
+      "commits": 2
+    },
+    {
+      "repo": "AukrofySimulation",
+      "commits": 2
+    },
+    {
+      "repo": "DJfy",
+      "commits": 2
+    },
+    {
+      "repo": "Kindlify",
+      "commits": 2
+    },
+    {
+      "repo": "PMTracker",
+      "commits": 2
+    },
+    {
+      "repo": "Shopify",
+      "commits": 2
+    },
+    {
+      "repo": "FineTuneGallery",
+      "commits": 1
+    },
+    {
+      "repo": "OrbitronTactics",
+      "commits": 1
+    },
+    {
+      "repo": "chatbridge",
+      "commits": 1
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "video-stack",
+      "date": "2026-08-30",
+      "sha": "c9970e8a5e",
+      "subject": "chain: výsledné mp4 v 30 fps — 32 fps si iOS Fotky vynutí konvertovat a ta padá"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-08-30",
+      "sha": "79c46f591d",
+      "subject": "Release 1.13.1"
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "date": "2026-08-30",
+      "sha": "99e4468f4b",
+      "subject": "chore(rag): plan-v2 — změna promptu plánovače invaliduje cache"
+    },
+    {
+      "repo": "MangaPrompts",
+      "date": "2026-08-29",
+      "sha": "06b4d5b998",
+      "subject": "refactor(web): one title bar for both Mini App screens"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-08-28",
+      "sha": "62e6b19344",
+      "subject": "Release 2.8.3"
+    },
+    {
+      "repo": "UGCFactory",
+      "date": "2026-08-30",
+      "sha": "3be45b7928",
+      "subject": "Prebaleni po oprave konvertoru: nezahodit katalogova data"
+    },
+    {
+      "repo": "status-collector",
+      "date": "2026-08-27",
+      "sha": "5603c7a028",
+      "subject": "docs(deploy): the tunnel reaches the collector directly, there is no Caddy"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-08-26",
+      "sha": "0b4cff0dbf",
+      "subject": "doggiowars: jeden balicek, ne dva - stary mod byl prejmenovan"
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "date": "2026-08-30",
+      "sha": "f217798e3f",
+      "subject": "fix: modální volba (upgrade/dveře) pauzuje hru a nejde přes ni otevřít pauzu"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-08-26",
+      "sha": "810da108f9",
+      "subject": "play-twitch.sh: start the game with Twitch chat wired up (#22)"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-08-26",
+      "sha": "958ed207d8",
+      "subject": "fix: strip alpha channel from IAP screenshot generators"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-08-24",
+      "sha": "f9bcfd5bdc",
+      "subject": "tools: report in-app purchase review state too"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-08-27",
+      "sha": "1a89a93823",
+      "subject": "cloudflared: /v1/video/* na llm.ol1n.com → video-api na hostu :8096"
+    },
+    {
+      "repo": "AukrofySimulation",
+      "date": "2026-08-28",
+      "sha": "e2b933253b",
+      "subject": "docs: add English investor pitch alongside the Czech one"
+    },
+    {
+      "repo": "DJfy",
+      "date": "2026-08-26",
+      "sha": "642ddddade",
+      "subject": "Release 1.1.0"
+    }
+  ]
+}

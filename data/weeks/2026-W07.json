@@ -1,0 +1,148 @@
+{
+  "week": "2026-W07",
+  "from": "2026-02-09",
+  "to": "2026-02-15",
+  "commits": 29,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "HandWrittenStickers",
+      "commits": 6
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 5
+    },
+    {
+      "repo": "go-twitter-follower",
+      "commits": 5
+    },
+    {
+      "repo": "OrbitronTactics",
+      "commits": 4
+    },
+    {
+      "repo": "katastr-p6",
+      "commits": 4
+    },
+    {
+      "repo": "PoetryStream",
+      "commits": 3
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 2
+    }
+  ],
+  "new_repos": [
+    "PoetryStream",
+    "go-twitter-follower",
+    "katastr-p6"
+  ],
+  "first_tech": [
+    {
+      "id": "docker",
+      "label": "Docker",
+      "repo": "katastr-p6",
+      "date": "2026-02-14T00:42:43+01:00"
+    },
+    {
+      "id": "compose",
+      "label": "Docker Compose",
+      "repo": "katastr-p6",
+      "date": "2026-02-14T00:42:43+01:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "HandWrittenStickers",
+      "date": "2026-02-12",
+      "sha": "3b89fc1abc",
+      "subject": "update CLAUDE.md with alignment tool and transparency docs"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-02-15",
+      "sha": "12aef7ee5b",
+      "subject": "add foreground parallax system with PolygonCollider2D from sprite alpha"
+    },
+    {
+      "repo": "go-twitter-follower",
+      "date": "2026-02-15",
+      "sha": "aece9f98f9",
+      "subject": "add system tray (menu bar mode) with hide-on-close"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-02-12",
+      "sha": "dd0cc36944",
+      "subject": "Disconnect handling for multiplayer via Supabase Presence"
+    },
+    {
+      "repo": "katastr-p6",
+      "date": "2026-02-14",
+      "sha": "3b35b26449",
+      "subject": "feat: Phase 3 – map display (WMTS overlay, GPS, tap-to-identify)"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-02-15",
+      "sha": "88cf3c24c1",
+      "subject": "feat: browsing mode redesign + text overflow fix + poem list"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-02-12",
+      "sha": "4222a67114",
+      "subject": "pokemon quiz generator with PokéAPI"
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "date": "2026-02-12",
+      "sha": "ff24c68e2d",
+      "subject": "add interactive grid alignment tool for glyph extraction"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-02-12",
+      "sha": "f531c9d5cd",
+      "subject": "update CLAUDE.md directory structure to reflect current project"
+    },
+    {
+      "repo": "go-twitter-follower",
+      "date": "2026-02-15",
+      "sha": "888c9af38d",
+      "subject": "add multi-account support with account switcher UI"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-02-12",
+      "sha": "db4a7de863",
+      "subject": "Fix turn bar visibility + multiplayer networking bugs"
+    },
+    {
+      "repo": "katastr-p6",
+      "date": "2026-02-14",
+      "sha": "8c7763e472",
+      "subject": "feat: Phase 2 – CUZK REST API client, models, handlers, coord transform"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-02-14",
+      "sha": "18cf4dd4cb",
+      "subject": "feat: poem persistence in Hive + bundled poems from YAML"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-02-12",
+      "sha": "b09872b70b",
+      "subject": "geography quiz generator with OpenStreetMap Overpass API"
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "date": "2026-02-12",
+      "sha": "7c4ae50c53",
+      "subject": "fix transparent background for glyph PNGs"
+    }
+  ]
+}

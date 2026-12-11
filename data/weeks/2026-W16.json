@@ -1,0 +1,139 @@
+{
+  "week": "2026-W16",
+  "from": "2026-04-13",
+  "to": "2026-04-19",
+  "commits": 25,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "PoetryStream",
+      "commits": 10
+    },
+    {
+      "repo": "ComfyUI-Custom-SPARK",
+      "commits": 4
+    },
+    {
+      "repo": "EduRAG",
+      "commits": 3
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 3
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 2
+    },
+    {
+      "repo": "Ol1nSuperApp",
+      "commits": 1
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 1
+    },
+    {
+      "repo": "mornings",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "ComfyUI-Custom-SPARK",
+    "Ol1nSuperApp",
+    "WorldLibraryProject",
+    "mornings"
+  ],
+  "top_subjects": [
+    {
+      "repo": "PoetryStream",
+      "date": "2026-04-18",
+      "sha": "7283ffc7c2",
+      "subject": "Fix app icon: remove white border, icon fills full space"
+    },
+    {
+      "repo": "ComfyUI-Custom-SPARK",
+      "date": "2026-04-19",
+      "sha": "90fb34eb25",
+      "subject": "docs: add Trellis2 compatibility patch notes; ignore wheels in gitignore"
+    },
+    {
+      "repo": "EduRAG",
+      "date": "2026-04-15",
+      "sha": "1987014513",
+      "subject": "fixes"
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "date": "2026-04-13",
+      "sha": "0a1288f699",
+      "subject": "Přidání downloads složky s filozofickým datasetem (Git LFS)"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-04-13",
+      "sha": "4d72108e3a",
+      "subject": "Add cross-platform CI/CD workflows for automated builds and releases"
+    },
+    {
+      "repo": "Ol1nSuperApp",
+      "date": "2026-04-17",
+      "sha": "f882a7f000",
+      "subject": "Initial commit: Ol1nSuperApp base"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-04-17",
+      "sha": "7b213ea2d7",
+      "subject": "feat: foreground/background improvements and power-up prefab fix"
+    },
+    {
+      "repo": "mornings",
+      "date": "2026-04-14",
+      "sha": "e6ce29dd1f",
+      "subject": "Add index.html redirect for GitHub Pages"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-04-16",
+      "sha": "11335444aa",
+      "subject": "Fix uneven poem indentation in BÁSNĚ sheet"
+    },
+    {
+      "repo": "ComfyUI-Custom-SPARK",
+      "date": "2026-04-19",
+      "sha": "525f265a62",
+      "subject": "fix(ComfyUI-Trellis2): compatibility patches for venv without flash_attn/xformers"
+    },
+    {
+      "repo": "EduRAG",
+      "date": "2026-04-15",
+      "sha": "25aac02099",
+      "subject": "isolation init"
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "date": "2026-04-13",
+      "sha": "1e1dc01ab1",
+      "subject": "Rozšíření datasetu: nové zdroje + opravy pipeline"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-04-13",
+      "sha": "5efd858d46",
+      "subject": "Add GitHub Actions release builds for iOS, macOS, Windows, and Linux"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-04-16",
+      "sha": "3d4bce067e",
+      "subject": "Fix AssetManifest.json crash on Flutter 3.22+"
+    },
+    {
+      "repo": "ComfyUI-Custom-SPARK",
+      "date": "2026-04-19",
+      "sha": "dcfb19eb77",
+      "subject": "add ComfyUI-Trellis2 plugin (original upstream)"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "week": "2026-W03",
+  "from": "2026-01-12",
+  "to": "2026-01-18",
+  "commits": 8,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 6
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 2
+    }
+  ],
+  "new_repos": [
+    "DuolingoCards"
+  ],
+  "first_tech": [
+    {
+      "id": "cmake",
+      "label": "CMake",
+      "repo": "DuolingoCards",
+      "date": "2026-01-18T12:28:05+01:00"
+    },
+    {
+      "id": "flutter",
+      "label": "Flutter",
+      "repo": "DuolingoCards",
+      "date": "2026-01-18T12:28:05+01:00"
+    },
+    {
+      "id": "xcode",
+      "label": "Xcode projekt",
+      "repo": "DuolingoCards",
+      "date": "2026-01-18T12:28:05+01:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-12",
+      "sha": "13aa8bd19d",
+      "subject": "remove outline from local players + tweak outline to solit white only"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-18",
+      "sha": "d1a8b81d38",
+      "subject": "history browsing"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-12",
+      "sha": "ec32ab8e36",
+      "subject": "random respawn for initial local enabled planes + fix leveling"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-18",
+      "sha": "ecb371f5ae",
+      "subject": "Happy Coder init ios build"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-12",
+      "sha": "f56c182c3b",
+      "subject": "random respawn behind cloud with delayed queue"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-12",
+      "sha": "812d37b159",
+      "subject": "compact HUD and sort by stats"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-12",
+      "sha": "85abd10a7b",
+      "subject": "limit up to 20 network players"
+    }
+  ]
+}

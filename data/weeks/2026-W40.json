@@ -1,0 +1,191 @@
+{
+  "week": "2026-W40",
+  "from": "2026-09-28",
+  "to": "2026-10-04",
+  "commits": 283,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "SwypeKids",
+      "commits": 70
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 37
+    },
+    {
+      "repo": "storyteller",
+      "commits": 36
+    },
+    {
+      "repo": "AiStack",
+      "commits": 35
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 25
+    },
+    {
+      "repo": "AudioScanner",
+      "commits": 14
+    },
+    {
+      "repo": "Kiran",
+      "commits": 12
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 12
+    },
+    {
+      "repo": "Kindlify",
+      "commits": 9
+    },
+    {
+      "repo": "PromoClown",
+      "commits": 9
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "commits": 5
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 5
+    },
+    {
+      "repo": "PMTracker",
+      "commits": 4
+    },
+    {
+      "repo": "AukrofySimulation",
+      "commits": 2
+    },
+    {
+      "repo": "CuteKidFonts",
+      "commits": 2
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "commits": 1
+    },
+    {
+      "repo": "FotballSimulator",
+      "commits": 1
+    },
+    {
+      "repo": "LiveCode",
+      "commits": 1
+    },
+    {
+      "repo": "MemeShorts",
+      "commits": 1
+    },
+    {
+      "repo": "Ol1nDevBot",
+      "commits": 1
+    },
+    {
+      "repo": "storyteller-content",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "CuteKidFonts",
+    "MemeShorts",
+    "Ol1nDevBot",
+    "storyteller-content"
+  ],
+  "top_subjects": [
+    {
+      "repo": "SwypeKids",
+      "date": "2026-10-03",
+      "sha": "9a0378d3da",
+      "subject": "chore(release): bump version to 2.9.2"
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "date": "2026-10-04",
+      "sha": "a7bad4d5a4",
+      "subject": "feat(bundles): sync vynechává překlady a jednokapitolová díla"
+    },
+    {
+      "repo": "storyteller",
+      "date": "2026-10-04",
+      "sha": "eef9a36713",
+      "subject": "corpus: světové pokrytí, vlna 2 — Latinská Amerika, JV Asie, Arábie, Kavkaz, Střední Asie"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-10-03",
+      "sha": "4448a82794",
+      "subject": "IMAGE-GEN-GUIDE: povolené rozměry flux-schnell NIM"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-10-01",
+      "sha": "346847182f",
+      "subject": "pipeline: batch mode + README (ShaderGen v2 Fáze 7)"
+    },
+    {
+      "repo": "AudioScanner",
+      "date": "2026-10-02",
+      "sha": "4c2eaca819",
+      "subject": "fix(ios): mikrofon se nespustil — preferovaný počet kanálů až po aktivaci session"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-10-02",
+      "sha": "540a18749f",
+      "subject": "build: use cute_kid_fonts v0.1.0 from GitHub instead of a local path"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-10-04",
+      "sha": "4007ff01f2",
+      "subject": "kindlify: 1.2 — 78 works from the library, what the reader does, screenshots"
+    },
+    {
+      "repo": "Kindlify",
+      "date": "2026-10-04",
+      "sha": "0b6b91b6ae",
+      "subject": "Release 1.2.0"
+    },
+    {
+      "repo": "PromoClown",
+      "date": "2026-10-02",
+      "sha": "4acd8b9062",
+      "subject": "tributy 11:30 — 12:30 nestihlo konec comfy okna"
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "date": "2026-09-29",
+      "sha": "ccf12ec551",
+      "subject": "Add plan for animated 3D character emoji tags"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-10-04",
+      "sha": "de1c443b02",
+      "subject": "feat(chat): Leads 📈 — třetí RAG persona nad Registrem smluv"
+    },
+    {
+      "repo": "PMTracker",
+      "date": "2026-09-30",
+      "sha": "6394d06eb8",
+      "subject": "ci: iOS debug build on macos-26 (device_info_plus 13 needs the Xcode 26 SDK)"
+    },
+    {
+      "repo": "AukrofySimulation",
+      "date": "2026-09-30",
+      "sha": "f60ef5a4ce",
+      "subject": "Plán 01 pro navazující session (E2E + deploy) a oprava README po rebase"
+    },
+    {
+      "repo": "CuteKidFonts",
+      "date": "2026-10-02",
+      "sha": "2b66b19d2e",
+      "subject": "v0.1.1: Baloo 2 before Nunito in the fallback chain"
+    }
+  ]
+}

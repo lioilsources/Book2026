@@ -1,0 +1,138 @@
+{
+  "week": "2026-W23",
+  "from": "2026-06-01",
+  "to": "2026-06-07",
+  "commits": 64,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "Kiran",
+      "commits": 34
+    },
+    {
+      "repo": "AiStack",
+      "commits": 10
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 9
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "commits": 5
+    },
+    {
+      "repo": "AiSwarmBattle",
+      "commits": 2
+    },
+    {
+      "repo": "MangaPrompts",
+      "commits": 2
+    },
+    {
+      "repo": "DJfy",
+      "commits": 1
+    },
+    {
+      "repo": "DotNetComfyStudio",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "AiSwarmBattle",
+    "BioDefenseRogue",
+    "DotNetComfyStudio"
+  ],
+  "top_subjects": [
+    {
+      "repo": "Kiran",
+      "date": "2026-06-07",
+      "sha": "4b96a311da",
+      "subject": "assets: regenerate all 12 remaining skins via ComfyUI Flux, rebuild atlases"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-07",
+      "sha": "90bb6578df",
+      "subject": "llm: swap dev to Nemotron-3-Nano MoE, route llm-lab/dev to it"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-06-06",
+      "sha": "4d80e4dfe2",
+      "subject": "style: apply dart format to entire lib/"
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "date": "2026-06-05",
+      "sha": "3ae0755a1b",
+      "subject": "M2"
+    },
+    {
+      "repo": "AiSwarmBattle",
+      "date": "2026-06-04",
+      "sha": "c157562dbb",
+      "subject": "faze 0"
+    },
+    {
+      "repo": "MangaPrompts",
+      "date": "2026-06-03",
+      "sha": "d34ab06e89",
+      "subject": "Redesign prompt builder around orthogonal axes to stop FLUX collisions"
+    },
+    {
+      "repo": "DJfy",
+      "date": "2026-06-07",
+      "sha": "e403698b71",
+      "subject": "feat: stem filters (Drums/Melody/Vocals) per deck via flutter_soloud EQ"
+    },
+    {
+      "repo": "DotNetComfyStudio",
+      "date": "2026-06-07",
+      "sha": "0567fe640a",
+      "subject": "Initial commit: ComfyStudio — iterative ComfyUI image generator"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-06-06",
+      "sha": "707150be05",
+      "subject": "assets: regenerate river_raid skin via ComfyUI Flux, rebuild all atlases"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-06",
+      "sha": "e8603ec646",
+      "subject": "gateway: fix gofmt alignment in main.go"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-06-06",
+      "sha": "f875c6c4b6",
+      "subject": "images: route all generation through ComfyUI, drop diffusers backend"
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "date": "2026-06-04",
+      "sha": "01d8966578",
+      "subject": "feat: M2.1 + M2.5 — wave systém, room state, restart loop"
+    },
+    {
+      "repo": "AiSwarmBattle",
+      "date": "2026-06-03",
+      "sha": "e943e6458b",
+      "subject": "init: ShaderBattle prompt suite + Nemotron swarm architecture plan"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-06-05",
+      "sha": "76926ec4fc",
+      "subject": "feat(pipeline): add ComfyUI (Flux) image backend"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-06",
+      "sha": "28d764cfb4",
+      "subject": "ocr: switch model from PERO OCR to dh-unibe/trocr-kurrent"
+    }
+  ]
+}

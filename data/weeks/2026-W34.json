@@ -1,0 +1,145 @@
+{
+  "week": "2026-W34",
+  "from": "2026-08-17",
+  "to": "2026-08-23",
+  "commits": 148,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "Kiran",
+      "commits": 45
+    },
+    {
+      "repo": "UGCFactory",
+      "commits": 45
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 18
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 11
+    },
+    {
+      "repo": "MountainsSimulator",
+      "commits": 11
+    },
+    {
+      "repo": "AiStack",
+      "commits": 7
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 4
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 4
+    },
+    {
+      "repo": "ComfyUI-Custom-SPARK",
+      "commits": 2
+    },
+    {
+      "repo": "DoggioWars",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "MountainsSimulator",
+    "UGCFactory"
+  ],
+  "top_subjects": [
+    {
+      "repo": "Kiran",
+      "date": "2026-08-23",
+      "sha": "cd5a1fc6c3",
+      "subject": "ci(steam): SteamPipe deploy workflow, dormant until secrets exist"
+    },
+    {
+      "repo": "UGCFactory",
+      "date": "2026-08-23",
+      "sha": "2e28adda6a",
+      "subject": "pets: fotomodel misto anime, aby mel mesh hloubku a zadny podstavec"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-08-22",
+      "sha": "85ae9ecd5b",
+      "subject": "chore: bump v1.7.2"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-08-23",
+      "sha": "10be3ad6a3",
+      "subject": "docs(store): cut the Play product sheet down to what gets typed"
+    },
+    {
+      "repo": "MountainsSimulator",
+      "date": "2026-08-21",
+      "sha": "ab02eb3f20",
+      "subject": "Extend Beskydy west: Roznov valley, Radhost ridge, towns as POIs"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-08-21",
+      "sha": "667a59d475",
+      "subject": "SF3D verified on GB10: 12s textured GLB after license unlock"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-08-23",
+      "sha": "ff5798ca1e",
+      "subject": "chore: bump version to 2.2.1"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-08-23",
+      "sha": "dfbf6f7757",
+      "subject": "ugcfactory: doplnit ikonu; hlasit chybejici ikonu pri buildu"
+    },
+    {
+      "repo": "ComfyUI-Custom-SPARK",
+      "date": "2026-08-18",
+      "sha": "59028084a5",
+      "subject": "fix(trellis2): plny vnitrek bez kostickovani — peel hrubych teras"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-08-20",
+      "sha": "e48c982f54",
+      "subject": "Add Roblox port prototype: flight model + infinite island mapgen (#18)"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-08-23",
+      "sha": "3c1f351b8b",
+      "subject": "feat(coop): hosting is opt-in — PLAY no longer opens sockets"
+    },
+    {
+      "repo": "UGCFactory",
+      "date": "2026-08-23",
+      "sha": "bed485db52",
+      "subject": "Remesh at pack time, not at triage approve"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-08-22",
+      "sha": "c23142e83c",
+      "subject": "fix: Image Studio — druhý job umlčel progress prvního (sdílené WS clientId)"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-08-23",
+      "sha": "9a4dc36bdc",
+      "subject": "docs(store): Google Play listing, products and graphics"
+    },
+    {
+      "repo": "MountainsSimulator",
+      "date": "2026-08-21",
+      "sha": "275a7c3836",
+      "subject": "Match the Go module path to where the tool actually lives"
+    }
+  ]
+}

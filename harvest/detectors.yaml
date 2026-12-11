@@ -1,0 +1,57 @@
+# Technology detectors for `bookharvest extract` (KNIHA_PLAN §6.2, signals.json).
+# path: a pattern matched against every file path at HEAD and against files added in history.
+#   - no slash      → matches the file name anywhere (pubspec.yaml, *_PLAN.md)
+#   - ends with "/" → a directory anywhere in the path (fastlane/, .claude/agents/)
+#   - otherwise     → glob on the full path (path.Match; "*" does not cross "/")
+# dep: the detector fires when a file matching `file` contains `contains` (checked at HEAD;
+#   first_seen = first commit whose diff adds that text).
+detectors:
+  # Languages and engines
+  - {id: flutter, label: Flutter, path: pubspec.yaml}
+  - {id: go, label: Go, path: go.mod}
+  - {id: rust, label: Rust, path: Cargo.toml}
+  - {id: node, label: Node.js, path: package.json}
+  - {id: typescript, label: TypeScript, path: tsconfig.json}
+  - {id: python, label: Python, path: pyproject.toml}
+  - {id: python-req, label: Python (requirements), path: requirements.txt}
+  - {id: godot, label: Godot, path: project.godot}
+  - {id: unity, label: Unity, path: ProjectSettings/}
+  - {id: swift, label: Swift Package, path: Package.swift}
+  - {id: xcode, label: Xcode projekt, path: "*.xcodeproj/"}
+  - {id: android, label: Android, path: AndroidManifest.xml}
+  - {id: cmake, label: CMake, path: CMakeLists.txt}
+  - {id: lua, label: Lua, path: "*.lua"}
+  - {id: pico8, label: PICO-8, path: "*.p8.png"}
+  # Web frameworks
+  - {id: sveltekit, label: SvelteKit, path: svelte.config.js}
+  - {id: astro, label: Astro, path: "astro.config.*"}
+  - {id: nextjs, label: Next.js, path: "next.config.*"}
+  - {id: vite, label: Vite, path: "vite.config.*"}
+  - {id: quarto, label: Quarto, path: _quarto.yml}
+  - {id: babylon, label: Babylon.js, dep: {file: package.json, contains: "@babylonjs/"}}
+  - {id: threejs, label: three.js, dep: {file: package.json, contains: "\"three\""}}
+  - {id: phaser, label: Phaser, dep: {file: package.json, contains: "\"phaser\""}}
+  # Flutter dependencies
+  - {id: flame, label: Flame (herní engine), dep: {file: pubspec.yaml, contains: "flame:"}}
+  - {id: iap, label: Nákupy v aplikaci, dep: {file: pubspec.yaml, contains: "in_app_purchase"}}
+  - {id: supabase, label: Supabase, dep: {file: pubspec.yaml, contains: "supabase"}}
+  - {id: firebase, label: Firebase, path: firebase.json}
+  - {id: firebase-ios, label: Firebase (iOS), path: GoogleService-Info.plist}
+  - {id: l10n, label: Lokalizace (.arb), path: "*.arb"}
+  # Infra and delivery
+  - {id: docker, label: Docker, path: Dockerfile}
+  - {id: compose, label: Docker Compose, path: "*compose*.y*ml"}
+  - {id: caddy, label: Caddy, path: Caddyfile}
+  - {id: cloudflare, label: Cloudflare Workers/Pages, path: "wrangler.*"}
+  - {id: gha, label: GitHub Actions, path: .github/workflows/}
+  - {id: fastlane, label: fastlane (vydávání), path: fastlane/}
+  - {id: makefile, label: Makefile, path: Makefile}
+  # AI tooling
+  - {id: claude-md, label: CLAUDE.md, path: CLAUDE.md}
+  - {id: claude-agents, label: Claude subagenti, path: .claude/agents/}
+  - {id: claude-skills, label: Claude skilly, path: .claude/skills/}
+  - {id: claude-commands, label: Claude příkazy, path: .claude/commands/}
+  - {id: plan-md, label: Plán v Markdownu (*_PLAN.md), path: "*_PLAN.md"}
+  - {id: comfyui, label: ComfyUI workflow, path: "*workflow*.json"}
+  - {id: litellm, label: LiteLLM, path: "litellm*.y*ml"}
+  - {id: ollama, label: Ollama Modelfile, path: Modelfile}

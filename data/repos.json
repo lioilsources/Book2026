@@ -1,0 +1,1020 @@
+[
+  {
+    "name": "agenttune",
+    "created_at": "2026-11-02T14:39:02Z",
+    "pushed_at": "2026-11-30T06:25:17Z",
+    "language": "Python",
+    "description": "Evaluation and LoRA fine-tune loop for a local coding agent",
+    "url": "https://github.com/lioilsources/agenttune",
+    "default_branch": "main"
+  },
+  {
+    "name": "AiController",
+    "created_at": "2026-05-20T09:10:01Z",
+    "pushed_at": "2026-11-17T21:33:40Z",
+    "language": "Go",
+    "description": "Modular AI inference stack: dynamic backend switching for vLLM (LLM) and diffusers (images) on DGX Spark",
+    "url": "https://github.com/lioilsources/AiController",
+    "default_branch": "main"
+  },
+  {
+    "name": "AiStack",
+    "created_at": "2026-05-19T12:12:17Z",
+    "pushed_at": "2026-12-10T19:17:19Z",
+    "language": "Python",
+    "description": "Modular AI inference stack: LLM (vLLM), image generation (FLUX + Qwen), OCR (Qwen2.5-VL) — Go gateway + FastAPI services + Docker Compose",
+    "url": "https://github.com/lioilsources/AiStack",
+    "default_branch": "main"
+  },
+  {
+    "name": "AiSwarmBattle",
+    "created_at": "2026-06-14T05:50:07Z",
+    "pushed_at": "2026-11-17T21:32:37Z",
+    "language": "Python",
+    "description": "AI Swarm Battle — multi-agent swarm orchestration framework",
+    "url": "https://github.com/lioilsources/AiSwarmBattle",
+    "default_branch": "main"
+  },
+  {
+    "name": "Alchymio",
+    "created_at": "2026-11-28T08:00:36Z",
+    "pushed_at": "2026-12-10T01:16:14Z",
+    "language": "Dart",
+    "description": "Mobilní hra o chemii pro děti: Fabrika, LAB a Lexikon kouzel",
+    "url": "https://github.com/lioilsources/Alchymio",
+    "default_branch": "main"
+  },
+  {
+    "name": "AlienMatch",
+    "created_at": "2026-11-09T10:22:02Z",
+    "pushed_at": "2026-11-28T13:27:05Z",
+    "language": "Dart",
+    "description": "Seznamka beze slov: symetrická mimozemská tvář, ručně psané stickers, matching podle nálady",
+    "url": "https://github.com/lioilsources/AlienMatch",
+    "default_branch": "main"
+  },
+  {
+    "name": "ApifySandbox",
+    "created_at": "2026-10-18T13:04:44Z",
+    "pushed_at": "2026-11-17T21:30:12Z",
+    "language": "Go",
+    "url": "https://github.com/lioilsources/ApifySandbox",
+    "default_branch": "master"
+  },
+  {
+    "name": "Astro",
+    "created_at": "2026-11-20T00:03:23Z",
+    "pushed_at": "2026-12-06T08:17:44Z",
+    "language": "Dart",
+    "description": "Offline astrologická appka (Flutter iOS/Android): horoskop, tranzity a český výklad",
+    "url": "https://github.com/lioilsources/Astro",
+    "default_branch": "main"
+  },
+  {
+    "name": "AudioScanner",
+    "created_at": "2026-09-23T08:54:40Z",
+    "pushed_at": "2026-11-28T19:59:52Z",
+    "language": "Dart",
+    "description": "Akustická mapa místnosti z mikrofonu telefonu — Flutter/iOS, ARKit pozice, Farinova dekonvoluce log sweepem, export FRD do REW",
+    "url": "https://github.com/lioilsources/AudioScanner",
+    "default_branch": "main"
+  },
+  {
+    "name": "AukrofySimulation",
+    "created_at": "2026-05-26T23:41:59Z",
+    "pushed_at": "2026-11-17T21:32:41Z",
+    "language": "Go",
+    "url": "https://github.com/lioilsources/AukrofySimulation",
+    "default_branch": "main"
+  },
+  {
+    "name": "Automatka",
+    "created_at": "2026-10-31T15:02:03Z",
+    "pushed_at": "2026-11-22T16:24:04Z",
+    "language": "PLpgSQL",
+    "description": "Appka pro rodiče: dítě se přihlásí na kroužku, poloha se ověří a zahodí.",
+    "url": "https://github.com/lioilsources/Automatka",
+    "default_branch": "main"
+  },
+  {
+    "name": "Avatar",
+    "created_at": "2026-09-21T12:45:08Z",
+    "pushed_at": "2026-11-17T21:33:35Z",
+    "language": "Go",
+    "description": "Face Avatar Studio: consistent portraits from a few phone photos. Flutter app + Go API + ComfyUI on DGX Spark, with a model licence registry enforced in code.",
+    "url": "https://github.com/lioilsources/Avatar",
+    "default_branch": "main"
+  },
+  {
+    "name": "BabylonWars",
+    "created_at": "2026-11-20T19:39:29Z",
+    "pushed_at": "2026-12-11T06:34:06Z",
+    "language": "TypeScript",
+    "description": "DoggioWars on the web: Babylon.js voxel islands, full 6DoF flight with a tilting horizon",
+    "url": "https://github.com/lioilsources/BabylonWars",
+    "default_branch": "main"
+  },
+  {
+    "name": "been-here",
+    "created_at": "2026-09-20T07:15:17Z",
+    "pushed_at": "2026-11-22T16:24:07Z",
+    "language": "Dart",
+    "description": "Your photos from the place you just arrived at. Everything stays on device. Flutter, iOS + Android.",
+    "url": "https://github.com/lioilsources/been-here",
+    "default_branch": "main"
+  },
+  {
+    "name": "behanek",
+    "created_at": "2026-10-28T19:34:13Z",
+    "pushed_at": "2026-12-10T01:03:54Z",
+    "language": "Dart",
+    "description": "Běhánek — minimalistická běžecká appka (Flutter): záznam, mapa, pacer proti vlastní formě. Bez účtu, bez serveru.",
+    "url": "https://github.com/lioilsources/behanek",
+    "default_branch": "main"
+  },
+  {
+    "name": "BestBet",
+    "created_at": "2026-11-06T04:43:24Z",
+    "pushed_at": "2026-11-18T03:46:54Z",
+    "language": "Go",
+    "description": "Hockey probability model and data pipeline (M0: ingest + coverage report)",
+    "url": "https://github.com/lioilsources/BestBet",
+    "default_branch": "main"
+  },
+  {
+    "name": "BioDefenseRogue",
+    "created_at": "2026-06-04T12:46:15Z",
+    "pushed_at": "2026-12-10T00:50:23Z",
+    "language": "Dart",
+    "description": "IMMUNORUN — Flutter+Flame roguelike s imunitní tématikou",
+    "url": "https://github.com/lioilsources/BioDefenseRogue",
+    "default_branch": "main"
+  },
+  {
+    "name": "BiPolarMonitor",
+    "created_at": "2026-05-07T08:36:13Z",
+    "pushed_at": "2026-11-22T16:24:16Z",
+    "language": "HTML",
+    "description": "Wellness mood tracking app — Flutter + FastAPI + ML (Whisper, openSMILE, MediaPipe) on DGX Spark + NAS",
+    "url": "https://github.com/lioilsources/BiPolarMonitor",
+    "default_branch": "main"
+  },
+  {
+    "name": "Book2026",
+    "created_at": "2026-12-11T07:45:14Z",
+    "pushed_at": "2026-12-11T08:00:11Z",
+    "language": "Go",
+    "description": "Kniha Rok ohnivého koně (soukromé do vydání)",
+    "url": "https://github.com/lioilsources/Book2026",
+    "default_branch": "main"
+  },
+  {
+    "name": "callcenter-synth",
+    "created_at": "2026-12-11T04:23:28Z",
+    "pushed_at": "2026-12-11T05:03:57Z",
+    "language": "Python",
+    "url": "https://github.com/lioilsources/callcenter-synth",
+    "default_branch": "main"
+  },
+  {
+    "name": "CeskyDabing",
+    "created_at": "2026-10-27T00:01:46Z",
+    "pushed_at": "2026-12-03T12:06:05Z",
+    "language": "Go",
+    "description": "Lokální AI dabing dětských seriálů EN → CS (Go orchestrátor + Python model workery)",
+    "url": "https://github.com/lioilsources/CeskyDabing",
+    "default_branch": "main"
+  },
+  {
+    "name": "chatbridge",
+    "created_at": "2026-08-04T11:27:01Z",
+    "pushed_at": "2026-11-17T21:31:18Z",
+    "language": "Go",
+    "description": "Twitch chat → Go bridge → Luanti mod. Streamer neinstaluje nic.",
+    "url": "https://github.com/lioilsources/chatbridge",
+    "default_branch": "master"
+  },
+  {
+    "name": "Chess4Princesses",
+    "created_at": "2026-10-25T11:09:24Z",
+    "pushed_at": "2026-11-28T14:38:54Z",
+    "language": "Dart",
+    "description": "Chess for a 5-year-old: story lessons, mini-games and character battles (Flutter)",
+    "url": "https://github.com/lioilsources/Chess4Princesses",
+    "default_branch": "main"
+  },
+  {
+    "name": "ChrestysSkatepark",
+    "created_at": "2026-10-23T01:44:07Z",
+    "pushed_at": "2026-11-23T22:51:02Z",
+    "language": "Dart",
+    "description": "RattleRamp — U-ramp skate game for the U Chřestýše bar kiosk (Flutter + Flame)",
+    "url": "https://github.com/lioilsources/ChrestysSkatepark",
+    "default_branch": "main"
+  },
+  {
+    "name": "Cloudify",
+    "created_at": "2026-05-27T04:58:23Z",
+    "pushed_at": "2026-06-30T17:05:05Z",
+    "language": "Go",
+    "description": "UseNet archival + share links + Gallerify native gallery binary generator",
+    "url": "https://github.com/lioilsources/Cloudify",
+    "default_branch": "main"
+  },
+  {
+    "name": "ComfyUI-Custom-SPARK",
+    "created_at": "2026-04-19T04:29:04Z",
+    "pushed_at": "2026-11-17T21:31:33Z",
+    "language": "Python",
+    "url": "https://github.com/lioilsources/ComfyUI-Custom-SPARK",
+    "default_branch": "master"
+  },
+  {
+    "name": "Commander",
+    "created_at": "2026-12-01T23:55:39Z",
+    "pushed_at": "2026-12-10T01:44:21Z",
+    "language": "Rust",
+    "description": "Dvoupanelový správce souborů ovládaný tahem — pro začátečníky",
+    "url": "https://github.com/lioilsources/Commander",
+    "default_branch": "main"
+  },
+  {
+    "name": "CuteKidFonts",
+    "created_at": "2026-10-02T18:29:10Z",
+    "pushed_at": "2026-10-05T05:38:06Z",
+    "language": "Dart",
+    "description": "Chubby, embossed, pastel kid typography for Flutter + Flame — bundled OFL fonts with full Czech diacritics",
+    "url": "https://github.com/lioilsources/CuteKidFonts",
+    "default_branch": "main"
+  },
+  {
+    "name": "DeepFakes",
+    "created_at": "2026-11-12T12:38:24Z",
+    "pushed_at": "2026-12-01T05:14:58Z",
+    "language": "Dart",
+    "description": "Pravdoměr: původ médií, teplota textu a ověření tvrzení se zdroji (Flutter + Go + self-hosted LLM)",
+    "url": "https://github.com/lioilsources/DeepFakes",
+    "default_branch": "main"
+  },
+  {
+    "name": "Distribution",
+    "created_at": "2026-06-29T12:35:45Z",
+    "pushed_at": "2026-12-03T01:47:13Z",
+    "language": "Shell",
+    "url": "https://github.com/lioilsources/Distribution",
+    "default_branch": "main"
+  },
+  {
+    "name": "DJfy",
+    "created_at": "2026-05-24T14:35:26Z",
+    "pushed_at": "2026-11-28T14:27:20Z",
+    "language": "Dart",
+    "description": "Mobile DJ app with smart playlist — Flutter",
+    "url": "https://github.com/lioilsources/DJfy",
+    "default_branch": "main"
+  },
+  {
+    "name": "DoggioWars",
+    "created_at": "2026-03-18T11:01:37Z",
+    "pushed_at": "2026-11-29T18:24:10Z",
+    "language": "Lua",
+    "url": "https://github.com/lioilsources/DoggioWars",
+    "default_branch": "main"
+  },
+  {
+    "name": "doodlebugs-revival",
+    "created_at": "2021-05-19T20:51:45Z",
+    "pushed_at": "2026-12-10T01:00:39Z",
+    "language": "C#",
+    "description": "Make your dreams comes true.",
+    "url": "https://github.com/lioilsources/doodlebugs-revival",
+    "default_branch": "main"
+  },
+  {
+    "name": "DotNetComfyStudio",
+    "created_at": "2026-06-07T17:05:47Z",
+    "pushed_at": "2026-06-30T17:05:07Z",
+    "language": "C#",
+    "description": "Iterative Flux image generation via ComfyUI — generate 4 variants, pick one, refine prompt, repeat",
+    "url": "https://github.com/lioilsources/DotNetComfyStudio",
+    "default_branch": "main"
+  },
+  {
+    "name": "DuolingoCards",
+    "created_at": "2026-01-19T08:36:54Z",
+    "pushed_at": "2026-12-03T01:24:39Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/DuolingoCards",
+    "default_branch": "main"
+  },
+  {
+    "name": "EduRAG",
+    "created_at": "2026-04-06T04:41:57Z",
+    "pushed_at": "2026-07-03T09:47:47Z",
+    "language": "Go",
+    "url": "https://github.com/lioilsources/EduRAG",
+    "default_branch": "main"
+  },
+  {
+    "name": "factory-gate",
+    "created_at": "2026-11-20T09:06:36Z",
+    "pushed_at": "2026-11-24T06:31:23Z",
+    "language": "Go",
+    "url": "https://github.com/lioilsources/factory-gate",
+    "default_branch": "main"
+  },
+  {
+    "name": "FineTuneGallery",
+    "created_at": "2026-07-19T12:12:27Z",
+    "pushed_at": "2026-12-10T10:02:57Z",
+    "language": "Go",
+    "url": "https://github.com/lioilsources/FineTuneGallery",
+    "default_branch": "main"
+  },
+  {
+    "name": "FotballSimulator",
+    "created_at": "2026-09-08T14:01:55Z",
+    "pushed_at": "2026-11-28T10:18:44Z",
+    "language": "Dart",
+    "description": "Kicking-contact simulator built in Godot 4.7 (GDScript)",
+    "url": "https://github.com/lioilsources/FotballSimulator",
+    "default_branch": "master"
+  },
+  {
+    "name": "genealogy-matriky",
+    "created_at": "2026-07-03T13:13:15Z",
+    "pushed_at": "2026-11-17T21:33:17Z",
+    "language": "Go",
+    "description": "Stahovač skenů matrik z ebadatelna.soapraha.cz + strukturovaná OCR extrakce (Qwen) do JSONL. Dva Go nástroje, stdlib-only.",
+    "url": "https://github.com/lioilsources/genealogy-matriky",
+    "default_branch": "main"
+  },
+  {
+    "name": "go-twitter-follower",
+    "created_at": "2023-02-12T13:28:19Z",
+    "pushed_at": "2026-02-22T07:09:35Z",
+    "language": "Go",
+    "url": "https://github.com/lioilsources/go-twitter-follower",
+    "default_branch": "master"
+  },
+  {
+    "name": "GTT",
+    "created_at": "2026-11-21T15:46:01Z",
+    "pushed_at": "2026-12-11T09:36:46Z",
+    "language": "Dart",
+    "description": "Grand Theft Turbo – hra na výšku ovládaná jedním palcem: ježdění po skutečných městech (Flutter + webový klient v Babylon.js)",
+    "url": "https://github.com/lioilsources/GTT",
+    "default_branch": "main"
+  },
+  {
+    "name": "Hajanek",
+    "created_at": "2026-10-20T12:27:27Z",
+    "pushed_at": "2026-12-02T05:21:01Z",
+    "language": "Dart",
+    "description": "Hajánek — usínací meditace pro děti na motivy klasických pohádek (Flutter + Go)",
+    "url": "https://github.com/lioilsources/Hajanek",
+    "default_branch": "main"
+  },
+  {
+    "name": "hajanek-content",
+    "created_at": "2026-10-20T20:47:31Z",
+    "pushed_at": "2026-11-17T21:29:57Z",
+    "language": "HTML",
+    "description": "Hajánek — published catalog (GitHub Pages)",
+    "url": "https://github.com/lioilsources/hajanek-content",
+    "default_branch": "main"
+  },
+  {
+    "name": "HandWrittenStickers",
+    "created_at": "2026-02-07T08:08:56Z",
+    "pushed_at": "2026-11-28T15:40:24Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/HandWrittenStickers",
+    "default_branch": "main"
+  },
+  {
+    "name": "heliograf-demo",
+    "created_at": "2026-11-13T03:04:29Z",
+    "pushed_at": "2026-12-04T12:41:47Z",
+    "language": "Python",
+    "description": "Demo migrace heliograf.org na GitHub Pages: LASCO C3 viewer se snímky z NASA (není ostrý web)",
+    "url": "https://github.com/lioilsources/heliograf-demo",
+    "default_branch": "main"
+  },
+  {
+    "name": "jasservis",
+    "created_at": "2026-06-11T09:25:13Z",
+    "pushed_at": "2026-12-10T22:02:52Z",
+    "language": "HTML",
+    "description": "J\u0026S servis – statický web",
+    "url": "https://github.com/lioilsources/jasservis",
+    "default_branch": "master"
+  },
+  {
+    "name": "Kaceny",
+    "created_at": "2026-10-29T15:16:39Z",
+    "pushed_at": "2026-12-10T01:17:00Z",
+    "language": "Dart",
+    "description": "Kačeny – portrait arcade duck shooter for iOS \u0026 Android (Flutter + Flame)",
+    "url": "https://github.com/lioilsources/Kaceny",
+    "default_branch": "master"
+  },
+  {
+    "name": "katastr-p6",
+    "created_at": "2026-02-13T23:47:23Z",
+    "pushed_at": "2026-02-14T06:42:22Z",
+    "language": "Go",
+    "url": "https://github.com/lioilsources/katastr-p6",
+    "default_branch": "main"
+  },
+  {
+    "name": "Kindlify",
+    "created_at": "2026-07-02T06:33:15Z",
+    "pushed_at": "2026-12-08T03:10:03Z",
+    "language": "Dart",
+    "description": "Non-linear reader for ancient texts (Flutter)",
+    "url": "https://github.com/lioilsources/Kindlify",
+    "default_branch": "main"
+  },
+  {
+    "name": "Kiran",
+    "created_at": "2026-03-03T08:06:58Z",
+    "pushed_at": "2026-12-08T21:07:01Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/Kiran",
+    "default_branch": "main"
+  },
+  {
+    "name": "Kitchen",
+    "created_at": "2026-10-18T06:12:35Z",
+    "pushed_at": "2026-11-28T10:24:59Z",
+    "language": "Go",
+    "description": "Předávka — klidná koordinace kuchyně a placu: hlas na předávce, fronta, ETA pro obsluhu. On-prem, česky.",
+    "url": "https://github.com/lioilsources/Kitchen",
+    "default_branch": "main"
+  },
+  {
+    "name": "Kittens",
+    "created_at": "2026-09-10T14:42:01Z",
+    "pushed_at": "2026-12-01T07:43:20Z",
+    "language": "Dart",
+    "description": "Kittens — speed karetní hra ve stylu Výbušných koťátek (Flutter + čistý Dart engine)",
+    "url": "https://github.com/lioilsources/Kittens",
+    "default_branch": "main"
+  },
+  {
+    "name": "Kosmomat",
+    "created_at": "2026-11-22T16:20:38Z",
+    "pushed_at": "2026-12-10T01:53:26Z",
+    "language": "Go",
+    "description": "Offline encyklopedie vesmíru: každé tvrzení se zdrojem, rodokmenem a knihou předpovědí.",
+    "url": "https://github.com/lioilsources/Kosmomat",
+    "default_branch": "main"
+  },
+  {
+    "name": "LeapDoctor",
+    "created_at": "2026-02-21T09:22:26Z",
+    "pushed_at": "2026-02-22T00:50:40Z",
+    "language": "Go",
+    "description": "MCP server for safe system administration on openSUSE Leap 16 with GNOME/Wayland/Btrfs+Snapper",
+    "url": "https://github.com/lioilsources/LeapDoctor",
+    "default_branch": "main"
+  },
+  {
+    "name": "linka",
+    "created_at": "2026-12-11T04:23:21Z",
+    "pushed_at": "2026-12-11T05:03:56Z",
+    "language": "Go",
+    "url": "https://github.com/lioilsources/linka",
+    "default_branch": "main"
+  },
+  {
+    "name": "LiveCode",
+    "created_at": "2026-08-01T06:27:57Z",
+    "pushed_at": "2026-11-05T10:56:21Z",
+    "language": "TypeScript",
+    "url": "https://github.com/lioilsources/LiveCode",
+    "default_branch": "master"
+  },
+  {
+    "name": "MangaPrompts",
+    "created_at": "2026-02-22T12:46:02Z",
+    "pushed_at": "2026-11-22T16:25:35Z",
+    "language": "Python",
+    "description": "Flutter LEGO Prompt Builder for AI Image Generation (xAI/Grok)",
+    "url": "https://github.com/lioilsources/MangaPrompts",
+    "default_branch": "main"
+  },
+  {
+    "name": "MatchMatching",
+    "created_at": "2026-07-31T13:47:21Z",
+    "pushed_at": "2026-07-31T13:47:25Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/MatchMatching",
+    "default_branch": "main"
+  },
+  {
+    "name": "MegaJob",
+    "created_at": "2026-11-28T10:01:53Z",
+    "pushed_at": "2026-12-10T01:34:10Z",
+    "language": "Dart",
+    "description": "MegaJob: renovation coordination (job outline, shifts offered to tradespeople, site diary, verified presence without tracking)",
+    "url": "https://github.com/lioilsources/MegaJob",
+    "default_branch": "main"
+  },
+  {
+    "name": "MemeShorts",
+    "created_at": "2026-10-03T23:41:20Z",
+    "pushed_at": "2026-11-17T21:33:31Z",
+    "language": "Go",
+    "description": "Meme templates → 9:16 shorts with original characters (Go, ffmpeg, flux-schnell/ComfyUI on DGX Spark)",
+    "url": "https://github.com/lioilsources/MemeShorts",
+    "default_branch": "main"
+  },
+  {
+    "name": "MirrorBooth",
+    "created_at": "2026-04-25T18:22:34Z",
+    "pushed_at": "2026-11-28T13:28:20Z",
+    "language": "Dart",
+    "description": "Real-time face mirror app — symmetric face preview for iOS \u0026 Android",
+    "url": "https://github.com/lioilsources/MirrorBooth",
+    "default_branch": "main"
+  },
+  {
+    "name": "mornings",
+    "created_at": "2020-12-30T11:48:14Z",
+    "pushed_at": "2026-04-14T07:57:29Z",
+    "language": "HTML",
+    "description": "Morning views from 2015-2016",
+    "url": "https://github.com/lioilsources/mornings",
+    "default_branch": "main"
+  },
+  {
+    "name": "MountainsSimulator",
+    "created_at": "2026-08-21T08:46:41Z",
+    "pushed_at": "2026-11-20T10:57:46Z",
+    "language": "Lua",
+    "description": "Flying over real mountains in Roblox - five ranges from five continents, built offline from real elevation data (DEM). Flight model from DoggioWars.",
+    "url": "https://github.com/lioilsources/MountainsSimulator",
+    "default_branch": "main"
+  },
+  {
+    "name": "Mutants",
+    "created_at": "2026-09-10T14:47:44Z",
+    "pushed_at": "2026-12-01T07:43:25Z",
+    "language": "Dart",
+    "description": "Kooperativní karetní hra pro děti – skládání mutantů (Flutter + Dart)",
+    "url": "https://github.com/lioilsources/Mutants",
+    "default_branch": "main"
+  },
+  {
+    "name": "Naproti",
+    "created_at": "2026-11-30T14:45:32Z",
+    "pushed_at": "2026-12-09T08:16:09Z",
+    "language": "Dart",
+    "description": "Hry pro dva u jednoho stolu: telefon mezi hráči (Flutter)",
+    "url": "https://github.com/lioilsources/Naproti",
+    "default_branch": "main"
+  },
+  {
+    "name": "Naproti-content",
+    "created_at": "2026-11-30T14:46:23Z",
+    "pushed_at": "2026-12-07T14:48:57Z",
+    "language": "Python",
+    "description": "Grafika, obsazení a balíčky pro Naproti (session @L40S)",
+    "url": "https://github.com/lioilsources/Naproti-content",
+    "default_branch": "main"
+  },
+  {
+    "name": "ol1n.now",
+    "created_at": "2026-06-29T18:01:45Z",
+    "pushed_at": "2026-12-10T00:57:08Z",
+    "language": "HTML",
+    "url": "https://github.com/lioilsources/ol1n.now",
+    "default_branch": "main"
+  },
+  {
+    "name": "ol1n_liveops",
+    "created_at": "2026-12-06T11:12:12Z",
+    "pushed_at": "2026-12-06T11:12:20Z",
+    "description": "LiveOps for ol1n Flutter apps: review prompt, drop calendar, notification policy, settings rows. Sends nothing itself.",
+    "url": "https://github.com/lioilsources/ol1n_liveops",
+    "default_branch": "main"
+  },
+  {
+    "name": "ol1n_platform_kit",
+    "created_at": "2026-11-28T07:02:15Z",
+    "pushed_at": "2026-11-28T15:00:11Z",
+    "language": "Go",
+    "description": "Shared Go platform kit for TerraReality and MegaJob (tenancy/RLS, audit, flags, ...)",
+    "url": "https://github.com/lioilsources/ol1n_platform_kit",
+    "default_branch": "main"
+  },
+  {
+    "name": "ol1n_store_kit",
+    "created_at": "2026-11-17T12:33:28Z",
+    "pushed_at": "2026-11-17T12:33:35Z",
+    "language": "Dart",
+    "description": "Shared store helpers for Ol1n Flutter apps",
+    "url": "https://github.com/lioilsources/ol1n_store_kit",
+    "default_branch": "main"
+  },
+  {
+    "name": "Ol1nDevBot",
+    "created_at": "2026-09-30T07:21:21Z",
+    "pushed_at": "2026-09-30T07:21:30Z",
+    "language": "Go",
+    "description": "Ol1nBot — Discord bot for the Ol1n server: deploys, store releases, metrics, changelog, milestones",
+    "url": "https://github.com/lioilsources/Ol1nDevBot",
+    "default_branch": "main"
+  },
+  {
+    "name": "Ol1nLLM",
+    "created_at": "2026-04-07T11:18:04Z",
+    "pushed_at": "2026-12-10T11:08:13Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/Ol1nLLM",
+    "default_branch": "main"
+  },
+  {
+    "name": "ol1nplay",
+    "created_at": "2026-10-10T05:56:06Z",
+    "pushed_at": "2026-11-30T23:02:38Z",
+    "language": "Dart",
+    "description": "Bit-perfect ASIO music player for Windows 11: Go engine, Flutter desktop UI and phone remote",
+    "url": "https://github.com/lioilsources/ol1nplay",
+    "default_branch": "main"
+  },
+  {
+    "name": "Ol1nSuperApp",
+    "created_at": "2026-04-17T16:18:29Z",
+    "pushed_at": "2026-11-22T16:25:54Z",
+    "language": "Go",
+    "url": "https://github.com/lioilsources/Ol1nSuperApp",
+    "default_branch": "main"
+  },
+  {
+    "name": "Ol1nTelemetry",
+    "created_at": "2026-11-14T11:13:24Z",
+    "pushed_at": "2026-12-06T11:04:35Z",
+    "language": "Dart",
+    "description": "Anonymous, dictionary-checked usage measurement for ol1n Flutter apps",
+    "url": "https://github.com/lioilsources/Ol1nTelemetry",
+    "default_branch": "main"
+  },
+  {
+    "name": "opencode-swarm",
+    "created_at": "2026-10-27T19:51:34Z",
+    "pushed_at": "2026-10-27T19:51:40Z",
+    "language": "Python",
+    "description": "OpenCode multi-agent coding swarm on local vLLM models (Qwen3-Coder on a single L40S)",
+    "url": "https://github.com/lioilsources/opencode-swarm",
+    "default_branch": "master"
+  },
+  {
+    "name": "OrbitronTactics",
+    "created_at": "2026-02-07T15:09:22Z",
+    "pushed_at": "2026-12-09T19:10:51Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/OrbitronTactics",
+    "default_branch": "main"
+  },
+  {
+    "name": "Papanek",
+    "created_at": "2026-10-31T13:55:52Z",
+    "pushed_at": "2026-12-10T19:44:44Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/Papanek",
+    "default_branch": "main"
+  },
+  {
+    "name": "PartyCockpit",
+    "created_at": "2026-11-03T05:44:02Z",
+    "pushed_at": "2026-11-17T21:29:29Z",
+    "language": "Go",
+    "description": "Party live show: stage (TV), cockpit (operator), guest PWA via QR — restyled selfies, DJfy queue, sticker wall, lottery",
+    "url": "https://github.com/lioilsources/PartyCockpit",
+    "default_branch": "main"
+  },
+  {
+    "name": "Pass",
+    "created_at": "2026-11-01T18:36:20Z",
+    "pushed_at": "2026-12-10T01:43:38Z",
+    "language": "Go",
+    "description": "Ol1n Pass: one purchase that unlocks every Ol1n app on the App Store and Google Play",
+    "url": "https://github.com/lioilsources/Pass",
+    "default_branch": "main"
+  },
+  {
+    "name": "pi-alpha-demo",
+    "created_at": "2026-11-13T02:16:47Z",
+    "pushed_at": "2026-11-16T01:37:06Z",
+    "language": "HTML",
+    "description": "Demo migrace pi-alpha.org na GitHub Pages s mobilní vrstvou (není ostrý web)",
+    "url": "https://github.com/lioilsources/pi-alpha-demo",
+    "default_branch": "main"
+  },
+  {
+    "name": "pico8-hollow-vibe",
+    "created_at": "2026-08-14T06:51:23Z",
+    "pushed_at": "2026-11-17T21:32:06Z",
+    "language": "Lua",
+    "description": "Vibe-coding PICO-8 plošinovka inspirovaná Hollow Knight/Dead Cells — postavená s dětmi na 2h session",
+    "url": "https://github.com/lioilsources/pico8-hollow-vibe",
+    "default_branch": "main"
+  },
+  {
+    "name": "PMTracker",
+    "created_at": "2026-06-18T01:03:00Z",
+    "pushed_at": "2026-12-01T07:43:35Z",
+    "language": "Dart",
+    "description": "Flutter + Supabase time tracker for construction/field teams — geofenced time tracking, manager dashboards, offline-first",
+    "url": "https://github.com/lioilsources/PMTracker",
+    "default_branch": "main"
+  },
+  {
+    "name": "PoetryStream",
+    "created_at": "2026-02-14T00:04:28Z",
+    "pushed_at": "2026-11-28T15:41:43Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/PoetryStream",
+    "default_branch": "main"
+  },
+  {
+    "name": "Poletuska",
+    "created_at": "2026-08-04T09:53:05Z",
+    "pushed_at": "2026-11-17T21:30:21Z",
+    "language": "HTML",
+    "description": "Klidná flutter hra o včelce sbírající pyl čtyřmi ročními obdobími (HTML/Canvas)",
+    "url": "https://github.com/lioilsources/Poletuska",
+    "default_branch": "master"
+  },
+  {
+    "name": "Poster",
+    "created_at": "2026-11-10T11:36:21Z",
+    "pushed_at": "2026-11-13T03:21:25Z",
+    "language": "HTML",
+    "url": "https://github.com/lioilsources/Poster",
+    "default_branch": "main"
+  },
+  {
+    "name": "ProcreationWeb",
+    "created_at": "2026-03-30T20:11:00Z",
+    "pushed_at": "2026-03-30T20:21:03Z",
+    "language": "HTML",
+    "description": "ProCreation portfolio web — Astro + Tailwind + Docker + Cloudflare Tunnel",
+    "url": "https://github.com/lioilsources/ProcreationWeb",
+    "default_branch": "main"
+  },
+  {
+    "name": "PromoClown",
+    "created_at": "2026-09-11T15:54:06Z",
+    "pushed_at": "2026-12-10T01:27:22Z",
+    "language": "Go",
+    "description": "OpenClaw promo agent for Ol1n's apps: drafts, human approval in Telegram, publishing via Postiz",
+    "url": "https://github.com/lioilsources/PromoClown",
+    "default_branch": "main"
+  },
+  {
+    "name": "PromoHub",
+    "created_at": "2026-10-29T18:18:16Z",
+    "pushed_at": "2026-11-17T21:31:08Z",
+    "language": "Go",
+    "description": "Promo monitoring + cross-posting hub (Go): Apify × IFTTT webhooks, rules engine, Postgres",
+    "url": "https://github.com/lioilsources/PromoHub",
+    "default_branch": "main"
+  },
+  {
+    "name": "PspData",
+    "created_at": "2026-12-11T04:07:28Z",
+    "pushed_at": "2026-12-11T04:08:04Z",
+    "language": "Go",
+    "description": "Data Poslanecké sněmovny PČR: zrcadlo, ověřování výroků, ASR a modely doladěné na jedné L40S",
+    "url": "https://github.com/lioilsources/PspData",
+    "default_branch": "master"
+  },
+  {
+    "name": "puff",
+    "created_at": "2026-09-03T12:15:22Z",
+    "pushed_at": "2026-11-28T13:27:22Z",
+    "language": "Dart",
+    "description": "Minimalist neon physics toy: hold, drag, release. Flutter + Flame + Forge2D.",
+    "url": "https://github.com/lioilsources/puff",
+    "default_branch": "master"
+  },
+  {
+    "name": "Restyler",
+    "created_at": "2026-10-31T15:23:24Z",
+    "pushed_at": "2026-11-28T13:27:14Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/Restyler",
+    "default_branch": "main"
+  },
+  {
+    "name": "Ring",
+    "created_at": "2026-05-16T14:42:34Z",
+    "pushed_at": "2026-08-05T05:07:55Z",
+    "language": "Dart",
+    "description": "Mobilní multiplayer hra — dva prsty, dva lidé, jeden prsten.",
+    "url": "https://github.com/lioilsources/Ring",
+    "default_branch": "main"
+  },
+  {
+    "name": "Rozhledna",
+    "created_at": "2026-11-22T13:39:04Z",
+    "pushed_at": "2026-12-10T01:14:16Z",
+    "language": "Rust",
+    "description": "LAN hub obrazovek a oken (Rust + QUIC + VideoToolbox)",
+    "url": "https://github.com/lioilsources/Rozhledna",
+    "default_branch": "main"
+  },
+  {
+    "name": "RymoMat",
+    "created_at": "2026-11-24T15:12:56Z",
+    "pushed_at": "2026-11-30T08:49:10Z",
+    "language": "Dart",
+    "description": "Editor básní s nabídkou rýmů — fonetický slovník a doložené rýmy z české poezie, offline",
+    "url": "https://github.com/lioilsources/RymoMat",
+    "default_branch": "main"
+  },
+  {
+    "name": "rymomat-packs",
+    "created_at": "2026-11-28T19:59:45Z",
+    "pushed_at": "2026-11-28T20:00:08Z",
+    "description": "Rýmové packy pro RymoMat (CC BY-SA 4.0)",
+    "url": "https://github.com/lioilsources/rymomat-packs",
+    "default_branch": "main"
+  },
+  {
+    "name": "Sample16",
+    "created_at": "2026-05-05T15:20:33Z",
+    "pushed_at": "2026-11-22T16:26:20Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/Sample16",
+    "default_branch": "main"
+  },
+  {
+    "name": "Shopify",
+    "created_at": "2026-07-22T06:28:03Z",
+    "pushed_at": "2026-11-18T15:42:45Z",
+    "language": "Python",
+    "description": "ChatShop — chat-first e-shop with LLM assistant and dynamic filters",
+    "url": "https://github.com/lioilsources/Shopify",
+    "default_branch": "main"
+  },
+  {
+    "name": "sneberg.cz",
+    "created_at": "2026-10-06T01:38:40Z",
+    "pushed_at": "2026-10-11T07:50:39Z",
+    "language": "Astro",
+    "description": "Web fotografa Michala Šneberga (sneberg.cz)",
+    "url": "https://github.com/lioilsources/sneberg.cz",
+    "default_branch": "main"
+  },
+  {
+    "name": "status-collector",
+    "created_at": "2026-07-03T09:48:12Z",
+    "pushed_at": "2026-12-11T09:36:56Z",
+    "language": "Go",
+    "url": "https://github.com/lioilsources/status-collector",
+    "default_branch": "main"
+  },
+  {
+    "name": "StoreMetrics",
+    "created_at": "2026-11-14T08:01:41Z",
+    "pushed_at": "2026-12-10T01:10:34Z",
+    "language": "Go",
+    "description": "Daily App Store + Google Play metrics collector (Go, Postgres, systemd)",
+    "url": "https://github.com/lioilsources/StoreMetrics",
+    "default_branch": "main"
+  },
+  {
+    "name": "storyteller",
+    "created_at": "2026-09-25T11:53:26Z",
+    "pushed_at": "2026-12-10T19:48:37Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/storyteller",
+    "default_branch": "master"
+  },
+  {
+    "name": "storyteller-content",
+    "created_at": "2026-10-04T06:54:32Z",
+    "pushed_at": "2026-12-10T13:10:25Z",
+    "description": "StoryTeller — stahovatelné balíčky pohádek (manifest na Pages, zipy v Releases)",
+    "url": "https://github.com/lioilsources/storyteller-content",
+    "default_branch": "main"
+  },
+  {
+    "name": "SwypeKids",
+    "created_at": "2026-03-13T08:46:01Z",
+    "pushed_at": "2026-12-03T23:43:33Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/SwypeKids",
+    "default_branch": "main"
+  },
+  {
+    "name": "terrareality",
+    "created_at": "2026-10-14T09:55:19Z",
+    "pushed_at": "2026-12-04T18:16:51Z",
+    "language": "Dart",
+    "description": "TerraReality – long-term rental platform (CEE). Go + SvelteKit + Astro + Flutter.",
+    "url": "https://github.com/lioilsources/terrareality",
+    "default_branch": "main"
+  },
+  {
+    "name": "ThePill",
+    "created_at": "2026-11-02T13:16:29Z",
+    "pushed_at": "2026-12-08T22:04:54Z",
+    "language": "Dart",
+    "description": "The Pill — antistresová apka: změkčení ostrých zpráv a kouč před odesláním",
+    "url": "https://github.com/lioilsources/ThePill",
+    "default_branch": "main"
+  },
+  {
+    "name": "tmobile-sandbox",
+    "created_at": "2026-10-26T00:43:40Z",
+    "pushed_at": "2026-11-18T15:19:39Z",
+    "language": "HTML",
+    "description": "Provisioning a benchmarky 1x NVIDIA L40S GPUaaS sandboxu: vLLM, ComfyUI, Whisper, monitoring, dema (dokumenty, call centrum, AI API) a UC1 OCR matrik s QLoRA",
+    "url": "https://github.com/lioilsources/tmobile-sandbox",
+    "default_branch": "main"
+  },
+  {
+    "name": "TradingBot",
+    "created_at": "2026-12-09T04:57:13Z",
+    "pushed_at": "2026-12-10T01:31:30Z",
+    "language": "Go",
+    "description": "Research: news → impact card → FX and precious metals price prediction → error measurement. Never trades.",
+    "url": "https://github.com/lioilsources/TradingBot",
+    "default_branch": "main"
+  },
+  {
+    "name": "Translator",
+    "created_at": "2026-10-31T20:12:40Z",
+    "pushed_at": "2026-11-28T13:26:45Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/Translator",
+    "default_branch": "main"
+  },
+  {
+    "name": "UGCFactory",
+    "created_at": "2026-08-22T08:33:26Z",
+    "pushed_at": "2026-11-17T21:33:55Z",
+    "language": "Python",
+    "description": "Roblox UGC item factory: Spark GPU pipeline + NAS backend + Flutter cockpit in one monorepo",
+    "url": "https://github.com/lioilsources/UGCFactory",
+    "default_branch": "main"
+  },
+  {
+    "name": "UGCMarket",
+    "created_at": "2026-11-17T08:43:24Z",
+    "pushed_at": "2026-11-17T15:05:05Z",
+    "language": "Go",
+    "description": "Ol1n Market: store for 3D models compatible with Roblox Studio (Go API + SvelteKit)",
+    "url": "https://github.com/lioilsources/UGCMarket",
+    "default_branch": "feat/studio-guide"
+  },
+  {
+    "name": "video-stack",
+    "created_at": "2026-08-01T14:29:26Z",
+    "pushed_at": "2026-11-17T21:33:50Z",
+    "language": "Python",
+    "description": "ComfyUI video stack na DGX Spark — Wan 2.2, workflow knihovna, benchmarky",
+    "url": "https://github.com/lioilsources/video-stack",
+    "default_branch": "main"
+  },
+  {
+    "name": "Webtoon",
+    "created_at": "2026-10-17T12:49:42Z",
+    "pushed_at": "2026-12-04T12:45:05Z",
+    "language": "Dart",
+    "description": "Interaktivní nekonečný webtoon: AI generované díly, čtenář volí pokračování",
+    "url": "https://github.com/lioilsources/Webtoon",
+    "default_branch": "main"
+  },
+  {
+    "name": "webtoon-content",
+    "created_at": "2026-10-24T17:55:14Z",
+    "pushed_at": "2026-11-22T17:44:16Z",
+    "description": "Toonfork content packs: catalog.json + covers (GitHub Pages), pack zips (Releases)",
+    "url": "https://github.com/lioilsources/webtoon-content",
+    "default_branch": "main"
+  },
+  {
+    "name": "WorldLibraryProject",
+    "created_at": "2026-04-13T21:50:30Z",
+    "pushed_at": "2026-12-10T13:13:46Z",
+    "language": "Python",
+    "description": "Pipeline pro stahování filozofického datasetu – Mahábhárata, Platón, Aristotelés, Korán, Talmud, Masnaví, Ájurvéda a další originální texty starověkých tradic",
+    "url": "https://github.com/lioilsources/WorldLibraryProject",
+    "default_branch": "main"
+  },
+  {
+    "name": "XProfileBooster",
+    "created_at": "2026-02-22T08:03:42Z",
+    "pushed_at": "2026-07-03T13:14:07Z",
+    "language": "Dart",
+    "url": "https://github.com/lioilsources/XProfileBooster",
+    "default_branch": "main"
+  }
+]

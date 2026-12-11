@@ -1,0 +1,183 @@
+{
+  "week": "2026-W37",
+  "from": "2026-09-07",
+  "to": "2026-09-13",
+  "commits": 141,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "MangaPrompts",
+      "commits": 38
+    },
+    {
+      "repo": "OrbitronTactics",
+      "commits": 34
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 22
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 15
+    },
+    {
+      "repo": "FineTuneGallery",
+      "commits": 6
+    },
+    {
+      "repo": "AiStack",
+      "commits": 4
+    },
+    {
+      "repo": "Mutants",
+      "commits": 4
+    },
+    {
+      "repo": "FotballSimulator",
+      "commits": 3
+    },
+    {
+      "repo": "Kiran",
+      "commits": 3
+    },
+    {
+      "repo": "video-stack",
+      "commits": 3
+    },
+    {
+      "repo": "Kittens",
+      "commits": 2
+    },
+    {
+      "repo": "PromoClown",
+      "commits": 2
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 1
+    },
+    {
+      "repo": "PoetryStream",
+      "commits": 1
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 1
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 1
+    },
+    {
+      "repo": "puff",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "FotballSimulator",
+    "Kittens",
+    "Mutants",
+    "PromoClown"
+  ],
+  "first_tech": [
+    {
+      "id": "godot",
+      "label": "Godot",
+      "repo": "FotballSimulator",
+      "date": "2026-09-08T16:01:50+02:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "MangaPrompts",
+      "date": "2026-09-13",
+      "sha": "9342a1280a",
+      "subject": "feat(hair): katalog z gate kola 1 — 8 účesů a 4 barvy, výchozí engine kontext"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-09-13",
+      "sha": "57be55b4ac",
+      "subject": "tools: dump the maneuver catalog for the store gallery"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-09-13",
+      "sha": "4a8810092a",
+      "subject": "Release 1.18.0"
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "date": "2026-09-12",
+      "sha": "3703533cee",
+      "subject": "deploy: odstranit library-chroma z JODY (data smazána, ne jen zastavená)"
+    },
+    {
+      "repo": "FineTuneGallery",
+      "date": "2026-09-12",
+      "sha": "de38a944e4",
+      "subject": "deploy: WD14 tagger na SPARK, ne na NAS"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-09-11",
+      "sha": "4c89a1a53d",
+      "subject": "feat(agent): Qwen3.6-35B-A3B NVFP4 jako rezidentní agent LLM pro OpenClaw"
+    },
+    {
+      "repo": "Mutants",
+      "date": "2026-09-10",
+      "sha": "c9904954ac",
+      "subject": "Phase 1: Flutter feel prototype with placeholder visuals"
+    },
+    {
+      "repo": "FotballSimulator",
+      "date": "2026-09-08",
+      "sha": "acebf5d9ca",
+      "subject": "Fix B1–B4 from ROADMAP: stuck slow-mo, incoming ball velocity, goal from tuning, swipe sample cap"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-09-11",
+      "sha": "660e2f4776",
+      "subject": "steam-deploy: linuxová binárka zase dostane právo spouštění"
+    },
+    {
+      "repo": "video-stack",
+      "date": "2026-09-13",
+      "sha": "2f36727f8c",
+      "subject": "scenes: taneční kolekce z Mixama — celý tanec z jedné kostry"
+    },
+    {
+      "repo": "Kittens",
+      "date": "2026-09-10",
+      "sha": "3c07299ca6",
+      "subject": "Fáze 1: Flutter appka Kittens – stůl, swipe, doutnák, puppet mode, DebugPanel"
+    },
+    {
+      "repo": "PromoClown",
+      "date": "2026-09-11",
+      "sha": "2eba801d75",
+      "subject": "docs(runbook): download the agent model with HF_HUB_DISABLE_XET=1"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-09-09",
+      "sha": "5647e2d3fb",
+      "subject": "chore(release): 2.2.4"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-09-07",
+      "sha": "cb069cbca6",
+      "subject": "release: v2.2.0 — new paid collection Kožní ambulance"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-09-11",
+      "sha": "6edae0eb3f",
+      "subject": "Add product roadmap: solo-first path to App Store"
+    }
+  ]
+}

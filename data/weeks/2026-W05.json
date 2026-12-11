@@ -1,0 +1,57 @@
+{
+  "week": "2026-W05",
+  "from": "2026-01-26",
+  "to": "2026-02-01",
+  "commits": 7,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "DuolingoCards",
+      "commits": 7
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-27",
+      "sha": "55ead2a950",
+      "subject": "50 cat and dog breeds"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-27",
+      "sha": "befee5b3e7",
+      "subject": "quiz generator"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-27",
+      "sha": "5f9bfeec1f",
+      "subject": "deck: world capitals with flags taken from Wikipedia by SPARQL"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-27",
+      "sha": "b93e78fa04",
+      "subject": "ux improvements"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-26",
+      "sha": "fb4e9156a8",
+      "subject": "endless cards film strip and ux changes"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-26",
+      "sha": "8ff36e5522",
+      "subject": "generator optimization to save some tokens"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-26",
+      "sha": "75df60fb96",
+      "subject": "deck: 50 animals in english"
+    }
+  ]
+}

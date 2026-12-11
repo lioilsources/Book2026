@@ -1,0 +1,121 @@
+{
+  "week": "2026-W28",
+  "from": "2026-07-06",
+  "to": "2026-07-12",
+  "commits": 55,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 42
+    },
+    {
+      "repo": "genealogy-matriky",
+      "commits": 10
+    },
+    {
+      "repo": "DJfy",
+      "commits": 1
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 1
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 1
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-07-10",
+      "sha": "f9952fe33a",
+      "subject": "Never let a respawn exception strand every device on \"BATTLE IN 1\""
+    },
+    {
+      "repo": "genealogy-matriky",
+      "date": "2026-07-07",
+      "sha": "363b2ab19a",
+      "subject": "finetune: Makefile + how-to.md (krok-za-krokem průvodce celým workflow)"
+    },
+    {
+      "repo": "DJfy",
+      "date": "2026-07-10",
+      "sha": "d6728712ee",
+      "subject": "android: add INTERNET permission to main manifest"
+    },
+    {
+      "repo": "SwypeKids",
+      "date": "2026-07-08",
+      "sha": "a104a03eb9",
+      "subject": "Add Duolingo-inspired progression: lesson map, JSON content packs, persistence"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-07-08",
+      "sha": "a7a0faef87",
+      "subject": "make deploy: trigger the Pages workflow instead of the dead gh-pages push"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-07-10",
+      "sha": "dfc2d62599",
+      "subject": "Fix Multipeer session handshake + add client connect retries"
+    },
+    {
+      "repo": "genealogy-matriky",
+      "date": "2026-07-07",
+      "sha": "dfb7964346",
+      "subject": "Fine-tuning pipeline: destilace Claude-OCR do Qwen2.5-VL-7B (DGX Spark, Unsloth)"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-07-10",
+      "sha": "09cbfbe3ac",
+      "subject": "Fix NativeP2P discovery: iOS callback registration + Android permissions"
+    },
+    {
+      "repo": "genealogy-matriky",
+      "date": "2026-07-07",
+      "sha": "95b219df77",
+      "subject": "Pchery 59: sňatky dcer 1918 + rody manželů (Šedivý, Váňa), sourozenec Antonín"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-07-10",
+      "sha": "fd42fe8f30",
+      "subject": "Set automatic iOS signing + team in the export post-process"
+    },
+    {
+      "repo": "genealogy-matriky",
+      "date": "2026-07-07",
+      "sha": "c19faebdf7",
+      "subject": "Sňatky dcer + statistika (nemanželské děti, souhrn)"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-07-09",
+      "sha": "08e1077b0a",
+      "subject": "Close the LateJoin hangar when a late-joiner deploys mid-battle"
+    },
+    {
+      "repo": "genealogy-matriky",
+      "date": "2026-07-07",
+      "sha": "5f650c43c9",
+      "subject": "Strom: doplněny všechny manželčiny (přivdané) větve + hlubší generace"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-07-09",
+      "sha": "03917e8af4",
+      "subject": "Fix iOS Multipeer client invite + add HOST/CLIENT badge, bump v1.0.2"
+    },
+    {
+      "repo": "genealogy-matriky",
+      "date": "2026-07-06",
+      "sha": "fce36b8587",
+      "subject": "Olšany č.7 = rodný grunt: nové generace Matěj st. (×Rozina Nová) a Matěj ml."
+    }
+  ]
+}

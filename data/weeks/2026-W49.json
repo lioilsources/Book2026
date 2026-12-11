@@ -1,0 +1,224 @@
+{
+  "week": "2026-W49",
+  "from": "2026-11-30",
+  "to": "2026-12-06",
+  "commits": 917,
+  "sweep_commits": 35,
+  "sweeps": [
+    "2026-12-01T03Z: 9 rep, „1.5c: vydání appky řemeslníka (TestFlight, Firebase), ikona, soukromí (#11)“",
+    "2026-12-01T07Z: 8 rep, „App icon: replace default Flutter icon (iOS, Android, web)“",
+    "2026-12-02T05Z: 8 rep, „F2: real disk through a mirror tree and a job worker“"
+  ],
+  "active_repos": [
+    {
+      "repo": "GTT",
+      "commits": 486
+    },
+    {
+      "repo": "Naproti",
+      "commits": 232
+    },
+    {
+      "repo": "Commander",
+      "commits": 48
+    },
+    {
+      "repo": "MegaJob",
+      "commits": 29
+    },
+    {
+      "repo": "storyteller",
+      "commits": 15
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 13
+    },
+    {
+      "repo": "Kiran",
+      "commits": 12
+    },
+    {
+      "repo": "Naproti-content",
+      "commits": 12
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 9
+    },
+    {
+      "repo": "PromoClown",
+      "commits": 9
+    },
+    {
+      "repo": "Papanek",
+      "commits": 8
+    },
+    {
+      "repo": "Alchymio",
+      "commits": 7
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 6
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 5
+    },
+    {
+      "repo": "BabylonWars",
+      "commits": 4
+    },
+    {
+      "repo": "Distribution",
+      "commits": 4
+    },
+    {
+      "repo": "jasservis",
+      "commits": 3
+    },
+    {
+      "repo": "AiStack",
+      "commits": 2
+    },
+    {
+      "repo": "CeskyDabing",
+      "commits": 2
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 2
+    },
+    {
+      "repo": "storyteller-content",
+      "commits": 2
+    },
+    {
+      "repo": "Kindlify",
+      "commits": 1
+    },
+    {
+      "repo": "Kittens",
+      "commits": 1
+    },
+    {
+      "repo": "Rozhledna",
+      "commits": 1
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 1
+    },
+    {
+      "repo": "behanek",
+      "commits": 1
+    },
+    {
+      "repo": "heliograf-demo",
+      "commits": 1
+    },
+    {
+      "repo": "ol1n_liveops",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "Commander",
+    "Naproti",
+    "Naproti-content",
+    "ol1n_liveops"
+  ],
+  "top_subjects": [
+    {
+      "repo": "GTT",
+      "date": "2026-12-06",
+      "sha": "9feb6ee862",
+      "subject": "shared: quality and frame breakdown web done (F-114, F-115), L-D11/L-D12 evidence, L-S9 verified, test count"
+    },
+    {
+      "repo": "Naproti",
+      "date": "2026-12-06",
+      "sha": "3e368fa452",
+      "subject": "Lock packs for cukrarna, led, zahrada, hrackarna; mark M6-S1..S10 done"
+    },
+    {
+      "repo": "Commander",
+      "date": "2026-12-04",
+      "sha": "27df77d68d",
+      "subject": "Version 0.2.0"
+    },
+    {
+      "repo": "MegaJob",
+      "date": "2026-12-02",
+      "sha": "ed52ca222c",
+      "subject": "Describe location, photos and the microphone in the privacy policy"
+    },
+    {
+      "repo": "storyteller",
+      "date": "2026-12-02",
+      "sha": "2758fc4c9e",
+      "subject": "Binárka bere rag-packs-de-3: core.de.db s německými popisky zvuků"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-12-04",
+      "sha": "559b812c62",
+      "subject": "apps: screenshots for mangaprompts, Deník shot for chemomat"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-12-05",
+      "sha": "f545d8c66b",
+      "subject": "3.10.4: shots audible on Linux/Windows, gauntlet knockout no longer freezes"
+    },
+    {
+      "repo": "Naproti-content",
+      "date": "2026-12-06",
+      "sha": "186e4a5014",
+      "subject": "Worlds 2-10: cast, generators, picks, dice and pool balls, QA reports"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-12-03",
+      "sha": "45e548207b",
+      "subject": "catalog: publish space, toys, transport, musical instruments and ships (Apple IAPs approved)"
+    },
+    {
+      "repo": "PromoClown",
+      "date": "2026-12-04",
+      "sha": "c5574dfaed",
+      "subject": "approvals: one command per line, several in one message"
+    },
+    {
+      "repo": "Papanek",
+      "date": "2026-12-06",
+      "sha": "093388503c",
+      "subject": "Christmas plan: store status after creating drafts"
+    },
+    {
+      "repo": "Alchymio",
+      "date": "2026-12-01",
+      "sha": "5cea073f19",
+      "subject": "Android: skip lintVital on plugin modules so release bundle builds"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-12-06",
+      "sha": "58e36b8122",
+      "subject": "Rank insignia; renumber the service record plan to 38"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-12-01",
+      "sha": "948135f132",
+      "subject": "Release 1.41.1"
+    },
+    {
+      "repo": "BabylonWars",
+      "date": "2026-12-06",
+      "sha": "eefe2adead",
+      "subject": "M2 part 2: shared monsters from a manager, shared race"
+    }
+  ]
+}

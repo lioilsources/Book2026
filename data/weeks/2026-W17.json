@@ -1,0 +1,124 @@
+{
+  "week": "2026-W17",
+  "from": "2026-04-20",
+  "to": "2026-04-26",
+  "commits": 19,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "PoetryStream",
+      "commits": 9
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 6
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 2
+    },
+    {
+      "repo": "EduRAG",
+      "commits": 1
+    },
+    {
+      "repo": "Ol1nSuperApp",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "MirrorBooth"
+  ],
+  "top_subjects": [
+    {
+      "repo": "PoetryStream",
+      "date": "2026-04-21",
+      "sha": "23ca60cf9a",
+      "subject": "Fix crash on startup: pin path_provider_android to \u003c2.3.0"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-04-26",
+      "sha": "3ebd7a2e4f",
+      "subject": "build(ios): register MirrorPlugin.swift + MirrorVideoProcessor.swift in Xcode project"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-04-23",
+      "sha": "6de3f79edd",
+      "subject": "chore: update app icon to blue O.d design across all platforms"
+    },
+    {
+      "repo": "EduRAG",
+      "date": "2026-04-24",
+      "sha": "d5209b6e9b",
+      "subject": "fix dockerization"
+    },
+    {
+      "repo": "Ol1nSuperApp",
+      "date": "2026-04-20",
+      "sha": "5a4e824e89",
+      "subject": "Add ol1n-vault backend: UseNet archive with crypto payments"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-04-21",
+      "sha": "c02e7ead08",
+      "subject": "fix permission for release build"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-04-26",
+      "sha": "b376e29e41",
+      "subject": "fix: tap-to-save photo — single-isolate CPU compositing + reliable hit testing"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-04-23",
+      "sha": "15d544fd46",
+      "subject": "migrate: Ollama → NIM/LiteLLM backend (OpenAI-compatible API)"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-04-21",
+      "sha": "3c79dd66a8",
+      "subject": "Add Privacy Policy page for GitHub Pages"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-04-26",
+      "sha": "3ef62fff57",
+      "subject": "ci: add GitHub Actions Android release build workflow"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-04-21",
+      "sha": "cbca5873bb",
+      "subject": "Fix Android icon size, dark splash screen, AD_ID permission, bump version to 1.0.0+2"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-04-25",
+      "sha": "4a6454d7ff",
+      "subject": "fix: correct OverflowBox alignX sign so face center lands exactly at seam"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-04-21",
+      "sha": "6e685058fc",
+      "subject": "transparent icon"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-04-25",
+      "sha": "9ddaf9354b",
+      "subject": "feat: initial MirrorBooth app — real-time face mirror with two CameraPreview panels"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-04-21",
+      "sha": "da1a518539",
+      "subject": "Configure Android release signing and appbundle build"
+    }
+  ]
+}

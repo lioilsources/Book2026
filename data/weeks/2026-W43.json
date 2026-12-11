@@ -1,0 +1,207 @@
+{
+  "week": "2026-W43",
+  "from": "2026-10-19",
+  "to": "2026-10-25",
+  "commits": 191,
+  "sweep_commits": 10,
+  "sweeps": [
+    "2026-10-22T09Z: 8 rep, „Merge pull request #1 from lioilsources/release-pipeline“"
+  ],
+  "active_repos": [
+    {
+      "repo": "Webtoon",
+      "commits": 39
+    },
+    {
+      "repo": "jasservis",
+      "commits": 25
+    },
+    {
+      "repo": "AiStack",
+      "commits": 20
+    },
+    {
+      "repo": "Hajanek",
+      "commits": 16
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 14
+    },
+    {
+      "repo": "storyteller",
+      "commits": 11
+    },
+    {
+      "repo": "ApifySandbox",
+      "commits": 9
+    },
+    {
+      "repo": "ChrestysSkatepark",
+      "commits": 9
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 8
+    },
+    {
+      "repo": "Chess4Princesses",
+      "commits": 5
+    },
+    {
+      "repo": "terrareality",
+      "commits": 5
+    },
+    {
+      "repo": "webtoon-content",
+      "commits": 5
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 4
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "commits": 4
+    },
+    {
+      "repo": "Distribution",
+      "commits": 3
+    },
+    {
+      "repo": "Kitchen",
+      "commits": 3
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "commits": 2
+    },
+    {
+      "repo": "PMTracker",
+      "commits": 2
+    },
+    {
+      "repo": "hajanek-content",
+      "commits": 2
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "commits": 1
+    },
+    {
+      "repo": "FotballSimulator",
+      "commits": 1
+    },
+    {
+      "repo": "Ol1nSuperApp",
+      "commits": 1
+    },
+    {
+      "repo": "Sample16",
+      "commits": 1
+    },
+    {
+      "repo": "status-collector",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "Chess4Princesses",
+    "ChrestysSkatepark",
+    "Hajanek",
+    "hajanek-content",
+    "webtoon-content"
+  ],
+  "top_subjects": [
+    {
+      "repo": "Webtoon",
+      "date": "2026-10-25",
+      "sha": "c863942aea",
+      "subject": "Studio gamebook graph editor: GET/PUT /gamebooks (graph.yaml as ordered JSON, checked like an export, drawn nodes kept),…"
+    },
+    {
+      "repo": "jasservis",
+      "date": "2026-10-23",
+      "sha": "585448e663",
+      "subject": "Adresa v hlavičce na mobilu jen „Statenice – Černý Vůl“"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-10-25",
+      "sha": "505a3351f1",
+      "subject": "spark-broker: hlídat, že profil v control režimu pořád běží"
+    },
+    {
+      "repo": "Hajanek",
+      "date": "2026-10-22",
+      "sha": "bfb9c3a40b",
+      "subject": "app: intro shows a countdown to the voice and a start-now button"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-10-25",
+      "sha": "1bd92fbf32",
+      "subject": "store: Šachové království, RattleRamp a Fotball Simulator"
+    },
+    {
+      "repo": "storyteller",
+      "date": "2026-10-25",
+      "sha": "09f7b7afb1",
+      "subject": "packs cs: CZSK díly p1 a p2 zmrazené (2 × 50 pohádek, úroveň B)"
+    },
+    {
+      "repo": "ApifySandbox",
+      "date": "2026-10-25",
+      "sha": "bc8e123294",
+      "subject": "FINDINGS: first Apify deploy of RÚIAN Actors; proxy prefill off on FREE plan"
+    },
+    {
+      "repo": "ChrestysSkatepark",
+      "date": "2026-10-23",
+      "sha": "abcfc52157",
+      "subject": "M2: avatars — 8 presets with Flux head sprites, outfits, deck graphics"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-10-23",
+      "sha": "ce5cd5a543",
+      "subject": "Bump bundleVersion to 2.9.3"
+    },
+    {
+      "repo": "Chess4Princesses",
+      "date": "2026-10-25",
+      "sha": "84c7b5cfa7",
+      "subject": "Battle key poses (B2): attack / hit / victory for 6 characters"
+    },
+    {
+      "repo": "terrareality",
+      "date": "2026-10-20",
+      "sha": "23003bfd60",
+      "subject": "tests: lease detail fixture gets the M9 fields; promo duration tolerant of DST in any server zone"
+    },
+    {
+      "repo": "webtoon-content",
+      "date": "2026-10-25",
+      "sha": "c36d2a5b56",
+      "subject": "Catalog v10: gamebook Sára a černá koruna (beta, free)"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-10-23",
+      "sha": "e9818be7dc",
+      "subject": "fix(ci): drop the duplicated 'flags' key in the screenshot driver"
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "date": "2026-10-22",
+      "sha": "c90a5b0b3b",
+      "subject": "Sell content packs; every feature stays free"
+    },
+    {
+      "repo": "Distribution",
+      "date": "2026-10-23",
+      "sha": "a0783abc24",
+      "subject": "CLAUDE.md: add AudioScanner and Skatepark to the app table"
+    }
+  ]
+}

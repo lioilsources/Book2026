@@ -1,0 +1,118 @@
+{
+  "week": "2026-W14",
+  "from": "2026-03-30",
+  "to": "2026-04-05",
+  "commits": 12,
+  "sweep_commits": 11,
+  "sweeps": [
+    "2026-04-01T09Z: 8 rep, „Add project documentation: README, CHANGELOG, GALLERY“"
+  ],
+  "active_repos": [
+    {
+      "repo": "EduRAG",
+      "commits": 3
+    },
+    {
+      "repo": "Kiran",
+      "commits": 3
+    },
+    {
+      "repo": "ProcreationWeb",
+      "commits": 3
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 2
+    },
+    {
+      "repo": "DoggioWars",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "EduRAG",
+    "ProcreationWeb"
+  ],
+  "first_tech": [
+    {
+      "id": "astro",
+      "label": "Astro",
+      "repo": "ProcreationWeb",
+      "date": "2026-03-30T22:11:25+02:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "EduRAG",
+      "date": "2026-04-05",
+      "sha": "af0e6b226c",
+      "subject": "fix: wiki parser + dvoufázová architektura parse-all→SQL filter"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-04-01",
+      "sha": "6385512acd",
+      "subject": "Add SKINS.md link to README"
+    },
+    {
+      "repo": "ProcreationWeb",
+      "date": "2026-03-30",
+      "sha": "6951dd3d84",
+      "subject": "ci: add GitHub Pages workflow + fix base path for /ProcreationWeb/"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-03-31",
+      "sha": "ad0e097dde",
+      "subject": "add foreground tile shatter effect on bullet hit"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-03-30",
+      "sha": "f9522b3482",
+      "subject": "Add AntiMicroX gamepad profile for Xbox controllers"
+    },
+    {
+      "repo": "EduRAG",
+      "date": "2026-04-05",
+      "sha": "f75274416f",
+      "subject": "fix wikipedia processing"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-04-01",
+      "sha": "5fd39ed2ca",
+      "subject": "Add project documentation: README, CHANGELOG, GALLERY, CLAUDE, SKINS"
+    },
+    {
+      "repo": "ProcreationWeb",
+      "date": "2026-03-30",
+      "sha": "4ed005028c",
+      "subject": "docs: add migration plan to Prompts/"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-03-31",
+      "sha": "91e24ea1c6",
+      "subject": "fix parallax foreground invisible due to wrong tile pivot offset"
+    },
+    {
+      "repo": "EduRAG",
+      "date": "2026-04-04",
+      "sha": "fdcdc23fca",
+      "subject": "Initial commit: EduRAG bilingual RAG system"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-04-01",
+      "sha": "2cfcad59aa",
+      "subject": "Add corner statistics, gameplay alignment, and sprite scaling fixes"
+    },
+    {
+      "repo": "ProcreationWeb",
+      "date": "2026-03-30",
+      "sha": "321bf7ce78",
+      "subject": "feat: initial ProCreation portfolio — Astro 5 + Tailwind + Docker"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "week": "2026-W46",
+  "from": "2026-11-09",
+  "to": "2026-11-15",
+  "commits": 417,
+  "sweep_commits": 71,
+  "sweeps": [
+    "2026-11-13T01Z: 8 rep, „Android Gradle Plugin 9.1.1 pro aktuální Flutter“",
+    "2026-11-13T03Z: 10 rep, „Update pipeline: mobile fixes from the full-site check, viewer keys“",
+    "2026-11-15T07Z: 18 rep, „Add privacy policy, privacy manifests and store privacy answers (#11)“"
+  ],
+  "active_repos": [
+    {
+      "repo": "Kiran",
+      "commits": 72
+    },
+    {
+      "repo": "Webtoon",
+      "commits": 42
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 37
+    },
+    {
+      "repo": "AlienMatch",
+      "commits": 34
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 20
+    },
+    {
+      "repo": "OrbitronTactics",
+      "commits": 20
+    },
+    {
+      "repo": "Papanek",
+      "commits": 18
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "commits": 16
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "commits": 15
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 15
+    },
+    {
+      "repo": "BestBet",
+      "commits": 14
+    },
+    {
+      "repo": "ThePill",
+      "commits": 12
+    },
+    {
+      "repo": "DJfy",
+      "commits": 10
+    },
+    {
+      "repo": "DeepFakes",
+      "commits": 10
+    },
+    {
+      "repo": "CeskyDabing",
+      "commits": 8
+    },
+    {
+      "repo": "Restyler",
+      "commits": 8
+    },
+    {
+      "repo": "terrareality",
+      "commits": 8
+    },
+    {
+      "repo": "FineTuneGallery",
+      "commits": 7
+    },
+    {
+      "repo": "Chess4Princesses",
+      "commits": 6
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 6
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 6
+    },
+    {
+      "repo": "AiStack",
+      "commits": 5
+    },
+    {
+      "repo": "Hajanek",
+      "commits": 5
+    },
+    {
+      "repo": "pi-alpha-demo",
+      "commits": 4
+    },
+    {
+      "repo": "webtoon-content",
+      "commits": 4
+    },
+    {
+      "repo": "StoreMetrics",
+      "commits": 3
+    },
+    {
+      "repo": "MangaPrompts",
+      "commits": 2
+    },
+    {
+      "repo": "Ol1nTelemetry",
+      "commits": 2
+    },
+    {
+      "repo": "Pass",
+      "commits": 2
+    },
+    {
+      "repo": "PromoClown",
+      "commits": 2
+    },
+    {
+      "repo": "Poster",
+      "commits": 1
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 1
+    },
+    {
+      "repo": "UGCMarket",
+      "commits": 1
+    },
+    {
+      "repo": "jasservis",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "AlienMatch",
+    "DeepFakes",
+    "Ol1nTelemetry",
+    "Poster",
+    "StoreMetrics",
+    "UGCMarket",
+    "heliograf-demo",
+    "pi-alpha-demo"
+  ],
+  "top_subjects": [
+    {
+      "repo": "Kiran",
+      "date": "2026-11-15",
+      "sha": "cc9a839bae",
+      "subject": "Add \"All skins\" bundle with complete-the-set pricing"
+    },
+    {
+      "repo": "Webtoon",
+      "date": "2026-11-15",
+      "sha": "59b7cd8262",
+      "subject": "store: IAP review screenshots again with catalog v49 titles (model in each title)"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-11-14",
+      "sha": "0447c0767b",
+      "subject": "lab: show the prompt-file entry and character in the cell drawer"
+    },
+    {
+      "repo": "AlienMatch",
+      "date": "2026-11-10",
+      "sha": "ba7d655ecc",
+      "subject": "Rate the brightest stars and show each face its community echo"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-11-13",
+      "sha": "8fe921ea1e",
+      "subject": "feat: capture Play install referrer campaign on first open"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-11-15",
+      "sha": "f8d1ce8fad",
+      "subject": "Rome × Carthage and Fairy-tale × Devils piece packs"
+    },
+    {
+      "repo": "Papanek",
+      "date": "2026-11-14",
+      "sha": "b9d5e0b6dd",
+      "subject": "Add anonymous usage statistics (ol1n_telemetry)"
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "date": "2026-11-13",
+      "sha": "7855896863",
+      "subject": "art: FX sprity, textura arény a pozadí obrazovek (G3, G4) (#38)"
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "date": "2026-11-15",
+      "sha": "a56916b8a8",
+      "subject": "Note how negatives and hole clearing work in the emoji brief"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-11-13",
+      "sha": "ae28ecf937",
+      "subject": "Ol1nLLM: invitation only, no download links"
+    },
+    {
+      "repo": "BestBet",
+      "date": "2026-11-13",
+      "sha": "d609eb13ee",
+      "subject": "L4: absences against the market (H7, F-abs, gate B2)"
+    },
+    {
+      "repo": "ThePill",
+      "date": "2026-11-11",
+      "sha": "760987f0b6",
+      "subject": "feat(store): App Store and Google Play listing texts in 45 languages"
+    },
+    {
+      "repo": "DJfy",
+      "date": "2026-11-14",
+      "sha": "8d2b2f7d28",
+      "subject": "Release 1.4.1"
+    },
+    {
+      "repo": "DeepFakes",
+      "date": "2026-11-12",
+      "sha": "3e596459db",
+      "subject": "app/ios: declare local share_handler_ios_models pod, integrate CocoaPods"
+    },
+    {
+      "repo": "CeskyDabing",
+      "date": "2026-11-14",
+      "sha": "307d4aeac4",
+      "subject": "feat(mix, mux): Czech track at the original loudness, muxed into MKV"
+    }
+  ]
+}

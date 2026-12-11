@@ -1,0 +1,136 @@
+{
+  "week": "2026-W24",
+  "from": "2026-06-08",
+  "to": "2026-06-14",
+  "commits": 59,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "Kiran",
+      "commits": 16
+    },
+    {
+      "repo": "jasservis",
+      "commits": 13
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 12
+    },
+    {
+      "repo": "AiStack",
+      "commits": 8
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "commits": 6
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 2
+    },
+    {
+      "repo": "AiSwarmBattle",
+      "commits": 1
+    },
+    {
+      "repo": "MangaPrompts",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "jasservis"
+  ],
+  "top_subjects": [
+    {
+      "repo": "Kiran",
+      "date": "2026-06-14",
+      "sha": "7fba9a8775",
+      "subject": "ci: fix iOS build — remove --simulator flag (no runtime on macos-15)"
+    },
+    {
+      "repo": "jasservis",
+      "date": "2026-06-11",
+      "sha": "b2f6e47e1f",
+      "subject": "cleanup: remove WP polyfills, reCAPTCHA; upgrade og:/JSON-LD to HTTPS"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-06-14",
+      "sha": "280c247290",
+      "subject": "image prompt tuning pipeline"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-14",
+      "sha": "6936813d1f",
+      "subject": "tune-image: raise builder gpu-memory-utilization to 0.30"
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "date": "2026-06-12",
+      "sha": "c07bb7be63",
+      "subject": "Make deployed Ring a single-player build (drop Supabase)"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-06-08",
+      "sha": "d258c36db6",
+      "subject": "ponny image studio"
+    },
+    {
+      "repo": "AiSwarmBattle",
+      "date": "2026-06-14",
+      "sha": "8acbb7becb",
+      "subject": "add architecture prompt for phase 1 planning"
+    },
+    {
+      "repo": "MangaPrompts",
+      "date": "2026-06-08",
+      "sha": "f15fd44b04",
+      "subject": "ponny backend"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-06-14",
+      "sha": "cd634b874f",
+      "subject": "test: replace untestable widget test with placeholder"
+    },
+    {
+      "repo": "jasservis",
+      "date": "2026-06-11",
+      "sha": "78837e92ab",
+      "subject": "fix: kontakt page missing \u003c/div\u003e for row wrapping contacts+form"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-06-13",
+      "sha": "754cdc58e5",
+      "subject": "animals-insects: full tuning run (validate→refine→regenerate works E2E)"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-14",
+      "sha": "f3a0139cb9",
+      "subject": "llm: add translate stack; fix ai network ownership"
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "date": "2026-06-12",
+      "sha": "74c9b80527",
+      "subject": "Add Ring (Contact) Flutter web app to rozcestník and deploy as static GitHub Pages site"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-06-08",
+      "sha": "2551f67713",
+      "subject": "fix: remove Cronet from NimService, handle SSE error events"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-06-14",
+      "sha": "a864fde469",
+      "subject": "ci: fix analyzer warnings to unblock tag release"
+    }
+  ]
+}

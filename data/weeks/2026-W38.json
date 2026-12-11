@@ -1,0 +1,152 @@
+{
+  "week": "2026-W38",
+  "from": "2026-09-14",
+  "to": "2026-09-20",
+  "commits": 115,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "Ol1nLLM",
+      "commits": 23
+    },
+    {
+      "repo": "UGCFactory",
+      "commits": 21
+    },
+    {
+      "repo": "MangaPrompts",
+      "commits": 16
+    },
+    {
+      "repo": "PromoClown",
+      "commits": 15
+    },
+    {
+      "repo": "been-here",
+      "commits": 12
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 10
+    },
+    {
+      "repo": "AiStack",
+      "commits": 6
+    },
+    {
+      "repo": "PMTracker",
+      "commits": 4
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 4
+    },
+    {
+      "repo": "FineTuneGallery",
+      "commits": 2
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 1
+    },
+    {
+      "repo": "video-stack",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "been-here"
+  ],
+  "top_subjects": [
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-09-20",
+      "sha": "9132a0d629",
+      "subject": "docs(styly): vlna 5 a 6 — schnell vs flux-dev, img2img vs repose na 7 modelech"
+    },
+    {
+      "repo": "UGCFactory",
+      "date": "2026-09-19",
+      "sha": "5bd482b74a",
+      "subject": "Přečkat prázdné tělo od restartujícího ComfyUI, ne jen výpadek spojení"
+    },
+    {
+      "repo": "MangaPrompts",
+      "date": "2026-09-18",
+      "sha": "1c8f02eb41",
+      "subject": "fix(bench): sheet klíčoval sloupce bez checkpointu — druhý model přepsal první"
+    },
+    {
+      "repo": "PromoClown",
+      "date": "2026-09-18",
+      "sha": "e7f76bc275",
+      "subject": "promo-tribute: sign the post \"by TsumikiBot\" under the credit"
+    },
+    {
+      "repo": "been-here",
+      "date": "2026-09-20",
+      "sha": "4c8c61e46d",
+      "subject": "Phase 5: rephoto"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-09-19",
+      "sha": "f3d4c21ace",
+      "subject": "On-screen joystick and fire triggers; gyro becomes an opt-in"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-09-17",
+      "sha": "88f45ca045",
+      "subject": "flux-dev: přidat NIM_ALLOW_UNCHECKED_GENERATION"
+    },
+    {
+      "repo": "PMTracker",
+      "date": "2026-09-14",
+      "sha": "2dd98f4469",
+      "subject": "chore: ignore Kotlin daemon cache"
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "date": "2026-09-18",
+      "sha": "82e547728e",
+      "subject": "fix(spark): rag-schedule memory_check umírala potichu pod set -e, přidán flux-schnell do stop-listu"
+    },
+    {
+      "repo": "FineTuneGallery",
+      "date": "2026-09-17",
+      "sha": "c696068480",
+      "subject": "feat: tlačítko download v detailu + buňka, která fotku neuřízne"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-09-15",
+      "sha": "4a7b31d666",
+      "subject": "Add per-app translations and ship Kirian in Japanese"
+    },
+    {
+      "repo": "video-stack",
+      "date": "2026-09-15",
+      "sha": "eb62f649cf",
+      "subject": "feat(drive): kostra s proporcemi postavy — A/B z 3D modelu vyšel záporně"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-09-17",
+      "sha": "e2a0aa45a5",
+      "subject": "fix(kadeřník): maska vlasů končila u hrudníku, rozpuštěné styly neměly kam růst"
+    },
+    {
+      "repo": "UGCFactory",
+      "date": "2026-09-19",
+      "sha": "a622c977a4",
+      "subject": "Odmítnout přepózování, kde si Wan domyslel druhou postavu"
+    },
+    {
+      "repo": "MangaPrompts",
+      "date": "2026-09-17",
+      "sha": "02b9db54fc",
+      "subject": "fix(kadeřník): maska vlasů končila u hrudníku, rozpuštěné styly neměly kam růst"
+    }
+  ]
+}

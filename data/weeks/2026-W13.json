@@ -1,0 +1,85 @@
+{
+  "week": "2026-W13",
+  "from": "2026-03-23",
+  "to": "2026-03-29",
+  "commits": 11,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "Kiran",
+      "commits": 8
+    },
+    {
+      "repo": "DoggioWars",
+      "commits": 3
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "Kiran",
+      "date": "2026-03-29",
+      "sha": "415b870c53",
+      "subject": "Fix vessel animation jitter in blazing_lazers, gradius_v, tyrian_dos"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-03-29",
+      "sha": "9fa666926a",
+      "subject": "Add roll axis: LMB=left, RMB=right, auto-levels on release"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-29",
+      "sha": "1eefcda98d",
+      "subject": "Scale sprites to match original VBA proportions"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-03-27",
+      "sha": "9a727de14e",
+      "subject": "Fix backwards flight: offset yaw by π for direction calculation"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-27",
+      "sha": "f98eb53857",
+      "subject": "align comcenter"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-03-27",
+      "sha": "b25760b722",
+      "subject": "Phase 2: Weapons, damage system, and respawn"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-26",
+      "sha": "8276c19987",
+      "subject": "add dissolve/pixel-explosion shaders, Voronoi fragmentation, radial shard physics"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-26",
+      "sha": "0789fdd791",
+      "subject": "add destruction effect"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-25",
+      "sha": "d54cea1d7a",
+      "subject": "replace flame_audio with just_audio for cross-platform .ogg support"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-24",
+      "sha": "8e2f10f2a0",
+      "subject": "rewrite ComCenter aligned with VBA original, remove popup dialogs"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-24",
+      "sha": "12b28744e0",
+      "subject": "fix gamepad crash, improve audio resilience, update skin names \u0026 vignette"
+    }
+  ]
+}

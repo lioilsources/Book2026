@@ -1,0 +1,249 @@
+{
+  "week": "2026-W48",
+  "from": "2026-11-23",
+  "to": "2026-11-29",
+  "commits": 847,
+  "sweep_commits": 86,
+  "sweeps": [
+    "2026-11-23T22Z: 13 rep, „Fotky kroků: bez názvu jídla a bez hotového jídla v záběru (kromě posledního kro…“",
+    "2026-11-24T05Z: 8 rep, „BUILD_LOG: draft of the human sections from the transcript and commits, for Olin…“",
+    "2026-11-28T10Z: 9 rep, „1.1: repo skeleton on ol1n_platform_kit“",
+    "2026-11-28T14Z: 11 rep, „1.2: default logger in auth service, stable Dart file list“"
+  ],
+  "active_repos": [
+    {
+      "repo": "GTT",
+      "commits": 560
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 32
+    },
+    {
+      "repo": "Chess4Princesses",
+      "commits": 25
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 24
+    },
+    {
+      "repo": "OrbitronTactics",
+      "commits": 24
+    },
+    {
+      "repo": "jasservis",
+      "commits": 23
+    },
+    {
+      "repo": "MegaJob",
+      "commits": 16
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 16
+    },
+    {
+      "repo": "terrareality",
+      "commits": 13
+    },
+    {
+      "repo": "Rozhledna",
+      "commits": 11
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 11
+    },
+    {
+      "repo": "Alchymio",
+      "commits": 10
+    },
+    {
+      "repo": "BabylonWars",
+      "commits": 10
+    },
+    {
+      "repo": "ChrestysSkatepark",
+      "commits": 9
+    },
+    {
+      "repo": "Kiran",
+      "commits": 7
+    },
+    {
+      "repo": "ol1n_platform_kit",
+      "commits": 7
+    },
+    {
+      "repo": "RymoMat",
+      "commits": 6
+    },
+    {
+      "repo": "PromoClown",
+      "commits": 5
+    },
+    {
+      "repo": "factory-gate",
+      "commits": 5
+    },
+    {
+      "repo": "AudioScanner",
+      "commits": 3
+    },
+    {
+      "repo": "Kindlify",
+      "commits": 3
+    },
+    {
+      "repo": "Papanek",
+      "commits": 3
+    },
+    {
+      "repo": "Webtoon",
+      "commits": 3
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 3
+    },
+    {
+      "repo": "storyteller",
+      "commits": 3
+    },
+    {
+      "repo": "Astro",
+      "commits": 2
+    },
+    {
+      "repo": "CeskyDabing",
+      "commits": 2
+    },
+    {
+      "repo": "FotballSimulator",
+      "commits": 2
+    },
+    {
+      "repo": "Hajanek",
+      "commits": 2
+    },
+    {
+      "repo": "Kaceny",
+      "commits": 2
+    },
+    {
+      "repo": "Kitchen",
+      "commits": 2
+    },
+    {
+      "repo": "behanek",
+      "commits": 1
+    },
+    {
+      "repo": "puff",
+      "commits": 1
+    },
+    {
+      "repo": "rymomat-packs",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "Alchymio",
+    "MegaJob",
+    "ol1n_platform_kit",
+    "rymomat-packs"
+  ],
+  "top_subjects": [
+    {
+      "repo": "GTT",
+      "date": "2026-11-29",
+      "sha": "78e5b0a583",
+      "subject": "web: privacy policy and About for Spolu (C13), publish with the server"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-11-28",
+      "sha": "aee97d690b",
+      "subject": "lab video M5: order: smooth; studio explains an empty source"
+    },
+    {
+      "repo": "Chess4Princesses",
+      "date": "2026-11-28",
+      "sha": "9551d41089",
+      "subject": "fix(map): buttons under the title so the title never breaks inside a word"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-11-29",
+      "sha": "169ac6cf0e",
+      "subject": "store: Play feature graphic is a wall of the new decks behind the name; asc_submit.py"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-11-25",
+      "sha": "a1ade9c970",
+      "subject": "Release 1.0.2"
+    },
+    {
+      "repo": "jasservis",
+      "date": "2026-11-28",
+      "sha": "7500127ae8",
+      "subject": "Upřesnit první krok při kontrolce motoru a hledání akutní pomoci"
+    },
+    {
+      "repo": "MegaJob",
+      "date": "2026-11-29",
+      "sha": "80a03df748",
+      "subject": "1.5b: craftsman app (Flutter): today, shift detail, calendar, privacy"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-11-28",
+      "sha": "6594bd584b",
+      "subject": "Add ChemoMat (Alchymio) app page"
+    },
+    {
+      "repo": "terrareality",
+      "date": "2026-11-28",
+      "sha": "c76ba3dce5",
+      "subject": "K1: require ol1n_platform_kit v0.2.0"
+    },
+    {
+      "repo": "Rozhledna",
+      "date": "2026-11-23",
+      "sha": "dbe0b0b045",
+      "subject": "Hub kreslí obrázkové kurzory agenta (resize na okraji okna); CursorShape.scale"
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "date": "2026-11-28",
+      "sha": "643de68c48",
+      "subject": "chore(korpus): anglický Čuang-c' (Giles) pryč; --drop-work maže i z Chromy"
+    },
+    {
+      "repo": "Alchymio",
+      "date": "2026-11-29",
+      "sha": "2823e72012",
+      "subject": "M5: chapters 4-6 and a smarter LAB"
+    },
+    {
+      "repo": "BabylonWars",
+      "date": "2026-11-28",
+      "sha": "cf0c71e33e",
+      "subject": "M1: rooms over Cloudflare Durable Objects, players see each other"
+    },
+    {
+      "repo": "ChrestysSkatepark",
+      "date": "2026-11-23",
+      "sha": "07b9a08c52",
+      "subject": "Web (Babylon.js): scripted demo rider for feature videos (#10)"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-11-29",
+      "sha": "23edc577b9",
+      "subject": "Mod icons for the other 22 skins (FLUX.1-schnell, variant A1)"
+    }
+  ]
+}

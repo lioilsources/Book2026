@@ -1,0 +1,214 @@
+{
+  "week": "2026-W50",
+  "from": "2026-12-07",
+  "to": "2026-12-13",
+  "commits": 574,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "GTT",
+      "commits": 467
+    },
+    {
+      "repo": "BabylonWars",
+      "commits": 13
+    },
+    {
+      "repo": "Naproti",
+      "commits": 12
+    },
+    {
+      "repo": "Papanek",
+      "commits": 11
+    },
+    {
+      "repo": "OrbitronTactics",
+      "commits": 10
+    },
+    {
+      "repo": "PspData",
+      "commits": 8
+    },
+    {
+      "repo": "callcenter-synth",
+      "commits": 5
+    },
+    {
+      "repo": "linka",
+      "commits": 5
+    },
+    {
+      "repo": "AiStack",
+      "commits": 4
+    },
+    {
+      "repo": "Book2026",
+      "commits": 4
+    },
+    {
+      "repo": "Kiran",
+      "commits": 4
+    },
+    {
+      "repo": "Kosmomat",
+      "commits": 4
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 4
+    },
+    {
+      "repo": "TradingBot",
+      "commits": 4
+    },
+    {
+      "repo": "Rozhledna",
+      "commits": 3
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 3
+    },
+    {
+      "repo": "Commander",
+      "commits": 2
+    },
+    {
+      "repo": "FineTuneGallery",
+      "commits": 2
+    },
+    {
+      "repo": "Naproti-content",
+      "commits": 2
+    },
+    {
+      "repo": "PromoClown",
+      "commits": 2
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 2
+    },
+    {
+      "repo": "storyteller-content",
+      "commits": 2
+    },
+    {
+      "repo": "ThePill",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "Book2026",
+    "PspData",
+    "TradingBot",
+    "callcenter-synth",
+    "linka"
+  ],
+  "first_tech": [
+    {
+      "id": "quarto",
+      "label": "Quarto",
+      "repo": "Book2026",
+      "date": "2026-12-11T08:45:06+01:00"
+    },
+    {
+      "id": "claude-agents",
+      "label": "Claude subagenti",
+      "repo": "Book2026",
+      "date": "2026-12-11T08:45:06+01:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "GTT",
+      "date": "2026-12-11",
+      "sha": "85dd10cdb7",
+      "subject": "art: Buenos Aires – 25 postcards, 8 photo spots, 30 NPC portraits (style P, L40S batch cities8)"
+    },
+    {
+      "repo": "BabylonWars",
+      "date": "2026-12-11",
+      "sha": "f659c3ac39",
+      "subject": "Release: serialize iOS and Android per tag, Firebase group alfa"
+    },
+    {
+      "repo": "Naproti",
+      "date": "2026-12-07",
+      "sha": "fe31649305",
+      "subject": "Fix M6 hand-over timestamps"
+    },
+    {
+      "repo": "Papanek",
+      "date": "2026-12-10",
+      "sha": "93d9a67a85",
+      "subject": "Regenerate 142 misleading step photos from explicit scenes"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-12-09",
+      "sha": "c9ca14279c",
+      "subject": "Release 1.0.3"
+    },
+    {
+      "repo": "PspData",
+      "date": "2026-12-07",
+      "sha": "0da702288d",
+      "subject": "Record Olin's section 15 decisions and renumber PSP wave to UC33-UC39"
+    },
+    {
+      "repo": "callcenter-synth",
+      "date": "2026-12-11",
+      "sha": "213f1206d6",
+      "subject": "Contract 1.1: optional heroes map in scenario.yaml"
+    },
+    {
+      "repo": "linka",
+      "date": "2026-12-11",
+      "sha": "dd8247718e",
+      "subject": "Add Go backend: seed, live pipeline, assist, RAG bots, clusters, runbooks, director, bundle"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-12-09",
+      "sha": "e03499a20a",
+      "subject": "fix(audio): pin six for coqui-tts in the XTTS image"
+    },
+    {
+      "repo": "Book2026",
+      "date": "2026-12-11",
+      "sha": "6c19e1d706",
+      "subject": "STATUS: repo is public"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-12-08",
+      "sha": "85a729e27c",
+      "subject": "3.10.5: living bosses, Wan loops and the bullet-time finale"
+    },
+    {
+      "repo": "Kosmomat",
+      "date": "2026-12-10",
+      "sha": "fa7de04f69",
+      "subject": "docs: first triage/extract run on SPARK"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-12-10",
+      "sha": "5ea1c09153",
+      "subject": "lab video: paged grids — strip, model x style matrix, moving wall"
+    },
+    {
+      "repo": "TradingBot",
+      "date": "2026-12-10",
+      "sha": "34b34fb296",
+      "subject": "Make the Dukascopy backfill survive feed outages"
+    },
+    {
+      "repo": "Rozhledna",
+      "date": "2026-12-10",
+      "sha": "f6da322562",
+      "subject": "Hub: re-list sources when the agent's screen unlocks or display wakes"
+    }
+  ]
+}

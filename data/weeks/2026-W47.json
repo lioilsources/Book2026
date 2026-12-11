@@ -1,0 +1,311 @@
+{
+  "week": "2026-W47",
+  "from": "2026-11-16",
+  "to": "2026-11-22",
+  "commits": 797,
+  "sweep_commits": 304,
+  "sweeps": [
+    "2026-11-17T09Z: 8 rep, „Add olin.now page handoff for the MacBook session“",
+    "2026-11-17T12Z: 64 rep, „chore(conventions): align repo with shared conventions“",
+    "2026-11-17T21Z: 63 rep, „Merge pull request #1 from lioilsources/chore/conventions“",
+    "2026-11-20T13Z: 31 rep, „Flutter 3.50.x: pin CI, Gradle 9.3.1, AGP 9.1.1, Kotlin 2.4.0“",
+    "2026-11-20T16Z: 13 rep, „android: adaptive launcher icon (fills the mask, themed monochrome)“",
+    "2026-11-20T22Z: 12 rep, „App icon: balanced ring + wave in the app palette“",
+    "2026-11-22T07Z: 10 rep, „prompts: MacBook handoff for App Previews and Shorts“",
+    "2026-11-22T16Z: 37 rep, „ci(ios): build on the xcode-27 runner (iOS 27 SDK, ITMS-90725)“"
+  ],
+  "active_repos": [
+    {
+      "repo": "GTT",
+      "commits": 337
+    },
+    {
+      "repo": "Astro",
+      "commits": 67
+    },
+    {
+      "repo": "Shopify",
+      "commits": 44
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 35
+    },
+    {
+      "repo": "OrbitronTactics",
+      "commits": 29
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 26
+    },
+    {
+      "repo": "factory-gate",
+      "commits": 21
+    },
+    {
+      "repo": "BabylonWars",
+      "commits": 20
+    },
+    {
+      "repo": "Chess4Princesses",
+      "commits": 18
+    },
+    {
+      "repo": "Rozhledna",
+      "commits": 17
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 16
+    },
+    {
+      "repo": "Hajanek",
+      "commits": 13
+    },
+    {
+      "repo": "FineTuneGallery",
+      "commits": 12
+    },
+    {
+      "repo": "agenttune",
+      "commits": 12
+    },
+    {
+      "repo": "CeskyDabing",
+      "commits": 11
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "commits": 11
+    },
+    {
+      "repo": "Kiran",
+      "commits": 10
+    },
+    {
+      "repo": "AiStack",
+      "commits": 9
+    },
+    {
+      "repo": "Papanek",
+      "commits": 9
+    },
+    {
+      "repo": "UGCMarket",
+      "commits": 9
+    },
+    {
+      "repo": "BestBet",
+      "commits": 8
+    },
+    {
+      "repo": "Kindlify",
+      "commits": 8
+    },
+    {
+      "repo": "Kosmomat",
+      "commits": 5
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 5
+    },
+    {
+      "repo": "Sample16",
+      "commits": 5
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "commits": 4
+    },
+    {
+      "repo": "DJfy",
+      "commits": 4
+    },
+    {
+      "repo": "Distribution",
+      "commits": 4
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 4
+    },
+    {
+      "repo": "PromoClown",
+      "commits": 4
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "commits": 3
+    },
+    {
+      "repo": "Kitchen",
+      "commits": 3
+    },
+    {
+      "repo": "Webtoon",
+      "commits": 3
+    },
+    {
+      "repo": "ChrestysSkatepark",
+      "commits": 2
+    },
+    {
+      "repo": "MountainsSimulator",
+      "commits": 2
+    },
+    {
+      "repo": "RymoMat",
+      "commits": 2
+    },
+    {
+      "repo": "DoggioWars",
+      "commits": 1
+    },
+    {
+      "repo": "StoreMetrics",
+      "commits": 1
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 1
+    },
+    {
+      "repo": "pi-alpha-demo",
+      "commits": 1
+    },
+    {
+      "repo": "webtoon-content",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "Astro",
+    "BabylonWars",
+    "GTT",
+    "Kosmomat",
+    "Rozhledna",
+    "RymoMat",
+    "factory-gate",
+    "ol1n_store_kit"
+  ],
+  "first_tech": [
+    {
+      "id": "babylon",
+      "label": "Babylon.js",
+      "repo": "BabylonWars",
+      "date": "2026-11-20T20:19:56+01:00"
+    },
+    {
+      "id": "swift",
+      "label": "Swift Package",
+      "repo": "BabylonWars",
+      "date": "2026-11-21T18:24:40+01:00"
+    },
+    {
+      "id": "cloudflare",
+      "label": "Cloudflare Workers/Pages",
+      "repo": "Chess4Princesses",
+      "date": "2026-11-21T21:47:19+01:00"
+    },
+    {
+      "id": "rust",
+      "label": "Rust",
+      "repo": "Rozhledna",
+      "date": "2026-11-22T14:39:03+01:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "GTT",
+      "date": "2026-11-22",
+      "sha": "113f0e1ee5",
+      "subject": "flutter: tuning and cosmetics (specs/garage.md v1), save format 5"
+    },
+    {
+      "repo": "Astro",
+      "date": "2026-11-22",
+      "sha": "8e09bbadce",
+      "subject": "store: texty obchodů (cs, en-US), stránky podpory a generátor screenshotů"
+    },
+    {
+      "repo": "Shopify",
+      "date": "2026-11-17",
+      "sha": "ca9d1dc079",
+      "subject": "Brain image: DejaVu font for the preview watermark"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-11-22",
+      "sha": "f5542231e8",
+      "subject": "chess4princesses: v1.0.4 — hall of fame library (golden board, title matches, women champions), 4 screenshots"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-11-22",
+      "sha": "e4b3be0476",
+      "subject": "ci: Android release is a prerelease only for alpha, beta and rc tags"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-11-22",
+      "sha": "59d6514b57",
+      "subject": "Port fixes and docs for solo-first on main"
+    },
+    {
+      "repo": "factory-gate",
+      "date": "2026-11-20",
+      "sha": "e9d390a79f",
+      "subject": "PROGRESS: drop host alias before publishing"
+    },
+    {
+      "repo": "BabylonWars",
+      "date": "2026-11-22",
+      "sha": "ae29f65177",
+      "subject": "Pick up new deploys in the PWA without manual cache clearing"
+    },
+    {
+      "repo": "Chess4Princesses",
+      "date": "2026-11-22",
+      "sha": "3ec528c29a",
+      "subject": "feat(games): G3 library — golden board, title matches, women champions"
+    },
+    {
+      "repo": "Rozhledna",
+      "date": "2026-11-22",
+      "sha": "bd1e9ffb41",
+      "subject": "Test C ABI hubu proti agentovi"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-11-17",
+      "sha": "38f65961e8",
+      "subject": "build: cars-iconic and construction-machines ship in 30 languages"
+    },
+    {
+      "repo": "Hajanek",
+      "date": "2026-11-16",
+      "sha": "18543229c1",
+      "subject": "store: Play phone (1080×2160) and TV (1920×1080) screenshots in the 9 tale languages"
+    },
+    {
+      "repo": "FineTuneGallery",
+      "date": "2026-11-20",
+      "sha": "c3ab01a480",
+      "subject": "web: fold the filter bar into one row on phones"
+    },
+    {
+      "repo": "agenttune",
+      "date": "2026-11-20",
+      "sha": "e67bde44cf",
+      "subject": "data: drop looping SFT trajectories, scrub regex-escaped emails"
+    },
+    {
+      "repo": "CeskyDabing",
+      "date": "2026-11-16",
+      "sha": "3481e66ea5",
+      "subject": "fix(deploy): do not rsync the local .venv and .env to SPARK"
+    }
+  ]
+}

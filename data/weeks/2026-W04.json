@@ -1,0 +1,59 @@
+{
+  "week": "2026-W04",
+  "from": "2026-01-19",
+  "to": "2026-01-25",
+  "commits": 6,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "DuolingoCards",
+      "commits": 6
+    }
+  ],
+  "first_tech": [
+    {
+      "id": "iap",
+      "label": "Nákupy v aplikaci",
+      "repo": "DuolingoCards",
+      "date": "2026-01-19T09:35:28+01:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-25",
+      "sha": "cc6203ecf3",
+      "subject": "make bundled free decks offline"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-25",
+      "sha": "e6aa7113c3",
+      "subject": "add deck with 50 animals"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-25",
+      "sha": "b6feb049a0",
+      "subject": "ai backend for translations and images works"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-25",
+      "sha": "9b9ea11a3a",
+      "subject": "gesture tweaks and generator changes"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-19",
+      "sha": "209135b6f6",
+      "subject": "vocabulary card alignment + fix multiple gesture labels to prefere dominant gesture"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-01-19",
+      "sha": "1531052bdd",
+      "subject": "deck backend and in-app-purchase init"
+    }
+  ]
+}

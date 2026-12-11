@@ -13,6 +13,7 @@ Každá fáze = nová session. Přečti z plánu jen §2, §8 a svou fázi v §7
 make test     # go vet + go test (harvest/)
 make book     # bookharvest qr+diary, pak quarto render (html, typst, epub)
 make check    # gate: test + book + epubcheck
+make tier0    # F1a: repos → sync → extract → global → bundle → summary → scrub
 make html|pdf|epub
 ```
 Quarto a epubcheck leží lokálně v `.tools/` (gitignored, tarball z GitHub releases; Homebrew cask chce sudo). Výstup v `book/_book/`.
@@ -23,7 +24,8 @@ Quarto a epubcheck leží lokálně v `.tools/` (gitignored, tarball z GitHub re
 - `book/` — Quarto book; `_extensions/ol1n-blocks/` Lua filtr bloků; `chapters/`; `assets/`
 - `book/diary/*.csv` — vstup proužků deníku (date,count)
 - `play/links.csv` — cíle všech QR (`olin.now/k/<id>`)
-- `data/` — výstupy sběru; `raw/`, `inbox/`, `media/` jsou mimo git
+- `data/` — výstupy sběru; `raw/`, `inbox/`, `media/`, `private_names.txt` jsou mimo git. Commitují se jen odvozené soubory: `repos.json`, `timeline.csv`, `weeks/`, `first_seen.md`, `sweeps.json`, `d4_review.md`
+- `harvest/detectors.yaml`, `harvest/gitleaks.toml` — detektory technologií, výjimky scrubu
 - `editorial/` — osnova, styl, rozhovor, sondy
 - `.claude/agents/moment-digger.md` — sonda na Haiku (F4)
 - `run/` — binárky a náhledy (gitignored)
@@ -35,6 +37,8 @@ Quarto a epubcheck leží lokálně v `.tools/` (gitignored, tarball z GitHub re
 - Do tisku nikdy přímé adresy obchodů ani GitHubu; každý QR přes `play/links.csv`.
 - Pruhy se liší ikonou a rámečkem, ne barvou (e-ink). Kód v `.hood` ≤ 60 znaků na řádek, ≤ 25 řádků.
 - Atlas, statistiky, deník a QR generuje `bookharvest`, model je nepíše.
+- `extract` čte jen publikovaný stav (`origin/<default>`), nikdy lokální nepushnutou práci. Jména autorů neukládá (jen `who`: own/bot/other; vlastní autoři v `.env` `OWN_AUTHORS`). Soukromá jména rep, e-maily a IP nahrazuje zástupným textem už při sběru.
+- Statistiky počítají jen vlastní commity; sweepy (≥ 8 rep v jedné hodině) jsou jedna událost.
 - Generované soubory (`book/assets/qr/`, `book/assets/diary/`, `book/index.typ`) se necommitují.
 - Tisk 170 × 240 mm: rozměr nastavuje `book/assets/print/typst-show.typ` (kopie partialu orange-book s parametry width/height). Při upgradu Quarta ji porovnej s originálem.
 

@@ -1,0 +1,105 @@
+{
+  "week": "2026-W02",
+  "from": "2026-01-05",
+  "to": "2026-01-11",
+  "commits": 21,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 21
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-11",
+      "sha": "8cd7569b06",
+      "subject": "fix connection issue"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-11",
+      "sha": "402fc849ef",
+      "subject": "fix hud for local players"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-10",
+      "sha": "36b4c2ddb4",
+      "subject": "fix P1 duplicates"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-10",
+      "sha": "3d77ad8a7f",
+      "subject": "local players refactorings"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-10",
+      "sha": "3ec40d720b",
+      "subject": "add multi gamepad support to local players"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-10",
+      "sha": "947e8d0d57",
+      "subject": "local multiplayer"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-09",
+      "sha": "72ff68c670",
+      "subject": "migrate gyro and touch to new Unity Input System Package to require only one method"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-09",
+      "sha": "00072cea5f",
+      "subject": "add DualShock (PS4) support for mobiles"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-09",
+      "sha": "781ee53e1a",
+      "subject": "gamepad control migration to Unity Input System Package"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-09",
+      "sha": "1b956a00e8",
+      "subject": "tweak desktop gamepad controls"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-09",
+      "sha": "a6b1dc7711",
+      "subject": "hud fixes"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-09",
+      "sha": "a9ec545eeb",
+      "subject": "mady by Happy Coder: 4 players, gamepad controls, hud and shaders improvements"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-05",
+      "sha": "2e50df613e",
+      "subject": "outline shader looks bad"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-05",
+      "sha": "3bc82da5ba",
+      "subject": "Add plane visual effects system (glow outline, damage flash, expert sparkles)"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-01-05",
+      "sha": "7a267df81f",
+      "subject": "shaders plan"
+    }
+  ]
+}

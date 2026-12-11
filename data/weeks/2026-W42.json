@@ -1,0 +1,207 @@
+{
+  "week": "2026-W42",
+  "from": "2026-10-12",
+  "to": "2026-10-18",
+  "commits": 255,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "BioDefenseRogue",
+      "commits": 76
+    },
+    {
+      "repo": "terrareality",
+      "commits": 57
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 20
+    },
+    {
+      "repo": "puff",
+      "commits": 10
+    },
+    {
+      "repo": "storyteller",
+      "commits": 9
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 8
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "commits": 8
+    },
+    {
+      "repo": "Webtoon",
+      "commits": 8
+    },
+    {
+      "repo": "jasservis",
+      "commits": 7
+    },
+    {
+      "repo": "LiveCode",
+      "commits": 6
+    },
+    {
+      "repo": "PromoClown",
+      "commits": 6
+    },
+    {
+      "repo": "Kiran",
+      "commits": 5
+    },
+    {
+      "repo": "ol1nplay",
+      "commits": 5
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 4
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 4
+    },
+    {
+      "repo": "ApifySandbox",
+      "commits": 3
+    },
+    {
+      "repo": "Kitchen",
+      "commits": 3
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 3
+    },
+    {
+      "repo": "PoetryStream",
+      "commits": 3
+    },
+    {
+      "repo": "status-collector",
+      "commits": 3
+    },
+    {
+      "repo": "PMTracker",
+      "commits": 2
+    },
+    {
+      "repo": "video-stack",
+      "commits": 2
+    },
+    {
+      "repo": "AiStack",
+      "commits": 1
+    },
+    {
+      "repo": "OrbitronTactics",
+      "commits": 1
+    },
+    {
+      "repo": "storyteller-content",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "ApifySandbox",
+    "Kitchen",
+    "Webtoon",
+    "terrareality"
+  ],
+  "top_subjects": [
+    {
+      "repo": "BioDefenseRogue",
+      "date": "2026-10-17",
+      "sha": "c2bd991731",
+      "subject": "test(kniha): planned pahýl nemusí mít obálku; goldeny s obrázky"
+    },
+    {
+      "repo": "terrareality",
+      "date": "2026-10-17",
+      "sha": "d5407da36b",
+      "subject": "worker: connect to Temporal in the background with backoff instead of exiting"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-10-18",
+      "sha": "f1fef6ce4c",
+      "subject": "immunorun: podstránka Lexikon zdraví se screenshoty čtečky"
+    },
+    {
+      "repo": "puff",
+      "date": "2026-10-15",
+      "sha": "4c09f31a80",
+      "subject": "Store: Play listing for 1.2.0 — Czech texts, tablet shots, release notes"
+    },
+    {
+      "repo": "storyteller",
+      "date": "2026-10-18",
+      "sha": "b1c4980bc5",
+      "subject": "rag.sounds match: akce (známka ≥ 1) na zvuk katalogu — e5 vybere 8 kandidátů, LLM shodný zvuk nebo žádný"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-10-15",
+      "sha": "8f3581b7a4",
+      "subject": "Android: applicationId com.ab.* for the A+B Play account"
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "date": "2026-10-13",
+      "sha": "46cda48b43",
+      "subject": "Write GIFs with one global colour table"
+    },
+    {
+      "repo": "Webtoon",
+      "date": "2026-10-18",
+      "sha": "053de9ed60",
+      "subject": "Kids stories end with choices; creature tag prompt; editor UI fixes"
+    },
+    {
+      "repo": "jasservis",
+      "date": "2026-10-17",
+      "sha": "6e02f76be8",
+      "subject": "fix: self-host the Ubuntu font instead of loading it from Google Fonts (#8)"
+    },
+    {
+      "repo": "LiveCode",
+      "date": "2026-10-17",
+      "sha": "c44e1a612e",
+      "subject": "track D lessons D4-D5: NestJS základy + request pipeline; README a PROGRESS"
+    },
+    {
+      "repo": "PromoClown",
+      "date": "2026-10-14",
+      "sha": "a26389cf41",
+      "subject": "promo-tribute: a picture without a face fails for good"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-10-16",
+      "sha": "4c38de7655",
+      "subject": "Store: Google Play release of the v2 line, JP listing on v2.9.1"
+    },
+    {
+      "repo": "ol1nplay",
+      "date": "2026-10-12",
+      "sha": "5f651d3019",
+      "subject": "0.2.1: L/R without mono, engine ends with the app, one-click play, queue hearts, ASIO rate switch waits"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-10-15",
+      "sha": "649013fc08",
+      "subject": "chore(release): 2.3.2 — hide the call button in release builds"
+    },
+    {
+      "repo": "SwypeKids",
+      "date": "2026-10-15",
+      "sha": "34bec18417",
+      "subject": "chore(release): bump version to 2.17.2"
+    }
+  ]
+}

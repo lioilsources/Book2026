@@ -1,0 +1,122 @@
+{
+  "week": "2026-W21",
+  "from": "2026-05-18",
+  "to": "2026-05-24",
+  "commits": 12,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "DJfy",
+      "commits": 4
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "commits": 3
+    },
+    {
+      "repo": "Kiran",
+      "commits": 3
+    },
+    {
+      "repo": "AiStack",
+      "commits": 1
+    },
+    {
+      "repo": "status-collector",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "AiStack",
+    "DJfy",
+    "status-collector"
+  ],
+  "first_tech": [
+    {
+      "id": "litellm",
+      "label": "LiteLLM",
+      "repo": "AiStack",
+      "date": "2026-05-19T14:11:51+02:00"
+    },
+    {
+      "id": "firebase",
+      "label": "Firebase",
+      "repo": "BiPolarMonitor",
+      "date": "2026-05-20T11:52:34+02:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "DJfy",
+      "date": "2026-05-24",
+      "sha": "f8057de762",
+      "subject": "Fix seek: add progress slider, fix duration not propagating to DeckReady"
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "date": "2026-05-21",
+      "sha": "72ab669f68",
+      "subject": "static v3"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-05-19",
+      "sha": "b83f8ca666",
+      "subject": "Update SKINS.md"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-05-19",
+      "sha": "1fb4bb3aa9",
+      "subject": "Initial implementation of ai-stack"
+    },
+    {
+      "repo": "status-collector",
+      "date": "2026-05-20",
+      "sha": "6003742883",
+      "subject": "init: ol1n-status — status page pro llm.ol1n.com"
+    },
+    {
+      "repo": "DJfy",
+      "date": "2026-05-24",
+      "sha": "6a35e335bf",
+      "subject": "Fix audio playback: resolve SoundCloud CDN URL before loading"
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "date": "2026-05-20",
+      "sha": "588ccb290c",
+      "subject": "static v2"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-05-19",
+      "sha": "dd0a602435",
+      "subject": "Fix outdated ship_frames test assertion"
+    },
+    {
+      "repo": "DJfy",
+      "date": "2026-05-24",
+      "sha": "8f3c495ca7",
+      "subject": "Switch audio source to Jamendo for POC"
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "date": "2026-05-20",
+      "sha": "f45e5ca7c8",
+      "subject": "static v1"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-05-18",
+      "sha": "04a36ff5ec",
+      "subject": "Add self-hosted Qwen-Image backend alongside Grok"
+    },
+    {
+      "repo": "DJfy",
+      "date": "2026-05-24",
+      "sha": "4daf91e62e",
+      "subject": "Initial implementation of DJ Deckify Flutter app"
+    }
+  ]
+}

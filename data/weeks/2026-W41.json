@@ -1,0 +1,173 @@
+{
+  "week": "2026-W41",
+  "from": "2026-10-05",
+  "to": "2026-10-11",
+  "commits": 224,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "storyteller",
+      "commits": 49
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 36
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 29
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 24
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "commits": 15
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 15
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 11
+    },
+    {
+      "repo": "ol1nplay",
+      "commits": 8
+    },
+    {
+      "repo": "AiStack",
+      "commits": 7
+    },
+    {
+      "repo": "FineTuneGallery",
+      "commits": 7
+    },
+    {
+      "repo": "storyteller-content",
+      "commits": 5
+    },
+    {
+      "repo": "Kindlify",
+      "commits": 4
+    },
+    {
+      "repo": "PromoClown",
+      "commits": 4
+    },
+    {
+      "repo": "Kiran",
+      "commits": 3
+    },
+    {
+      "repo": "sneberg.cz",
+      "commits": 3
+    },
+    {
+      "repo": "CuteKidFonts",
+      "commits": 2
+    },
+    {
+      "repo": "jasservis",
+      "commits": 2
+    }
+  ],
+  "new_repos": [
+    "ol1nplay",
+    "sneberg.cz"
+  ],
+  "top_subjects": [
+    {
+      "repo": "storyteller",
+      "date": "2026-10-11",
+      "sha": "6df6975cb3",
+      "subject": "packs cs-13: 18 ne-pohádek ve free desítkách vyměněno za pohádky (10 regionů, free verze 2)"
+    },
+    {
+      "repo": "SwypeKids",
+      "date": "2026-10-09",
+      "sha": "37b0d45905",
+      "subject": "chore(release): bump version to 2.17.1"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-10-11",
+      "sha": "b8483ffbd7",
+      "subject": "Release 1.33.0"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-10-11",
+      "sha": "7616713442",
+      "subject": "storyteller: v MEDI místo Lva a myši bulharské Sudičky (skutečný stav po výměně)"
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "date": "2026-10-11",
+      "sha": "bac638e8e7",
+      "subject": "Use the store icon as the app icon and fix the desktop release builds"
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "date": "2026-10-07",
+      "sha": "7f5b2a342a",
+      "subject": "storyteller-night: director bere pohádky od konce (qwen36 jede od začátku)"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-10-07",
+      "sha": "ffdac74d49",
+      "subject": "tools: make site-screenshots-macos — the screenshot walk on the Mac build"
+    },
+    {
+      "repo": "ol1nplay",
+      "date": "2026-10-11",
+      "sha": "766298f7f9",
+      "subject": "make vet: the Windows pass covers memlock, not packages that need the FFmpeg SDK"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-10-05",
+      "sha": "bfba78be47",
+      "subject": "docs+litellm: plán VL soudce pro FineTuneGallery, alias judge (qwen36)"
+    },
+    {
+      "repo": "FineTuneGallery",
+      "date": "2026-10-08",
+      "sha": "ecd5db0ad7",
+      "subject": "feat(stylemaps): statické packy map stylů pro picker v appce"
+    },
+    {
+      "repo": "storyteller-content",
+      "date": "2026-10-11",
+      "sha": "b749c30a7e",
+      "subject": "manifest: 2026-10-11"
+    },
+    {
+      "repo": "Kindlify",
+      "date": "2026-10-05",
+      "sha": "6b4a94893a",
+      "subject": "Release 1.3.0"
+    },
+    {
+      "repo": "PromoClown",
+      "date": "2026-10-11",
+      "sha": "600e6d8109",
+      "subject": "promo-tribute: a dead thermal log pauses too, and the run signs the events log"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-10-05",
+      "sha": "bbdb9b914d",
+      "subject": "v3.7.0: obtížnost a nepřátelské vzory střelby"
+    },
+    {
+      "repo": "sneberg.cz",
+      "date": "2026-10-11",
+      "sha": "74154ed55c",
+      "subject": "Post the preview link on the originating issue too"
+    }
+  ]
+}

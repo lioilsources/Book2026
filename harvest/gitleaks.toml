@@ -1,0 +1,8 @@
+# gitleaks config for `bookharvest scrub`: the default rules plus known false positives.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "NVIDIA NIM model names in commit messages (e.g. 'ocr-api: Nemotron-OCR-v2')"
+regexTarget = "match"
+regexes = ['''(?i)nemotr''']

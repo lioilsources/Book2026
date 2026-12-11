@@ -1,0 +1,91 @@
+{
+  "week": "2026-W06",
+  "from": "2026-02-02",
+  "to": "2026-02-08",
+  "commits": 10,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "OrbitronTactics",
+      "commits": 6
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "commits": 4
+    }
+  ],
+  "new_repos": [
+    "HandWrittenStickers",
+    "OrbitronTactics"
+  ],
+  "first_tech": [
+    {
+      "id": "supabase",
+      "label": "Supabase",
+      "repo": "OrbitronTactics",
+      "date": "2026-02-07T22:24:45+01:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-02-08",
+      "sha": "e259e35ceb",
+      "subject": "Phase 2b: Threat indicators — red badge on endangered pieces"
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "date": "2026-02-08",
+      "sha": "754554cae6",
+      "subject": "fixes"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-02-08",
+      "sha": "91f48ad8f2",
+      "subject": "Phase 2: UI polish — animations, power field glow, game over overlay"
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "date": "2026-02-08",
+      "sha": "fb8d6d5124",
+      "subject": "Laurinka's handwrite matrix"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-02-08",
+      "sha": "b97d9186d5",
+      "subject": "Secure Supabase config + cloud deployment plan"
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "date": "2026-02-07",
+      "sha": "739b6cbf00",
+      "subject": "fix template matrix"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-02-07",
+      "sha": "977693e605",
+      "subject": "Phase 3: Supabase multiplayer transport + lobby UI"
+    },
+    {
+      "repo": "HandWrittenStickers",
+      "date": "2026-02-07",
+      "sha": "e0fe9fd606",
+      "subject": "initial mobile vibe"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-02-07",
+      "sha": "485ac0bfa0",
+      "subject": "Phase 3: Abstract transport layer + mock networking"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-02-07",
+      "sha": "29c9b15c81",
+      "subject": "Phase 1: Core game logic, board UI, and local hot-seat mode"
+    }
+  ]
+}

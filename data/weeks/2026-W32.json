@@ -1,0 +1,149 @@
+{
+  "week": "2026-W32",
+  "from": "2026-08-03",
+  "to": "2026-08-09",
+  "commits": 42,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "Kiran",
+      "commits": 9
+    },
+    {
+      "repo": "video-stack",
+      "commits": 9
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 8
+    },
+    {
+      "repo": "chatbridge",
+      "commits": 6
+    },
+    {
+      "repo": "LiveCode",
+      "commits": 3
+    },
+    {
+      "repo": "DoggioWars",
+      "commits": 2
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 1
+    },
+    {
+      "repo": "OrbitronTactics",
+      "commits": 1
+    },
+    {
+      "repo": "Poletuska",
+      "commits": 1
+    },
+    {
+      "repo": "Ring",
+      "commits": 1
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "Poletuska",
+    "chatbridge"
+  ],
+  "top_subjects": [
+    {
+      "repo": "Kiran",
+      "date": "2026-08-05",
+      "sha": "d5ed603729",
+      "subject": "fix(music): let the score track what the player sees"
+    },
+    {
+      "repo": "video-stack",
+      "date": "2026-08-04",
+      "sha": "92f8c5efe5",
+      "subject": "fix(flf2v): length 33 -\u003e 81 for smooth interpolation"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-08-04",
+      "sha": "d6c9493d8e",
+      "subject": "Fix hand-written sprite metas so the ad strips actually load"
+    },
+    {
+      "repo": "chatbridge",
+      "date": "2026-08-04",
+      "sha": "8cdbf6ca05",
+      "subject": "DoggioWars catalog + optional fallback spawn point"
+    },
+    {
+      "repo": "LiveCode",
+      "date": "2026-08-04",
+      "sha": "a4a3358a0e",
+      "subject": "lesson 11: drills — 6 mikro-cvičení na psaní polymorfismu z prázdné stránky"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-08-05",
+      "sha": "90c4bedb48",
+      "subject": "Document asset provenance in LICENSE: no third-party media"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-08-05",
+      "sha": "ca36c9ed5d",
+      "subject": "chore(build): Xcode regeneration, track iOS Podfile.lock"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-08-05",
+      "sha": "477be9eac1",
+      "subject": "chore(build): Flutter migrator gradle flags, lockfile refresh"
+    },
+    {
+      "repo": "Poletuska",
+      "date": "2026-08-04",
+      "sha": "fc141c998c",
+      "subject": "Poletuška — chill flutter game about collecting pollen through the seasons"
+    },
+    {
+      "repo": "Ring",
+      "date": "2026-08-05",
+      "sha": "7947e6b754",
+      "subject": "chore(build): Flutter plugin registrants, xcconfigs and Podfiles"
+    },
+    {
+      "repo": "SwypeKids",
+      "date": "2026-08-05",
+      "sha": "70747b45c1",
+      "subject": "chore(build): macOS Xcode project and lockfile regeneration"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-08-05",
+      "sha": "768d664b39",
+      "subject": "fix(ui): show the game over screen instead of freezing on the last frame"
+    },
+    {
+      "repo": "video-stack",
+      "date": "2026-08-04",
+      "sha": "4f69674732",
+      "subject": "feat(workflows): portrait variants for landscape video workflows"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-08-04",
+      "sha": "c71a70774f",
+      "subject": "Do not throw away an uploaded APK when handing it to testers fails"
+    },
+    {
+      "repo": "chatbridge",
+      "date": "2026-08-04",
+      "sha": "690ca5366c",
+      "subject": "Phase 4: Luanti mod — polls /events over HTTP and spawns"
+    }
+  ]
+}

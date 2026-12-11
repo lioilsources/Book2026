@@ -1,0 +1,3038 @@
+[
+  {
+    "hour": "2026-04-01T09Z",
+    "repos": 8,
+    "commits": 11,
+    "subjects": [
+      "Add project documentation: README, CHANGELOG, GALLERY",
+      "add foreground parallax destruction layer notes to CLAUDE.md",
+      "add project documentation",
+      "fix Unity version to 6000.2.9f1 and correct date in dev notes",
+      "remove resolved known issues from CLAUDE.md"
+    ],
+    "members": [
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "69a00ddcc50454e4c9d0260bfd92d49a763a2686"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "416f46ce5926b320332ecf93ae84bbb9bcca6ca2"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "1423ee01b363cc2963ba0f5cbd7d3d0016a835f4"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "6f7a3988eb8de5c3b9b1dfc818dbe44aa203baba"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "8008e55c39f852f7996f55597a1ac9287dc09041"
+      },
+      {
+        "repo": "HandWrittenStickers",
+        "sha": "557adb9fade69b4548077ae6e83619c74f517271"
+      },
+      {
+        "repo": "MangaPrompts",
+        "sha": "20c3d5263f1f04a4763931fe2e5859caff4763f7"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "c12fd00efb11f7b77ffe07145d3f0d095e5aaac6"
+      },
+      {
+        "repo": "PoetryStream",
+        "sha": "6825f699d471242924109e896fc32521b4d5d973"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "b2ef5d906caca06d775c05e7cbe1c21dc1635072"
+      },
+      {
+        "repo": "XProfileBooster",
+        "sha": "74b543aaead87a93d876a9a53059705b4d4b7516"
+      }
+    ]
+  },
+  {
+    "hour": "2026-06-30T17Z",
+    "repos": 17,
+    "commits": 18,
+    "subjects": [
+      "docs: add CLAUDE.md",
+      "feat: Pony watercolor/oil img2img restyle pipeline + make targets",
+      "remove unrelated pony-cartoon images"
+    ],
+    "members": [
+      {
+        "repo": "AiController",
+        "sha": "aa93cd36c4f5244f935591bdf9e9e2e77823c4ed"
+      },
+      {
+        "repo": "AiSwarmBattle",
+        "sha": "a5b26a2b2bd0bba1c45a8a79464618a40140805a"
+      },
+      {
+        "repo": "AukrofySimulation",
+        "sha": "40b3d29b25bc16497e2df7b15bb1e923833705e2"
+      },
+      {
+        "repo": "BioDefenseRogue",
+        "sha": "8fc3a21336f07192ca18eeaa4079eddde7608b09"
+      },
+      {
+        "repo": "BiPolarMonitor",
+        "sha": "5390fc90543622aaaf1ca18bf5dca93275052702"
+      },
+      {
+        "repo": "Cloudify",
+        "sha": "1baaf1d0a8b95c578d8d038ee14d6cec10d32bf1"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "fda07f304c3fd983ba386ac8e25b10fbf034a71f"
+      },
+      {
+        "repo": "DotNetComfyStudio",
+        "sha": "d342b1194b5d0c074e1fb838b618fe146e13dd1b"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "82633f65749298b8a9664e3eb5fbf9c01c59d01e"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "9826a0e1285f514db10c6395f9d4041015a92b9d"
+      },
+      {
+        "repo": "Kindlify",
+        "sha": "6402fad626b3d829252e845c5b4e44d8dc6f1e64"
+      },
+      {
+        "repo": "MangaPrompts",
+        "sha": "580501e173748be33d46cc727917aca14eaf8bb1"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "1daaca32558ecfcd447da49cb939a867a7ac654c"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "61931e4ab7a126d09cbf7de5bbc59092039b6531"
+      },
+      {
+        "repo": "Ol1nSuperApp",
+        "sha": "c58b2928ae8d03c14c81290988b7807b68bce8c5"
+      },
+      {
+        "repo": "Sample16",
+        "sha": "65b2f7f534defda8ae712a36e6438812b18941ab"
+      },
+      {
+        "repo": "status-collector",
+        "sha": "f285d459a644ff5f3096953377751078ed537f24"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "7046926fddf3c4ee92d0b510201175218fbd5977"
+      }
+    ]
+  },
+  {
+    "hour": "2026-07-02T15Z",
+    "repos": 8,
+    "commits": 19,
+    "subjects": [
+      "fix(macos): network.client entitlement for outbound HTTP; bump v2.0.1",
+      "feat(desktop): matching macOS + Windows launcher icons; bump v2.0.2",
+      "feat(linux): AppImage with icon + .desktop; bump v2.0.3",
+      "feat(linux): AppImage with icon + .desktop; bump v2.0.2",
+      "ci(linux): golden release-linux builds AppImage (icon + .desktop) alongside tar.gz"
+    ],
+    "members": [
+      {
+        "repo": "Distribution",
+        "sha": "db774e3b1aa0b344d098fdae5880724d10bac734"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "8d1e89e2913cab82706b0f634a2853ab035614bb"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "caee1ed8074b1d20a4e4912a4d827b8946fc7049"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "580cb40f99de379d66c2449a00c56bed73493296"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "54453dd0f01ddb34dd80cc5901fcb9329a90339e"
+      },
+      {
+        "repo": "Kindlify",
+        "sha": "c0baa9d1b87cea70dd3d172fbb256f4673c762a9"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "fa47e86c4aa44d3abbb45b903c4b2061b7db4406"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "0277ad582185904fc7aeb9cb203dbf19f7fb9e7d"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "e21c8743ca1e7b24268a7709846170f52df8296b"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "2ad5c5e67cfbfd224f5695bfe52c439b3a1a7b9f"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "5c443b1da3b756844aae98b1c08788880188c7ba"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "8eef013502c8072a12d4c36cbd2c011cbf178bc0"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "e0c85521e19cafe78ea54a011d62c8c5a0d56561"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "82cd8ed7b704dec2477b3cd89658a4a88f112483"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "c8f35a3497756d0c9c37977e6a1e579a386da1e9"
+      },
+      {
+        "repo": "PoetryStream",
+        "sha": "f7344defbe80e1570684ae1b207f8e0da1e6e0d4"
+      },
+      {
+        "repo": "PoetryStream",
+        "sha": "a8eb1738deadbbcc3f6f3ec9cbf499133ac82fb0"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "f97d5a31817bcac5b6b5b54044164014994bae76"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "fcc2d8116f22eb95d8414816ea85aa047e7791a2"
+      }
+    ]
+  },
+  {
+    "hour": "2026-07-03T07Z",
+    "repos": 8,
+    "commits": 9,
+    "subjects": [
+      "Build macOS/Linux release, not debug",
+      "Fix parallax foreground seam/positioning and LAN discovery on mobile",
+      "Generator: macOS/Linux release + Windows coroutine guard; expand skill",
+      "feat(fx): 3D immersion banking — vessel roll + opposite depth-layered world shift"
+    ],
+    "members": [
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "b58ddb65721b9f4dc3e1ba9b245c5b2206c87177"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "97925f0dbcd67b1c4a45a031866cb443bc0096ce"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "7b7e961a3d431cea2dc8b64c8e074871a84adc2b"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "e5a7c67590e57b23244b58958b838ced95f54224"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "3305fb1b333ee0803a9a570a71e30b09fac5a658"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "313b1e26cc9d124f0b189d26fe683a40529f2bbc"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "97c18e67cf190a1da8161602c6619d5c65eb14c1"
+      },
+      {
+        "repo": "PoetryStream",
+        "sha": "ed98b8c9f21d92a7fa7767bfc22908ad293d1108"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "75254c06f56a08600411294693825e533037078a"
+      }
+    ]
+  },
+  {
+    "hour": "2026-07-03T13Z",
+    "repos": 8,
+    "commits": 15,
+    "subjects": [
+      ".gitignore",
+      "Fix: koncové mezery v IN (inline komentáře v Makefile) + test na reálná data",
+      "Fix: pre-flight nezastavuj na neznámém modelu (jen na TrOCR)",
+      "Matriky: stahovač skenů + strukturovaná OCR extrakce",
+      "Merge pull request #15 from lioilsources/claude/3d-immersion-2d-gameplay-fx5kx6"
+    ],
+    "members": [
+      {
+        "repo": "DuolingoCards",
+        "sha": "88722844582c666e6e9e8b1b6bdb5cd98b31f827"
+      },
+      {
+        "repo": "genealogy-matriky",
+        "sha": "4c760f60b82daab3782df9c7d38373d1483e7c4c"
+      },
+      {
+        "repo": "genealogy-matriky",
+        "sha": "16d01c7b8b758e02038c62d9d312e2c72a263368"
+      },
+      {
+        "repo": "genealogy-matriky",
+        "sha": "9e05e96e53f3e510c1b93609c6f657fe66e16bfd"
+      },
+      {
+        "repo": "genealogy-matriky",
+        "sha": "ea877b69aabe9900ffe178b7ce7adf2be91b863b"
+      },
+      {
+        "repo": "jasservis",
+        "sha": "ae5198abce9f0362e50b71134beda33f9a84f0ea"
+      },
+      {
+        "repo": "jasservis",
+        "sha": "6d64c9bafb59f5433caaa9371257b62a89cd70ef"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "ce54149d9b93ce9fe82de5acb1801b8cd3d4d2e3"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "d6ba108f0317783154f7d83c588c3422a345cb5b"
+      },
+      {
+        "repo": "MangaPrompts",
+        "sha": "571d108265561976124154c96ad888410f145307"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "fc3d37d6351a7995f4fe303e2bc8a41bfa417fdb"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "9a9a5fa52c8b2ccc3ae2600813e6315a9d40e386"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "a26778adea236651df90d0fde258f2c428ac37ec"
+      },
+      {
+        "repo": "PMTracker",
+        "sha": "874f1c3e012486bf91fea6796baacae5262bf450"
+      },
+      {
+        "repo": "XProfileBooster",
+        "sha": "6331cb6663af24ad02c99b9ff73d2c9c56ba3120"
+      }
+    ]
+  },
+  {
+    "hour": "2026-10-22T09Z",
+    "repos": 8,
+    "commits": 10,
+    "subjects": [
+      "Merge pull request #1 from lioilsources/release-pipeline",
+      "Merge branch 'feat/free-decks-on-first-launch'",
+      "Merge pull request #1 from lioilsources/bundle-id-ol1n",
+      "Merge pull request #2 from lioilsources/distribution-workflows",
+      "Merge pull request #2 from lioilsources/release-pipeline"
+    ],
+    "members": [
+      {
+        "repo": "BiPolarMonitor",
+        "sha": "79b2ceea3b78849af390e191c9ce1431379fcd6f"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "ef22570af654620bb11129c5120cdd7cafda7b32"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "824fba481e50f8cab8380517573efad1b12c5f48"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "dd25c022058396f14359e3271b3173c2fc851b29"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "fd9875993d931d8b1570ff7146f33ffeb5097c6f"
+      },
+      {
+        "repo": "Kitchen",
+        "sha": "70008f25171a0d412af651099bea88d82396eb78"
+      },
+      {
+        "repo": "Ol1nSuperApp",
+        "sha": "4e3c3ea68079363458c6864c174109962b041efe"
+      },
+      {
+        "repo": "PMTracker",
+        "sha": "ba2ef612aa37e1e438c5e427ba550a662d4b9129"
+      },
+      {
+        "repo": "Sample16",
+        "sha": "ad6292775bd30f89ea9653952a1c1badb0ecca69"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "651e0d381090257da781dd347d43ad2ffdb15343"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-06T09Z",
+    "repos": 9,
+    "commits": 26,
+    "subjects": [
+      "Add BestBet (in development) (#48)",
+      "App Store Connect setup script, Android upload-key signing",
+      "Běhánek: 15 jazyků, zásady ochrany soukromí, screenshoty 6,9″; katalogy es a nl",
+      "Debug 'store' screen: skin picker scrolled to the first paid pack",
+      "ExportOptions for the App Store profile"
+    ],
+    "members": [
+      {
+        "repo": "agenttune",
+        "sha": "c770cab3c53c32af902627c059ae228784805e24"
+      },
+      {
+        "repo": "behanek",
+        "sha": "2d5b4093dd86e8a6196d4cbd058ec5bbb5f57a64"
+      },
+      {
+        "repo": "behanek",
+        "sha": "d7a2a2ad9ef1dbd913ca847d517e061b24ed96eb"
+      },
+      {
+        "repo": "behanek",
+        "sha": "3232d1679546b233181e1c38673d4d08360819d9"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "c06aea6fcb9104c37a585cb211ce255c5c98c2f3"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "b624b7ed85fc70f042c7aaec3dbef6a50ee1c08a"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "32f1c3e6f8c1115e1798bc724ce40540999246a8"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "5cc68258577a2954280774a69d8243af31bb7132"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "5468ab9ab38a3da5358a1ecf94ac50577dde3457"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "9fddc439c0fa979683610df38b4671d120eb31c2"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "f18deb90ee1cac565825c5b1bd1cfe6c8670fa91"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "84b3dba985e2d78c16a6ec9bbb80d20f9e5951d0"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "a4d4c57eb6258e150edbdbd18a77b491fbbaf924"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "3ee89d0dd69deea79ff5a29bbc66af7d4eb12d0f"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "0bb2711689b03ae50b339c6a8e32ac62844da329"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "05b94d99621b7dacc25ad2281513bd36883bfe35"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "d968d3af532409a1ff6187f1daa932c908c27757"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "e57c8180560f445c29c8b40a2b365b098429ef8f"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "e6e2963d2007498699646a6ba907b2f59392f517"
+      },
+      {
+        "repo": "tmobile-sandbox",
+        "sha": "db609558110ea972ae14cefd0932b6aee165264e"
+      },
+      {
+        "repo": "tmobile-sandbox",
+        "sha": "4af0be2d89e5505e547543369f0152c2fe3f23ea"
+      },
+      {
+        "repo": "tmobile-sandbox",
+        "sha": "9fa8d338c0c60bf8c847ee0472a66254b5d48d28"
+      },
+      {
+        "repo": "tmobile-sandbox",
+        "sha": "c6971473384520f6b3ed52f9755246f9a5253624"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "55b5e5588ca5a9f41e7c7ae07e2a00da6e52a107"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "277370d0ebfca2bc9fe21d7e3c3fd85df46b3eaa"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "dfaacdd145ceee55df5794f954a9283df8ecd45d"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-06T14Z",
+    "repos": 9,
+    "commits": 17,
+    "subjects": [
+      "Pages: ‹e-mail› as the contact address",
+      "Merge pull request #12 from lioilsources/chore/business-email",
+      "Merge pull request #121 from lioilsources/codex/finalni-integrace-118-120-20261105",
+      "Merge pull request #26 from lioilsources/chore/business-email",
+      "Merge pull request #3 from lioilsources/chore/business-email"
+    ],
+    "members": [
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "4ce79702b0a9f998f6d6990c72e93dd4385f9e82"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "2c3e904d7bde2dc9f1058ff5f488788e87b94283"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "af65e5589f16c935eccc8db0205d0a87d13157e0"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "2ecb9c15966ee862ee8f9631204989f4fcb0b7ce"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "a4832fa31494f4350dd31ad8ed4de4a3dc689cc1"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "4473c4bbc7eeb09aa128608fe4681acfe1da07a4"
+      },
+      {
+        "repo": "jasservis",
+        "sha": "e43720088db6b1d2ef70605ef241ad504a8be9f5"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "639788b8ad4e72d1b5e9954b3336295a3b9d96c9"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "96cbbc9e28cba65560483fce1436ced2c27e4b45"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "909dd3d4225be13a4b9e6137e18266a2d0d134e7"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "d0656b905cface0d7e40065c41c9f0cf22afa61f"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "7590d2db2c8bfe248715a8f5a618d7be16472f15"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "0693229c35b41a24169756823046f8ada8a4c03e"
+      },
+      {
+        "repo": "puff",
+        "sha": "b4bf6365fc0d0ef75c2e162ae93e3768ef75ab83"
+      },
+      {
+        "repo": "puff",
+        "sha": "b8adb2046f5ae7cf8cdef7bad4282c19079e84e6"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "c8ce909c98f74872d213ae8595a37db88c91d9d2"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "b644be83a9a8489be416aaf52df26f59b10e8e07"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-07T14Z",
+    "repos": 10,
+    "commits": 26,
+    "subjects": [
+      "CI: exclude the HUD goldens (Mac-rendered)",
+      "Catalog v26: gamebooks free again (v2 exports had dropped -free), Kulový blesk v1 and Kulový blesk (tuš) v1, missing covers",
+      "Distribution release pipeline (align-project.sh)",
+      "MODEL_NOTES: Qwen-Image a BiRefNet na ikonách UC28",
+      "Merge pull request #4 from lioilsources/fix/asc-store-script"
+    ],
+    "members": [
+      {
+        "repo": "behanek",
+        "sha": "c49bddbbccfe7f791972bc9f6ac747d64e1db991"
+      },
+      {
+        "repo": "BioDefenseRogue",
+        "sha": "c95d44584071e026282bb061307c1680ce7624b9"
+      },
+      {
+        "repo": "BioDefenseRogue",
+        "sha": "4816a0460eced8c5fda877a253e3dff0a26f7420"
+      },
+      {
+        "repo": "BioDefenseRogue",
+        "sha": "89a88219dc0c552e1c11659f362abe0ec9718a95"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "197eb5ee4de6f7efa93c64fb4dbb47ef99fec761"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "887e823483b007f6d32f24e1575e69e56f3e11e1"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "60b9ca0bc28a6c99d478073b6cc8f5047e08bb46"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "4e6ce251db7b754197c97bd35fc1d7d8a82ed18f"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "467feb3f0d6ffcdf71590d632d2985e4a2519953"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "f22159232f13f28a656bf463437fbf98f5ce08cd"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "f5fd1b2e2d4f81851b38019817aa53be320faca7"
+      },
+      {
+        "repo": "hajanek-content",
+        "sha": "6b5a53700e47a079721e043744b048ccb5555402"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "a79b1214f5701962e37ef3ff74e75844283d6b37"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "f6b206ed5fc57379479bb8d299116f7b016496be"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "a2b18571d46739f7f4a2efb8dd618523bbb518f8"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "b0a6c658a64ea1c273bfb0bb09b2fff855fe626f"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "5a1ef49568a94cd3ae553b868004340907bd08e7"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "a07b949f48ae1a5baffce327d9c20cccac8a2846"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "335a775092c27a70444457ad1ea21897b1a63163"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "c53e64ca7d89b37c5eff4197ebb9a482d8e8c8f4"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "d998549098b211e0a5d6e32fc286ad61f53efb33"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "da8d7e941da1c8ae1a795a82e3eebdd4c3f60a1a"
+      },
+      {
+        "repo": "tmobile-sandbox",
+        "sha": "48155d3461b807286a599fd1f05fd3a5f59c3549"
+      },
+      {
+        "repo": "tmobile-sandbox",
+        "sha": "1640eb6ba417645aeb8da92ce8d90ab8011d128c"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "42b822bcd9981ffbe4ca188c8dd2ad4fc628f6fa"
+      },
+      {
+        "repo": "webtoon-content",
+        "sha": "173fd9269aafa04ea1c0cff22560dacdb723f96d"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-08T20Z",
+    "repos": 8,
+    "commits": 16,
+    "subjects": [
+      "CLAUDE.md: add PMTracker to the app table",
+      "app: UI strings in 8 languages, store listings for 9",
+      "app: language setting, gen-l10n strings, per-language catalog and system voice",
+      "chore(android): release builds signed with the upload key",
+      "content: tales in 8 more languages (en de es fr pt-BR it pl sk)"
+    ],
+    "members": [
+      {
+        "repo": "Distribution",
+        "sha": "1d585062378f4e6982c176e38edbfe6ad8040fd2"
+      },
+      {
+        "repo": "FineTuneGallery",
+        "sha": "eee8f8727e465849640e9b3cb7e1d9d1a9aedb8d"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "f8b63838952795c6932b63684f1438e259294131"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "7fdb568eb9d40d52a1c766dd88abe0936c560ca6"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "776e1e3b4c1de4d3257747cc24a2439691769529"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "cc93275aeb7b1f6d0073c8c9f800ac639941f62f"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "67f8d1a20ad5160211b7e323531f71f6be3f61af"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "a79104a5a8582d81cad2a0c98f24d9e0022bba9a"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "574743b8d310029ff891b4e65ef6de7e6f42ee1a"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "d5d0602f15cef8f5686a06d1bd25fe9c74203e8a"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "9e03d8f60a119b97770c34ca54e10b6194fd9496"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "5671aab42f67509b90269cbb2e4212fec6b059ec"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "17dbaa0b5aa0902152b5c7752dc48f658c89af30"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "17af57af14ced690e1d333edece566bc6d63c2bd"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "2543d7dcb7866a26c87fa038be7bce3a96a73447"
+      },
+      {
+        "repo": "Restyler",
+        "sha": "1805963d22a0a893b558e6b097abe95fcc13dd94"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-13T01Z",
+    "repos": 8,
+    "commits": 30,
+    "subjects": [
+      "Android Gradle Plugin 9.1.1 pro aktuální Flutter",
+      "Attributed App Store QR, Play-only apps, cover QR to developer pages",
+      "Boss duel: translate the duel strings into the 29 remaining languages",
+      "Combat bot brain: Pursue, Evade, Disengage and four tiers",
+      "Combat-bot identity: bots that score, have rows and own run state"
+    ],
+    "members": [
+      {
+        "repo": "BestBet",
+        "sha": "1695581e6059df7fac3bfc6feeda7aaa10ff7155"
+      },
+      {
+        "repo": "CeskyDabing",
+        "sha": "bbba08663e8019d77055b7d2d833e74f44e4c6c1"
+      },
+      {
+        "repo": "CeskyDabing",
+        "sha": "ce207d38458338aaecd09c034532f449abf5196e"
+      },
+      {
+        "repo": "CeskyDabing",
+        "sha": "5ceb9147bd93158376afb83329b34dd526dcadf2"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "6b3fd479170fac295d694cfca51c84e573afccd6"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "9f10c932a93d4b95f83daf88d0d3299f17c7bf2e"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "ee8146497648685e241b1514c6f11a7cecbc26ec"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "5537bfc3a39f69fc8b922fa25d9d0e8f73fd35a7"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "e86c7b48c9e10ba5760a98c93d3c582aa779b177"
+      },
+      {
+        "repo": "FineTuneGallery",
+        "sha": "66c69c0b995adf4dfc9287b6e71575e7e0f4e414"
+      },
+      {
+        "repo": "FineTuneGallery",
+        "sha": "bf3981c61441b36671d738e93a2f223e514720f5"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "e8b04cd05450ca0080bea81c3ba201eba2e0f043"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "687feaadb66215e7e0d9f8840752bcc1d2d2002d"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "cc745ba4262051f69bff0b908c826c5131317372"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "c9bbc6c60fe2b066b33ac1567f01c42d68572692"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "28e4a5aaa6c79b83582412db858a137fc060ac28"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "0ff83c93db04e63db4783cda7215421b0f55e79b"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "2a2e4fd5f5c7bbd69fef2fe76f142dd662fc2ca3"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "7ad1bb08bf254709db4f7865abc22fc301a3b88a"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "d2ea5fb6994be5471f76f9c45b2ca55b659f1755"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "3d946b01dc82b13a0fb77d45b6cbb6ad94c804c9"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "de8ef627148aa071c04637a30118e865f01ebe61"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "7d9da44431daad242033e80c35c11befddafe226"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "1e892147f1983b7bc159c9a7751896893bc92016"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "ca0b2308403cba4b2290f97a7d4307e757f631bb"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "8aef35b75a1056d04d6776955efd7eb1779b1bd8"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "64e584073a51cf18d544f4efda3284fcd29a097d"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "681427714cde40defea18ecdbdf3043ed622b92b"
+      },
+      {
+        "repo": "Poster",
+        "sha": "6066ca871e7cc32515673f681671614ddd7712df"
+      },
+      {
+        "repo": "Restyler",
+        "sha": "1495926965fb8df11cef5e0f0c4b3360df79de87"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-13T03Z",
+    "repos": 10,
+    "commits": 20,
+    "subjects": [
+      "Update pipeline: mobile fixes from the full-site check, viewer keys",
+      "Add plan, harvested assets, built artifact and generated PDFs",
+      "CI: override the runner's global core.hooksPath during checkout",
+      "CI: pin Flutter 3.41.x in the Android and iOS release workflows",
+      "CI: stop publishing token-bearing builds"
+    ],
+    "members": [
+      {
+        "repo": "BestBet",
+        "sha": "2ed5fe6b01f2d69e9b6346fd7a2239192fc30f86"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "c33284a43280470c5724a8c7d074fa6584898c46"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "559a08150faacd4e743b8a3f2282f6b7f7208cee"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "db81c0f89c542007171ed19922a0b73f311e9d75"
+      },
+      {
+        "repo": "HandWrittenStickers",
+        "sha": "849a3459e79c9e968e739d2acf9eb4f94dda6090"
+      },
+      {
+        "repo": "HandWrittenStickers",
+        "sha": "ed6d8ac4a6ad9a33c1507eaa0d8cc1b345d9af57"
+      },
+      {
+        "repo": "heliograf-demo",
+        "sha": "0d379d2e644c39b5b93e509902a8a0ad8b681710"
+      },
+      {
+        "repo": "heliograf-demo",
+        "sha": "140002209f410f3223bbeff3120aa0db8a35ff5a"
+      },
+      {
+        "repo": "heliograf-demo",
+        "sha": "4b2996d90e396555feadee7a195fbd0ec60944d2"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "14b63d6d238e32bceadc7d25fdf6cecff0b1008c"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "e23b0c326450ff2bb03734cb70d6e10defd9a5fe"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "afbd8b1c1d56b6fd1e90253a484f92223936ad2b"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "f1af26a652ec5fd3df4afc1e076cf5e9d0eae21f"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "2651008498cd081745973076306e7aba204878a7"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "aca6042ce36439054e5a8d47bcc4a7791857edbb"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "97fd2ef96fe13536e2e1594c1a551b93da3a2760"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "59c3b1aafdd6fd0890a9ef80b300b196e0c55f16"
+      },
+      {
+        "repo": "pi-alpha-demo",
+        "sha": "dd009a80df14c1dd59fcfe268625fbb63cd6178f"
+      },
+      {
+        "repo": "Poster",
+        "sha": "ba97cf665994d03e30096b18e9f3632cb831d994"
+      },
+      {
+        "repo": "Restyler",
+        "sha": "9efce67cd572cb014f9dcae01d48682147c6652e"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-15T07Z",
+    "repos": 18,
+    "commits": 21,
+    "subjects": [
+      "Add privacy policy, privacy manifests and store privacy answers (#11)",
+      "Catalog v64: Kulový blesk (Gemini) joins gamebook_gulasspagety",
+      "Catalog v66: both Kulový blesk styles in gamebook_gulasspagety as (Gemini, noir) and (Gemini, tuš)",
+      "Describe anonymous gameplay statistics in the privacy policy (#12)",
+      "Describe anonymous usage statistics in privacy policy and store texts (#10)"
+    ],
+    "members": [
+      {
+        "repo": "AlienMatch",
+        "sha": "1f9ab0234f36c5900fc911d02093940d3b61a1d5"
+      },
+      {
+        "repo": "behanek",
+        "sha": "17d11d8deb91dbf8127c9ad692e5bd44ced13c08"
+      },
+      {
+        "repo": "BioDefenseRogue",
+        "sha": "4b67841a299743c22fbc5c47d16f0ba7256f462a"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "29a70552605960bef291d932a02961bba30a2782"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "73b268af63d2605f53a2dbfa9b9b99e34c634c0b"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "6e2d889e82efe1529bb407b1ba728327f72c30c6"
+      },
+      {
+        "repo": "HandWrittenStickers",
+        "sha": "6f4b446eb099b583363af14df49b21d95b5c210a"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "56e04405707c447cf542ea1ebca25fa1fbafe4d0"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "8b37f2856beb6bf4fe8f403548bebec7d53fc00f"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "94cf420e7954cac8776c8e1f922a97210eb902fa"
+      },
+      {
+        "repo": "PoetryStream",
+        "sha": "241c331b60a343dcb28e8925b2a56718ea7bd600"
+      },
+      {
+        "repo": "puff",
+        "sha": "920e6392ceac8813f8aab58abf92ec2c2fe33e89"
+      },
+      {
+        "repo": "Restyler",
+        "sha": "7bb23bad0d1b16c27c646a9ec9d3cacca0e56ed3"
+      },
+      {
+        "repo": "StoreMetrics",
+        "sha": "34cefb6f2ecefa23388a4a80acf0cc72f6b65ebb"
+      },
+      {
+        "repo": "storyteller",
+        "sha": "587e02f5f50378f7cafd701f7499a492d9fb76ef"
+      },
+      {
+        "repo": "storyteller-content",
+        "sha": "1c861d340761faecd5f708f45276f946bb461d99"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "104e4ebbf6191fa0ac0ed59d5da7deecc7819285"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "6dd05a6d1622f0ba9911536e1ab7cf9ee86d62e8"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "6c4affe18d00f6bcbae939cef590dfd3f2218041"
+      },
+      {
+        "repo": "webtoon-content",
+        "sha": "9d71d0e5111db29707f913db097d03cdc45a5fde"
+      },
+      {
+        "repo": "webtoon-content",
+        "sha": "33b2e6f3a23c3b5fd4864e9636181196c97ff148"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-17T09Z",
+    "repos": 8,
+    "commits": 14,
+    "subjects": [
+      "Add olin.now page handoff for the MacBook session",
+      "Add shop-embed: bge-m3 on CPU via TEI for Shopify",
+      "Merge origin/main into feat/complete-the-set",
+      "Merge pull request #18 from lioilsources/feat/complete-the-set",
+      "Merge pull request #40 from lioilsources/feat/complete-the-set"
+    ],
+    "members": [
+      {
+        "repo": "AiStack",
+        "sha": "691cafab7126eafd6924e71011ce73bb3854ddf4"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "dce17b2a8cf8c7c19649f7977b52961f9c25b969"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "298a64133da8e5b1cf67c6236a64b2b1f36109fd"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "98cd88cc46f7b50000dbf67cf9dfe20c4cfba5ba"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "b02b640dab002eca88aea437231170c75d9ca3bc"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "d0e16c9e46200fe1881db543bf30083ce9f57f06"
+      },
+      {
+        "repo": "Kindlify",
+        "sha": "8c27194fb1aa216c75add028e6590204c3cac76e"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "57de1cfa226c38b1413e3a2405d220fa4674cc8c"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "cfad5db3a17993c214b7dfc1f5c30d526357e810"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "6849e2234671a4115deb9bfdeb50fcd45db24c46"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "56353dc7466ddbf2396687aefc7120a801837955"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "39acc4660b004a3ffc2ce9a613429f182ddbb0f8"
+      },
+      {
+        "repo": "Shopify",
+        "sha": "5ff8aa4be342e43307ae375baf007b96c9131db8"
+      },
+      {
+        "repo": "UGCMarket",
+        "sha": "e0c7c08d060dd701343ced07d1b86811e30e13d5"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-17T12Z",
+    "repos": 64,
+    "commits": 74,
+    "subjects": [
+      "chore(conventions): align repo with shared conventions",
+      "chore(conventions): add CLAUDE.md, settings and gitignore block",
+      "chore(conventions): add shared Claude settings and gitignore block",
+      "chore(conventions): add CLAUDE.md, settings deny, gitignore block",
+      "chore(conventions): align settings, gitignore and CLAUDE.md"
+    ],
+    "members": [
+      {
+        "repo": "agenttune",
+        "sha": "4f2c2bf8ca885d94c09ca2b8b4a05e5958ff5ade"
+      },
+      {
+        "repo": "AiController",
+        "sha": "f834173277955dcba09fe18d07b8a476a0d8ddca"
+      },
+      {
+        "repo": "AiStack",
+        "sha": "8ecc1852df54042ccdb9f5658cab7b67660fb6fa"
+      },
+      {
+        "repo": "AiSwarmBattle",
+        "sha": "0dddc175d8a36b4d1d4f128b440cd8ef85aa669d"
+      },
+      {
+        "repo": "AlienMatch",
+        "sha": "56ded93ad4b1b6c9bfd585b5843a9acd9820b62f"
+      },
+      {
+        "repo": "ApifySandbox",
+        "sha": "373634509951ef8af1c5bf5f51bdc2be7eee8468"
+      },
+      {
+        "repo": "AukrofySimulation",
+        "sha": "f1c0314f954cfd9ed9ee18c94cabfa6375a3bae7"
+      },
+      {
+        "repo": "Avatar",
+        "sha": "a23730485150605993ba65bb7c26a7feb2bfaa96"
+      },
+      {
+        "repo": "been-here",
+        "sha": "03c9582e0846b90343381046cc5276254af09d07"
+      },
+      {
+        "repo": "behanek",
+        "sha": "bd06c6043bd15e1d3f8be55753fb065b753b9ba3"
+      },
+      {
+        "repo": "BestBet",
+        "sha": "654d676566ddf22c52c1aa240c82b8f85651b22c"
+      },
+      {
+        "repo": "BestBet",
+        "sha": "7356e5c9909fdf6eab0bf0824fa344ed8742c3bb"
+      },
+      {
+        "repo": "BioDefenseRogue",
+        "sha": "d5cac961a47401fe40530860db29bd8072819cd2"
+      },
+      {
+        "repo": "BiPolarMonitor",
+        "sha": "c4f98471516be49c869f19cf0978fa8432f4206b"
+      },
+      {
+        "repo": "chatbridge",
+        "sha": "df5fc491f5513cdc78d0876e38130eb30ecccc44"
+      },
+      {
+        "repo": "Chess4Princesses",
+        "sha": "6b82ae09dcb8ee8a28312cb028eb23be2ad2b4e5"
+      },
+      {
+        "repo": "ChrestysSkatepark",
+        "sha": "14a48a17a2b434e7fe86e4c12e4738cb7b73a03b"
+      },
+      {
+        "repo": "ComfyUI-Custom-SPARK",
+        "sha": "0bbfdf2696ac2fb6adcbedf6e52d737e6750718a"
+      },
+      {
+        "repo": "DeepFakes",
+        "sha": "e7c34186cde27a77577a306d9ae69ba9f5ed3614"
+      },
+      {
+        "repo": "Distribution",
+        "sha": "edec0e66c65189a4d84103f16d9c77392ed9a1de"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "8321d41c2785163ed35c79ebb9311bce1f523788"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "e065c42391ae6f881297b162c5019234236078f1"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "cd74e59260358db5b32a092d7980f9c84cee444f"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "f8e5659e79e811a2d401bcaa7d0b902b2ed15fc7"
+      },
+      {
+        "repo": "FineTuneGallery",
+        "sha": "89178b5e85787de3c41eb1a4a0bba016375a7858"
+      },
+      {
+        "repo": "FotballSimulator",
+        "sha": "cc1532b2b7ac972ab67eeed1432f8e1fda1767f8"
+      },
+      {
+        "repo": "genealogy-matriky",
+        "sha": "d88733b5d987a37ef1c97786dfe1f89acf4b5c9e"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "75a0109284ec84603b680f407d92def12d42685c"
+      },
+      {
+        "repo": "hajanek-content",
+        "sha": "c229008e6d548eb1d3433a57c89592816d0ceab8"
+      },
+      {
+        "repo": "HandWrittenStickers",
+        "sha": "15dbcf9062776b746b79661408822b152ee9566b"
+      },
+      {
+        "repo": "jasservis",
+        "sha": "ed9ce101cdd84e7a9eb47fc612f741f3beaa6165"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "64f1106011a97a94b549325467242ae67499a325"
+      },
+      {
+        "repo": "Kindlify",
+        "sha": "f471df1a9ef0dc8de70d537fe8305a942650d37e"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "107bde8e9e020b5674c5a4f76a67580e5a9b7f30"
+      },
+      {
+        "repo": "Kitchen",
+        "sha": "476da223ad01c1639cae1d487023495fdff3db2d"
+      },
+      {
+        "repo": "Kittens",
+        "sha": "7bc40ffaf8a781787175ff8ce159b4f7534f93f6"
+      },
+      {
+        "repo": "MangaPrompts",
+        "sha": "77631f58553e9ba2eee9da94a01d46ea2ba20af4"
+      },
+      {
+        "repo": "MangaPrompts",
+        "sha": "b893f66810d619520de1c2d7ada595ac8eee3d2c"
+      },
+      {
+        "repo": "MemeShorts",
+        "sha": "17fe7757cc9dd08739d180a80387afd56270af74"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "bd02b69eb5651d7378ef0f59f254fe12d2bdd23d"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "a14f7e9fef695c30bff3e3cf2fcc96f1afa11acc"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "4c05bd746b5fde1d06eff3afeeae79c4ba072553"
+      },
+      {
+        "repo": "MountainsSimulator",
+        "sha": "69a742e55396783a24b400011a58e09d546c0a35"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "796c45a9459995e0414c1b8078106166e10cefb8"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "48233c741c0a6224e25905b18fea653b65a768bc"
+      },
+      {
+        "repo": "ol1n_store_kit",
+        "sha": "fb0373d9e1b551e7784a66cf8e763059208733e5"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "a1f472a42a5ece1282db6bcc5630e8b6c40bd0eb"
+      },
+      {
+        "repo": "ol1nplay",
+        "sha": "ef4550aa9c563ff82c2e8f1578d21147c03ccca6"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "bfd3b532c933e76d942870d804e830aa5a03abcf"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "6b1f8c4d0d5d3e68b3a86c3fb9b7f07bac81c04c"
+      },
+      {
+        "repo": "PartyCockpit",
+        "sha": "52e52c73a2809b58aafb13562d73404b243a21d9"
+      },
+      {
+        "repo": "Pass",
+        "sha": "9f09fe9e9180ee32175f66242a96f688a5cbd705"
+      },
+      {
+        "repo": "pico8-hollow-vibe",
+        "sha": "b704feb2718fec69c23ffa89847bbf2fdda759e9"
+      },
+      {
+        "repo": "PMTracker",
+        "sha": "499d6032cec8c9aa81e0b54d37735e60803f5a28"
+      },
+      {
+        "repo": "PoetryStream",
+        "sha": "19e15cb356cccd9b0a4f7e72cd930dd2f98e4de7"
+      },
+      {
+        "repo": "Poletuska",
+        "sha": "5eaf90afd8c60c6da9e6d974017105a09bc08593"
+      },
+      {
+        "repo": "PromoClown",
+        "sha": "23fd986222c019dd522e1a0c61835e908dc683a7"
+      },
+      {
+        "repo": "PromoClown",
+        "sha": "cb94346fb648a4d629a4fa30e15474051340d86c"
+      },
+      {
+        "repo": "PromoHub",
+        "sha": "78cd748f3b624ce32be798a36c022c2fef5e3b6e"
+      },
+      {
+        "repo": "puff",
+        "sha": "225c5e9b21e53823d3f2d1cd43fc55f28722ea91"
+      },
+      {
+        "repo": "Restyler",
+        "sha": "8e14c31737ba31821f938885679629de95760ceb"
+      },
+      {
+        "repo": "Shopify",
+        "sha": "8719d9005c9fb7b725d4ee54eb4dc44c84bbf895"
+      },
+      {
+        "repo": "Shopify",
+        "sha": "e1c6bb79adbd3532e460fbd651be20bf0444e0ae"
+      },
+      {
+        "repo": "Shopify",
+        "sha": "bb535ea648d58f630bc783c38154b16211f885f2"
+      },
+      {
+        "repo": "status-collector",
+        "sha": "505b2428b6dbf614eb5436bfc967c6f1c3f53bca"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "f72ee0e1162bdce746c13ed5e1e7ed24a76ffdae"
+      },
+      {
+        "repo": "terrareality",
+        "sha": "6efd0109f3eac746c32cfd92380507f4c34c2f22"
+      },
+      {
+        "repo": "ThePill",
+        "sha": "39d1e2a70d28cbec4c6d9e1fdfda19ffd59edf39"
+      },
+      {
+        "repo": "Translator",
+        "sha": "dc711c40a80758483bec929e3b2ef5a14531d4cd"
+      },
+      {
+        "repo": "UGCFactory",
+        "sha": "382154208307cfb801dd9e2601c19c3b91d27f33"
+      },
+      {
+        "repo": "video-stack",
+        "sha": "016682e026bed0986ed9b71d13d776d1c0336238"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "1130cb998c05411f6c81d617283824252be3c50f"
+      },
+      {
+        "repo": "webtoon-content",
+        "sha": "29948e68f97463c5b854ae5cef0b62a7584a2281"
+      },
+      {
+        "repo": "WorldLibraryProject",
+        "sha": "485e1bdd0ec858f49c736f90ccb5fa4ea6c7e5a3"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-17T21Z",
+    "repos": 63,
+    "commits": 66,
+    "subjects": [
+      "Merge pull request #1 from lioilsources/chore/conventions",
+      "Merge pull request #2 from lioilsources/chore/conventions",
+      "Merge pull request #5 from lioilsources/chore/conventions",
+      "Merge pull request #14 from lioilsources/chore/conventions",
+      "Merge pull request #3 from lioilsources/chore/conventions"
+    ],
+    "members": [
+      {
+        "repo": "agenttune",
+        "sha": "f78f4c6cb102db5f5039816f726b43331a1fe465"
+      },
+      {
+        "repo": "AiController",
+        "sha": "e2afdca496a85ad711fb8c7822cdc68d7dba24f6"
+      },
+      {
+        "repo": "AiStack",
+        "sha": "a0a39b797a72832c8fb1195f99514bb3f53ce100"
+      },
+      {
+        "repo": "AiStack",
+        "sha": "c08f065419fb4774644af2c0f119275dad0a6e77"
+      },
+      {
+        "repo": "AiSwarmBattle",
+        "sha": "8f42b839fe59c81fc164a2dcab8c84492f7ff013"
+      },
+      {
+        "repo": "AlienMatch",
+        "sha": "34bc292ae04196686207d8149414a4ac160b31c1"
+      },
+      {
+        "repo": "ApifySandbox",
+        "sha": "c83e29e0bfce7493f0b34ae924e727a1b58a3e4a"
+      },
+      {
+        "repo": "AukrofySimulation",
+        "sha": "c39a8b487d882f395ab675813b1b61928ebd75a4"
+      },
+      {
+        "repo": "Avatar",
+        "sha": "6e931fd410cc7e6a91f179ae4310bdf5b26c3cad"
+      },
+      {
+        "repo": "been-here",
+        "sha": "e65c8a476bd5d5caf3896e5222b2c9ef1b56f56c"
+      },
+      {
+        "repo": "behanek",
+        "sha": "4e7146e09042a91cda18702bd97651319123ea15"
+      },
+      {
+        "repo": "BestBet",
+        "sha": "3e3ff8143a05ff2c3be87f3bd20149e3ba3684fc"
+      },
+      {
+        "repo": "BioDefenseRogue",
+        "sha": "c341b84341f14de3112d83d797fbad36627901bb"
+      },
+      {
+        "repo": "BiPolarMonitor",
+        "sha": "fd6d49468f7388911ee6af39768990607f45762d"
+      },
+      {
+        "repo": "chatbridge",
+        "sha": "446f02c641283c8479fdffe3e85712e2f15743e6"
+      },
+      {
+        "repo": "Chess4Princesses",
+        "sha": "1a9497f03e10375279d1c25b66e2c3f7fcf372d9"
+      },
+      {
+        "repo": "ChrestysSkatepark",
+        "sha": "a88de633c5a63c07f1efad1b20e67d09481b4e6c"
+      },
+      {
+        "repo": "ComfyUI-Custom-SPARK",
+        "sha": "b6cd80b902a9db6ddcf8d480ab24db9ce8d574c9"
+      },
+      {
+        "repo": "DeepFakes",
+        "sha": "69620ae0f9a761edd29586aead10eba4e72cfae2"
+      },
+      {
+        "repo": "Distribution",
+        "sha": "d4cbc98f717d5b0e83c2d4d3a1d4dcf179c76af5"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "4ff842473578f28795dfa0e7da4ca1143c137902"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "5c649facef6f8a1907ab2f3a4b0bd39b472edea3"
+      },
+      {
+        "repo": "FineTuneGallery",
+        "sha": "a4163a7ef422493e061da528ed830d3e7ff98545"
+      },
+      {
+        "repo": "FotballSimulator",
+        "sha": "ab5f943cb5d12a7c7bbdd832a84f6302dfb05e21"
+      },
+      {
+        "repo": "genealogy-matriky",
+        "sha": "570ed98c3c1468487e02e6bf22d7ac6a730e519f"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "7212bf7907470004bf36e17728ead910c4a9d0f8"
+      },
+      {
+        "repo": "hajanek-content",
+        "sha": "e06dbaafce6dae7191aac253cb7a62b9e3ddf78a"
+      },
+      {
+        "repo": "HandWrittenStickers",
+        "sha": "e936c1c1bbb161a869c31db654953049e268fe6a"
+      },
+      {
+        "repo": "jasservis",
+        "sha": "c23bd5853455ad2413fae87af4518be0c576610f"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "046febaa1b36a1b5be156915c362ad33e1a36676"
+      },
+      {
+        "repo": "Kindlify",
+        "sha": "9d49f89d10444b29cc1a1891d389ebd90c4a99c4"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "446ae8300d940e2c49a81bfb57b82ccc6e67b4cb"
+      },
+      {
+        "repo": "Kitchen",
+        "sha": "5b229ac8829536d783abc26290a504d7ed6e4ea4"
+      },
+      {
+        "repo": "Kittens",
+        "sha": "ccae49d8c6356be823ad37ae3e296c2536a0d8a4"
+      },
+      {
+        "repo": "MangaPrompts",
+        "sha": "f2e1a302afe9e45d70d3a5cde3b538a0ac005d36"
+      },
+      {
+        "repo": "MemeShorts",
+        "sha": "402f8c1abc4d3ab97d00a431a4297e54d56530c3"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "7745575de42f1f3006c891f1006cb40111d73a37"
+      },
+      {
+        "repo": "MountainsSimulator",
+        "sha": "6739bc23e21f500e0e32ef33b22241a786b1a05c"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "3ab6622fae027550f90b8e8e9580e03d4de133a2"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "fb7c6bcaae3bf98d1cd5c397eee8092b043c857c"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "6c90df142443622ae5158f8ce17d5bd20cfacb23"
+      },
+      {
+        "repo": "ol1nplay",
+        "sha": "b5cf6fae1351008b690b89091e61771897c1078a"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "53f3b876bca3a0ce60133418a9075c8539ef31ed"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "282f831a34ac9203025cd892fc123336691ffc10"
+      },
+      {
+        "repo": "PartyCockpit",
+        "sha": "c5be531a4e5c2db61fe69be3b216578c6e53e66a"
+      },
+      {
+        "repo": "Pass",
+        "sha": "302be3aa57a709f718788aefbaeb4a50e4f39bfa"
+      },
+      {
+        "repo": "pico8-hollow-vibe",
+        "sha": "e214f1bc1659c8972202f36acd6923b6b30ace45"
+      },
+      {
+        "repo": "PMTracker",
+        "sha": "fc55169307293be5f04d1c53279d253080a2fcee"
+      },
+      {
+        "repo": "PoetryStream",
+        "sha": "2e4bd57c65f5d0fbdf5f068d18749e0887d49bcb"
+      },
+      {
+        "repo": "Poletuska",
+        "sha": "06b5065837a935ae0b71a54e97e0aaf02fc8d78e"
+      },
+      {
+        "repo": "PromoClown",
+        "sha": "7c16702bab15c34ff25ef8deef99946d0746836a"
+      },
+      {
+        "repo": "PromoClown",
+        "sha": "e002237613c9cd2779a7678334fd6144d7272192"
+      },
+      {
+        "repo": "PromoHub",
+        "sha": "17857def03b6e3087bf32d1a9a2d916b06a9353f"
+      },
+      {
+        "repo": "puff",
+        "sha": "bd900f14ce8ff9d54ca3ca4458bf70b4280f9ac7"
+      },
+      {
+        "repo": "Restyler",
+        "sha": "b996547013ecef05cfe19801de05fc5a350a9c5a"
+      },
+      {
+        "repo": "Shopify",
+        "sha": "7da4153befb7efad6e6f747958fdde14edbe2c02"
+      },
+      {
+        "repo": "status-collector",
+        "sha": "ce7fa0b3a21e315e09e7b193de1acc128dda1880"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "d70a183a99b29010fab11c29b115e6204285b850"
+      },
+      {
+        "repo": "terrareality",
+        "sha": "32b096b97ff457eb4fb5be8b1247254b455f6b24"
+      },
+      {
+        "repo": "ThePill",
+        "sha": "bd28946833386a0b999ee7883bd34463e8a0de25"
+      },
+      {
+        "repo": "Translator",
+        "sha": "1cf398629e512cfb94e5c1e62916709e26fe3925"
+      },
+      {
+        "repo": "UGCFactory",
+        "sha": "f7a0c64d0749d5b0048a0772fd30547086220ab0"
+      },
+      {
+        "repo": "video-stack",
+        "sha": "1258f5cebbc60426e0a589147263ce49abfea25a"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "ab2b62a1fb63e5b68ee13a9d0e8003990afb983f"
+      },
+      {
+        "repo": "webtoon-content",
+        "sha": "008d07e86c3ff73bea04da568e57796890dc3d36"
+      },
+      {
+        "repo": "WorldLibraryProject",
+        "sha": "dbf207d4d3c936dc053cf1d76d1d4e53385e6d09"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-20T13Z",
+    "repos": 31,
+    "commits": 31,
+    "subjects": [
+      "Flutter 3.50.x: pin CI, Gradle 9.3.1, AGP 9.1.1, Kotlin 2.4.0",
+      "Tunnels, headlight, bigger creatures, music and sound (#24)"
+    ],
+    "members": [
+      {
+        "repo": "AlienMatch",
+        "sha": "a1c82bf9cd1b8b4c01718837fb095169951a0fe1"
+      },
+      {
+        "repo": "Astro",
+        "sha": "0875fc9f5a56291c2452df63d999f474b10680da"
+      },
+      {
+        "repo": "Automatka",
+        "sha": "2256cbb6138ab3648592215a92df81b398268c70"
+      },
+      {
+        "repo": "been-here",
+        "sha": "1c68c482ef665c80c977e4b6519c265f3e1a0cdc"
+      },
+      {
+        "repo": "behanek",
+        "sha": "721259dc68c36510fa298ae1c7911651fdd0bd0d"
+      },
+      {
+        "repo": "BiPolarMonitor",
+        "sha": "f764197fb186f79d418ace99198cf6307f7df254"
+      },
+      {
+        "repo": "Chess4Princesses",
+        "sha": "05421608cb018d9f6f20ec00b8712565bb6c1d0b"
+      },
+      {
+        "repo": "ChrestysSkatepark",
+        "sha": "f8797267f1e019de0f3c9bbb99184b77f852a233"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "0bcf8ddddb15d25cfacef4b21b1687cee133c2a1"
+      },
+      {
+        "repo": "DoggioWars",
+        "sha": "9a0d32dfee1bc849b9fa6d915c964e9aa4d843bf"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "845cba25334b93e97699840093eec5e02fc08d89"
+      },
+      {
+        "repo": "FotballSimulator",
+        "sha": "ddfb6a023b02301a5519a52096b76dc77d26ad57"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "041ad66da6bd7dded2719f268a6457118bb64b85"
+      },
+      {
+        "repo": "HandWrittenStickers",
+        "sha": "0c64512d91218d2f2e9f6d0983a233e81310a688"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "7c059e422b287760764503b4a7cb7372547bbb02"
+      },
+      {
+        "repo": "Kindlify",
+        "sha": "0135acbb8f25c834415876fc5662788e303d4f49"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "408c0f0aef9739aa1a9f161e6b49f64341002421"
+      },
+      {
+        "repo": "MangaPrompts",
+        "sha": "af9565e97f89101d895392274259df70a3167637"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "c3ce90ff4b6366fb39ead047301a8e20cefee6a5"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "93d35e666b4ae7eee7c1bce4018a951f6d3db19a"
+      },
+      {
+        "repo": "Ol1nSuperApp",
+        "sha": "d1722919696681814cf27a8bc379e4b380c0f922"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "08b731404ad85f9a80993946390c0ee1a4945ab7"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "f4d822c405cc316b429c4261a88ae1affe847297"
+      },
+      {
+        "repo": "PMTracker",
+        "sha": "c7073297b62c54d96db41cf4104f909e9321bd92"
+      },
+      {
+        "repo": "PoetryStream",
+        "sha": "5894fa02900870b6319c2758294caa3e4faaec32"
+      },
+      {
+        "repo": "puff",
+        "sha": "7ff25eb22ed4dceb3cc8f521b8d7ca994a984274"
+      },
+      {
+        "repo": "Restyler",
+        "sha": "c7ecd33c0ccdbc65f61103e998af0cd54a58f0de"
+      },
+      {
+        "repo": "storyteller",
+        "sha": "4ffee9acb2260d6ed5f5d80608dd8bb75f177312"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "2c0899523e06fcff399eb4ffbfa624215ec83bc3"
+      },
+      {
+        "repo": "Translator",
+        "sha": "8a081fae0ea65397fb1d1018bb1dbdb173d2952e"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "363f8485f669915bfae61b6e047581012cfc4ba6"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-20T16Z",
+    "repos": 13,
+    "commits": 19,
+    "subjects": [
+      "android: adaptive launcher icon (fills the mask, themed monochrome)",
+      "App icon: 4x4 pad grid in the app's theme colours",
+      "Merge pull request #13 from lioilsources/release/1.4.3",
+      "Release 1.4.3",
+      "Release: upload the zip to ContentDB instead of a Git import"
+    ],
+    "members": [
+      {
+        "repo": "Astro",
+        "sha": "18cd518e7a5c8b5ee41e655f21eebb511c9f73a6"
+      },
+      {
+        "repo": "BioDefenseRogue",
+        "sha": "eb81f69e15d0c139a5741a3a2d6f0cb229fc67cc"
+      },
+      {
+        "repo": "DoggioWars",
+        "sha": "d47f447f8efc028eff032f0f39481adbf1ae8dec"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "b9e104ede62ea66d9021ff9281806f6f7ba71752"
+      },
+      {
+        "repo": "HandWrittenStickers",
+        "sha": "2ae082f60586cbb22c216fcd45f14edd3d54dcb4"
+      },
+      {
+        "repo": "Kindlify",
+        "sha": "fbd776a117ea7ace1ea72e85d7a40340aac7cf49"
+      },
+      {
+        "repo": "Kindlify",
+        "sha": "4bad9bbc160b83047d14a2a95be14595d3ddfad7"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "3a93c67889a2c82670d612b498fe89a98e8f7398"
+      },
+      {
+        "repo": "Kitchen",
+        "sha": "8b348243d5318c6fa4c435ed6f8557bfd4de1dbd"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "578f8f6fbd34977a395e341890ad3b6f441decbb"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "d9dcfd88619a5a501f554e123610f8ceea82df5b"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "548f21402e9b017da7a6c93ebd0c626258ca9713"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "d9212f164fae2621394a09be2127790458abc654"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "bab44688ad5d8726967674d70d16f5ea2fc0b662"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "4ecd62f606750f3c40a16267fa212cfc2551cc34"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "5215c6009032c108299286646a28e5cad82b8202"
+      },
+      {
+        "repo": "Restyler",
+        "sha": "9128e545fad6a0268c922bbe1a2585d9f46543f7"
+      },
+      {
+        "repo": "Sample16",
+        "sha": "8f90d7c3853edf56c5b69093c47ae9a83c7ab446"
+      },
+      {
+        "repo": "Sample16",
+        "sha": "b658122048999750cbe45fa53fc50d738c817c68"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-20T22Z",
+    "repos": 12,
+    "commits": 21,
+    "subjects": [
+      "App icon: balanced ring + wave in the app palette",
+      "CI: Flutter 3.50.x and macos-26 runner, matching the release workflows",
+      "CI: analyze with --no-fatal-infos, as Kitchen does",
+      "Merge pull request #1 from lioilsources/f1-voxel",
+      "Merge pull request #15 from lioilsources/fix/android-adaptive-icon"
+    ],
+    "members": [
+      {
+        "repo": "Astro",
+        "sha": "0c893d759c8cb3dee73054f40909b0b7178e90cc"
+      },
+      {
+        "repo": "BabylonWars",
+        "sha": "779c18c2364ba8c5039bad90f9e0e3490673f517"
+      },
+      {
+        "repo": "BabylonWars",
+        "sha": "98694ce35bfaffb6a7fe541fbb9d15104bd42f31"
+      },
+      {
+        "repo": "BabylonWars",
+        "sha": "2930559e734ed4ea85d0be88891455afed711d82"
+      },
+      {
+        "repo": "BioDefenseRogue",
+        "sha": "2e5897bb7336b9c61462f09b9a068ebdf955ab8f"
+      },
+      {
+        "repo": "BiPolarMonitor",
+        "sha": "57da88f0f17bb9b0655672a1bfb3da65f59c8a80"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "226c3ac5e434845377d6b7e7de7d9147211d6b68"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "2ebeff22389c893e5c4e60a0acf2c8ef051c79b8"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "e3a862aa702a6756cb261d9632e010ad5badff6c"
+      },
+      {
+        "repo": "HandWrittenStickers",
+        "sha": "b4c4ae061b7f92f857ae7b57869f3873b0305e4a"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "21c6873909ec52968fd7751ca7d8778b1133c65f"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "a1678ebd9f94131b566df70a6bdbd49ebab8cc3c"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "423cc84129555da3c1d6c1f274d81d63e4de3273"
+      },
+      {
+        "repo": "Kitchen",
+        "sha": "f86e95cb488b42f40bf5022f3c23ef4508a368a9"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "4c72fe699e266ef9e687978ef5e73746a38d0cd4"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "872d86e9e2ca910deabf9ee9cb618d4f1dc59475"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "0e304d7bb3a9210ee843311258c25f44bcba82e6"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "66daaaf06fd537827aa71a9f1c4d06cd1dcd6efd"
+      },
+      {
+        "repo": "Restyler",
+        "sha": "96e0aa01077299bd579dd77c53bf7926178a92c9"
+      },
+      {
+        "repo": "Sample16",
+        "sha": "878802e5bf08d80cd9b1a62ce307b406799666c8"
+      },
+      {
+        "repo": "Sample16",
+        "sha": "35eeb00474355b806dfc8a5cc222eaebfbee2f66"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-22T07Z",
+    "repos": 10,
+    "commits": 24,
+    "subjects": [
+      "prompts: MacBook handoff for App Previews and Shorts",
+      "Add self-referencing canonical links to store pages (#89)",
+      "M3-S1: Prague city pack, one-way aware connectors, M3 sub-plan",
+      "M3-S2/S3 flutter: city switching, Travel app, districtId diacritics",
+      "M3-S2/S3 spec: city switching, Travel app, districtId diacritics, Prague postcards"
+    ],
+    "members": [
+      {
+        "repo": "agenttune",
+        "sha": "363ca57847ff72ab6178fece8b029f8f8e9b966b"
+      },
+      {
+        "repo": "CeskyDabing",
+        "sha": "b9e964a431b8bed1e31b286503444638adbd7531"
+      },
+      {
+        "repo": "Chess4Princesses",
+        "sha": "8cd2f36782ae2472bf1f4fb5b477028ff29b38a6"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "4d7d39f1d2bcffa5f2e521b9269a99ceeae97262"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "04e347b8056cb37d57f5d0cb2b9b7fed2a821bb3"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "a6a0ede88aaedb7e61430289121295d2f7d3f4a8"
+      },
+      {
+        "repo": "GTT",
+        "sha": "ea0da26881dd95267a7da890e87515f5ec29040f"
+      },
+      {
+        "repo": "GTT",
+        "sha": "ae2f6770e970d8c912048d539e48b6a806b5a793"
+      },
+      {
+        "repo": "GTT",
+        "sha": "75a525a4e2196f058f24ec234feb7e3e65ca1978"
+      },
+      {
+        "repo": "GTT",
+        "sha": "f427babdc32e357ed6a66f01e765ac735b0c3071"
+      },
+      {
+        "repo": "GTT",
+        "sha": "ac3dbc7a28ccc35d09f85fbf9f88492e9c82273c"
+      },
+      {
+        "repo": "GTT",
+        "sha": "90f43b53c179eec124d3b277f6edf9305baba768"
+      },
+      {
+        "repo": "GTT",
+        "sha": "9b290f213a7b0d1221de91ee9428336ff0500507"
+      },
+      {
+        "repo": "GTT",
+        "sha": "28ad563ee894fd0b5294eb79b0d4738925b91500"
+      },
+      {
+        "repo": "GTT",
+        "sha": "dbb784f7e77db304113abf47e339cd5fa8837d1b"
+      },
+      {
+        "repo": "GTT",
+        "sha": "e3a561d984d20cba4615eed1083b0b628780d9d6"
+      },
+      {
+        "repo": "GTT",
+        "sha": "2c9a13c5b9731ac32212062db0ae797457a329ab"
+      },
+      {
+        "repo": "GTT",
+        "sha": "346703b3ccd1cdabd20b8447365fad4796cc6206"
+      },
+      {
+        "repo": "GTT",
+        "sha": "418c768d40efd8bf95ae18f939d3892f334d10d4"
+      },
+      {
+        "repo": "GTT",
+        "sha": "6623cf82d46a2be5aaf2de8c044479394d9d8ab0"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "71a47848def1fc5f1c5833f38a2877c206ba5975"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "a119ec18b5475c71d949f5b835050f82cd59248b"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "70719fcbcaae684dceee99a9dde1aa67c242fc9e"
+      },
+      {
+        "repo": "WorldLibraryProject",
+        "sha": "df8d1e383e95af1b8c818b873e855d648ca5f3b9"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-22T16Z",
+    "repos": 37,
+    "commits": 55,
+    "subjects": [
+      "ci(ios): build on the xcode-27 runner (iOS 27 SDK, ITMS-90725)",
+      "Add KosmoMat M0 golden sample and M1 Flutter reader",
+      "Android release: AAB z tagu do interního testu v Google Play",
+      "Dogfood M2: vt-bench on Apple M2, TCC probes P1-P3",
+      "Flutter spike: v autostart režimu skončí po chybě spojení"
+    ],
+    "members": [
+      {
+        "repo": "AlienMatch",
+        "sha": "80364465985f4e4247912bc28535002231977740"
+      },
+      {
+        "repo": "Astro",
+        "sha": "e388c99313bb8ecf02b36cd9389b0acec861d6e6"
+      },
+      {
+        "repo": "Astro",
+        "sha": "2453ad83c4f3c8f5db0005ea2c660998f1075a2e"
+      },
+      {
+        "repo": "Automatka",
+        "sha": "83df4848f3c7e1b7507c780b96e25778a0a58537"
+      },
+      {
+        "repo": "been-here",
+        "sha": "3f3a1e9bdd3f41c74523fe3cc18272d6c97f0337"
+      },
+      {
+        "repo": "behanek",
+        "sha": "03b460b271f987af53ea4cfe65c8c27450b0a1de"
+      },
+      {
+        "repo": "behanek",
+        "sha": "3c24f228190659159963a855627e5f5b4a183e0e"
+      },
+      {
+        "repo": "BioDefenseRogue",
+        "sha": "e98172936cee2311bed725e169f47b4c0d6cca72"
+      },
+      {
+        "repo": "BioDefenseRogue",
+        "sha": "c0c7bedae629bc21a7fde60c68fdf67bf55fa5e9"
+      },
+      {
+        "repo": "BiPolarMonitor",
+        "sha": "5726d48117e231749d38bf6b130f5e08738028cc"
+      },
+      {
+        "repo": "Chess4Princesses",
+        "sha": "8a52b8b780b6694091671f83670674b9c2735741"
+      },
+      {
+        "repo": "Chess4Princesses",
+        "sha": "3ca4ba3b42541564d1eed3e42322183af66e1ff0"
+      },
+      {
+        "repo": "ChrestysSkatepark",
+        "sha": "615f889d42e39a9560fdc4562da6d86c49c46e0d"
+      },
+      {
+        "repo": "DeepFakes",
+        "sha": "ca4f5dc9ff4c6dd85ef5152df6271f0219316dff"
+      },
+      {
+        "repo": "DJfy",
+        "sha": "58194b59c0923af12806101c572f61d54ec02667"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "3604164b023a24cd34fa0aaa5ed79fb984cbbe18"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "f08ae3d88f1c3923d1fabc0d660909e26d8b9546"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "b7d62773f52878cd05d664bf331e45ca822847c4"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "3f05baff114f88fb438b3932592313c2afa3a37b"
+      },
+      {
+        "repo": "FotballSimulator",
+        "sha": "4b79de8b8f989e00b5c9fbd1e9306de9e60ad176"
+      },
+      {
+        "repo": "GTT",
+        "sha": "a8384ff388b388fe3865b8e575b5e7c9b1df3b0f"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "62b5c1dd123caf5254e029f083cacb39d9d083b8"
+      },
+      {
+        "repo": "HandWrittenStickers",
+        "sha": "e3719ed23f8eca5232a04e11e7d38a07f470c46f"
+      },
+      {
+        "repo": "Kaceny",
+        "sha": "558092b505222866901d5f1c97b3298dc065e66b"
+      },
+      {
+        "repo": "Kindlify",
+        "sha": "a32752fab4233e470350100601e5c3845ab88c96"
+      },
+      {
+        "repo": "Kitchen",
+        "sha": "89828cd5e3745f5da08931642ab4ac149624a9de"
+      },
+      {
+        "repo": "Kosmomat",
+        "sha": "23d92d98b3c7544d887e96b62c6032ee2ba21bae"
+      },
+      {
+        "repo": "Kosmomat",
+        "sha": "90729293e9fe6dcabdacbfc5df570e22f35b923a"
+      },
+      {
+        "repo": "Kosmomat",
+        "sha": "eec563a13cf24b355144ef803914630333850df9"
+      },
+      {
+        "repo": "MangaPrompts",
+        "sha": "929b310f6db09d4eddaeed4c4f10bf6f933c2466"
+      },
+      {
+        "repo": "MirrorBooth",
+        "sha": "da5e9c28ff5820d4231040ce079e64eae28fbaa3"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "eff1f12ddae30f9a37d6f8566a548c3a42adf81d"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "eee58fa85576fa9ac93b362a7e7e8692dac8ba34"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "9c2f54e0456c23ac4ca9d98a110e4380eaf15a1c"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "1cc62b617645a426dd22624408bc1abdc9d60a29"
+      },
+      {
+        "repo": "Ol1nSuperApp",
+        "sha": "8eceab900d5f48d98f09136470195b55410e48cc"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "2cd9e04adc0d4329c602aac0f83f6074c6b0fef7"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "b3029cad7ca16ab5783b106e6fd8509394f55466"
+      },
+      {
+        "repo": "PMTracker",
+        "sha": "b0eef7e26461b17cf379062dc3a884c745155ab2"
+      },
+      {
+        "repo": "PoetryStream",
+        "sha": "29893b97b5ff3d6e3a04f849bad3f7d1843d0b11"
+      },
+      {
+        "repo": "puff",
+        "sha": "7e5d8efe14ba679089f399d8860ae9963885671d"
+      },
+      {
+        "repo": "Restyler",
+        "sha": "020e8c3294b0ec9227cbad98e94abd1948cdf420"
+      },
+      {
+        "repo": "Rozhledna",
+        "sha": "e0655520d7cdb607f4db731ccd0aa6bf39ed4db4"
+      },
+      {
+        "repo": "Rozhledna",
+        "sha": "5089e739afd6062bdae47389624e89640e9621e5"
+      },
+      {
+        "repo": "Rozhledna",
+        "sha": "abb2a6224a180da8b77669480c1282c29629a6e6"
+      },
+      {
+        "repo": "Rozhledna",
+        "sha": "cb6c3435b7182494d6f8e459dc89576675f3a9d5"
+      },
+      {
+        "repo": "Rozhledna",
+        "sha": "10727cf0941e61e8b9c1a06279b92099ad552aeb"
+      },
+      {
+        "repo": "Rozhledna",
+        "sha": "6368637f0868cd4e39724ff3c96b1470fabaa3d5"
+      },
+      {
+        "repo": "Sample16",
+        "sha": "67addeccbd8e7d5161e46c93049e0349e0c6bfd6"
+      },
+      {
+        "repo": "storyteller",
+        "sha": "ec62d1a67d7c1150f1c6b1407d3e7a585977ead8"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "7c48ae19a12b9f647f52597f5b86ac7c5bf21c6d"
+      },
+      {
+        "repo": "Translator",
+        "sha": "d5f00bbb5a850ece972d316cd18cc9746442f8f9"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "a8d98639586b023315336200f5ab223c4747c213"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "cb2b5b7feb09594b7e1f2b0983d56d72e327cb8a"
+      },
+      {
+        "repo": "Webtoon",
+        "sha": "a93c0528352b0533e22a8dabe558f6af3b00e61e"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-23T22Z",
+    "repos": 13,
+    "commits": 22,
+    "subjects": [
+      "Fotky kroků: bez názvu jídla a bez hotového jídla v záběru (kromě posledního kroku)",
+      "Merge main (v2.13.0) into i18n/all-langs",
+      "Merge pull request #12 from lioilsources/ci/play-upload",
+      "Merge pull request #16 from lioilsources/fix/forbidden-claim-word-match",
+      "Merge pull request #22 from lioilsources/store-emoji-set"
+    ],
+    "members": [
+      {
+        "repo": "behanek",
+        "sha": "92a70202b2a3d54137f12bc8b03752b396fc7215"
+      },
+      {
+        "repo": "BioDefenseRogue",
+        "sha": "6eb562904e7f5216f2fe6028133403bc86a79017"
+      },
+      {
+        "repo": "ChrestysSkatepark",
+        "sha": "cdc393398bb01f00c08ff8bf9832c859c097aa6d"
+      },
+      {
+        "repo": "DoggioWars",
+        "sha": "3a3c81e1eeb75101c7fe286d8df32b64119f7b71"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "11d46b2daf0b6173b7160fcf5fb9554db7e90950"
+      },
+      {
+        "repo": "doodlebugs-revival",
+        "sha": "a871403783b49032b208d7d3639d12adcb97fb8a"
+      },
+      {
+        "repo": "GTT",
+        "sha": "6eaa6ecfef0a19cd0a77e6d464ed4610bfc39b4a"
+      },
+      {
+        "repo": "GTT",
+        "sha": "80823d0f067883e01b04e93b88f170b47b04784a"
+      },
+      {
+        "repo": "GTT",
+        "sha": "8d59c5e453abcbe76911853569935e5151a4f1db"
+      },
+      {
+        "repo": "GTT",
+        "sha": "6f892d6a5870ede4b63c1e8d3793f324b7401006"
+      },
+      {
+        "repo": "HandWrittenStickers",
+        "sha": "e88a3943a7829d6061aac452bdca6858bc878aba"
+      },
+      {
+        "repo": "Kiran",
+        "sha": "658a2f6f051b248dfce32946cbdf1fc1f83b736d"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "382acfcda88e561b51a8c53924083c296d4eff81"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "35e470320e1ccea3c1831673acf49f137d4e9cb4"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "dccf0dfd2da8ac1a63fc6da3908ded1f3df9c00e"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "78f35d35dae5e33d9f7ef73261191c92ab28cb1f"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "1cfd21f854c1caed45f21da5dccb18bfda9173f5"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "d644128fb582ced4867cffa8d36bbe34e3562b1a"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "51f40e3fd912075184394ae1598fa56d2c3f74ff"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "ffba3033dbd50d2ffee0d5d2a7f59f82f286f90c"
+      },
+      {
+        "repo": "PromoClown",
+        "sha": "58fac40ecddcf07aa876325bb9d1d44b7365ebe4"
+      },
+      {
+        "repo": "PromoClown",
+        "sha": "6864d005dffd0c1b976f4b1cd0a1f4661a117f6e"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-24T05Z",
+    "repos": 8,
+    "commits": 20,
+    "subjects": [
+      "BUILD_LOG: draft of the human sections from the transcript and commits, for Olin to confirm",
+      "Evals results on main; README and PROGRESS: gate evals, known misses, next step",
+      "Merge phase-7-evals: static gate evals",
+      "Merge pull request #15 from lioilsources/web/babylon-f0",
+      "Merge pull request #26 from lioilsources/claude/free-worlds-confirmed"
+    ],
+    "members": [
+      {
+        "repo": "agenttune",
+        "sha": "cdaf2e92a8357685bfecc6a7fcd92202592612df"
+      },
+      {
+        "repo": "Chess4Princesses",
+        "sha": "41464aa560603ab614b2a4d20b05d60cc392f1e2"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "f297d0d0a35471221112ceb6c161d2c913cd9bbf"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "945f78c8ef5453440f8ab5812e313983d19e2269"
+      },
+      {
+        "repo": "factory-gate",
+        "sha": "04b679d87221a2a981d6a2db69f9fa1f6ef7b21a"
+      },
+      {
+        "repo": "factory-gate",
+        "sha": "2debba7adce157b0ff30d166736840def725ebe6"
+      },
+      {
+        "repo": "factory-gate",
+        "sha": "ab9fd95c61c098f19fd76215c6dca2dfe2591068"
+      },
+      {
+        "repo": "factory-gate",
+        "sha": "df190166a0187a8e7e47888bea098add0b61ff47"
+      },
+      {
+        "repo": "factory-gate",
+        "sha": "4730f09766dffd7608760985e3e98910d09c24dc"
+      },
+      {
+        "repo": "factory-gate",
+        "sha": "0504bdfe1224e7ab724fbb473d9d3a524a2d8831"
+      },
+      {
+        "repo": "factory-gate",
+        "sha": "f4a4658291bc4d518f5a8a18ff5849d4fcd10016"
+      },
+      {
+        "repo": "GTT",
+        "sha": "7d7e0eca4f09cb2c21bb65aa0e5433b89e2590b7"
+      },
+      {
+        "repo": "GTT",
+        "sha": "46cb5ba55e0b9a273e8cbb880534645bc9e363b5"
+      },
+      {
+        "repo": "GTT",
+        "sha": "5bf8fa8910cd86469c2b2578c93fd109b6189876"
+      },
+      {
+        "repo": "GTT",
+        "sha": "1868b54b798137768e8d2013531ccfcecfe278c1"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "b2f9d105f92ffcca135b2040782755f6bdee0a3b"
+      },
+      {
+        "repo": "OrbitronTactics",
+        "sha": "146fafe1aed3eaed117c8c3874b9725b42453e04"
+      },
+      {
+        "repo": "WorldLibraryProject",
+        "sha": "ce410a7b3713f97a453515c895116146354b9a9b"
+      },
+      {
+        "repo": "WorldLibraryProject",
+        "sha": "f4442f15c0270bdfb6196682c90e61a390bc57f4"
+      },
+      {
+        "repo": "WorldLibraryProject",
+        "sha": "66a2e5257bd83a9e6a6e4e459150a4451605a1d2"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-28T10Z",
+    "repos": 9,
+    "commits": 23,
+    "subjects": [
+      "1.1: repo skeleton on ol1n_platform_kit",
+      "Merge main; keep main's launcher icon, drop the duplicate one from this branch",
+      "Merge pull request #11 from lioilsources/docs/handoff-macbook",
+      "Merge pull request #336 from lioilsources/flutter/models-roofplan",
+      "Merge pull request #337 from lioilsources/shared/models-flutter-done"
+    ],
+    "members": [
+      {
+        "repo": "AudioScanner",
+        "sha": "c57f3e85ed61711a007cd8dfee87d79aed65a16d"
+      },
+      {
+        "repo": "CeskyDabing",
+        "sha": "6933c1dec54049b4cd7a5b8d62572b3d5f5df802"
+      },
+      {
+        "repo": "FotballSimulator",
+        "sha": "ce5830029431bbad512e8c471e40cde37151ba9d"
+      },
+      {
+        "repo": "GTT",
+        "sha": "fcefeb1aead42e5365d2c52f163bf7b72b8a641a"
+      },
+      {
+        "repo": "GTT",
+        "sha": "17799bb0aca478a5d767c8f8786899a6bdae4e69"
+      },
+      {
+        "repo": "GTT",
+        "sha": "5ef408081d6443388e7665d69b3bc457f0dc34ea"
+      },
+      {
+        "repo": "GTT",
+        "sha": "16263a4ecc915dddfc5b75e6241bdafeb1e2dffe"
+      },
+      {
+        "repo": "GTT",
+        "sha": "faabe3d77af7c175e18f5a41052f226ba34d817b"
+      },
+      {
+        "repo": "GTT",
+        "sha": "39e441c468e51b91d424c8dca1883f0fe5f9b28b"
+      },
+      {
+        "repo": "Kitchen",
+        "sha": "ceb067f20825cdd28c8b3c9f3559391c219d5f4d"
+      },
+      {
+        "repo": "Kitchen",
+        "sha": "db7c90e9afd556c8815a57366e958f0992e2c34e"
+      },
+      {
+        "repo": "MegaJob",
+        "sha": "dcf407dfe38377e593dacded446ae46344e43cb9"
+      },
+      {
+        "repo": "MegaJob",
+        "sha": "d99f8251aba187b6c0fabc8b68ff0fe38cb2daa1"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "f310ac7c63bda8c62365d7ec427b60d4726fd29b"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "2b79f6e795ae7c81795ecb4bc5904c3899c40d39"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "ee2de72af7ce7965f561fbc4cfbfe44270f98388"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "a8fe5662c80f01128980af679d34109f4e355684"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "966fa4a1d75c0d972e609745fc7cb6a73fe16f04"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "0d7959c3d571abde77b836e0e81e04540eeab094"
+      },
+      {
+        "repo": "Papanek",
+        "sha": "27ae4b53f7e8f63100388799df241725db16e829"
+      },
+      {
+        "repo": "storyteller",
+        "sha": "67ebd08ff85f8dc51619d8d5c2592287df9daaf0"
+      },
+      {
+        "repo": "storyteller",
+        "sha": "a99cc9b198ce898d00fba0e211da37d08cae6048"
+      },
+      {
+        "repo": "storyteller",
+        "sha": "1a2eaa117d8a513cbb93ec6844c41a6abbd33adf"
+      }
+    ]
+  },
+  {
+    "hour": "2026-11-28T14Z",
+    "repos": 11,
+    "commits": 21,
+    "subjects": [
+      "1.2: default logger in auth service, stable Dart file list",
+      "1.2: phone sign-in with SMS code, sessions and /v1/me",
+      "M0: several ships in one sim, bots, bullet hits on ships",
+      "M2: Lexikon of spells, journal, notation levels, heating tools",
+      "Merge pull request #1 from lioilsources/k1b-notify"
+    ],
+    "members": [
+      {
+        "repo": "agenttune",
+        "sha": "a266b2b01db6a94ec7f9686af6f38a3c40dcdd29"
+      },
+      {
+        "repo": "Alchymio",
+        "sha": "a77c94c2b168b17ea2b2aa0e4c30bc067507aad9"
+      },
+      {
+        "repo": "Alchymio",
+        "sha": "a67a3857c4d37fb84afe8ec4c5219c0a9f9df2ae"
+      },
+      {
+        "repo": "BabylonWars",
+        "sha": "925dded00ae5ffa763a4f1573217c3012e213e02"
+      },
+      {
+        "repo": "BabylonWars",
+        "sha": "d7f4f1c13e3b902dbcd7e74ebca34e04a298a3a6"
+      },
+      {
+        "repo": "Chess4Princesses",
+        "sha": "2ee95f735aba9805bd6eed373ce023dfef5d509c"
+      },
+      {
+        "repo": "GTT",
+        "sha": "93a8f73ac03f2d8d02904d5d1202b743923a9499"
+      },
+      {
+        "repo": "GTT",
+        "sha": "80e3e67b0f84c2fa591dffebdd6f083de0634890"
+      },
+      {
+        "repo": "GTT",
+        "sha": "d9a3ad2b72bbea12945ee7c70e5bfded82056eb5"
+      },
+      {
+        "repo": "Kindlify",
+        "sha": "352fd979a347a9a7e0a18747d04ebfec7c579ea6"
+      },
+      {
+        "repo": "MegaJob",
+        "sha": "505bc89d47f1ccab73f2b6fb99f4efdf9c04afbb"
+      },
+      {
+        "repo": "MegaJob",
+        "sha": "2ecaa22f27f5d42950ac53e8873a954baa45d95a"
+      },
+      {
+        "repo": "ol1n_platform_kit",
+        "sha": "4fd55f60c782658b14e03626809cae57bd40b3dc"
+      },
+      {
+        "repo": "ol1n_platform_kit",
+        "sha": "f937502112414330e4853d7262cbf6f6e5a21f18"
+      },
+      {
+        "repo": "ol1n_platform_kit",
+        "sha": "e4e49ce2db2a89d8f59c08851d001fc73c5f0aaa"
+      },
+      {
+        "repo": "PromoClown",
+        "sha": "4634844436801bad2c660295370e8d626f42672b"
+      },
+      {
+        "repo": "storyteller",
+        "sha": "266a3bd01171ff3e79be5eed7ff6ea886202a65e"
+      },
+      {
+        "repo": "storyteller",
+        "sha": "fbe27ddb573d209d425d088c42860f147dc98821"
+      },
+      {
+        "repo": "storyteller",
+        "sha": "89a981d4ae20e98947858cad3237c4f22e2e9b7f"
+      },
+      {
+        "repo": "WorldLibraryProject",
+        "sha": "71ded26023c1a47fe9c3582f7d890d16fbf3bc82"
+      },
+      {
+        "repo": "WorldLibraryProject",
+        "sha": "2e17e8456ae37f7e0803dad9efa6a0166e907e12"
+      }
+    ]
+  },
+  {
+    "hour": "2026-12-01T03Z",
+    "repos": 9,
+    "commits": 15,
+    "subjects": [
+      "1.5c: vydání appky řemeslníka (TestFlight, Firebase), ikona, soukromí (#11)",
+      "Add TestFlight and Android release pipeline (#2)",
+      "Add asc-provision.py: App ID and App Store profile via ASC API (#6)",
+      "Art request: any Farma style is fine, L40S picks and continues",
+      "CI: release workflowy podle Distribution golden (TestFlight) (#5)"
+    ],
+    "members": [
+      {
+        "repo": "DeepFakes",
+        "sha": "7eb5aee62b85d1d7c83b01a9fdf358379518789a"
+      },
+      {
+        "repo": "Distribution",
+        "sha": "8bae2e28692d61b93bf9431cdf12749654293156"
+      },
+      {
+        "repo": "MegaJob",
+        "sha": "cbcb8a81a6a6a833c735f58a491b856b0744542e"
+      },
+      {
+        "repo": "Mutants",
+        "sha": "061a5fafdeeaa355e3649601d8c73bf3ad89454f"
+      },
+      {
+        "repo": "Naproti",
+        "sha": "5779a489e9c941f59c89bdf239ccfe6aaa4aac72"
+      },
+      {
+        "repo": "Naproti",
+        "sha": "90fa7a60f626f6b5bae9fd42881c1345d6a94ad7"
+      },
+      {
+        "repo": "Naproti",
+        "sha": "2765dcced5ece3c5e8278ae63692abbd5c7e33fb"
+      },
+      {
+        "repo": "Naproti",
+        "sha": "3c5cabe1b0a5da7e7b43120740548c38e9ee34d2"
+      },
+      {
+        "repo": "Naproti-content",
+        "sha": "627f2a48441dd3c26f46fdee2a18ed2b08acc6a6"
+      },
+      {
+        "repo": "Ol1nLLM",
+        "sha": "1cc8b8454f41983154667bccfadafe95efab4b2b"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "d1bc13760a6c27f76cea4e4c619c9032ceb521cc"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "4a255a570f025f2f07104d6b8b50a641e3a0341e"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "a4996cabe48ee16604c615b1ce73dbbb2a598456"
+      },
+      {
+        "repo": "SwypeKids",
+        "sha": "73c197ad548b42722d27092cf404e67eee3b4789"
+      },
+      {
+        "repo": "terrareality",
+        "sha": "f7fecd2a600ed41c12047e62ea387b0b0b9fc039"
+      }
+    ]
+  },
+  {
+    "hour": "2026-12-01T07Z",
+    "repos": 8,
+    "commits": 8,
+    "subjects": [
+      "App icon: replace default Flutter icon (iOS, Android, web)",
+      "ci(ios): build on the xcode-27 runner (iOS 27 SDK, ITMS-90725)",
+      "iOS: require full screen so landscape-only iPad build passes upload (#8)"
+    ],
+    "members": [
+      {
+        "repo": "Alchymio",
+        "sha": "7476db373c895a312e94bb53541d35a5918a4e2f"
+      },
+      {
+        "repo": "Kittens",
+        "sha": "730e151cd90a6a8e58107dcf056d7a1a043c1de1"
+      },
+      {
+        "repo": "MegaJob",
+        "sha": "62d86366aa283a0362aa496a3a00d132eedc1eb2"
+      },
+      {
+        "repo": "Mutants",
+        "sha": "558004f0c2ad908d61a84e67c8b8d39a29241713"
+      },
+      {
+        "repo": "Naproti",
+        "sha": "ac93a530253793cc03e8ee60b1b3d03fec7dc5e6"
+      },
+      {
+        "repo": "PMTracker",
+        "sha": "c04cc7dbb9fb1c53fbc87c118d0a205f2fa67695"
+      },
+      {
+        "repo": "terrareality",
+        "sha": "a33908557d24928e6f26beed37f89466e5d459e0"
+      },
+      {
+        "repo": "ThePill",
+        "sha": "bd1ce6d55b71c5ec17eed38dc41c1179c5839a7d"
+      }
+    ]
+  },
+  {
+    "hour": "2026-12-02T05Z",
+    "repos": 8,
+    "commits": 12,
+    "subjects": [
+      "F2: real disk through a mirror tree and a job worker",
+      "Farma audio and Sova voice: code SFX, ACE-Step music loop, Piper/Kokoro voice, babble",
+      "Make the whole game free: sale switch off, no store contact",
+      "Merge pull request #113 from lioilsources/apps/commander-repo",
+      "Merge pull request #2 from lioilsources/f2-local"
+    ],
+    "members": [
+      {
+        "repo": "Alchymio",
+        "sha": "674c24d1de6fa54ab2ec8ca7dbf7f31b29e72002"
+      },
+      {
+        "repo": "Commander",
+        "sha": "7d99ea24eeca51910ee6d8a5b4f8c693ad86c20b"
+      },
+      {
+        "repo": "Commander",
+        "sha": "bb8d00b296b4f736f36cbf547103454a1d1b3090"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "fb5f88d29959ef8aa4dac79e1a7868ed3ccfc3f8"
+      },
+      {
+        "repo": "DuolingoCards",
+        "sha": "9f3ae10e0050d87dd4bfd341717345f8122db366"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "2d2b542381c11ee0cd3e7cd65a08be33e94b55c2"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "9e972882b523fd013f62f9584d1f3174e5c92d39"
+      },
+      {
+        "repo": "Hajanek",
+        "sha": "9baeaa334938e0243daab843f7662ce81048be62"
+      },
+      {
+        "repo": "Naproti",
+        "sha": "5d6a6aed12cd8acde65c98b9fb71084658c1fd57"
+      },
+      {
+        "repo": "Naproti-content",
+        "sha": "d6756a9944b892ae252ef112c3b8234925d2cc12"
+      },
+      {
+        "repo": "ol1n.now",
+        "sha": "27b5e19ca25ccd3715031dac57cd70315d810e9b"
+      },
+      {
+        "repo": "storyteller-content",
+        "sha": "fe033348eb94022757bb14e7a90570b1832ad06a"
+      }
+    ]
+  }
+]

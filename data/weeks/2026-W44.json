@@ -1,0 +1,254 @@
+{
+  "week": "2026-W44",
+  "from": "2026-10-26",
+  "to": "2026-11-01",
+  "commits": 233,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "tmobile-sandbox",
+      "commits": 52
+    },
+    {
+      "repo": "DJfy",
+      "commits": 20
+    },
+    {
+      "repo": "Kiran",
+      "commits": 20
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 17
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 13
+    },
+    {
+      "repo": "Translator",
+      "commits": 10
+    },
+    {
+      "repo": "puff",
+      "commits": 10
+    },
+    {
+      "repo": "Kaceny",
+      "commits": 9
+    },
+    {
+      "repo": "AiStack",
+      "commits": 7
+    },
+    {
+      "repo": "behanek",
+      "commits": 7
+    },
+    {
+      "repo": "storyteller",
+      "commits": 7
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 6
+    },
+    {
+      "repo": "FineTuneGallery",
+      "commits": 5
+    },
+    {
+      "repo": "Restyler",
+      "commits": 5
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 4
+    },
+    {
+      "repo": "PMTracker",
+      "commits": 4
+    },
+    {
+      "repo": "jasservis",
+      "commits": 4
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 3
+    },
+    {
+      "repo": "PoetryStream",
+      "commits": 3
+    },
+    {
+      "repo": "Webtoon",
+      "commits": 3
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 3
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "commits": 2
+    },
+    {
+      "repo": "FotballSimulator",
+      "commits": 2
+    },
+    {
+      "repo": "MangaPrompts",
+      "commits": 2
+    },
+    {
+      "repo": "Pass",
+      "commits": 2
+    },
+    {
+      "repo": "PromoHub",
+      "commits": 2
+    },
+    {
+      "repo": "opencode-swarm",
+      "commits": 2
+    },
+    {
+      "repo": "storyteller-content",
+      "commits": 2
+    },
+    {
+      "repo": "Automatka",
+      "commits": 1
+    },
+    {
+      "repo": "CeskyDabing",
+      "commits": 1
+    },
+    {
+      "repo": "Distribution",
+      "commits": 1
+    },
+    {
+      "repo": "Hajanek",
+      "commits": 1
+    },
+    {
+      "repo": "Papanek",
+      "commits": 1
+    },
+    {
+      "repo": "PromoClown",
+      "commits": 1
+    },
+    {
+      "repo": "webtoon-content",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "Automatka",
+    "CeskyDabing",
+    "Kaceny",
+    "Papanek",
+    "Pass",
+    "PromoHub",
+    "Restyler",
+    "Translator",
+    "behanek",
+    "opencode-swarm",
+    "tmobile-sandbox"
+  ],
+  "top_subjects": [
+    {
+      "repo": "tmobile-sandbox",
+      "date": "2026-11-01",
+      "sha": "95f2f93851",
+      "subject": "MODEL_NOTES: bench Brýle na L40S hotový"
+    },
+    {
+      "repo": "DJfy",
+      "date": "2026-10-31",
+      "sha": "82956b68fa",
+      "subject": "feat(party): play the party on decks 1/2 with one cancellable transition"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-10-27",
+      "sha": "11faf5ee9d",
+      "subject": "fix(coop): LAN join shows progress and why it failed, on the Bonjour join code"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-11-01",
+      "sha": "324547b825",
+      "subject": "pass: real unlock values from App Store Connect"
+    },
+    {
+      "repo": "SwypeKids",
+      "date": "2026-11-01",
+      "sha": "0012b96edc",
+      "subject": "feat(parent): zásady ochrany soukromí přímo v aplikaci (Google Play)"
+    },
+    {
+      "repo": "Translator",
+      "date": "2026-11-01",
+      "sha": "f3aab28c7b",
+      "subject": "Přesuň zálohu na SPARKu na port 8094"
+    },
+    {
+      "repo": "puff",
+      "date": "2026-10-31",
+      "sha": "5c6031ddde",
+      "subject": "Store: captioned Play screenshots (1080x1920) and Czech captions"
+    },
+    {
+      "repo": "Kaceny",
+      "date": "2026-10-30",
+      "sha": "f8c671dc1a",
+      "subject": "App icon: the classic duck with spread wings"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-10-29",
+      "sha": "c0d0d0d168",
+      "subject": "spark-broker: okno do nečinnosti (sparkctl window … idle)"
+    },
+    {
+      "repo": "behanek",
+      "date": "2026-10-29",
+      "sha": "d32a035ba1",
+      "subject": "iOS: ITSAppUsesNonExemptEncryption = false"
+    },
+    {
+      "repo": "storyteller",
+      "date": "2026-10-27",
+      "sha": "63f716e252",
+      "subject": "1.8.1: verze v pubspec (Android jinak 1.1.0 a odmítne manifest), IAP v ASC, podklady pro Play"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-10-31",
+      "sha": "c79d996595",
+      "subject": "fix(store): retry dropped App Store Connect API connections"
+    },
+    {
+      "repo": "FineTuneGallery",
+      "date": "2026-10-28",
+      "sha": "cbecfa288d",
+      "subject": "taxo: run_eval.sh — hodnotitelé teploty na SPARKu (UC25 krok 2)"
+    },
+    {
+      "repo": "Restyler",
+      "date": "2026-11-01",
+      "sha": "87ee28b587",
+      "subject": "feat: app icon is a red-haired woman with blue eyes"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-10-29",
+      "sha": "ad078aa08f",
+      "subject": "lab: strop 4000 buněk, stránkování, sloupce modelů a přeskládaný panel"
+    }
+  ]
+}

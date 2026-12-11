@@ -1,0 +1,128 @@
+{
+  "week": "2026-W20",
+  "from": "2026-05-11",
+  "to": "2026-05-17",
+  "commits": 25,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "Ring",
+      "commits": 7
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 5
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 5
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "commits": 4
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 3
+    },
+    {
+      "repo": "PoetryStream",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "Ring"
+  ],
+  "top_subjects": [
+    {
+      "repo": "Ring",
+      "date": "2026-05-17",
+      "sha": "ef5810981b",
+      "subject": "feat: replace 2D ring with procedural 3D gold torus"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-05-12",
+      "sha": "46ce029cbf",
+      "subject": "feat(mirror): full-screen free rotation without circular crop"
+    },
+    {
+      "repo": "SwypeKids",
+      "date": "2026-05-14",
+      "sha": "669c0260bd",
+      "subject": "Switch sentence builder from horizontal rows to 3 vertical columns"
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "date": "2026-05-12",
+      "sha": "428fae0c09",
+      "subject": "fix: replace create_all race condition with alembic upgrade head"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-05-12",
+      "sha": "44b27e803f",
+      "subject": "feat: split Probuzení into Claude/DeepSeek variants + wire CF creds for debug"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-05-13",
+      "sha": "b4b31ffaa3",
+      "subject": "Add GitHub Pages: landing, support, and Czech privacy policy"
+    },
+    {
+      "repo": "Ring",
+      "date": "2026-05-16",
+      "sha": "8d813209fa",
+      "subject": "feat: add SandboxPage for offline physics testing"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-05-12",
+      "sha": "4f741684c3",
+      "subject": "fix(android): force offscreen layer around camera before ClipOval"
+    },
+    {
+      "repo": "SwypeKids",
+      "date": "2026-05-14",
+      "sha": "9d0f37960c",
+      "subject": "Fix export directive order and render inflected forms on the fly in sentence builder"
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "date": "2026-05-12",
+      "sha": "bf501ec205",
+      "subject": "fix: correct NAS↔SPARK and Cloudflare connectivity"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-05-12",
+      "sha": "b319db625c",
+      "subject": "feat: add Probuzení persona (mindful philosopher)"
+    },
+    {
+      "repo": "Ring",
+      "date": "2026-05-16",
+      "sha": "bd9826afdd",
+      "subject": "fix(test): offset finger from ring center so fingerForce is non-zero"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-05-11",
+      "sha": "50a0dce8c2",
+      "subject": "ci(release): bump pubspec build number from github.run_number"
+    },
+    {
+      "repo": "SwypeKids",
+      "date": "2026-05-14",
+      "sha": "037d506875",
+      "subject": "Fix verb conjugation and noun cases in sentence builder; add JA + PT-BR"
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "date": "2026-05-12",
+      "sha": "beae5d5073",
+      "subject": "refactor(spark): split SPARK compose to GPU-only, route NAS↔SPARK over LAN"
+    }
+  ]
+}

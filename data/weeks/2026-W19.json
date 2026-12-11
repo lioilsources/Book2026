@@ -1,0 +1,147 @@
+{
+  "week": "2026-W19",
+  "from": "2026-05-04",
+  "to": "2026-05-10",
+  "commits": 50,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "BiPolarMonitor",
+      "commits": 19
+    },
+    {
+      "repo": "PoetryStream",
+      "commits": 17
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 7
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 4
+    },
+    {
+      "repo": "Kiran",
+      "commits": 1
+    },
+    {
+      "repo": "Ol1nSuperApp",
+      "commits": 1
+    },
+    {
+      "repo": "Sample16",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "BiPolarMonitor",
+    "Sample16"
+  ],
+  "first_tech": [
+    {
+      "id": "caddy",
+      "label": "Caddy",
+      "repo": "BiPolarMonitor",
+      "date": "2026-05-07T10:39:55+02:00"
+    },
+    {
+      "id": "plan-md",
+      "label": "Plán v Markdownu (*_PLAN.md)",
+      "repo": "BiPolarMonitor",
+      "date": "2026-05-07T10:39:55+02:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "BiPolarMonitor",
+      "date": "2026-05-10",
+      "sha": "eb7299dd21",
+      "subject": "fix: initialize Czech locale before runApp to fix DateFormat crash"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-05-09",
+      "sha": "0e3e619e66",
+      "subject": "Fix Android debug build: make release signing config conditional on key.properties"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-05-10",
+      "sha": "1772280dd7",
+      "subject": "ci(android): adopt PoetryStream workflow — AAB + signing config"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-05-05",
+      "sha": "1a9f6ee386",
+      "subject": "feat: wire personas into chat flow + UX picker"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-05-04",
+      "sha": "81b5e6a084",
+      "subject": "ci: add iOS TestFlight workflow and align release.yml with MirrorBooth style"
+    },
+    {
+      "repo": "Ol1nSuperApp",
+      "date": "2026-05-04",
+      "sha": "6eb8240ba4",
+      "subject": "Add GitHub Actions: Android release + iOS TestFlight"
+    },
+    {
+      "repo": "Sample16",
+      "date": "2026-05-05",
+      "sha": "96b5fc5955",
+      "subject": "feat: initial Flutter implementation of SMPL-16 sampler"
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "date": "2026-05-10",
+      "sha": "9f28cfa4d8",
+      "subject": "fix: remove response_model from list_measurements endpoint"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-05-09",
+      "sha": "2a2891af4b",
+      "subject": "Bump versionCode to 6"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-05-09",
+      "sha": "312950f598",
+      "subject": "ci(ios): adopt PoetryStream release workflow (manual signing via xcodebuild)"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-05-05",
+      "sha": "0f8f2afcd2",
+      "subject": "feat: add static persona system prompts (CZ)"
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "date": "2026-05-10",
+      "sha": "d4f8e42f73",
+      "subject": "fix: wrap measurements list response in {items: [...]}"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-05-09",
+      "sha": "18a5deb21b",
+      "subject": "Use ANDROID_KEYSTORE_PASSWORD and ANDROID_KEY_PASSWORD secrets in workflow"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-05-09",
+      "sha": "345becfa02",
+      "subject": "chore(ios): change bundle ID to com.ol1n.mirrorbooth"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-05-05",
+      "sha": "05b6fd4680",
+      "subject": "fix: raise max_tokens to 4096 and prefill continue prompt on length truncation"
+    }
+  ]
+}

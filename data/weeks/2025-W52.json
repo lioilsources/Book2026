@@ -1,0 +1,33 @@
+{
+  "week": "2025-W52",
+  "from": "2025-12-22",
+  "to": "2025-12-28",
+  "commits": 3,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 3
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2025-12-27",
+      "sha": "9217a5b2e5",
+      "subject": "try ios build"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2025-12-27",
+      "sha": "f9c976ded7",
+      "subject": "touch controls \u0026 dynamic camera"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2025-12-26",
+      "sha": "4b3728092d",
+      "subject": "[CLAUDE] Make game playable on local desktops for 2 players (#1)"
+    }
+  ]
+}

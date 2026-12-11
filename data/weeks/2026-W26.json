@@ -1,0 +1,148 @@
+{
+  "week": "2026-W26",
+  "from": "2026-06-22",
+  "to": "2026-06-28",
+  "commits": 112,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "DuolingoCards",
+      "commits": 28
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 28
+    },
+    {
+      "repo": "AiStack",
+      "commits": 16
+    },
+    {
+      "repo": "Kiran",
+      "commits": 14
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 10
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 9
+    },
+    {
+      "repo": "Distribution",
+      "commits": 2
+    },
+    {
+      "repo": "jasservis",
+      "commits": 2
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "commits": 1
+    },
+    {
+      "repo": "OrbitronTactics",
+      "commits": 1
+    },
+    {
+      "repo": "PoetryStream",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "Distribution"
+  ],
+  "top_subjects": [
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-06-27",
+      "sha": "bf0a33f1bc",
+      "subject": "feat: add Lexify marketing page and privacy policy to GitHub Pages"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-06-28",
+      "sha": "d8aaef1ec5",
+      "subject": "feat: async NIM Schnell + variantCount per backend + iOS resume + file-based image storage"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-28",
+      "sha": "48dd1ee2ad",
+      "subject": "fix(makefile): update logs-kontext to use ai-gen-queue instead of nim-kontext-proxy"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-06-28",
+      "sha": "a6b2b1bb77",
+      "subject": "ci: add APK signing verification + continue-on-error on Release step"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-06-26",
+      "sha": "ab1d420c27",
+      "subject": "ci: remove CODE_SIGN_IDENTITY override from archive command"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-06-24",
+      "sha": "54e6f55485",
+      "subject": "Add native P2P local coop fallback for mobile data (iOS/Android)"
+    },
+    {
+      "repo": "Distribution",
+      "date": "2026-06-28",
+      "sha": "766074a69d",
+      "subject": "docs: add DoodlebugsRevival to app overview table"
+    },
+    {
+      "repo": "jasservis",
+      "date": "2026-06-23",
+      "sha": "734461f6b9",
+      "subject": "fix: correct favicon MIME type and add Organization JSON-LD for Google search logo"
+    },
+    {
+      "repo": "BiPolarMonitor",
+      "date": "2026-06-24",
+      "sha": "8b81d84363",
+      "subject": "chore: add CNAME for zijemjenjednou.cz"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-06-28",
+      "sha": "8b3de2f01e",
+      "subject": "Add realtime battle arena for local WiFi coop mode"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-06-28",
+      "sha": "9f36ba2b1a",
+      "subject": "ci: add Firebase App Distribution + fix Android workflow"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-06-27",
+      "sha": "7cc5a9e046",
+      "subject": "ci: fix workflows — remove tyrian_mobile dir, fix issuer secret name, rename to Lexify"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-06-28",
+      "sha": "17b559ff43",
+      "subject": "fix(http-error): parsovat JSON před CF hlavičkami, explicit 404 v poll loop"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-28",
+      "sha": "e6253ae1f7",
+      "subject": "fix(gen-queue): use alpine base image so healthcheck wget is available"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-06-28",
+      "sha": "b3b2201c5f",
+      "subject": "feat: larger fonts + Orbitron for default skin + themed HealthBar labels"
+    }
+  ]
+}

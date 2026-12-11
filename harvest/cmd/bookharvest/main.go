@@ -3,24 +3,39 @@
 package main
 
 import (
+	"bufio"
+	"context"
 	"flag"
 	"fmt"
 	"log/slog"
 	"os"
+	"os/signal"
 	"path/filepath"
 	"strings"
+	"time"
 
 	"github.com/lioilsources/Book2026/harvest/internal/diary"
+	"github.com/lioilsources/Book2026/harvest/internal/harvest"
 	"github.com/lioilsources/Book2026/harvest/internal/qrgen"
 )
 
 const usage = `bookharvest <command> [flags]
 
-Commands:
+Tier 0 (GitHub, run from the repo root; reads .env):
+  repos    gh repo list → data/repos.json (+ data/private_names.txt, ignored)
+  sync     fetch local clones under REPOS_ROOT, blobless-clone the rest into CLONE_CACHE
+  extract  per repo → data/raw/<repo>/ (cache key repo@HEAD; -only <repo>, -force)
+  global   timeline.csv, weeks/, first_seen.md, sweeps.json, d4_review.md
+  scrub    secrets (gitleaks) + private names in data/ and book/; IPs/UUIDs in book/
+  bundle   data/raw/<repo>/bundle.md (≤ 8000 tokens)
+  summary  data/raw/_summary.md (≤ 150 lines)
+  tier0    all of the above in order
+
+Build-time:
   qr     render book/assets/qr/<id>.svg for every row of play/links.csv
   diary  render book/assets/diary/<name>.svg from book/diary/<name>.csv
 
-Planned (F1a+): repos sync extract global scrub bundle summary ingest link cards atlas stats factcheck astro
+Planned: ingest link cards atlas stats factcheck astro
 `
 
 func main() {
@@ -35,6 +50,8 @@ func main() {
 		err = runQR(os.Args[2:])
 	case "diary":
 		err = runDiary(os.Args[2:])
+	case "repos", "sync", "extract", "global", "scrub", "bundle", "summary", "tier0":
+		err = runTier0(os.Args[1], os.Args[2:])
 	case "-h", "--help", "help":
 		fmt.Print(usage)
 		return
@@ -87,6 +104,92 @@ func runDiary(args []string) error {
 			return err
 		}
 		slog.Info("diary", "name", name, "days", len(days), "total", diary.Total(days))
+	}
+	return nil
+}
+
+// loadDotEnv sets variables from .env that are not already in the environment.
+func loadDotEnv(p string) {
+	f, err := os.Open(p)
+	if err != nil {
+		return
+	}
+	defer f.Close()
+	sc := bufio.NewScanner(f)
+	for sc.Scan() {
+		line := strings.TrimSpace(sc.Text())
+		if line == "" || strings.HasPrefix(line, "#") {
+			continue
+		}
+		k, v, ok := strings.Cut(line, "=")
+		if !ok {
+			continue
+		}
+		k = strings.TrimSpace(strings.TrimPrefix(k, "export "))
+		if _, set := os.LookupEnv(k); !set {
+			os.Setenv(k, strings.Trim(strings.TrimSpace(v), `"'`))
+		}
+	}
+}
+
+func envOr(k, def string) string {
+	if v := os.Getenv(k); v != "" {
+		return v
+	}
+	return def
+}
+
+func runTier0(cmd string, args []string) error {
+	loadDotEnv(".env")
+	fs := flag.NewFlagSet(cmd, flag.ExitOnError)
+	since := fs.String("since", "2025-12-24", "window start (D2)")
+	until := fs.String("until", "2026-12-24", "window end, inclusive (D2)")
+	workers := fs.Int("workers", 6, "parallel repos")
+	force := fs.Bool("force", false, "ignore the repo@HEAD cache")
+	only := fs.String("only", "", "extract: just this repo")
+	fs.Parse(args)
+	s, err := time.Parse("2006-01-02", *since)
+	if err != nil {
+		return fmt.Errorf("-since: %w", err)
+	}
+	u, err := time.Parse("2006-01-02", *until)
+	if err != nil {
+		return fmt.Errorf("-until: %w", err)
+	}
+	c := harvest.Config{
+		Owner: envOr("GH_OWNER", "lioilsources"), ReposRoot: os.Getenv("REPOS_ROOT"),
+		CloneCache: envOr("CLONE_CACHE", "run/clones"), DataDir: "data", RunDir: "run", BookDir: "book",
+		Detectors: "harvest/detectors.yaml", Since: s, Until: u, Workers: *workers, Force: *force,
+	}
+	for _, a := range strings.Split(os.Getenv("OWN_AUTHORS"), ",") {
+		if a = strings.ToLower(strings.TrimSpace(a)); a != "" {
+			c.OwnAuthors = append(c.OwnAuthors, a)
+		}
+	}
+	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt)
+	defer stop()
+	steps := map[string]func() error{
+		"repos": func() error { return harvest.Repos(ctx, c) },
+		"sync": func() error {
+			if c.ReposRoot == "" {
+				return fmt.Errorf("REPOS_ROOT is not set (.env)")
+			}
+			return harvest.Sync(ctx, c)
+		},
+		"extract": func() error { return harvest.Extract(ctx, c, *only) },
+		"global":  func() error { return harvest.Global(c) },
+		"scrub":   func() error { return harvest.Scrub(ctx, c) },
+		"bundle":  func() error { return harvest.Bundle(c) },
+		"summary": func() error { return harvest.Summary(c) },
+	}
+	if cmd != "tier0" {
+		return steps[cmd]()
+	}
+	for _, st := range []string{"repos", "sync", "extract", "global", "bundle", "summary", "scrub"} {
+		slog.Info("tier0 step", "step", st)
+		if err := steps[st](); err != nil {
+			return fmt.Errorf("%s: %w", st, err)
+		}
 	}
 	return nil
 }

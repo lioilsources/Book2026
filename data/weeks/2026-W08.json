@@ -1,0 +1,130 @@
+{
+  "week": "2026-W08",
+  "from": "2026-02-16",
+  "to": "2026-02-22",
+  "commits": 18,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "PoetryStream",
+      "commits": 7
+    },
+    {
+      "repo": "go-twitter-follower",
+      "commits": 6
+    },
+    {
+      "repo": "LeapDoctor",
+      "commits": 2
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 1
+    },
+    {
+      "repo": "MangaPrompts",
+      "commits": 1
+    },
+    {
+      "repo": "XProfileBooster",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "LeapDoctor",
+    "MangaPrompts",
+    "XProfileBooster"
+  ],
+  "top_subjects": [
+    {
+      "repo": "PoetryStream",
+      "date": "2026-02-20",
+      "sha": "23cfd12a89",
+      "subject": "rename app to Poesie Simona Clinae"
+    },
+    {
+      "repo": "go-twitter-follower",
+      "date": "2026-02-22",
+      "sha": "a9dddec538",
+      "subject": "minor fixes"
+    },
+    {
+      "repo": "LeapDoctor",
+      "date": "2026-02-22",
+      "sha": "944c96d23b",
+      "subject": "doc: claude code integration"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-02-20",
+      "sha": "6b8f9f7280",
+      "subject": "add testing Pokemon deck"
+    },
+    {
+      "repo": "MangaPrompts",
+      "date": "2026-02-22",
+      "sha": "f719b83313",
+      "subject": "Initial commit: MangaPrompts Flutter app"
+    },
+    {
+      "repo": "XProfileBooster",
+      "date": "2026-02-22",
+      "sha": "c416ea20d2",
+      "subject": "Initial commit: XBoost Mobile Flutter app"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-02-20",
+      "sha": "87e703635d",
+      "subject": "polish UX: text overflow fix, poem title from input, button layout rework"
+    },
+    {
+      "repo": "go-twitter-follower",
+      "date": "2026-02-22",
+      "sha": "c26fc27ca5",
+      "subject": "followers tab, unified cache, per-tab stats, rename to XBoost"
+    },
+    {
+      "repo": "LeapDoctor",
+      "date": "2026-02-21",
+      "sha": "918e8c929f",
+      "subject": "LeapDoctor v1: MCP server for safe SUSE Leap 16 system administration"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-02-17",
+      "sha": "36265c9baa",
+      "subject": "fixes"
+    },
+    {
+      "repo": "go-twitter-follower",
+      "date": "2026-02-22",
+      "sha": "b2e378f80e",
+      "subject": "monthly cache, remove scheduler/changes tab, list badges"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-02-17",
+      "sha": "89376d7183",
+      "subject": "fix strofa delimiting"
+    },
+    {
+      "repo": "go-twitter-follower",
+      "date": "2026-02-22",
+      "sha": "fcb8676272",
+      "subject": "lists stats"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-02-16",
+      "sha": "5c48057d14",
+      "subject": "default free poems"
+    },
+    {
+      "repo": "go-twitter-follower",
+      "date": "2026-02-21",
+      "sha": "ac19b01d41",
+      "subject": "followers info is working"
+    }
+  ]
+}

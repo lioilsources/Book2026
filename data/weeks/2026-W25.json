@@ -1,0 +1,124 @@
+{
+  "week": "2026-W25",
+  "from": "2026-06-15",
+  "to": "2026-06-21",
+  "commits": 30,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "DuolingoCards",
+      "commits": 12
+    },
+    {
+      "repo": "jasservis",
+      "commits": 9
+    },
+    {
+      "repo": "AiStack",
+      "commits": 7
+    },
+    {
+      "repo": "Kiran",
+      "commits": 1
+    },
+    {
+      "repo": "PMTracker",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "PMTracker"
+  ],
+  "top_subjects": [
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-06-18",
+      "sha": "38131a96f7",
+      "subject": "feat: CDN-downloadable deck content for 200+ deck scaling"
+    },
+    {
+      "repo": "jasservis",
+      "date": "2026-06-17",
+      "sha": "1de4e49269",
+      "subject": "fix: match nav background color to logo background (#191818)"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-20",
+      "sha": "b312b38924",
+      "subject": "cloudflared: code.ol1n.com → swarm-litellm:4000 (fix)"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-06-18",
+      "sha": "bb313646c9",
+      "subject": "try to fix asteroids glow"
+    },
+    {
+      "repo": "PMTracker",
+      "date": "2026-06-18",
+      "sha": "28153ca24f",
+      "subject": "feat: initial MVP — Flutter time tracker + Supabase backend"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-06-18",
+      "sha": "082c03a064",
+      "subject": "fix flow"
+    },
+    {
+      "repo": "jasservis",
+      "date": "2026-06-17",
+      "sha": "42a3ac23b6",
+      "subject": "fix: larger header logo with tightly-cropped source image"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-20",
+      "sha": "daf4864587",
+      "subject": "naming: sjednocení názvů modelů, containerů a controllerů"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-06-18",
+      "sha": "43022cd456",
+      "subject": "fix deck v2 store -\u003e home screen flow"
+    },
+    {
+      "repo": "jasservis",
+      "date": "2026-06-17",
+      "sha": "073f536ba3",
+      "subject": "fix: new 128x128 favicon from updated source, fix pneuservis @import path"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-17",
+      "sha": "5be3a4e278",
+      "subject": "litellm: zvýšení timeout llm-translate na 300s"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-06-18",
+      "sha": "57e9d5ecb1",
+      "subject": "fix decks definitions"
+    },
+    {
+      "repo": "jasservis",
+      "date": "2026-06-17",
+      "sha": "083b2428f9",
+      "subject": "fix: resize favicon to 64x64px square"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-16",
+      "sha": "7f0fdf3500",
+      "subject": "litellm: set timeout=120s for llm-translate model"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-06-18",
+      "sha": "c09b2ebc32",
+      "subject": "new decks: phase 3 - image generation"
+    }
+  ]
+}

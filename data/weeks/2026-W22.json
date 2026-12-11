@@ -1,0 +1,134 @@
+{
+  "week": "2026-W22",
+  "from": "2026-05-25",
+  "to": "2026-05-31",
+  "commits": 25,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "PoetryStream",
+      "commits": 9
+    },
+    {
+      "repo": "AiStack",
+      "commits": 4
+    },
+    {
+      "repo": "AukrofySimulation",
+      "commits": 4
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 4
+    },
+    {
+      "repo": "Kiran",
+      "commits": 2
+    },
+    {
+      "repo": "AiController",
+      "commits": 1
+    },
+    {
+      "repo": "Cloudify",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "AiController",
+    "AukrofySimulation",
+    "Cloudify"
+  ],
+  "top_subjects": [
+    {
+      "repo": "PoetryStream",
+      "date": "2026-05-30",
+      "sha": "6bd900b42f",
+      "subject": "Bump version to 1.1.0+7"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-05-31",
+      "sha": "577130a0fb",
+      "subject": "image-api: split job status from result to avoid 524 on poll"
+    },
+    {
+      "repo": "AukrofySimulation",
+      "date": "2026-05-27",
+      "sha": "e7fd0f4a6d",
+      "subject": "Implementace aukční simulační platformy (Go)"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-05-31",
+      "sha": "aa23d22a14",
+      "subject": "fix: poll returns result_url, download PNG separately via downloadResult"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-05-31",
+      "sha": "ebee4163ce",
+      "subject": "ComCenter: fix generator upgrade, split side weapons into independent L/R columns"
+    },
+    {
+      "repo": "AiController",
+      "date": "2026-05-28",
+      "sha": "87fcc19665",
+      "subject": "rename: nim-model-manager → inference-manager, AiStack → AiController"
+    },
+    {
+      "repo": "Cloudify",
+      "date": "2026-05-27",
+      "sha": "f370531795",
+      "subject": "Initial Cloudify monorepo — UseNet archival + Gallerify"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-05-29",
+      "sha": "1f0547000f",
+      "subject": "Fix flutter analyze: add VersePhase.hidden case and explicit type arg for ref.listen"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-05-31",
+      "sha": "dc6c8558f0",
+      "subject": "image-api: async job queue for image generation"
+    },
+    {
+      "repo": "AukrofySimulation",
+      "date": "2026-05-27",
+      "sha": "4ce8d0fe18",
+      "subject": "review plan"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-05-31",
+      "sha": "09b9fadcf5",
+      "subject": "debug: add request/poll logging to media_service"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-05-29",
+      "sha": "f545cbf090",
+      "subject": "ComCenter: progress persistence, TOP 10, ship preview, cheats, codenames"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-05-29",
+      "sha": "50d21e7a4c",
+      "subject": "Fix analyzer error: clamp() returns num, cast progress widthFactor to double"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-05-31",
+      "sha": "60af4be422",
+      "subject": "Add Cloudflare Tunnel, fix image-api cache layout \u0026 HF download CLI"
+    },
+    {
+      "repo": "AukrofySimulation",
+      "date": "2026-05-27",
+      "sha": "b92034fd80",
+      "subject": "add kimi plan"
+    }
+  ]
+}

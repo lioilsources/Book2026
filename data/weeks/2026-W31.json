@@ -1,0 +1,170 @@
+{
+  "week": "2026-W31",
+  "from": "2026-07-27",
+  "to": "2026-08-02",
+  "commits": 108,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "Kiran",
+      "commits": 20
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 20
+    },
+    {
+      "repo": "DoggioWars",
+      "commits": 15
+    },
+    {
+      "repo": "video-stack",
+      "commits": 14
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 10
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "commits": 7
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 5
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 5
+    },
+    {
+      "repo": "AiStack",
+      "commits": 3
+    },
+    {
+      "repo": "LiveCode",
+      "commits": 3
+    },
+    {
+      "repo": "MangaPrompts",
+      "commits": 3
+    },
+    {
+      "repo": "ComfyUI-Custom-SPARK",
+      "commits": 1
+    },
+    {
+      "repo": "Distribution",
+      "commits": 1
+    },
+    {
+      "repo": "MatchMatching",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "LiveCode",
+    "MatchMatching",
+    "video-stack"
+  ],
+  "first_tech": [
+    {
+      "id": "fastlane",
+      "label": "fastlane (vydávání)",
+      "repo": "doodlebugs-revival",
+      "date": "2026-07-27T22:37:19+02:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "Kiran",
+      "date": "2026-07-31",
+      "sha": "82905954d7",
+      "subject": "feat(gamecenter): achievements — service, gameplay hooks, badges"
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "date": "2026-08-02",
+      "sha": "47dc6e3c1e",
+      "subject": "docs: past 6 — gateway/fallback bug opraven (AiStack af71bf8)"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-08-01",
+      "sha": "1a5a0ee09e",
+      "subject": "Auto-enable gamepad support in singleplayer"
+    },
+    {
+      "repo": "video-stack",
+      "date": "2026-08-02",
+      "sha": "9aab7f30e9",
+      "subject": "Allow trimming shots at edit time without re-rendering"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-07-29",
+      "sha": "9396fcc0c9",
+      "subject": "ci: pass -buildTarget so iOS editor scripts actually compile"
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "date": "2026-07-31",
+      "sha": "6ad397f6f2",
+      "subject": "ci: sync release workflows s Distribution golden šablonami"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-08-02",
+      "sha": "1ed116b908",
+      "subject": "feat: boost effect intensity on vampire/ghost/cyborg/frozen filters"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-07-30",
+      "sha": "d0a971b8b6",
+      "subject": "DoggioWars: screenshot, and install paths for every OS"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-08-02",
+      "sha": "dc7e3d0562",
+      "subject": "fix(llm): router timeout 300s + fallback Qwen3-4B-AWQ"
+    },
+    {
+      "repo": "LiveCode",
+      "date": "2026-08-02",
+      "sha": "ac093c5a85",
+      "subject": "progress: kontrolní otázka lekce 1 ověřena (leak vs deadlock, receive vs send na zavřený channel)"
+    },
+    {
+      "repo": "MangaPrompts",
+      "date": "2026-07-31",
+      "sha": "5e04888e43",
+      "subject": "feat: Telegram Stars micropayments + backend moves to JODA NAS"
+    },
+    {
+      "repo": "ComfyUI-Custom-SPARK",
+      "date": "2026-07-31",
+      "sha": "3970d79eea",
+      "subject": "Track the Spark launch config: run.sh + systemd unit"
+    },
+    {
+      "repo": "Distribution",
+      "date": "2026-07-31",
+      "sha": "9011da33a9",
+      "subject": "docs: registrace BioDefenseRogue do přehledu appek"
+    },
+    {
+      "repo": "MatchMatching",
+      "date": "2026-07-31",
+      "sha": "2020ee1def",
+      "subject": "Initial commit: MatchMatching P2P playground"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-07-31",
+      "sha": "302caaa229",
+      "subject": "feat(asteroid): escalating ram punishment on structure collision"
+    }
+  ]
+}

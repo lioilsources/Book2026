@@ -1,0 +1,214 @@
+{
+  "week": "2026-W27",
+  "from": "2026-06-29",
+  "to": "2026-07-05",
+  "commits": 132,
+  "sweep_commits": 61,
+  "sweeps": [
+    "2026-06-30T17Z: 17 rep, „docs: add CLAUDE.md“",
+    "2026-07-02T15Z: 8 rep, „fix(macos): network.client entitlement for outbound HTTP; bump v2.0.1“",
+    "2026-07-03T07Z: 8 rep, „Build macOS/Linux release, not debug“",
+    "2026-07-03T13Z: 8 rep, „.gitignore“"
+  ],
+  "active_repos": [
+    {
+      "repo": "Ol1nLLM",
+      "commits": 19
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 18
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 18
+    },
+    {
+      "repo": "genealogy-matriky",
+      "commits": 13
+    },
+    {
+      "repo": "Kiran",
+      "commits": 11
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 11
+    },
+    {
+      "repo": "Distribution",
+      "commits": 10
+    },
+    {
+      "repo": "PoetryStream",
+      "commits": 8
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 7
+    },
+    {
+      "repo": "AiStack",
+      "commits": 6
+    },
+    {
+      "repo": "DJfy",
+      "commits": 2
+    },
+    {
+      "repo": "Kindlify",
+      "commits": 2
+    },
+    {
+      "repo": "BioDefenseRogue",
+      "commits": 1
+    },
+    {
+      "repo": "EduRAG",
+      "commits": 1
+    },
+    {
+      "repo": "MangaPrompts",
+      "commits": 1
+    },
+    {
+      "repo": "Ol1nSuperApp",
+      "commits": 1
+    },
+    {
+      "repo": "OrbitronTactics",
+      "commits": 1
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 1
+    },
+    {
+      "repo": "status-collector",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "Kindlify",
+    "genealogy-matriky",
+    "ol1n.now"
+  ],
+  "first_tech": [
+    {
+      "id": "l10n",
+      "label": "Lokalizace (.arb)",
+      "repo": "Kindlify",
+      "date": "2026-07-02T08:32:47+02:00"
+    },
+    {
+      "id": "claude-skills",
+      "label": "Claude skilly",
+      "repo": "ol1n.now",
+      "date": "2026-07-03T08:55:54+02:00"
+    },
+    {
+      "id": "typescript",
+      "label": "TypeScript",
+      "repo": "genealogy-matriky",
+      "date": "2026-07-03T16:13:41Z"
+    },
+    {
+      "id": "vite",
+      "label": "Vite",
+      "repo": "genealogy-matriky",
+      "date": "2026-07-03T16:13:41Z"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-07-03",
+      "sha": "cf9204e1ba",
+      "subject": "Silence experimental-coroutine hard error on Windows release"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-07-03",
+      "sha": "1a97e79c1e",
+      "subject": "Build Windows release, not debug"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-07-03",
+      "sha": "e806085296",
+      "subject": "Keep audio in gallery videos; unmuted by default"
+    },
+    {
+      "repo": "genealogy-matriky",
+      "date": "2026-07-04",
+      "sha": "751f42dda5",
+      "subject": "Vořechovští: rod z Olšan → Pchery (4 generace) do stromu"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-07-03",
+      "sha": "9c1e5a0450",
+      "subject": "tune(fx): make banking world shift clearly visible"
+    },
+    {
+      "repo": "SwypeKids",
+      "date": "2026-07-03",
+      "sha": "dd5ccf82dc",
+      "subject": "Silence experimental-coroutine hard error on Windows release"
+    },
+    {
+      "repo": "Distribution",
+      "date": "2026-07-02",
+      "sha": "93ece70261",
+      "subject": "ci(linux): add GStreamer dev libs (audioplayers_linux) to golden"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-07-03",
+      "sha": "a96725f2cb",
+      "subject": "Silence experimental-coroutine hard error on Windows release"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-07-03",
+      "sha": "a2db9d99af",
+      "subject": "fix(ios): stop shader-filter memory growth that jetsam-killed the app"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-30",
+      "sha": "14fa074151",
+      "subject": "translate: TensorRT-LLM rc20 backend; cloudflared SPARK tunnel; litellm fallbacks"
+    },
+    {
+      "repo": "DJfy",
+      "date": "2026-07-02",
+      "sha": "3185c46550",
+      "subject": "ios: add NSMicrophoneUsageDescription (fix ITMS-90683)"
+    },
+    {
+      "repo": "Kindlify",
+      "date": "2026-07-02",
+      "sha": "6474e1f9b5",
+      "subject": "test: replace stale template widget test with placeholder (fix CI analyze+test)"
+    },
+    {
+      "repo": "MangaPrompts",
+      "date": "2026-07-03",
+      "sha": "356f03c4d2",
+      "subject": "comfyui migrace"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-07-02",
+      "sha": "0bcfaa1820",
+      "subject": "ci+icon: new launcher icon; com.ol1n.orbitronTactics; golden workflows"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-06-29",
+      "sha": "2105100ea1",
+      "subject": "ci: fix Android signing via OpenSSL PEM + switch iOS to macos-latest"
+    }
+  ]
+}

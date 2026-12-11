@@ -1,0 +1,174 @@
+{
+  "week": "2026-W39",
+  "from": "2026-09-21",
+  "to": "2026-09-27",
+  "commits": 212,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "video-stack",
+      "commits": 50
+    },
+    {
+      "repo": "storyteller",
+      "commits": 46
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 26
+    },
+    {
+      "repo": "Kiran",
+      "commits": 23
+    },
+    {
+      "repo": "AiStack",
+      "commits": 17
+    },
+    {
+      "repo": "been-here",
+      "commits": 16
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 15
+    },
+    {
+      "repo": "AudioScanner",
+      "commits": 4
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 4
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 3
+    },
+    {
+      "repo": "FineTuneGallery",
+      "commits": 2
+    },
+    {
+      "repo": "Avatar",
+      "commits": 1
+    },
+    {
+      "repo": "Distribution",
+      "commits": 1
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 1
+    },
+    {
+      "repo": "PoetryStream",
+      "commits": 1
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 1
+    },
+    {
+      "repo": "UGCFactory",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "AudioScanner",
+    "Avatar",
+    "storyteller"
+  ],
+  "top_subjects": [
+    {
+      "repo": "video-stack",
+      "date": "2026-09-25",
+      "sha": "92ff298a09",
+      "subject": "docs: skloňování a shoda po obsazení"
+    },
+    {
+      "repo": "storyteller",
+      "date": "2026-09-27",
+      "sha": "d0748270bf",
+      "subject": "Postavy z packu ve výběru postav; globus se otevírá na zemi s packem"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-09-27",
+      "sha": "ee913aafb4",
+      "subject": "Release 1.28.1"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-09-27",
+      "sha": "03461ccd1c",
+      "subject": "Steam: doplnit credit Tomáše Buriana, potvrdit PC-to-PC co-op"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-09-26",
+      "sha": "f0b86a3e43",
+      "subject": "fix(spark): PSI v guardu až pod 2 GiB volné paměti"
+    },
+    {
+      "repo": "been-here",
+      "date": "2026-09-27",
+      "sha": "c3f45260de",
+      "subject": "Pin the Flutter version CI builds with"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-09-27",
+      "sha": "06df3e38e2",
+      "subject": "storyteller: iOS screenshoty s RAG — karty z packu, pohádka v kostce, suflér"
+    },
+    {
+      "repo": "AudioScanner",
+      "date": "2026-09-25",
+      "sha": "8bf26db19b",
+      "subject": "ci: release pipeline for TestFlight + Firebase (Distribution golden)"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-09-27",
+      "sha": "709d9a9e12",
+      "subject": "Bump bundleVersion to 2.9.1"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-09-27",
+      "sha": "0b8c5b9bca",
+      "subject": "docs: infra setup runbook for ShaderGen v2 (SPARK/M2/JODA)"
+    },
+    {
+      "repo": "FineTuneGallery",
+      "date": "2026-09-22",
+      "sha": "2d767fa99b",
+      "subject": "feat: picker modelů se skládá z ComfyUI, registru a galerie"
+    },
+    {
+      "repo": "Avatar",
+      "date": "2026-09-21",
+      "sha": "393828cde4",
+      "subject": "Face Avatar Studio: fáze 0 a fáze 1 (LoRA track)"
+    },
+    {
+      "repo": "Distribution",
+      "date": "2026-09-25",
+      "sha": "93d4ee43df",
+      "subject": "ci(ios): golden skips pod install when the app has no Podfile"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-09-25",
+      "sha": "0b0015281a",
+      "subject": "fix(release): package the real macOS bundle (Lexify.app), bump 2.2.5"
+    },
+    {
+      "repo": "PoetryStream",
+      "date": "2026-09-25",
+      "sha": "46656ac4c4",
+      "subject": "fix(release): attach the Android APK to the release, bump 2.2.1"
+    }
+  ]
+}

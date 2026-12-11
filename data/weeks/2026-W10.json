@@ -1,0 +1,116 @@
+{
+  "week": "2026-W10",
+  "from": "2026-03-02",
+  "to": "2026-03-08",
+  "commits": 21,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "Kiran",
+      "commits": 21
+    }
+  ],
+  "new_repos": [
+    "Kiran"
+  ],
+  "first_tech": [
+    {
+      "id": "flame",
+      "label": "Flame (herní engine)",
+      "repo": "Kiran",
+      "date": "2026-03-03T18:55:32+01:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "Kiran",
+      "date": "2026-03-04",
+      "sha": "4e9ca0eee3",
+      "subject": "move VBA app ported original into folder"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-04",
+      "sha": "cba55f1656",
+      "subject": ".gitignore"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-04",
+      "sha": "7e40c0e778",
+      "subject": "gameplay phase 4 - full VB6 alignment (19 fixes)"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-04",
+      "sha": "cb3435c7c3",
+      "subject": "gameplay phase 3 - fix beam damage, float text, game restart"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-04",
+      "sha": "753bfa0bd7",
+      "subject": "gameplay phase 2 - enemy weapons, scaling, unlocks"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-04",
+      "sha": "af8d381fa5",
+      "subject": "fix weapon/vessel/score values to match VB6 1:1"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-03",
+      "sha": "1d27c08856",
+      "subject": "gameplay phase 1 - waves"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-03",
+      "sha": "77448ec7e8",
+      "subject": "fix alpha"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-03",
+      "sha": "8c19f8e54a",
+      "subject": "fix vessel viewport and movement"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-03",
+      "sha": "9e969d4f3b",
+      "subject": "fix portrait and alpha"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-03",
+      "sha": "2ebb540796",
+      "subject": "fix baby born"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-03",
+      "sha": "d52b81a42f",
+      "subject": "Port TyrianVB to Flutter/Flame for Android/iOS"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-03",
+      "sha": "872193e8ea",
+      "subject": "game is working on Office 365 64bit"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-02",
+      "sha": "e2c79bb52c",
+      "subject": "fix path"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-03-02",
+      "sha": "a025dc1702",
+      "subject": "Remove SplitDatabase form dependency"
+    }
+  ]
+}

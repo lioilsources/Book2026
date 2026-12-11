@@ -1,0 +1,152 @@
+{
+  "week": "2026-W29",
+  "from": "2026-07-13",
+  "to": "2026-07-19",
+  "commits": 25,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "DoggioWars",
+      "commits": 7
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 7
+    },
+    {
+      "repo": "FineTuneGallery",
+      "commits": 3
+    },
+    {
+      "repo": "MirrorBooth",
+      "commits": 2
+    },
+    {
+      "repo": "DJfy",
+      "commits": 1
+    },
+    {
+      "repo": "Kindlify",
+      "commits": 1
+    },
+    {
+      "repo": "OrbitronTactics",
+      "commits": 1
+    },
+    {
+      "repo": "Sample16",
+      "commits": 1
+    },
+    {
+      "repo": "SwypeKids",
+      "commits": 1
+    },
+    {
+      "repo": "jasservis",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "FineTuneGallery"
+  ],
+  "first_tech": [
+    {
+      "id": "sveltekit",
+      "label": "SvelteKit",
+      "repo": "FineTuneGallery",
+      "date": "2026-07-19T14:12:27+02:00"
+    }
+  ],
+  "top_subjects": [
+    {
+      "repo": "DoggioWars",
+      "date": "2026-07-15",
+      "sha": "30fcb22b10",
+      "subject": "Cockpit navigation HUD: compass tape, altimeter, vertical speed, pitch"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-07-19",
+      "sha": "e942c9531e",
+      "subject": "Add negative prompts via ALL-CAPS tags in the prompt field (#12)"
+    },
+    {
+      "repo": "FineTuneGallery",
+      "date": "2026-07-19",
+      "sha": "e3986c205c",
+      "subject": "fix: golang:1.26-alpine builder — go mod tidy raised go directive to 1.25 (modernc deps), 1.24 image with GOTOOLCHAIN=lo…"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-07-15",
+      "sha": "c8b1a7602b",
+      "subject": "Add Pretty/Ugly filter collections, curate filters, section the strip"
+    },
+    {
+      "repo": "DJfy",
+      "date": "2026-07-13",
+      "sha": "fceb3129f0",
+      "subject": "feat: Pacemaker-style FX pad, EQ kills fix, crossfader, jog wheel"
+    },
+    {
+      "repo": "Kindlify",
+      "date": "2026-07-13",
+      "sha": "4d42c02a66",
+      "subject": "feat(reader): summary reacts to chapter × intent; second demo book"
+    },
+    {
+      "repo": "OrbitronTactics",
+      "date": "2026-07-13",
+      "sha": "50a40045ce",
+      "subject": "Battle arena: hot-seat support, portrait layout, ship maneuvering"
+    },
+    {
+      "repo": "Sample16",
+      "date": "2026-07-13",
+      "sha": "603ae7dd9a",
+      "subject": "feat: UX overhaul — one-shot pads, direct slot recording, live editing"
+    },
+    {
+      "repo": "SwypeKids",
+      "date": "2026-07-18",
+      "sha": "6022e03afd",
+      "subject": "fix(android): move MainActivity to com.ol1n.SwypeKids package"
+    },
+    {
+      "repo": "jasservis",
+      "date": "2026-07-17",
+      "sha": "203effa766",
+      "subject": "feat: add TOP firma 2025 badge next to header logo"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-07-15",
+      "sha": "aa01723d79",
+      "subject": "Lock world time to noon and brighten the skybox"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-07-19",
+      "sha": "e24191e3cc",
+      "subject": "feat: Image Studio — prompt chaining předků (stejný modelId) + póza v img2img (#13)"
+    },
+    {
+      "repo": "FineTuneGallery",
+      "date": "2026-07-19",
+      "sha": "7f2dcf1a8a",
+      "subject": "infra: dedicated finetune-nas Cloudflare tunnel in compose + provisioned Access app"
+    },
+    {
+      "repo": "DoggioWars",
+      "date": "2026-07-15",
+      "sha": "df7b694208",
+      "subject": "Mouse-flight steering: the plane chases the crosshair"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-07-19",
+      "sha": "21ae71e27a",
+      "subject": "chore: bump v1.0.6"
+    }
+  ]
+}

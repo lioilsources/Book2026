@@ -2,13 +2,20 @@
 QUARTO ?= $(shell test -x .tools/quarto/bin/quarto && echo .tools/quarto/bin/quarto || echo quarto)
 BH := run/bookharvest
 
-.PHONY: harvest test assets html pdf epub book clean check
+.PHONY: harvest test assets html pdf epub book clean check tier0 scrub
 
 harvest:
 	cd harvest && CGO_ENABLED=0 go build -o ../$(BH) ./cmd/bookharvest
 
 test:
 	cd harvest && go vet ./... && go test ./...
+
+# F1a: GitHub Tier 0 (needs REPOS_ROOT in .env). Main session reads only data/raw/_summary.md.
+tier0: harvest
+	$(BH) tier0
+
+scrub: harvest
+	$(BH) scrub
 
 assets: harvest
 	$(BH) qr
@@ -23,7 +30,7 @@ pdf: assets
 epub: assets
 	cd book && ../$(QUARTO) render --to epub
 
-book: assets
+book: assets scrub
 	cd book && ../$(QUARTO) render
 
 clean:

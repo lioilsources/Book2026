@@ -1,0 +1,160 @@
+{
+  "week": "2026-W36",
+  "from": "2026-08-31",
+  "to": "2026-09-06",
+  "commits": 242,
+  "sweep_commits": 0,
+  "active_repos": [
+    {
+      "repo": "doodlebugs-revival",
+      "commits": 73
+    },
+    {
+      "repo": "Kiran",
+      "commits": 39
+    },
+    {
+      "repo": "video-stack",
+      "commits": 38
+    },
+    {
+      "repo": "puff",
+      "commits": 28
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "commits": 25
+    },
+    {
+      "repo": "UGCFactory",
+      "commits": 14
+    },
+    {
+      "repo": "AiStack",
+      "commits": 6
+    },
+    {
+      "repo": "Ol1nLLM",
+      "commits": 5
+    },
+    {
+      "repo": "ol1n.now",
+      "commits": 5
+    },
+    {
+      "repo": "ComfyUI-Custom-SPARK",
+      "commits": 2
+    },
+    {
+      "repo": "Distribution",
+      "commits": 2
+    },
+    {
+      "repo": "DuolingoCards",
+      "commits": 2
+    },
+    {
+      "repo": "MangaPrompts",
+      "commits": 2
+    },
+    {
+      "repo": "FineTuneGallery",
+      "commits": 1
+    }
+  ],
+  "new_repos": [
+    "puff"
+  ],
+  "top_subjects": [
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-09-06",
+      "sha": "b3ff173e24",
+      "subject": "Stop rebuilding the terrain colliders every frame, and stop double-simulating bullets on clients"
+    },
+    {
+      "repo": "Kiran",
+      "date": "2026-09-06",
+      "sha": "dfaeb16f53",
+      "subject": "v3.2.1: iOS release veze dSYM k IPA"
+    },
+    {
+      "repo": "video-stack",
+      "date": "2026-09-01",
+      "sha": "1e45a4283f",
+      "subject": "fix: delka v vypisu z duration_s (concat posila 30 fps, ne m[fps])"
+    },
+    {
+      "repo": "puff",
+      "date": "2026-09-06",
+      "sha": "028713625e",
+      "subject": "Game Center leaderboards, one per environment"
+    },
+    {
+      "repo": "WorldLibraryProject",
+      "date": "2026-09-06",
+      "sha": "f8be0d2a18",
+      "subject": "fix(rag): práh na useknutou větu je absolutní, ne poměrný"
+    },
+    {
+      "repo": "UGCFactory",
+      "date": "2026-09-02",
+      "sha": "bf5a48054b",
+      "subject": "Weight the mesh through a coarse proxy, and make the choice switchable"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-08-31",
+      "sha": "d111dce3ca",
+      "subject": "feat(scripts): cf-access.sh — Access aplikace a service tokeny z příkazové řádky"
+    },
+    {
+      "repo": "Ol1nLLM",
+      "date": "2026-09-02",
+      "sha": "276cf1f1c6",
+      "subject": "Release 1.15.0"
+    },
+    {
+      "repo": "ol1n.now",
+      "date": "2026-09-05",
+      "sha": "08a69fb980",
+      "subject": "Doodlebugs gallery: projectiles and the explosion strips"
+    },
+    {
+      "repo": "ComfyUI-Custom-SPARK",
+      "date": "2026-09-02",
+      "sha": "1cedfd5afe",
+      "subject": "feat(printbase): SealMeshTunnels — zavre tunely alpha wrappingem"
+    },
+    {
+      "repo": "Distribution",
+      "date": "2026-09-04",
+      "sha": "c3ed80e030",
+      "subject": "gitignore: keep Unity licence files out"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-09-04",
+      "sha": "a272df5c7d",
+      "subject": "chore(release): 2.2.3"
+    },
+    {
+      "repo": "MangaPrompts",
+      "date": "2026-09-02",
+      "sha": "fe06108b9b",
+      "subject": "fix(tgbot): size the render deadline per scene, report failures in chat"
+    },
+    {
+      "repo": "FineTuneGallery",
+      "date": "2026-09-03",
+      "sha": "e3ddbe78ce",
+      "subject": "fix: detail obrázku padal na 500 — Scan zaostal za SELECTem o tři sloupce"
+    },
+    {
+      "repo": "doodlebugs-revival",
+      "date": "2026-09-06",
+      "sha": "2ba39c3985",
+      "subject": "Warm-up bot: an AI plane that flies the empty lobby"
+    }
+  ]
+}
