@@ -27,6 +27,7 @@ type Config struct {
 	Until      time.Time // inclusive (end of day)
 	Workers    int
 	Force      bool     // ignore the repo@HEAD cache
+	D4File     string   // harvest/d4.yaml: Ol1n's D4 decisions
 	OwnAuthors []string // lowercase name fragments of Ol1n and his agents (OWN_AUTHORS in .env)
 }
 

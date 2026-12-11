@@ -41,7 +41,12 @@ func loadPrivateNames(c Config) ([]*regexp.Regexp, []string, error) {
 	}
 	var res []*regexp.Regexp
 	var names []string
-	for _, n := range strings.Fields(string(b)) {
+	all := strings.Fields(string(b))
+	// D4-excluded public repos are treated like private ones from here on.
+	if d4, err := LoadD4(c); err == nil {
+		all = append(all, d4.Excluded...)
+	}
+	for _, n := range all {
 		// Whole word, case-insensitive; '-' and '_' count as word characters in repo names.
 		res = append(res, regexp.MustCompile(`(?i)(^|[^A-Za-z0-9_-])`+regexp.QuoteMeta(n)+`($|[^A-Za-z0-9_-])`))
 		names = append(names, n)

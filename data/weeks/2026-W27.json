@@ -2,22 +2,21 @@
   "week": "2026-W27",
   "from": "2026-06-29",
   "to": "2026-07-05",
-  "commits": 132,
-  "sweep_commits": 61,
+  "commits": 145,
+  "sweep_commits": 46,
   "sweeps": [
     "2026-06-30T17Z: 17 rep, „docs: add CLAUDE.md“",
     "2026-07-02T15Z: 8 rep, „fix(macos): network.client entitlement for outbound HTTP; bump v2.0.1“",
-    "2026-07-03T07Z: 8 rep, „Build macOS/Linux release, not debug“",
-    "2026-07-03T13Z: 8 rep, „.gitignore“"
+    "2026-07-03T07Z: 8 rep, „Build macOS/Linux release, not debug“"
   ],
   "active_repos": [
     {
-      "repo": "Ol1nLLM",
+      "repo": "DuolingoCards",
       "commits": 19
     },
     {
-      "repo": "DuolingoCards",
-      "commits": 18
+      "repo": "Ol1nLLM",
+      "commits": 19
     },
     {
       "repo": "ol1n.now",
@@ -25,11 +24,11 @@
     },
     {
       "repo": "genealogy-matriky",
-      "commits": 13
+      "commits": 17
     },
     {
       "repo": "Kiran",
-      "commits": 11
+      "commits": 13
     },
     {
       "repo": "SwypeKids",
@@ -40,12 +39,12 @@
       "commits": 10
     },
     {
-      "repo": "PoetryStream",
-      "commits": 8
+      "repo": "MirrorBooth",
+      "commits": 10
     },
     {
-      "repo": "MirrorBooth",
-      "commits": 7
+      "repo": "PoetryStream",
+      "commits": 8
     },
     {
       "repo": "AiStack",
@@ -60,6 +59,10 @@
       "commits": 2
     },
     {
+      "repo": "MangaPrompts",
+      "commits": 2
+    },
+    {
       "repo": "BioDefenseRogue",
       "commits": 1
     },
@@ -68,15 +71,19 @@
       "commits": 1
     },
     {
-      "repo": "MangaPrompts",
-      "commits": 1
-    },
-    {
       "repo": "Ol1nSuperApp",
       "commits": 1
     },
     {
       "repo": "OrbitronTactics",
+      "commits": 1
+    },
+    {
+      "repo": "PMTracker",
+      "commits": 1
+    },
+    {
+      "repo": "XProfileBooster",
       "commits": 1
     },
     {
@@ -121,16 +128,16 @@
   ],
   "top_subjects": [
     {
+      "repo": "DuolingoCards",
+      "date": "2026-07-03",
+      "sha": "8872284458",
+      "subject": "fix"
+    },
+    {
       "repo": "Ol1nLLM",
       "date": "2026-07-03",
       "sha": "cf9204e1ba",
       "subject": "Silence experimental-coroutine hard error on Windows release"
-    },
-    {
-      "repo": "DuolingoCards",
-      "date": "2026-07-03",
-      "sha": "1a97e79c1e",
-      "subject": "Build Windows release, not debug"
     },
     {
       "repo": "ol1n.now",
@@ -163,16 +170,16 @@
       "subject": "ci(linux): add GStreamer dev libs (audioplayers_linux) to golden"
     },
     {
+      "repo": "MirrorBooth",
+      "date": "2026-07-03",
+      "sha": "a26778adea",
+      "subject": "fix shader"
+    },
+    {
       "repo": "PoetryStream",
       "date": "2026-07-03",
       "sha": "a96725f2cb",
       "subject": "Silence experimental-coroutine hard error on Windows release"
-    },
-    {
-      "repo": "MirrorBooth",
-      "date": "2026-07-03",
-      "sha": "a2db9d99af",
-      "subject": "fix(ios): stop shader-filter memory growth that jetsam-killed the app"
     },
     {
       "repo": "AiStack",
@@ -195,8 +202,8 @@
     {
       "repo": "MangaPrompts",
       "date": "2026-07-03",
-      "sha": "356f03c4d2",
-      "subject": "comfyui migrace"
+      "sha": "571d108265",
+      "subject": "cmake"
     },
     {
       "repo": "OrbitronTactics",
@@ -205,10 +212,10 @@
       "subject": "ci+icon: new launcher icon; com.ol1n.orbitronTactics; golden workflows"
     },
     {
-      "repo": "doodlebugs-revival",
-      "date": "2026-06-29",
-      "sha": "2105100ea1",
-      "subject": "ci: fix Android signing via OpenSSL PEM + switch iOS to macos-latest"
+      "repo": "PMTracker",
+      "date": "2026-07-03",
+      "sha": "874f1c3e01",
+      "subject": ".gitignore"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "week": "2026-W29",
   "from": "2026-07-13",
   "to": "2026-07-19",
-  "commits": 25,
+  "commits": 24,
   "sweep_commits": 0,
   "active_repos": [
     {
@@ -39,10 +39,6 @@
     },
     {
       "repo": "SwypeKids",
-      "commits": 1
-    },
-    {
-      "repo": "jasservis",
       "commits": 1
     }
   ],
@@ -113,12 +109,6 @@
       "subject": "fix(android): move MainActivity to com.ol1n.SwypeKids package"
     },
     {
-      "repo": "jasservis",
-      "date": "2026-07-17",
-      "sha": "203effa766",
-      "subject": "feat: add TOP firma 2025 badge next to header logo"
-    },
-    {
       "repo": "DoggioWars",
       "date": "2026-07-15",
       "sha": "aa01723d79",
@@ -147,6 +137,12 @@
       "date": "2026-07-19",
       "sha": "21ae71e27a",
       "subject": "chore: bump v1.0.6"
+    },
+    {
+      "repo": "FineTuneGallery",
+      "date": "2026-07-19",
+      "sha": "9718026749",
+      "subject": "FINETUNE gallery v1 — rating platform + kohya LoRA pipeline for Ol1nLLM"
     }
   ]
 }

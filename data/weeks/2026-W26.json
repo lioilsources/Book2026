@@ -2,7 +2,7 @@
   "week": "2026-W26",
   "from": "2026-06-22",
   "to": "2026-06-28",
-  "commits": 112,
+  "commits": 110,
   "sweep_commits": 0,
   "active_repos": [
     {
@@ -31,10 +31,6 @@
     },
     {
       "repo": "Distribution",
-      "commits": 2
-    },
-    {
-      "repo": "jasservis",
       "commits": 2
     },
     {
@@ -97,12 +93,6 @@
       "subject": "docs: add DoodlebugsRevival to app overview table"
     },
     {
-      "repo": "jasservis",
-      "date": "2026-06-23",
-      "sha": "734461f6b9",
-      "subject": "fix: correct favicon MIME type and add Organization JSON-LD for Google search logo"
-    },
-    {
       "repo": "BiPolarMonitor",
       "date": "2026-06-24",
       "sha": "8b81d84363",
@@ -143,6 +133,12 @@
       "date": "2026-06-28",
       "sha": "b3b2201c5f",
       "subject": "feat: larger fonts + Orbitron for default skin + themed HealthBar labels"
+    },
+    {
+      "repo": "MirrorBooth",
+      "date": "2026-06-26",
+      "sha": "28a0219eda",
+      "subject": "ci: derive team ID from provisioning profile, add CODE_SIGN_IDENTITY to archive"
     }
   ]
 }

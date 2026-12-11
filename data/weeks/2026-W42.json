@@ -2,7 +2,7 @@
   "week": "2026-W42",
   "from": "2026-10-12",
   "to": "2026-10-18",
-  "commits": 255,
+  "commits": 248,
   "sweep_commits": 0,
   "active_repos": [
     {
@@ -36,10 +36,6 @@
     {
       "repo": "Webtoon",
       "commits": 8
-    },
-    {
-      "repo": "jasservis",
-      "commits": 7
     },
     {
       "repo": "LiveCode",
@@ -162,12 +158,6 @@
       "subject": "Kids stories end with choices; creature tag prompt; editor UI fixes"
     },
     {
-      "repo": "jasservis",
-      "date": "2026-10-17",
-      "sha": "6e02f76be8",
-      "subject": "fix: self-host the Ubuntu font instead of loading it from Google Fonts (#8)"
-    },
-    {
       "repo": "LiveCode",
       "date": "2026-10-17",
       "sha": "c44e1a612e",
@@ -202,6 +192,12 @@
       "date": "2026-10-15",
       "sha": "34bec18417",
       "subject": "chore(release): bump version to 2.17.2"
+    },
+    {
+      "repo": "ApifySandbox",
+      "date": "2026-10-18",
+      "sha": "8b053e33af",
+      "subject": "README: drop LAN address of the LLM endpoint"
     }
   ]
 }

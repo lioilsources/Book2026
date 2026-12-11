@@ -2,7 +2,7 @@
   "week": "2026-W49",
   "from": "2026-11-30",
   "to": "2026-12-06",
-  "commits": 917,
+  "commits": 914,
   "sweep_commits": 35,
   "sweeps": [
     "2026-12-01T03Z: 9 rep, „1.5c: vydání appky řemeslníka (TestFlight, Firebase), ikona, soukromí (#11)“",
@@ -73,10 +73,6 @@
     {
       "repo": "Distribution",
       "commits": 4
-    },
-    {
-      "repo": "jasservis",
-      "commits": 3
     },
     {
       "repo": "AiStack",

@@ -1,0 +1,18 @@
+# D4 decisions on public repos flagged by data/d4_review.md (KNIHA_PLAN §2, D4).
+# excluded: dropped at the `repos` step, so nothing about them is collected or written.
+# approved: may appear in the book; d4_review.md shows them ticked.
+decided: 2026-12-11
+excluded:
+  - jasservis
+approved:
+  - ApifySandbox
+  - Chess4Princesses
+  - ComfyUI-Custom-SPARK
+  - DuolingoCards
+  - Kaceny
+  - Kiran
+  - MangaPrompts
+  - Ol1nTelemetry
+  - Pass
+  - pico8-hollow-vibe
+  - storyteller

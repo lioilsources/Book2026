@@ -2,16 +2,12 @@
   "week": "2026-W24",
   "from": "2026-06-08",
   "to": "2026-06-14",
-  "commits": 59,
+  "commits": 46,
   "sweep_commits": 0,
   "active_repos": [
     {
       "repo": "Kiran",
       "commits": 16
-    },
-    {
-      "repo": "jasservis",
-      "commits": 13
     },
     {
       "repo": "DuolingoCards",
@@ -38,21 +34,12 @@
       "commits": 1
     }
   ],
-  "new_repos": [
-    "jasservis"
-  ],
   "top_subjects": [
     {
       "repo": "Kiran",
       "date": "2026-06-14",
       "sha": "7fba9a8775",
       "subject": "ci: fix iOS build — remove --simulator flag (no runtime on macos-15)"
-    },
-    {
-      "repo": "jasservis",
-      "date": "2026-06-11",
-      "sha": "b2f6e47e1f",
-      "subject": "cleanup: remove WP polyfills, reCAPTCHA; upgrade og:/JSON-LD to HTTPS"
     },
     {
       "repo": "DuolingoCards",
@@ -97,12 +84,6 @@
       "subject": "test: replace untestable widget test with placeholder"
     },
     {
-      "repo": "jasservis",
-      "date": "2026-06-11",
-      "sha": "78837e92ab",
-      "subject": "fix: kontakt page missing \u003c/div\u003e for row wrapping contacts+form"
-    },
-    {
       "repo": "DuolingoCards",
       "date": "2026-06-13",
       "sha": "754cdc58e5",
@@ -131,6 +112,18 @@
       "date": "2026-06-14",
       "sha": "a864fde469",
       "subject": "ci: fix analyzer warnings to unblock tag release"
+    },
+    {
+      "repo": "DuolingoCards",
+      "date": "2026-06-13",
+      "sha": "4c1e81aa8b",
+      "subject": "animals-insects: E2E tuning artifacts (5 images + transcripts + sidecar)"
+    },
+    {
+      "repo": "AiStack",
+      "date": "2026-06-14",
+      "sha": "59c3fb3c2a",
+      "subject": "llm: fix dev startup — lower gpu-memory-utilization, cap max-model-len"
     }
   ]
 }

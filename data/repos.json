@@ -162,7 +162,7 @@
   {
     "name": "Book2026",
     "created_at": "2026-12-11T07:45:14Z",
-    "pushed_at": "2026-12-11T08:00:11Z",
+    "pushed_at": "2026-12-11T09:55:21Z",
     "language": "Go",
     "description": "Kniha Rok ohnivého koně (soukromé do vydání)",
     "url": "https://github.com/lioilsources/Book2026",
@@ -360,7 +360,7 @@
   {
     "name": "GTT",
     "created_at": "2026-11-21T15:46:01Z",
-    "pushed_at": "2026-12-11T09:36:46Z",
+    "pushed_at": "2026-12-11T10:17:17Z",
     "language": "Dart",
     "description": "Grand Theft Turbo – hra na výšku ovládaná jedním palcem: ježdění po skutečných městech (Flutter + webový klient v Babylon.js)",
     "url": "https://github.com/lioilsources/GTT",
@@ -400,15 +400,6 @@
     "description": "Demo migrace heliograf.org na GitHub Pages: LASCO C3 viewer se snímky z NASA (není ostrý web)",
     "url": "https://github.com/lioilsources/heliograf-demo",
     "default_branch": "main"
-  },
-  {
-    "name": "jasservis",
-    "created_at": "2026-06-11T09:25:13Z",
-    "pushed_at": "2026-12-10T22:02:52Z",
-    "language": "HTML",
-    "description": "J\u0026S servis – statický web",
-    "url": "https://github.com/lioilsources/jasservis",
-    "default_branch": "master"
   },
   {
     "name": "Kaceny",
@@ -874,7 +865,7 @@
   {
     "name": "status-collector",
     "created_at": "2026-07-03T09:48:12Z",
-    "pushed_at": "2026-12-11T09:36:56Z",
+    "pushed_at": "2026-12-11T10:08:02Z",
     "language": "Go",
     "url": "https://github.com/lioilsources/status-collector",
     "default_branch": "main"
@@ -891,7 +882,7 @@
   {
     "name": "storyteller",
     "created_at": "2026-09-25T11:53:26Z",
-    "pushed_at": "2026-12-10T19:48:37Z",
+    "pushed_at": "2026-12-11T10:17:58Z",
     "language": "Dart",
     "url": "https://github.com/lioilsources/storyteller",
     "default_branch": "master"

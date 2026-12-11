@@ -159,7 +159,7 @@ func runTier0(cmd string, args []string) error {
 	c := harvest.Config{
 		Owner: envOr("GH_OWNER", "lioilsources"), ReposRoot: os.Getenv("REPOS_ROOT"),
 		CloneCache: envOr("CLONE_CACHE", "run/clones"), DataDir: "data", RunDir: "run", BookDir: "book",
-		Detectors: "harvest/detectors.yaml", Since: s, Until: u, Workers: *workers, Force: *force,
+		Detectors: "harvest/detectors.yaml", D4File: "harvest/d4.yaml", Since: s, Until: u, Workers: *workers, Force: *force,
 	}
 	for _, a := range strings.Split(os.Getenv("OWN_AUTHORS"), ",") {
 		if a = strings.ToLower(strings.TrimSpace(a)); a != "" {

@@ -2,7 +2,7 @@
   "week": "2026-W46",
   "from": "2026-11-09",
   "to": "2026-11-15",
-  "commits": 417,
+  "commits": 416,
   "sweep_commits": 71,
   "sweeps": [
     "2026-11-13T01Z: 8 rep, „Android Gradle Plugin 9.1.1 pro aktuální Flutter“",
@@ -140,10 +140,6 @@
     },
     {
       "repo": "UGCMarket",
-      "commits": 1
-    },
-    {
-      "repo": "jasservis",
       "commits": 1
     }
   ],

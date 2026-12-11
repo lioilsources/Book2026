@@ -2,7 +2,7 @@
   "week": "2026-W41",
   "from": "2026-10-05",
   "to": "2026-10-11",
-  "commits": 224,
+  "commits": 222,
   "sweep_commits": 0,
   "active_repos": [
     {
@@ -67,10 +67,6 @@
     },
     {
       "repo": "CuteKidFonts",
-      "commits": 2
-    },
-    {
-      "repo": "jasservis",
       "commits": 2
     }
   ],

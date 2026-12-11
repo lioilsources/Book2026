@@ -174,7 +174,6 @@ date,repo,commits,sweep_commits,source
 2026-06-10,DuolingoCards,1,0,github
 2026-06-10,Kiran,1,0,github
 2026-06-11,DuolingoCards,2,0,github
-2026-06-11,jasservis,13,0,github
 2026-06-12,BiPolarMonitor,6,0,github
 2026-06-12,Kiran,2,0,github
 2026-06-13,AiStack,2,0,github
@@ -185,12 +184,10 @@ date,repo,commits,sweep_commits,source
 2026-06-14,DuolingoCards,1,0,github
 2026-06-14,Kiran,5,0,github
 2026-06-15,DuolingoCards,5,0,github
-2026-06-15,jasservis,2,0,github
 2026-06-16,AiStack,4,0,github
 2026-06-16,DuolingoCards,1,0,github
 2026-06-17,AiStack,1,0,github
 2026-06-17,DuolingoCards,1,0,github
-2026-06-17,jasservis,7,0,github
 2026-06-18,DuolingoCards,5,0,github
 2026-06-18,Kiran,1,0,github
 2026-06-18,PMTracker,1,0,github
@@ -200,7 +197,6 @@ date,repo,commits,sweep_commits,source
 2026-06-22,Ol1nLLM,12,0,github
 2026-06-23,Kiran,3,0,github
 2026-06-23,Ol1nLLM,2,0,github
-2026-06-23,jasservis,2,0,github
 2026-06-24,AiStack,2,0,github
 2026-06-24,BiPolarMonitor,1,0,github
 2026-06-24,DuolingoCards,1,0,github
@@ -272,20 +268,19 @@ date,repo,commits,sweep_commits,source
 2026-07-02,SwypeKids,0,2,github
 2026-07-02,ol1n.now,4,0,github
 2026-07-03,BioDefenseRogue,1,0,github
-2026-07-03,DuolingoCards,1,2,github
+2026-07-03,DuolingoCards,2,1,github
 2026-07-03,EduRAG,1,0,github
-2026-07-03,Kiran,5,4,github
-2026-07-03,MangaPrompts,1,1,github
-2026-07-03,MirrorBooth,4,4,github
+2026-07-03,Kiran,7,2,github
+2026-07-03,MangaPrompts,2,0,github
+2026-07-03,MirrorBooth,7,1,github
 2026-07-03,Ol1nLLM,2,1,github
 2026-07-03,Ol1nSuperApp,1,0,github
-2026-07-03,PMTracker,0,1,github
+2026-07-03,PMTracker,1,0,github
 2026-07-03,PoetryStream,2,1,github
 2026-07-03,SwypeKids,2,1,github
-2026-07-03,XProfileBooster,0,1,github
+2026-07-03,XProfileBooster,1,0,github
 2026-07-03,doodlebugs-revival,0,1,github
-2026-07-03,genealogy-matriky,9,4,github
-2026-07-03,jasservis,0,2,github
+2026-07-03,genealogy-matriky,13,0,github
 2026-07-03,ol1n.now,4,1,github
 2026-07-03,status-collector,1,0,github
 2026-07-04,genealogy-matriky,4,0,github
@@ -308,7 +303,6 @@ date,repo,commits,sweep_commits,source
 2026-07-15,Ol1nLLM,1,0,github
 2026-07-16,MirrorBooth,1,0,github
 2026-07-17,Ol1nLLM,2,0,github
-2026-07-17,jasservis,1,0,github
 2026-07-18,SwypeKids,1,0,github
 2026-07-19,FineTuneGallery,3,0,github
 2026-07-19,Ol1nLLM,4,0,github
@@ -675,7 +669,6 @@ date,repo,commits,sweep_commits,source
 2026-10-09,storyteller,1,0,github
 2026-10-10,AiStack,1,0,github
 2026-10-10,Ol1nLLM,2,0,github
-2026-10-10,jasservis,1,0,github
 2026-10-10,ol1nplay,1,0,github
 2026-10-10,sneberg.cz,1,0,github
 2026-10-10,storyteller,7,0,github
@@ -683,7 +676,6 @@ date,repo,commits,sweep_commits,source
 2026-10-11,HandWrittenStickers,15,0,github
 2026-10-11,Ol1nLLM,2,0,github
 2026-10-11,PromoClown,4,0,github
-2026-10-11,jasservis,1,0,github
 2026-10-11,ol1n.now,6,0,github
 2026-10-11,ol1nplay,7,0,github
 2026-10-11,sneberg.cz,1,0,github
@@ -701,12 +693,10 @@ date,repo,commits,sweep_commits,source
 2026-10-13,DuolingoCards,4,0,github
 2026-10-13,HandWrittenStickers,6,0,github
 2026-10-13,Ol1nLLM,3,0,github
-2026-10-13,jasservis,1,0,github
 2026-10-13,ol1n.now,2,0,github
 2026-10-13,puff,3,0,github
 2026-10-13,status-collector,1,0,github
 2026-10-14,PromoClown,5,0,github
-2026-10-14,jasservis,3,0,github
 2026-10-14,puff,2,0,github
 2026-10-14,terrareality,24,0,github
 2026-10-15,BioDefenseRogue,11,0,github
@@ -728,7 +718,6 @@ date,repo,commits,sweep_commits,source
 2026-10-17,LiveCode,6,0,github
 2026-10-17,PMTracker,2,0,github
 2026-10-17,Webtoon,6,0,github
-2026-10-17,jasservis,3,0,github
 2026-10-17,ol1n.now,4,0,github
 2026-10-17,terrareality,1,0,github
 2026-10-18,ApifySandbox,3,0,github
@@ -746,7 +735,6 @@ date,repo,commits,sweep_commits,source
 2026-10-20,Hajanek,6,0,github
 2026-10-20,PMTracker,1,0,github
 2026-10-20,hajanek-content,1,0,github
-2026-10-20,jasservis,3,0,github
 2026-10-20,ol1n.now,7,0,github
 2026-10-20,terrareality,5,0,github
 2026-10-21,BiPolarMonitor,1,0,github
@@ -758,7 +746,6 @@ date,repo,commits,sweep_commits,source
 2026-10-21,Sample16,1,0,github
 2026-10-21,Webtoon,2,0,github
 2026-10-21,hajanek-content,1,0,github
-2026-10-21,jasservis,7,0,github
 2026-10-21,ol1n.now,5,0,github
 2026-10-22,BiPolarMonitor,0,1,github
 2026-10-22,DuolingoCards,0,3,github
@@ -769,7 +756,6 @@ date,repo,commits,sweep_commits,source
 2026-10-22,PMTracker,0,1,github
 2026-10-22,Sample16,0,1,github
 2026-10-22,Webtoon,0,1,github
-2026-10-22,jasservis,3,0,github
 2026-10-23,AiStack,8,0,github
 2026-10-23,BioDefenseRogue,1,0,github
 2026-10-23,ChrestysSkatepark,9,0,github
@@ -778,7 +764,6 @@ date,repo,commits,sweep_commits,source
 2026-10-23,FotballSimulator,1,0,github
 2026-10-23,Webtoon,4,0,github
 2026-10-23,doodlebugs-revival,8,0,github
-2026-10-23,jasservis,12,0,github
 2026-10-24,AiStack,4,0,github
 2026-10-24,ApifySandbox,1,0,github
 2026-10-24,Webtoon,15,0,github
@@ -802,7 +787,6 @@ date,repo,commits,sweep_commits,source
 2026-10-26,Ol1nLLM,3,0,github
 2026-10-26,PoetryStream,3,0,github
 2026-10-26,SwypeKids,5,0,github
-2026-10-26,jasservis,4,0,github
 2026-10-26,ol1n.now,1,0,github
 2026-10-26,puff,3,0,github
 2026-10-26,storyteller,5,0,github
@@ -863,14 +847,12 @@ date,repo,commits,sweep_commits,source
 2026-11-02,Restyler,4,0,github
 2026-11-02,ThePill,1,0,github
 2026-11-02,agenttune,2,0,github
-2026-11-02,jasservis,5,0,github
 2026-11-03,Kiran,1,0,github
 2026-11-03,PartyCockpit,3,0,github
 2026-11-03,PromoHub,1,0,github
 2026-11-03,Restyler,1,0,github
 2026-11-03,Translator,1,0,github
 2026-11-03,Webtoon,7,0,github
-2026-11-03,jasservis,1,0,github
 2026-11-03,ol1n.now,4,0,github
 2026-11-03,puff,1,0,github
 2026-11-03,tmobile-sandbox,1,0,github
@@ -909,7 +891,6 @@ date,repo,commits,sweep_commits,source
 2026-11-06,agenttune,3,1,github
 2026-11-06,behanek,2,3,github
 2026-11-06,doodlebugs-revival,0,2,github
-2026-11-06,jasservis,0,1,github
 2026-11-06,ol1n.now,6,6,github
 2026-11-06,puff,2,2,github
 2026-11-06,tmobile-sandbox,2,4,github
@@ -926,7 +907,6 @@ date,repo,commits,sweep_commits,source
 2026-11-07,Webtoon,6,1,github
 2026-11-07,behanek,2,1,github
 2026-11-07,hajanek-content,0,1,github
-2026-11-07,jasservis,3,0,github
 2026-11-07,ol1n.now,8,4,github
 2026-11-07,puff,5,0,github
 2026-11-07,storyteller-content,2,0,github
@@ -949,7 +929,6 @@ date,repo,commits,sweep_commits,source
 2026-11-08,Webtoon,25,0,github
 2026-11-08,doodlebugs-revival,2,0,github
 2026-11-08,hajanek-content,1,0,github
-2026-11-08,jasservis,1,0,github
 2026-11-08,ol1n.now,1,0,github
 2026-11-08,puff,2,0,github
 2026-11-08,tmobile-sandbox,7,0,github
@@ -1048,7 +1027,6 @@ date,repo,commits,sweep_commits,source
 2026-11-15,StoreMetrics,2,1,github
 2026-11-15,Webtoon,4,3,github
 2026-11-15,behanek,0,1,github
-2026-11-15,jasservis,1,0,github
 2026-11-15,puff,0,1,github
 2026-11-15,storyteller,0,1,github
 2026-11-15,storyteller-content,0,1,github
@@ -1124,7 +1102,6 @@ date,repo,commits,sweep_commits,source
 2026-11-17,chatbridge,0,2,github
 2026-11-17,genealogy-matriky,0,2,github
 2026-11-17,hajanek-content,0,2,github
-2026-11-17,jasservis,0,2,github
 2026-11-17,ol1n.now,18,5,github
 2026-11-17,ol1n_store_kit,0,1,github
 2026-11-17,ol1nplay,0,2,github
@@ -1260,7 +1237,6 @@ date,repo,commits,sweep_commits,source
 2026-11-23,WorldLibraryProject,6,0,github
 2026-11-23,behanek,0,1,github
 2026-11-23,doodlebugs-revival,0,2,github
-2026-11-23,jasservis,2,0,github
 2026-11-23,ol1n.now,5,1,github
 2026-11-24,Astro,1,0,github
 2026-11-24,Chess4Princesses,10,1,github
@@ -1286,18 +1262,15 @@ date,repo,commits,sweep_commits,source
 2026-11-25,Ol1nLLM,3,0,github
 2026-11-25,OrbitronTactics,5,0,github
 2026-11-25,RymoMat,2,0,github
-2026-11-25,jasservis,11,0,github
 2026-11-26,Chess4Princesses,1,0,github
 2026-11-26,Kitchen,1,0,github
 2026-11-26,Ol1nLLM,1,0,github
 2026-11-26,PromoClown,1,0,github
-2026-11-26,jasservis,4,0,github
 2026-11-27,Chess4Princesses,3,0,github
 2026-11-27,GTT,25,0,github
 2026-11-27,Ol1nLLM,6,0,github
 2026-11-27,Papanek,1,0,github
 2026-11-27,PromoClown,4,0,github
-2026-11-27,jasservis,5,0,github
 2026-11-27,ol1n.now,6,0,github
 2026-11-27,ol1n_platform_kit,1,0,github
 2026-11-28,Alchymio,5,2,github
@@ -1320,7 +1293,6 @@ date,repo,commits,sweep_commits,source
 2026-11-28,WorldLibraryProject,5,2,github
 2026-11-28,agenttune,0,1,github
 2026-11-28,behanek,1,0,github
-2026-11-28,jasservis,1,0,github
 2026-11-28,ol1n.now,1,0,github
 2026-11-28,ol1n_platform_kit,6,3,github
 2026-11-28,rymomat-packs,1,0,github
@@ -1374,7 +1346,6 @@ date,repo,commits,sweep_commits,source
 2026-12-02,MegaJob,7,0,github
 2026-12-02,Naproti,10,1,github
 2026-12-02,Naproti-content,3,1,github
-2026-12-02,jasservis,1,0,github
 2026-12-02,ol1n.now,5,1,github
 2026-12-02,storyteller,10,0,github
 2026-12-02,storyteller-content,1,1,github
@@ -1386,7 +1357,6 @@ date,repo,commits,sweep_commits,source
 2026-12-03,GTT,4,0,github
 2026-12-03,Kiran,2,0,github
 2026-12-03,Ol1nLLM,1,0,github
-2026-12-03,jasservis,1,0,github
 2026-12-03,storyteller,3,0,github
 2026-12-04,BabylonWars,2,0,github
 2026-12-04,Commander,4,0,github
@@ -1412,7 +1382,6 @@ date,repo,commits,sweep_commits,source
 2026-12-06,Papanek,1,0,github
 2026-12-06,Rozhledna,1,0,github
 2026-12-06,doodlebugs-revival,4,0,github
-2026-12-06,jasservis,1,0,github
 2026-12-06,ol1n_liveops,1,0,github
 2026-12-07,GTT,272,0,github
 2026-12-07,Kiran,1,0,github
@@ -1446,9 +1415,11 @@ date,repo,commits,sweep_commits,source
 2026-12-10,Rozhledna,3,0,github
 2026-12-10,TradingBot,1,0,github
 2026-12-10,WorldLibraryProject,2,0,github
+2026-12-10,storyteller,2,0,github
 2026-12-10,storyteller-content,2,0,github
 2026-12-11,BabylonWars,4,0,github
-2026-12-11,Book2026,4,0,github
-2026-12-11,GTT,52,0,github
+2026-12-11,Book2026,5,0,github
+2026-12-11,GTT,58,0,github
 2026-12-11,callcenter-synth,5,0,github
 2026-12-11,linka,5,0,github
+2026-12-11,storyteller,1,0,github

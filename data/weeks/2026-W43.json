@@ -2,7 +2,7 @@
   "week": "2026-W43",
   "from": "2026-10-19",
   "to": "2026-10-25",
-  "commits": 191,
+  "commits": 166,
   "sweep_commits": 10,
   "sweeps": [
     "2026-10-22T09Z: 8 rep, „Merge pull request #1 from lioilsources/release-pipeline“"
@@ -11,10 +11,6 @@
     {
       "repo": "Webtoon",
       "commits": 39
-    },
-    {
-      "repo": "jasservis",
-      "commits": 25
     },
     {
       "repo": "AiStack",
@@ -120,12 +116,6 @@
       "subject": "Studio gamebook graph editor: GET/PUT /gamebooks (graph.yaml as ordered JSON, checked like an export, drawn nodes kept),…"
     },
     {
-      "repo": "jasservis",
-      "date": "2026-10-23",
-      "sha": "585448e663",
-      "subject": "Adresa v hlavičce na mobilu jen „Statenice – Černý Vůl“"
-    },
-    {
       "repo": "AiStack",
       "date": "2026-10-25",
       "sha": "505a3351f1",
@@ -202,6 +192,12 @@
       "date": "2026-10-23",
       "sha": "a0783abc24",
       "subject": "CLAUDE.md: add AudioScanner and Skatepark to the app table"
+    },
+    {
+      "repo": "Kitchen",
+      "date": "2026-10-21",
+      "sha": "81b77c41ca",
+      "subject": "Bundle id com.ol1n.predavka_display"
     }
   ]
 }

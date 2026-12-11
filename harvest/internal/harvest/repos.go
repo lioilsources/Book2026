@@ -10,6 +10,8 @@ import (
 	"sort"
 	"strings"
 	"time"
+
+	"gopkg.in/yaml.v3"
 )
 
 // Repo is one public, non-fork repository in the book window.
@@ -77,13 +79,19 @@ func Repos(ctx context.Context, c Config) error {
 		return fmt.Errorf("parse gh output: %w", err)
 	}
 	kept, private := FilterRepos(all, c.Since)
+	d4, err := LoadD4(c)
+	if err != nil {
+		return err
+	}
+	var dropped int
+	kept, dropped = d4.Apply(kept)
 	if err := writeJSON(filepath.Join(c.DataDir, "repos.json"), kept); err != nil {
 		return err
 	}
 	if err := os.WriteFile(filepath.Join(c.DataDir, "private_names.txt"), []byte(strings.Join(private, "\n")+"\n"), 0o600); err != nil {
 		return err
 	}
-	slog.Info("repos", "total", len(all), "kept", len(kept), "private_skipped", len(private))
+	slog.Info("repos", "total", len(all), "kept", len(kept), "private_skipped", len(private), "d4_excluded", dropped)
 	return nil
 }
 
@@ -93,4 +101,52 @@ func LoadRepos(c Config) ([]Repo, error) {
 		return nil, fmt.Errorf("load repos.json (run `bookharvest repos` first): %w", err)
 	}
 	return rs, nil
+}
+
+// D4 holds Ol1n's decisions about flagged public repos (harvest/d4.yaml).
+type D4 struct {
+	Decided  string   `yaml:"decided"`
+	Excluded []string `yaml:"excluded"`
+	Approved []string `yaml:"approved"`
+}
+
+func LoadD4(c Config) (D4, error) {
+	var d D4
+	b, err := os.ReadFile(c.D4File)
+	if os.IsNotExist(err) || c.D4File == "" {
+		return d, nil
+	}
+	if err != nil {
+		return d, err
+	}
+	if err := yaml.Unmarshal(b, &d); err != nil {
+		return d, fmt.Errorf("%s: %w", c.D4File, err)
+	}
+	return d, nil
+}
+
+func (d D4) has(list []string, name string) bool {
+	for _, x := range list {
+		if strings.EqualFold(x, name) {
+			return true
+		}
+	}
+	return false
+}
+
+func (d D4) IsExcluded(name string) bool { return d.has(d.Excluded, name) }
+func (d D4) IsApproved(name string) bool { return d.has(d.Approved, name) }
+
+// Apply drops excluded repos.
+func (d D4) Apply(rs []Repo) ([]Repo, int) {
+	out := rs[:0]
+	n := 0
+	for _, r := range rs {
+		if d.IsExcluded(r.Name) {
+			n++
+			continue
+		}
+		out = append(out, r)
+	}
+	return out, n
 }

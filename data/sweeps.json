@@ -281,80 +281,6 @@
     ]
   },
   {
-    "hour": "2026-07-03T13Z",
-    "repos": 8,
-    "commits": 15,
-    "subjects": [
-      ".gitignore",
-      "Fix: koncové mezery v IN (inline komentáře v Makefile) + test na reálná data",
-      "Fix: pre-flight nezastavuj na neznámém modelu (jen na TrOCR)",
-      "Matriky: stahovač skenů + strukturovaná OCR extrakce",
-      "Merge pull request #15 from lioilsources/claude/3d-immersion-2d-gameplay-fx5kx6"
-    ],
-    "members": [
-      {
-        "repo": "DuolingoCards",
-        "sha": "88722844582c666e6e9e8b1b6bdb5cd98b31f827"
-      },
-      {
-        "repo": "genealogy-matriky",
-        "sha": "4c760f60b82daab3782df9c7d38373d1483e7c4c"
-      },
-      {
-        "repo": "genealogy-matriky",
-        "sha": "16d01c7b8b758e02038c62d9d312e2c72a263368"
-      },
-      {
-        "repo": "genealogy-matriky",
-        "sha": "9e05e96e53f3e510c1b93609c6f657fe66e16bfd"
-      },
-      {
-        "repo": "genealogy-matriky",
-        "sha": "ea877b69aabe9900ffe178b7ce7adf2be91b863b"
-      },
-      {
-        "repo": "jasservis",
-        "sha": "ae5198abce9f0362e50b71134beda33f9a84f0ea"
-      },
-      {
-        "repo": "jasservis",
-        "sha": "6d64c9bafb59f5433caaa9371257b62a89cd70ef"
-      },
-      {
-        "repo": "Kiran",
-        "sha": "ce54149d9b93ce9fe82de5acb1801b8cd3d4d2e3"
-      },
-      {
-        "repo": "Kiran",
-        "sha": "d6ba108f0317783154f7d83c588c3422a345cb5b"
-      },
-      {
-        "repo": "MangaPrompts",
-        "sha": "571d108265561976124154c96ad888410f145307"
-      },
-      {
-        "repo": "MirrorBooth",
-        "sha": "fc3d37d6351a7995f4fe303e2bc8a41bfa417fdb"
-      },
-      {
-        "repo": "MirrorBooth",
-        "sha": "9a9a5fa52c8b2ccc3ae2600813e6315a9d40e386"
-      },
-      {
-        "repo": "MirrorBooth",
-        "sha": "a26778adea236651df90d0fde258f2c428ac37ec"
-      },
-      {
-        "repo": "PMTracker",
-        "sha": "874f1c3e012486bf91fea6796baacae5262bf450"
-      },
-      {
-        "repo": "XProfileBooster",
-        "sha": "6331cb6663af24ad02c99b9ff73d2c9c56ba3120"
-      }
-    ]
-  },
-  {
     "hour": "2026-10-22T09Z",
     "repos": 8,
     "commits": 10,
@@ -528,14 +454,14 @@
   },
   {
     "hour": "2026-11-06T14Z",
-    "repos": 9,
-    "commits": 17,
+    "repos": 8,
+    "commits": 16,
     "subjects": [
       "Pages: ‹e-mail› as the contact address",
       "Merge pull request #12 from lioilsources/chore/business-email",
-      "Merge pull request #121 from lioilsources/codex/finalni-integrace-118-120-20261105",
       "Merge pull request #26 from lioilsources/chore/business-email",
-      "Merge pull request #3 from lioilsources/chore/business-email"
+      "Merge pull request #3 from lioilsources/chore/business-email",
+      "Merge pull request #4 from lioilsources/chore/business-email"
     ],
     "members": [
       {
@@ -561,10 +487,6 @@
       {
         "repo": "Hajanek",
         "sha": "4473c4bbc7eeb09aa128608fe4681acfe1da07a4"
-      },
-      {
-        "repo": "jasservis",
-        "sha": "e43720088db6b1d2ef70605ef241ad504a8be9f5"
       },
       {
         "repo": "Kiran",
@@ -1202,8 +1124,8 @@
   },
   {
     "hour": "2026-11-17T12Z",
-    "repos": 64,
-    "commits": 74,
+    "repos": 63,
+    "commits": 73,
     "subjects": [
       "chore(conventions): align repo with shared conventions",
       "chore(conventions): add CLAUDE.md, settings and gitignore block",
@@ -1331,10 +1253,6 @@
       {
         "repo": "HandWrittenStickers",
         "sha": "15dbcf9062776b746b79661408822b152ee9566b"
-      },
-      {
-        "repo": "jasservis",
-        "sha": "ed9ce101cdd84e7a9eb47fc612f741f3beaa6165"
       },
       {
         "repo": "Kaceny",
@@ -1512,8 +1430,8 @@
   },
   {
     "hour": "2026-11-17T21Z",
-    "repos": 63,
-    "commits": 66,
+    "repos": 62,
+    "commits": 65,
     "subjects": [
       "Merge pull request #1 from lioilsources/chore/conventions",
       "Merge pull request #2 from lioilsources/chore/conventions",
@@ -1633,10 +1551,6 @@
       {
         "repo": "HandWrittenStickers",
         "sha": "e936c1c1bbb161a869c31db654953049e268fe6a"
-      },
-      {
-        "repo": "jasservis",
-        "sha": "c23bd5853455ad2413fae87af4518be0c576610f"
       },
       {
         "repo": "Kaceny",

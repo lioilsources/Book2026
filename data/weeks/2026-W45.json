@@ -2,11 +2,11 @@
   "week": "2026-W45",
   "from": "2026-11-02",
   "to": "2026-11-08",
-  "commits": 317,
-  "sweep_commits": 85,
+  "commits": 307,
+  "sweep_commits": 84,
   "sweeps": [
     "2026-11-06T09Z: 9 rep, „Add BestBet (in development) (#48)“",
-    "2026-11-06T14Z: 9 rep, „Pages: ‹e-mail› as the contact address“",
+    "2026-11-06T14Z: 8 rep, „Pages: ‹e-mail› as the contact address“",
     "2026-11-07T14Z: 10 rep, „CI: exclude the HUD goldens (Mac-rendered)“",
     "2026-11-08T20Z: 8 rep, „CLAUDE.md: add PMTracker to the app table“"
   ],
@@ -53,10 +53,6 @@
     },
     {
       "repo": "Kaceny",
-      "commits": 10
-    },
-    {
-      "repo": "jasservis",
       "commits": 10
     },
     {
@@ -214,12 +210,6 @@
       "subject": "All-packs bundle: one $4.99 product unlocks every paid pack"
     },
     {
-      "repo": "jasservis",
-      "date": "2026-11-07",
-      "sha": "3ac3040707",
-      "subject": "Oprava uzavření atributu href stylopisu v 86 stránkách [skip ci]"
-    },
-    {
       "repo": "ThePill",
       "date": "2026-11-08",
       "sha": "1ca75d0528",
@@ -236,6 +226,12 @@
       "date": "2026-11-08",
       "sha": "f8a11bedba",
       "subject": "screenshots: tap the sea by its title in the shot's language"
+    },
+    {
+      "repo": "behanek",
+      "date": "2026-11-07",
+      "sha": "8471a2ef0b",
+      "subject": "Pages: privacy, support and landing page on GitHub Pages"
     }
   ]
 }

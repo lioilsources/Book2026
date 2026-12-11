@@ -361,9 +361,13 @@ func writeFirstSeen(c Config, all []*RepoData) error {
 var d4Keywords = regexp.MustCompile(`(?i)\b(pro klient\S*|klientsk\S* (?:práce|zakázk\S*|projekt\S*|web\S*)|for (?:a |my |our )?clients?\b|client (?:work|project)|na zakázku|zakázk\S* pro|pro firmu|for a friend|pro kamarád\S*|fan[- ]?(?:game|made|art)|remake|clone of|klon (?:hry|appky|aplikace)|inspired by|inspirovan\S*|podle hry|port of|unofficial|neoficiáln\S*|pokémon|pokemon|super mario|zelda|minecraft|tetris|nintendo|disney|lego|marvel|star wars|harry potter|hollow knight|duolingo)`)
 
 func writeD4Review(c Config, all []*RepoData) error {
+	d4, err := LoadD4(c)
+	if err != nil {
+		return err
+	}
 	var b strings.Builder
 	b.WriteString("# D4 review: klientské práce a cizí koncepty ve veřejných repech\n\n")
-	b.WriteString("Heuristika nad popisem repa, README a plány (klíčová slova). Zaškrtni repa, která **smí** do knihy;\n")
+	b.WriteString("Heuristika nad popisem repa, README a plány (klíčová slova). Zaškrtnutá repa **smí** do knihy (rozhodnutí v `harvest/d4.yaml`);\n")
 	b.WriteString("nezaškrtnutá kniha vynechá. Repa bez nálezu jsou schválená implicitně.\n\n")
 	n := 0
 	for _, d := range all {
@@ -415,11 +419,19 @@ func writeD4Review(c Config, all []*RepoData) error {
 			hits = hits[:4]
 		}
 		n++
-		fmt.Fprintf(&b, "- [ ] **%s** — %s\n", d.Repo.Name, truncRunes(d.Repo.Description, 100))
+		box := "[ ]"
+		if d4.IsApproved(d.Repo.Name) {
+			box = "[x]"
+		}
+		fmt.Fprintf(&b, "- %s **%s** — %s\n", box, d.Repo.Name, truncRunes(d.Repo.Description, 100))
 		for _, h := range hits {
 			fmt.Fprintf(&b, "  - %s\n", h)
 		}
 	}
 	fmt.Fprintf(&b, "\nNálezů: %d z %d rep.\n", n, len(all))
+	if d4.Decided != "" {
+		fmt.Fprintf(&b, "\nRozhodnutí Ol1na %s (`harvest/d4.yaml`): zaškrtnutá repa schválena; %d vyřazeno (nesbírá se a scrub hlídá jejich jména).\n",
+			d4.Decided, len(d4.Excluded))
+	}
 	return os.WriteFile(filepath.Join(c.DataDir, "d4_review.md"), []byte(b.String()), 0o644)
 }

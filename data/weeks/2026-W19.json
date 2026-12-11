@@ -40,14 +40,14 @@
   ],
   "first_tech": [
     {
-      "id": "caddy",
-      "label": "Caddy",
+      "id": "plan-md",
+      "label": "Plán v Markdownu (*_PLAN.md)",
       "repo": "BiPolarMonitor",
       "date": "2026-05-07T10:39:55+02:00"
     },
     {
-      "id": "plan-md",
-      "label": "Plán v Markdownu (*_PLAN.md)",
+      "id": "caddy",
+      "label": "Caddy",
       "repo": "BiPolarMonitor",
       "date": "2026-05-07T10:39:55+02:00"
     }

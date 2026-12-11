@@ -19,12 +19,6 @@
   ],
   "first_tech": [
     {
-      "id": "cmake",
-      "label": "CMake",
-      "repo": "DuolingoCards",
-      "date": "2026-01-18T12:28:05+01:00"
-    },
-    {
       "id": "flutter",
       "label": "Flutter",
       "repo": "DuolingoCards",
@@ -33,6 +27,12 @@
     {
       "id": "xcode",
       "label": "Xcode projekt",
+      "repo": "DuolingoCards",
+      "date": "2026-01-18T12:28:05+01:00"
+    },
+    {
+      "id": "cmake",
+      "label": "CMake",
       "repo": "DuolingoCards",
       "date": "2026-01-18T12:28:05+01:00"
     }

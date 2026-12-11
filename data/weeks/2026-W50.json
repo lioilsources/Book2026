@@ -2,12 +2,12 @@
   "week": "2026-W50",
   "from": "2026-12-07",
   "to": "2026-12-13",
-  "commits": 574,
+  "commits": 584,
   "sweep_commits": 0,
   "active_repos": [
     {
       "repo": "GTT",
-      "commits": 467
+      "commits": 473
     },
     {
       "repo": "BabylonWars",
@@ -30,6 +30,10 @@
       "commits": 8
     },
     {
+      "repo": "Book2026",
+      "commits": 5
+    },
+    {
       "repo": "callcenter-synth",
       "commits": 5
     },
@@ -39,10 +43,6 @@
     },
     {
       "repo": "AiStack",
-      "commits": 4
-    },
-    {
-      "repo": "Book2026",
       "commits": 4
     },
     {
@@ -67,6 +67,10 @@
     },
     {
       "repo": "ol1n.now",
+      "commits": 3
+    },
+    {
+      "repo": "storyteller",
       "commits": 3
     },
     {
@@ -123,8 +127,8 @@
     {
       "repo": "GTT",
       "date": "2026-12-11",
-      "sha": "85dd10cdb7",
-      "subject": "art: Buenos Aires – 25 postcards, 8 photo spots, 30 NPC portraits (style P, L40S batch cities8)"
+      "sha": "f7ed5070b3",
+      "subject": "shared: feed vectors pending in both clients until v3 lands (F-022 wip)"
     },
     {
       "repo": "BabylonWars",
@@ -157,6 +161,12 @@
       "subject": "Record Olin's section 15 decisions and renumber PSP wave to UC33-UC39"
     },
     {
+      "repo": "Book2026",
+      "date": "2026-12-11",
+      "sha": "61cbcc4f8e",
+      "subject": "F1a: bookharvest Tier 0 over GitHub"
+    },
+    {
       "repo": "callcenter-synth",
       "date": "2026-12-11",
       "sha": "213f1206d6",
@@ -173,12 +183,6 @@
       "date": "2026-12-09",
       "sha": "e03499a20a",
       "subject": "fix(audio): pin six for coqui-tts in the XTTS image"
-    },
-    {
-      "repo": "Book2026",
-      "date": "2026-12-11",
-      "sha": "6c19e1d706",
-      "subject": "STATUS: repo is public"
     },
     {
       "repo": "Kiran",
