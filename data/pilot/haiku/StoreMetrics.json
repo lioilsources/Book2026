@@ -1,0 +1,107 @@
+{
+  "repo": "StoreMetrics",
+  "one_liner": "Denní sběr metrik App Store a Google Play do Postgresu na domácím serveru.",
+  "kid_liner": "Každý den si program tiše zapíše, kolik lidí si stáhlo naše appky.",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-14",
+    "last": "2026-11-19",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Go",
+    "Postgres",
+    "Docker Compose",
+    "Caddy",
+    "Makefile",
+    "systemd"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-14",
+      "sha": "36ebda71b3",
+      "what": "První commit: daily App Store + Google Play metrics collector (19 souborů).",
+      "why_interesting": "Vznik celého projektu jako jedné Go binárky spouštěné timerem."
+    },
+    {
+      "date": "2026-11-15",
+      "sha": "046939f833",
+      "what": "Měření: příjemce událostí (protokol v1), klíče, uchování a report (#1), 35 souborů.",
+      "why_interesting": "Druhá služba vedle collectoru: anonymní telemetrie z appek do téže databáze, s přísnými pravidly bez IP a bez trvalých identifikátorů."
+    },
+    {
+      "date": "2026-11-15",
+      "sha": "ac94c8b824",
+      "what": "deploy: set the tunnel origin via TUNNEL_URL (#3).",
+      "why_interesting": "Nasazení příjmu za Cloudflare tunel s adresou řízenou proměnnou prostředí."
+    },
+    {
+      "date": "2026-11-19",
+      "sha": "605e3c3cd5",
+      "what": "Prodeje Google Play a metriky webů z Cloudflare (#5), 9 souborů.",
+      "why_interesting": "Rozšíření sběru o prodeje z Play a o webové analytiky z Cloudflare."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Postgres",
+    "Docker Compose",
+    "systemd timery",
+    "Cloudflare API a tunely",
+    "App Store Connect a Google Play reporting"
+  ],
+  "toolkit_used": [
+    "Claude (Co-Authored-By v 5 commitech)"
+  ],
+  "toolkit_born": [],
+  "fails": [
+    {
+      "date": "2026-11-15",
+      "sha": "34cefb6f2e",
+      "what": "deploy: raise caddy memory limit to 48 MB (#4) — limit paměti pro Caddy musel být zvýšen."
+    }
+  ],
+  "playable": {
+    "kind": "none",
+    "hint": null
+  },
+  "snippet_candidates": [
+    {
+      "path": "internal/telemetry/protocol.go",
+      "why": "Vynucení protokolu v1 (validace app, názvů, relací, času a vlastností) v jednom souboru."
+    },
+    {
+      "path": "internal/db/db.go",
+      "why": "Práce s Postgresem, nejčastěji měněný soubor v databázové vrstvě."
+    },
+    {
+      "path": "deploy/docker-compose.yml",
+      "why": "Kompozice databáze a telemetrických služeb pod profilem, čtyři úpravy."
+    }
+  ],
+  "quotes": [
+    "Měření: příjemce událostí (protokol v1), klíče, uchování a report (#1)",
+    "deploy: raise caddy memory limit to 48 MB (#4)",
+    "Prodeje Google Play a metriky webů z Cloudflare (#5)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl limit paměti pro Caddy zvýšen na 48 MB (kde nastal problém)? Podklady neuvádějí motivaci.",
+    "Jaký je účel anonymní telemetrie z appek nad rámec popisu v README? Motivace není v podkladech.",
+    "Jaký je cíl projektu pro dashboard (kdo a k čemu CSV export používá)? Není uvedeno.",
+    "Proč byla appka lexify (a další appky v apps.yaml) zahrnuta do sběru? Podklady neobsahují záměr.",
+    "Stav appek v obchodě: README uvádí, že některé appky ještě nejsou vydané, ale nepřiřazuje je ke konkrétním názvům."
+  ],
+  "confidence": 0.7,
+  "_meta": {
+    "backend": "claude-cli",
+    "model": "haiku",
+    "bundle_sha256": "c22d9009bdb0e6a870ebed47e33f34e61948103536d710dd15ffe58df5a0b75f",
+    "created": "2026-12-11T10:52:56Z",
+    "attempts": 1,
+    "in_tokens": 4967,
+    "out_tokens": 1324,
+    "seconds": 7.322330917
+  }
+}

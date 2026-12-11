@@ -1,0 +1,252 @@
+{
+  "2025-W52": {
+    "hash": "91197f99a8abdeb1",
+    "model": "haiku",
+    "summary": "V repozitáři doodlebugs-revival proběhly v týdnu 2025-W52 tři commity: nejprve úprava, která zpřístupnila hru pro dva hráče na lokálních desktopech, poté dotykové ovládání a dynamická kamera a nakonec pokus o iOS build."
+  },
+  "2026-W01": {
+    "hash": "16d3d1613ec7c0b0",
+    "model": "haiku",
+    "summary": "Za týden 2026-W01 proběhla v repozitáři doodlebugs-revival všechna zaznamenaná práce, přičemž poprvé se objevila technologie Android. Práce se soustředila na opravy viditelnosti mraků a časovače na klientovi, přidání HUD s rychlostí, skóre a časem a přepnutí ovládání gyroskopem z osy Y na X."
+  },
+  "2026-W02": {
+    "hash": "b29991ec14d8cf0c",
+    "model": "haiku",
+    "summary": "Ve Týdnu 2026-W02 probíhal vývoj repozitáře doodlebugs-revival, kde se řešily ovladače, podpora lokálního multiplayeru a HUD a přidal se systém vizuálních efektů letadel. Gamepady byly přesunuty na Unity Input System a přidána podpora DualShock pro mobily."
+  },
+  "2026-W03": {
+    "hash": "0eb0a6bb396516fa",
+    "model": "haiku",
+    "summary": "Týden 2026-W03 byl především věnován repozitáři doodlebugs-revival, kde proběhla úprava obrysů hráčů, náhodné respawny letadel za oblaky s odloženou frontou, kompaktnější HUD se řazením podle statistik a limit 20 síťových hráčů. Nově vznikl repozitář DuolingoCards, ve kterém se pracovalo na procházení historie a inicializaci iOS buildu."
+  },
+  "2026-W04": {
+    "hash": "57719de0a7836878",
+    "model": "haiku",
+    "summary": "Během týdne 2026-W04 pracoval autor na repozitáři DuolingoCards, kde upravil zobrazení karet a rozpoznávání gest, přidal balíček s 50 zvířaty a zprovoznil AI backend pro překlady a obrázky. Poprvé se zde objevila technologie nákupy v aplikaci, zavedená spolu s backendem balíčků."
+  },
+  "2026-W05": {
+    "hash": "4d7ea535ae5f8820",
+    "model": "haiku",
+    "summary": "V týdnu 2026-W05 proběhlo v repozitáři DuolingoCards sedm commitů, které přidaly balíčky s 50 zvířaty v angličtině, 50 plemeny koček a psů a mapou hlavních měst se vlajkami z Wikipedie. Dále byl optimalizován generátor kvůli úspoře tokenů, přidán generátor kvízů, vylepšen UX a zavedeno nekonečné zobrazování karet."
+  },
+  "2026-W06": {
+    "hash": "b4f3ac2781bfd0a3",
+    "model": "haiku",
+    "summary": "Během týdne 2026-W06 se pracovalo především na hře OrbitronTactics, kde vznikla fáze 1 s lokálním režimem pro dva hráče, fáze 2 s animacemi a červenými indikátory ohrožených figur a fáze 3 s transportní vrstvou a multiplayerem přes Supabase. Souběžně probíhaly úpravy repozitáře HandWrittenStickers, včetně nového mobilního základu a matice Laurinky."
+  },
+  "2026-W07": {
+    "hash": "6d1462f4e2bf0905",
+    "model": "haiku",
+    "summary": "Ve 2026-W07 pokračovaly práce na projektech HandWrittenStickers, doodlebugs-revival, go-twitter-follower, OrbitronTactics, katastr-p6, PoetryStream a DuolingoCards a vznikla repa PoetryStream, go-twitter-follower a katastr-p6, přičemž katastr-p6 přinesl první použití Dockeru a Docker Compose. Hlavní přírůstky byly alignment nástroj pro glyfy, parallax systém v doodlebugs-revival, system tray v go-twitter-follower, fáze 2 a 3 v katastr-p6 a přepracování prohlížení v PoetryStream."
+  },
+  "2026-W08": {
+    "hash": "b96e998c3e5b5fc7",
+    "model": "haiku",
+    "summary": "Týden 2026-W08 pokračoval na repozitářích PoetryStream, go-twitter-follower a dalších; nově vznikla LeapDoctor, MangaPrompts a XProfileBooster. Největší objem práce směřoval do PoetryStream a go-twitter-follower, kde proběhlo přejmenování aplikací na Poesie Simona Clinae a XBoost."
+  },
+  "2026-W10": {
+    "hash": "83c0e9389971c294",
+    "model": "haiku",
+    "summary": "V týdnu 2026-W10 probíhal vývoj repozitáře Kiran, který zahrnoval port TyrianVB na Flutter/Flame pro Android a iOS a následné opravy a ladění herních mechanik podle VB6. Repozitář Kiran byl v tomto týdnu založen a měl 21 vlastních commitů."
+  },
+  "2026-W11": {
+    "hash": "29a4c369c5d07028",
+    "model": "haiku",
+    "summary": "Týden končil opravou desynchronizace klienta v doodlebugs-revival a zároveň vznikl nový repozitář SwypeKids s prvním commitem zaměřeným na skutečné swype chování. V doodlebugs-revival proběhla optimalizace běhu popředí, nahrazení PolygonCollider2D destruktibilním systémem dlaždic a úvodní úprava pozadí NYC s parallaxním popředím Central Parku."
+  },
+  "2026-W12": {
+    "hash": "0487fa7423658d08",
+    "model": "haiku",
+    "summary": "Ve Kiranu proběhla většina práce týdne: opravy výkonu a poškození, shadery, gamepad a landscape režim, skin systém s dvanácti skiny. Nově vznikl repozitář DoggioWars (Lua, úvodní commit AeroWars Phase 1), jeden commit přibyl i do doodlebugs-revival."
+  },
+  "2026-W13": {
+    "hash": "03b84979986cdf98",
+    "model": "haiku",
+    "summary": "Ve Kiranu se řešilo chvění animace lodí v blazing_lazers, gradius_v a tyrian_dos, škálování sprite podle původních VBA proporcí a přepracování ComCenter, zatímco v DoggioWars přibyla osa náklonu, oprava couvání a fáze 2 se zbraněmi, poškozením a respawnem. Repozitář Kiran zároveň získal shadery rozpadu, fragmentaci Voronoi a destrukční efekty, přešel na just_audio a opravil pád gamepadu."
+  },
+  "2026-W14": {
+    "hash": "ed1968881fa66f3a",
+    "model": "haiku",
+    "summary": "Týden 2026-W14 přinesl nová repozitáře EduRAG a ProcreationWeb, kde se poprvé objevil Astro a EduRAG dostal dvoufázovou architekturu parse-all→SQL filter. Hromadně se napříč osmi repozitáři přidala dokumentace (README, CHANGELOG, GALLERY) a aktivně se pracovalo také na Kiranu, doodlebugs-revival a DoggioWars."
+  },
+  "2026-W15": {
+    "hash": "43e3696b49b782b8",
+    "model": "haiku",
+    "summary": "Za týden 2026-W15 vznikla nová repa Ol1nLLM, v níž probíhaly opravy chyb Androidu a CI workflow pro manuální release. Práce pokračovaly v doodlebugs-revival, PoetryStream a Kiran, kde se upravovaly build skripty, verze z git tagů a GitHub Actions."
+  },
+  "2026-W16": {
+    "hash": "10e38eaa719a8ef1",
+    "model": "haiku",
+    "summary": "Během týdne 2026-W16 se nejvíce pracovalo na repozitáři PoetryStream (10 commitů), kde se opravovala ikona aplikace, odsazení básní v listu BÁSNĚ a pád AssetManifest.json na Flutter 3.22+. Dále přibyla nová repa ComfyUI-Custom-SPARK, Ol1nSuperApp, WorldLibraryProject a mornings a v repozitářích Ol1nLLM, EduRAG a ComfyUI-Custom-SPARK pokračovaly CI/CD workflowy, kompatibilní záplaty pro Trellis2 a práce na datasetu."
+  },
+  "2026-W17": {
+    "hash": "992e3f6910dc13f1",
+    "model": "haiku",
+    "summary": "Během týdne 2026-W17 pracoval autor hlavně na aplikaci PoetryStream, kde opravoval pád při startu, Android release build, ikony a Privacy Policy stránku. Ve stejném období vznikla nová aplikace MirrorBooth s real-time zrcadlem, tap-to-save fotkami a Android CI workflow, zatímco v Ol1nLLM přešel backend z Ollama na NIM/LiteLLM."
+  },
+  "2026-W18": {
+    "hash": "85f46e173cc821ce",
+    "model": "haiku",
+    "summary": "Týden 2026-W18 proběhl ve znamení vývoje v repozitáři MirrorBooth, kde vznikly real-time GLSL filtry (od tužky a komiksu po neon, CRT a 12 kreslených/anime filtrů), pipeline pro generování shaderů přes LangGraph, nahrávání videa po snímcích se zvukovými efekty a oprava iOS oprávnění a ukládání do galerie. Repozitář Ol1nLLM dostal markdown rendering, novou ikonu, opravu vstupu a sjednocený release workflow."
+  },
+  "2026-W19": {
+    "hash": "892dec0b3d2d63ad",
+    "model": "haiku",
+    "summary": "Týden 2026-W19 proběhl ve znamení oprav a CI workflow: BiPolarMonitor, nově založený a s Caddy poprvé použitý, dostal opravy lokalizace, validace a formátu odpovědi, zatímco PoetryStream, MirrorBooth, Kiran a Ol1nSuperApp dostaly GitHub Actions pro Android a iOS release. Ol1nLLM dostal persony a úpravy délky odpovědí a nové repo Sample16 přineslo první Flutter implementaci SMPL-16 samplera."
+  },
+  "2026-W20": {
+    "hash": "61cf3dd549e42a8c",
+    "model": "haiku",
+    "summary": "Týden 2026-W20 přinesl nové repo Ring, které dostalo procedurální 3D zlatý torus a SandboxPage pro offline testování fyziky, a aktivitu i v MirrorBooth, SwypeKids, BiPolarMonitor, Ol1nLLM a PoetryStream, kde se řešily opravy Androidu, sestavování vět, připojení NAS a SPARK a GitHub Pages. Napříč repozitáři proběhla i CI úprava čísla buildu."
+  },
+  "2026-W21": {
+    "hash": "17ca5a33398db7db",
+    "model": "haiku",
+    "summary": "Týden 2026-W21 přinesl nové repozitáře AiStack, DJfy a status-collector, přičemž DJfy bylo nejaktivnější s rozjetím Flutter aplikace DJ Deckify, opravami přehrávání a seekem a přechodem zdroje audia na Jamendo pro POC. Dále se pracovalo na BiPolarMonitor (první použití Firebase), Kiran (backend Qwen-Image vedle Grok) a na vzniku AiStack s LiteLLM."
+  },
+  "2026-W22": {
+    "hash": "abf2bfcbc37096e8",
+    "model": "haiku",
+    "summary": "Týden 2026-W22 přinesl aktivitu v repozitářích PoetryStream, AiStack a AukrofySimulation, kde vznikla nová aukční simulační platforma v Go a opravoval se Flutter kód, zatímco AiStack zavedl asynchronní frontu pro generování obrázků a Cloudflare Tunnel. Nově vznikla repa AiController, AukrofySimulation a Cloudify, přičemž Cloudify je monorepo pro UseNet archivaci a Gallerify."
+  },
+  "2026-W23": {
+    "hash": "2806ef589c3c5ffc",
+    "model": "haiku",
+    "summary": "Týden 2026-W23 proběhl ve znamení práce na obrazových generátorech: repozitář Kiran přešel na ComfyUI s Flux backendem a přegeneroval skiny, AiStack přepnul dev na Nemotron-3-Nano MoE a OCR na dh-unibe/trocr-kurrent. Ol1nLLM směřoval veškerou generaci přes ComfyUI, zatímco nová repa BioDefenseRogue, AiSwarmBattle a DotNetComfyStudio dostala první commity, a DJfy přidal stem filtry."
+  },
+  "2026-W24": {
+    "hash": "d26dbe130c2bc221",
+    "model": "haiku",
+    "summary": "Během týdne 2026-W24 se nejvíce pracovalo na repozitáři Kiran, kde se opravovalo iOS build a analyzer warnings před tag release, a na DuolingoCards, kde proběhl E2E tuning run pro animals-insects. Repozitář AiStack se věnoval ladění vývojového startu a překladovému stacku pro LLM, BiPolarMonitor nasadil Ring (Contact) jako webovou aplikaci na GitHub Pages."
+  },
+  "2026-W25": {
+    "hash": "e7d472001ecd4a5e",
+    "model": "haiku",
+    "summary": "DuolingoCards dostal nové balíčky ve třech fázích (ladění, překlady, generování obrázků) a CDN načítání obsahu pro škálování na 200+ balíčků. AiStack přehodil dev a lab modely, doladil timeouty a záložní směrování a sjednotil názvy; Kiran dostal pokus o opravu záře asteroidů a vznikl nový repozitář PMTracker, první verze time trackeru."
+  },
+  "2026-W26": {
+    "hash": "1d92daeae3f9fd61",
+    "model": "haiku",
+    "summary": "Týden 2026-W26 se nesl hlavně v práci na repozitářích DuolingoCards, Ol1nLLM a AiStack, kde přibyla marketingová stránka Lexify, asynchronní NIM Schnell a oprava healthcheck v gen-queue. Nově vznikl repozitář Distribution a dále přibyly lokální P2P coop funkce pro doodlebugs-revival a OrbitronTactics."
+  },
+  "2026-W27": {
+    "hash": "53e736e49bcec83d",
+    "model": "haiku",
+    "summary": "Týden 2026-W27 přinesl 145 vlastních commitů, nejaktivněji v repozitářích DuolingoCards, Ol1nLLM, ol1n.now, genealogy-matriky a Kiran; vznikla repa Kindlify, genealogy-matriky a ol1n.now a poprvé se objevily Lokalizace (.arb), Claude skilly, TypeScript a Vite. Během týdne proběhly tři hromadné zásahy napříč repozitáři, mimo jiné přidání CLAUDE.md a oprava macOS entitlementu."
+  },
+  "2026-W28": {
+    "hash": "55657f9374ad8bcc",
+    "model": "haiku",
+    "summary": "Týden 2026-W28 se nejvíce věnoval repozitáři doodlebugs-revival, kde se opravovala zjišťování zařízení NativeP2P, handshake Multipeer, opětovné připojování klientů a automatické podepisování pro iOS. Paralelně probíhala práce na genealogy-matriky, zejména na fine-tuningu modelu Qwen2.5-VL-7B a rozšiřování rodokmenu o sňatky dcer a přivdané větve."
+  },
+  "2026-W29": {
+    "hash": "26e6d15e75cccd67",
+    "model": "haiku",
+    "summary": "V týdnu 2026-W29 se nejvíce pracovalo na DoggioWars, Ol1nLLM a FineTuneGallery, které vzniklo jako nové repo se SvelteKitem a v poslední den týdne dostalo gallery v1 s LoRA pipeline. Dále proběhly úpravy v MirrorBooth, DJfy, Kindlify, OrbitronTactics, Sample16 a SwypeKids."
+  },
+  "2026-W30": {
+    "hash": "95fa239120946e5a",
+    "model": "haiku",
+    "summary": "Týden se nesl v hlavním proudu vývoje hraní a nástrojů: v Kiranu pokračovalo dodělávání assetů pro skiny, v DoggioWars přibyl nativní gamepad a rozšířený svět, v Ol1nLLM vznikl Image Studio s img2img přes depth ControlNet. Nově se objevilo repozitář Shopify, kde se opravovalo volání embeddings pro LiteLLM."
+  },
+  "2026-W31": {
+    "hash": "07b45471993fb64f",
+    "model": "haiku",
+    "summary": "Týden 2026-W31 přinesl vývoj hlavně v repozitářích Kiran, WorldLibraryProject, DoggioWars a video-stack, kde se objevily achievementy pro Game Center, opravy AI routeru a nové úpravy střihu. Nově vzniklo repozitáře LiveCode a MatchMatching a poprvé se použil fastlane pro vydávání v doodlebugs-revival."
+  },
+  "2026-W32": {
+    "hash": "1f389f04e116f7a6",
+    "model": "haiku",
+    "summary": "Týden 2026-W32 přinesl hlavně práci na repozitářích Kiran, video-stack a doodlebugs-revival, zatímco chatbridge dostal katalog DoggioWars a mod pro Luanti. Vznikla nová repa Poletuska a Ring, OrbitronTactics a SwypeKids dostaly build úpravy."
+  },
+  "2026-W33": {
+    "hash": "501b7c3e92b8876e",
+    "model": "haiku",
+    "summary": "Během týdne 2026-W33 byly nejaktivnějším repozitářem Kiran (29 commitů) a Ol1nLLM (25), který vydal verze v1.3.4 a v1.4.0 a přidal Image Studio s třemi SDXL modely. Repozitář Kiran dostal verzi v2.4.0 a nový formát uložení, DoggioWars se přejmenoval na samostatnou hru a vznikl nový repozitář pico8-hollow-vibe."
+  },
+  "2026-W34": {
+    "hash": "60e585180e1d5cbe",
+    "model": "haiku",
+    "summary": "Týden 2026-W34 přinesl nová repa MountainsSimulator a UGCFactory a nejvíce práce v Kiranu a UGCFactory, kde proběhla příprava SteamPipe deploye s opt-in hostingem coopu a Remesh při packování. Dále se pracovalo na Ol1nLLM (oprava Image Studia, bump v1.7.2), DuolingoCards (podklady pro Google Play), MountainsSimulator (rozšíření Beskyd) a AiStack (ověření SF3D na GB10)."
+  },
+  "2026-W35": {
+    "hash": "ca6212007faed859",
+    "model": "haiku",
+    "summary": "Týden přinesl 241 vlastních commitů, nejvíce v repozitářích video-stack (60), Ol1nLLM (41) a WorldLibraryProject (31). Práce zahrnovala vydání Ol1nLLM 1.13.1 a Kiran 2.8.3, DJfy 1.1.0, úpravy konvertoru videa v video-stack a UGCFactory, přepracování plánovače v WorldLibraryProject a opravy v BioDefenseRogue a MirrorBooth."
+  },
+  "2026-W36": {
+    "hash": "5a59e85b5adc1571",
+    "model": "haiku",
+    "summary": "Týden zahrnoval 242 vlastních commitů, nejvíce v doodlebugs-revival (73), Kiran (39) a video-stack (38). Vznikl nový repozitář puff, v němž přibyly Game Center žebříčky, a v doodlebugs-revival se mimo jiné opravovaly kolizní terény a přidal se warm-up bot."
+  },
+  "2026-W37": {
+    "hash": "e410738e76b2c48f",
+    "model": "haiku",
+    "summary": "Týden 2026-W37 přinesl nejvíce práce na MangaPrompts, OrbitronTactics a Ol1nLLM, kde proběhl release 1.18.0. Nově vznikla repa FotballSimulator (první použití Godot), Kittens, Mutants a PromoClown, zatímco WorldLibraryProject smazal data z library-chroma."
+  },
+  "2026-W38": {
+    "hash": "9374650bd670943b",
+    "model": "haiku",
+    "summary": "Týden 2026-W38 byl z velké části věnován práci na repozitářích Ol1nLLM, UGCFactory a MangaPrompts, zatímco nové repo been-here dostalo fázi 5 (rephoto). Opravovaly se zejména chyby v benchmarku, v masce vlasů a v zpracování výpadků ComfyUI, a přibyly on-screen ovládání v doodlebugs-revival."
+  },
+  "2026-W39": {
+    "hash": "8c2cc3506d291ec6",
+    "model": "haiku",
+    "summary": "Týden 2026-W39 probíhal napříč repozitáři video-stack, storyteller, Ol1nLLM, Kiran a dalšími, přičemž vznikla nová repa AudioScanner, Avatar a storyteller. Byla dokončena release pro Ol1nLLM 1.28.1, DuolingoCards a PoetryStream, do CI přibyl pipeline pro TestFlight a Firebase u AudioScanner a Flutter verze v been-here byla připnuta."
+  },
+  "2026-W40": {
+    "hash": "1f5d801572a8cd5e",
+    "model": "haiku",
+    "summary": "Týden přinesl 283 vlastních commitů, nejvíce v SwypeKids (70), WorldLibraryProject (37) a storyteller (36), a vznikla nová repa CuteKidFonts, MemeShorts, Ol1nDevBot a storyteller-content. Vyšla verze SwypeKids 2.9.2 a Kindlify 1.2.0, rozšířil se korpus storytelleru o vlnu 2 světového pokrytí a opravily se chyby například v AudioScanneru na iOS."
+  },
+  "2026-W41": {
+    "hash": "f101f058bfa40520",
+    "model": "haiku",
+    "summary": "Týden 2026-W41 přinesl 222 vlastních commitů, nejvíce v repozitářích storyteller, SwypeKids a Ol1nLLM. Nově vznikla repozitáře ol1nplay a sneberg.cz, a v storyteller proběhla výměna 18 ne-pohádek ve free desítkách za pohádky."
+  },
+  "2026-W42": {
+    "hash": "be313ab5006072b4",
+    "model": "haiku",
+    "summary": "Týden 2026-W42 přinesl 248 vlastních commitů, nejvíce v BioDefenseRogue (76) a terrareality (57), a vznikla nová repa ApifySandbox, Kitchen, Webtoon a terrareality. Práce pokrývala testy knihy a backoff připojení workeru v terrareality, Lexikon zdraví v ol1n.now, přípravu verzí pro Google Play u puff a Kiran a vydání 0.2.1 ol1nplay."
+  },
+  "2026-W43": {
+    "hash": "7ef85922da8d9baa",
+    "model": "haiku",
+    "summary": "Týden 2026-W43 přinesl nejvíce práce v repozitářích Webtoon, AiStack a Hajanek, kde vznikal editor gamebooků, hlídání běhu spark-brokeru a odpočítávání v úvodu aplikace. Nová repozitáře Chess4Princesses, ChrestysSkatepark, Hajanek, hajanek-content a webtoon-content se objevila a jeden hromadný zásah sjednotil 8 repozitářů merge požadavkem z release-pipeline."
+  },
+  "2026-W44": {
+    "hash": "012d0da169d97d42",
+    "model": "haiku",
+    "summary": "Týden 2026-W44 přinesl hlavně práci na repozitářích tmobile-sandbox (hotový bench Brýle na L40S), DJfy, Kiran, ol1n.now a SwypeKids, kde se řešily přípravy na App Store a Google Play, zásady ochrany soukromí a funkce party. Nově vznikla repozitáře Automatka, CeskyDabing, Kaceny, Papanek, Pass, PromoHub, Restyler, Translator, behanek, opencode-swarm a tmobile-sandbox."
+  },
+  "2026-W45": {
+    "hash": "d66eca076113aa16",
+    "model": "haiku",
+    "summary": "Týden přinesl čtyři nová repozitáře (BestBet, PartyCockpit, ThePill, agenttune), práci na BestBet M3 s živými kurzy, vydání Laptop v PartyCockpit a balíček všech placených sad v MirrorBooth a Kaceny. Hromadné zásahy napříč repozitáři upravily kontaktní adresu na Pages, CI a CLAUDE.md."
+  },
+  "2026-W46": {
+    "hash": "607a17d310310eac",
+    "model": "haiku",
+    "summary": "Týden 2026-W46 přinesl nejvíce práce na repozitářích Kiran, Webtoon, Ol1nLLM a AlienMatch, vzniklo osm nových repozitářů včetně DeepFakes a Ol1nTelemetry. Hromadné zásahy zahrnovaly aktualizaci Android Gradle Pluginu, opravy pipeline a doplnění ochrany soukromí a store odpovědí v 18 repozitářích."
+  },
+  "2026-W47": {
+    "hash": "fd552b82e1c506fc",
+    "model": "haiku",
+    "summary": "Nejvíce práce směřovalo do GTT a Astro, kde vznikla specifikace garáže v1 a texty obchodů, a založeno bylo osm nových repozitářů včetně Kosmomat a Rozhledna. Sweepy sjednotily konvence a aktualizovaly Flutter 3.50.x napříč repy, zatímco ol1n.now vydal chess4princesses v1.0.4 a BabylonWars dostal PWA bez ručního mazání cache."
+  },
+  "2026-W48": {
+    "hash": "80bc895f99309346",
+    "model": "haiku",
+    "summary": "Týden 2026-W48 přinesl především práci na repozitáři GTT, které mělo 560 commitů, a dalších aktivních projektech jako Ol1nLLM, Chess4Princesses nebo DuolingoCards. Vznikla nová repa Alchymio, MegaJob, ol1n_platform_kit a rymomat-packs; hromadné zásahy napříč repozitáři proběhly čtyřikrát."
+  },
+  "2026-W49": {
+    "hash": "ec42aebaf800c0ee",
+    "model": "haiku",
+    "summary": "Týden 2026-W49 přinesl 914 vlastních commitů, nejvíce v repozitáři GTT (486) a Naproti (232), a vznikla nová repa Commander, Naproti, Naproti-content a ol1n_liveops. Hromadné zásahy napříč repozitáři (35 commitů) se týkaly ikony aplikací a vydání appky řemeslníka, dále práce s reálným diskem v F2."
+  },
+  "2026-W50": {
+    "hash": "13e7858a549d48ce",
+    "model": "haiku",
+    "summary": "Nejvíce práce připadlo na repo GTT (473 commitů), kde se pracovalo na vektorech feedu ve sdíleném kódu klientů. Vznikla nová repa Book2026, PspData, TradingBot, callcenter-synth a linka, přičemž Book2026 poprvé využilo Quarto a Claude subagenty."
+  }
+}

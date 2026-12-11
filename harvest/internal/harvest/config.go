@@ -100,3 +100,5 @@ func truncRunes(s string, n int) string {
 	}
 	return string(r[:n]) + "…"
 }
+
+func parseTime(s string) (time.Time, error) { return time.Parse(time.RFC3339, s) }

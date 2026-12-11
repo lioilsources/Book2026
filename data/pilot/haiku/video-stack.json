@@ -1,0 +1,141 @@
+{
+  "repo": "video-stack",
+  "one_liner": "ComfyUI video stack na DGX Spark: Wan 2.2, LTX-2.3, workflow knihovna a benchmarky.",
+  "kid_liner": "Z jedné fotky vyrobím krátké animované video, které se hýbe a vypráví příběh.",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-07-31",
+    "last": "2026-11-17",
+    "active_weeks": 9
+  },
+  "stack": [
+    "Python",
+    "ComfyUI",
+    "Wan 2.2",
+    "LTX-2.3",
+    "MMAudio",
+    "RIFE",
+    "FLUX dev",
+    "PuLID",
+    "InsightFace",
+    "ffmpeg",
+    "Piper TTS",
+    "vLLM (Qwen3-4B-AWQ)",
+    "bash",
+    "systemd",
+    "cloudflared"
+  ],
+  "beats": [
+    {
+      "date": "2026-07-31",
+      "sha": "8f2a3df2e2",
+      "what": "První commit: audit prostředí (read-only), začátek fází projektu.",
+      "why_interesting": ""
+    },
+    {
+      "date": "2026-08-04",
+      "sha": "b6eb416f52",
+      "what": "Přidán validate.py, který ověřuje workflow proti běžícímu ComfyUI, a opraven, co nalezl.",
+      "why_interesting": "Chytá chyby, které jinak vyjdou až při zařazení do fronty."
+    },
+    {
+      "date": "2026-08-27",
+      "sha": "974766e461",
+      "what": "15s klip z jednoho obrázku řetězením I2V segmentů (beaty, handoff posledního snímku).",
+      "why_interesting": "Delší stopáž vzniká řetězem krátkých klipů navazujících na poslední snímek."
+    },
+    {
+      "date": "2026-08-31",
+      "sha": "485c72a0f5",
+      "what": "Verdikt k LTX-2.3: 6× rychlejší a se zvukem, ale identitu postavy neudrží; nasazen vedle Wan.",
+      "why_interesting": "Výsledek je zapsán jako rozhodnutí podložené měřením, ne jako jediný engine."
+    },
+    {
+      "date": "2026-09-22",
+      "sha": "82ab32e1cb",
+      "what": "Minutové anime příběhy ze záběrů a katalog deseti příběhů.",
+      "why_interesting": ""
+    }
+  ],
+  "skills": [
+    "návrh ComfyUI workflow",
+    "řetězení image-to-video segmentů",
+    "benchmarking na GPU",
+    "TTS a titulky",
+    "práce se systemd službami"
+  ],
+  "toolkit_used": [
+    "Claude (Co-Authored-By u 159 commitů)",
+    "CLAUDE.md"
+  ],
+  "toolkit_born": [
+    "validate.py",
+    "api2ui.py",
+    "bin/spark-video",
+    "chain.py",
+    "CLAUDE.md"
+  ],
+  "fails": [
+    {
+      "date": "2026-08-31",
+      "sha": "865270823a",
+      "what": "Přepis sekce oživení smazal drop_page_cache; vyvolal NameError v submit, který by shodil i serve.py."
+    },
+    {
+      "date": "2026-09-23",
+      "sha": "64b227646f",
+      "what": "Pole motion u záběru bylo bráno jako síla LoRA; rozbíjelo každý render."
+    },
+    {
+      "date": "2026-09-24",
+      "sha": "169ea9a002",
+      "what": "Vypravěčka vracela šum, protože --sentence-silence místo druhé věty dával špatný výsledek."
+    }
+  ],
+  "playable": {
+    "kind": "video",
+    "hint": "V appce Rozhýbat (Ol1nLLM Image Studio), nebo z Macu: bin/spark-video new \u003cnázev\u003e \u003cobrázek\u003e."
+  },
+  "snippet_candidates": [
+    {
+      "path": "api2ui.py",
+      "why": "Dopočítá UI formát workflow, aby šla otevřít ze sidebaru ComfyUI; --selftest ověřuje 25 z 25 workflow."
+    },
+    {
+      "path": "validate.py",
+      "why": "Ověřuje workflow proti běžícímu ComfyUI: neznámé nody, chybějící vstupy, hodnoty mimo nabídku."
+    },
+    {
+      "path": "bin/spark-video",
+      "why": "Ovládání celého řetězu renderu z Macu: nahrání, spuštění chain.py, stažení výsledku."
+    }
+  ],
+  "quotes": [
+    "docs(F3): verdikt — LTX 6x rychlejsi + zvuk, ale identitu neudrzi; nasadit vedle Wan, ne misto nej",
+    "fix(story): `motion` záběru je text, ne síla LoRA — rozbíjel každý render",
+    "chain: výsledné mp4 v 30 fps — 32 fps si iOS Fotky vynutí konvertovat a ta padá"
+  ],
+  "related": [
+    "Ol1nLLM Image Studio",
+    "AiStack (cloudflared path rule)",
+    "ads/kiran (30s reklama)"
+  ],
+  "open_questions": [
+    "Jaký byl záměr projektu (pro koho a k čemu) — podklady to neuvádějí?",
+    "Byla dokončena etapa E0 (měření anime na GPU) z plánu ANIME_STORY_PLAN.md? Ve stavu z 22. 9. stojí jako neproběhlá.",
+    "Jak dopadla identita postavy u příběhů po commitech z října a listopadu? Podklady obsahují jen commit z 12. 10. a 17. 11.",
+    "Proč byla mezi 27. 8. a 31. 8. vysoká aktivita (46 commitů 29. 8.) — šlo o jednu práci, nebo o více témat?"
+  ],
+  "confidence": 0.7,
+  "_meta": {
+    "backend": "claude-cli",
+    "model": "haiku",
+    "bundle_sha256": "919ad88473389bbc591444d38f04f8438e86a22ebf9075c0b0ed849ffdad0898",
+    "created": "2026-12-11T10:53:15Z",
+    "attempts": 1,
+    "in_tokens": 12231,
+    "out_tokens": 4153,
+    "seconds": 18.955336
+  }
+}

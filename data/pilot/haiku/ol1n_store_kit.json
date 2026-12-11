@@ -1,0 +1,68 @@
+{
+  "repo": "ol1n_store_kit",
+  "one_liner": "Sdílená knihovna pomocných funkcí pro obchody Ol1n Flutter aplikací.",
+  "kid_liner": "Sada hotových kousků, které si appky Ol1n půjčují, když chtějí lidi poprosit o hodnocení.",
+  "category": "nástroj",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-11-17",
+    "last": "2026-11-17",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Flutter",
+    "Dart"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-17",
+      "sha": "fb0373d9e1",
+      "what": "ol1n_store_kit 0.1.0: review prompt, store links, upsell card, install attribution (+240 −0)",
+      "why_interesting": "Jediný commit v podkladech; zakládá knihovnu s moduly pro výzvu k recenzi, odkazy do obchodů, upsell kartu a atribuci instalace."
+    }
+  ],
+  "skills": [],
+  "toolkit_used": [],
+  "toolkit_born": [
+    "ol1n_store_kit"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": null
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/src/review_policy.dart",
+      "why": "Název naznačuje pravidla, kdy se zobrazí výzva k recenzi."
+    },
+    {
+      "path": "test/policy_test.dart",
+      "why": "Jediný test v podkladech, pravděpodobně ověřuje právě review_policy."
+    }
+  ],
+  "quotes": [
+    "ol1n_store_kit 0.1.0: review prompt, store links, upsell card, install attribution"
+  ],
+  "related": [],
+  "open_questions": [
+    "Podklady obsahují jen 1 commit, takže schéma žádá 3–6 beats, ale nelze je doplnit bez vymyšlení; je k dispozici víc historie?",
+    "Jaký je skutečný stav: je knihovna už použitá v nějaké publikované appce, nebo je zatím jen prototyp?",
+    "Jaká je motivace založit knihovnu a proč právě těchto pět modulů? Podklady ji neuvádějí, proto why není vyplněné.",
+    "Které Ol1n Flutter aplikace knihovnu používají?",
+    "Commit nese Co-Authored-By Claude; má být v kartě uvedeno, co přesně Claude na tom dělal?",
+    "Patří do skills a toolkit_used nějaké konkrétní dovednosti nebo nástroje? Podklady je nerozebírají.",
+    "Co znamená tag v0.1.0 z hlediska vydání: byl balík publikován nebo je jen lokální?"
+  ],
+  "confidence": 0.6,
+  "_meta": {
+    "backend": "claude-cli",
+    "model": "haiku",
+    "bundle_sha256": "e1220fd33ab3814efa30130fc205b497d24a4604d9a55c011dbb6b6a18984ad7",
+    "created": "2026-12-11T10:52:40Z",
+    "attempts": 1,
+    "in_tokens": 1710,
+    "out_tokens": 2097,
+    "seconds": 11.686481875
+  }
+}

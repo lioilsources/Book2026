@@ -126,3 +126,31 @@ func TestAuthorKind(t *testing.T) {
 		}
 	}
 }
+
+func TestValidateCard(t *testing.T) {
+	commits := []Commit{
+		{SHA: "abcdef1234567890", Date: "2026-03-01T10:00:00+01:00", Subject: "Add flying ducks"},
+		{SHA: "bbbbbb1234567890", Date: "2026-03-02T10:00:00+01:00", Subject: "Fix score"},
+		{SHA: "cccccc1234567890", Date: "2026-03-03T10:00:00+01:00", Subject: "Release 1.0"},
+	}
+	c := &Card{Repo: "Kaceny", OneLiner: "Arkáda s kachnami.", KidLiner: "Střílíš kachny.", Category: "hra", Status: "v obchodě", Confidence: 0.7}
+	c.Playable.Kind = "store"
+	c.Beats = []Beat{{Date: "2026-03-01", SHA: "abcdef1234"}, {Date: "2026-03-02", SHA: "bbbbbb1234"}, {Date: "2026-03-03", SHA: "cccccc1234"}}
+	c.Quotes = []string{"„Add flying ducks“"}
+	if errs := ValidateCard(c, "Kaceny", commits); len(errs) != 0 {
+		t.Fatalf("valid card rejected: %v", errs)
+	}
+	c.Beats[0].Date = "2026-03-09"
+	c.Beats[1].SHA = "deadbeef00"
+	c.Quotes = append(c.Quotes, "Made up message")
+	c.Category = "game"
+	if errs := ValidateCard(c, "Kaceny", commits); len(errs) != 4 {
+		t.Fatalf("want 4 errors, got %v", errs)
+	}
+}
+
+func TestExtractJSON(t *testing.T) {
+	if got := extractJSON("```json\n{\"a\":1}\n```"); got != `{"a":1}` {
+		t.Fatal(got)
+	}
+}

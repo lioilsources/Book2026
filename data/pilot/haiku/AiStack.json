@@ -1,0 +1,132 @@
+{
+  "repo": "AiStack",
+  "one_liner": "Modulární AI inference stack: LLM, generování obrázků a hudby, OCR a správa GPU na SPARKu, v Go a Pythonu.",
+  "kid_liner": "Stavebnice počítačových mozků, které umí psát, kreslit, zpívat a číst rukopisy.",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-05-19",
+    "last": "2026-12-10",
+    "active_weeks": 22
+  },
+  "stack": [
+    "Go",
+    "Python",
+    "Docker",
+    "Docker Compose",
+    "Makefile",
+    "LiteLLM",
+    "vLLM"
+  ],
+  "beats": [
+    {
+      "date": "2026-05-19",
+      "sha": "1fb4bb3aa9",
+      "what": "Počáteční implementace ai-stack (+845 −0).",
+      "why_interesting": "Založení repozitáře, ze kterého vznikl celý pozdější stack."
+    },
+    {
+      "date": "2026-06-03",
+      "sha": "05f94da733",
+      "what": "Rozdělení služeb od infrastruktury (+8 −686).",
+      "why_interesting": "Oddělení služeb a infrastruktury v repozitáři; commit odebral 686 řádků."
+    },
+    {
+      "date": "2026-06-14",
+      "sha": "6fc6216883",
+      "what": "controller-manager: přidána služba pro přepínání stacků, napojená na gateway a cloudflared (+803 −6).",
+      "why_interesting": "Zavedení řídicí vrstvy, která přepíná stacky; podle podkladů jde o největší změnu ve W24."
+    },
+    {
+      "date": "2026-09-26",
+      "sha": "0bb4d58951",
+      "what": "feat(spark): OOM guard — GPU kontejner umře dřív než celý SPARK (+819 −2).",
+      "why_interesting": "Ochrana SPARKu před výpadkem paměti; následovalo několik oprav prahů podle měření."
+    },
+    {
+      "date": "2026-10-23",
+      "sha": "ceb83634de",
+      "what": "spark-broker: fronta úloh SPARKu — okno na vyžádání, jinak priorita (+3201 −0).",
+      "why_interesting": "Plánování sdílení GPU mezi úlohami; později přepsaný sparkctl v Go."
+    }
+  ],
+  "skills": [
+    "provoz LLM inference (vLLM, NIM, TensorRT-LLM)",
+    "správa Docker Compose stacků",
+    "plánování GPU úloh a fronty",
+    "psaní Go služeb (gen-queue, sparkctl)"
+  ],
+  "toolkit_used": [
+    "Claude (Co-Authored-By v 144 commitech)"
+  ],
+  "toolkit_born": [
+    "CLAUDE.md",
+    "SKILL.md (commit 062abb200e, 2026-06-25)"
+  ],
+  "fails": [
+    {
+      "date": "2026-09-08",
+      "sha": "a4bbb09afe",
+      "what": "Director na SPARKu s FULL CUDA grafy kazil tokeny na GB10; commit nastavil cudagraph_mode=PIECEWISE."
+    },
+    {
+      "date": "2026-08-31",
+      "sha": "49d8ca556e",
+      "what": "Noční director s util 0.80 nechával stroj na swapu; commit snížil util na 0.75."
+    },
+    {
+      "date": "2026-06-28",
+      "sha": "e6253ae1f7",
+      "what": "Healthcheck gen-queue selhával, protože v base image chyběl wget; commit přepnul na alpine."
+    }
+  ],
+  "playable": {
+    "kind": "none",
+    "hint": null
+  },
+  "snippet_candidates": [
+    {
+      "path": "services/spark-broker/deploy/config.example.yaml",
+      "why": "Ukázka konfigurace fronty úloh SPARKu, často upravovaná (7 commitů)."
+    },
+    {
+      "path": "deploy/litellm_config.yaml",
+      "why": "Centrální konfigurace modelů a fallback řetězců; nejčastěji měněný soubor (26 commitů)."
+    },
+    {
+      "path": "spark/oom-guard/spark-oom-guard.env",
+      "why": "Prahy OOM guardu, upravované podle naměřených hodnot (10 commitů)."
+    }
+  ],
+  "quotes": [
+    "Initial implementation of ai-stack",
+    "fix(swarm): director s cudagraph_mode=PIECEWISE — FULL CUDA grafy kazí tokeny na GB10",
+    "feat(gen-queue): nahradit nim-kontext-proxy Go job queue pro NIM Kontext + Schnell"
+  ],
+  "related": [
+    "ComfyUI Portal",
+    "Card Forge",
+    "CeskyDabing",
+    "AlienMatch",
+    "MemeShorts",
+    "FineTuneGallery"
+  ],
+  "open_questions": [
+    "Co je cílem projektu a pro koho stack vzniká? Podklady to neuvádějí.",
+    "Odkud plyne stav „v provozu“? Podklady ukazují pouze commity do 2026-12-10, nikoli nasazení.",
+    "Proč byl OOM guard zaveden? Commit 0bb4d58951 popisuje co dělá, ne motivaci.",
+    "Proč byl nim-kontext-proxy nahrazen gen-queue v Go? Podklady uvádějí jen výsledek.",
+    "Je repozitář veřejný? Commit 45721a77d9 zmiňuje „public repo“, ale nepotvrzuje to viditelnost."
+  ],
+  "confidence": 0.6,
+  "_meta": {
+    "backend": "claude-cli",
+    "model": "haiku",
+    "bundle_sha256": "18de0c6322e03fe580a9ebc10e5dd47f3dec029e6113e18d41743ca6d647e3c0",
+    "created": "2026-12-11T10:52:29Z",
+    "attempts": 2,
+    "in_tokens": 23593,
+    "out_tokens": 5860,
+    "seconds": 29.102910667
+  }
+}

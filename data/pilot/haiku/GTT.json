@@ -1,0 +1,141 @@
+{
+  "repo": "GTT",
+  "one_liner": "Městská jízda na výšku jedním palcem: skutečná města, Flutter a Babylon.js.",
+  "kid_liner": "Hra, kde jezdíš autem po skutečném městě a hraješ minihry jedním palcem na telefonu.",
+  "category": "hra",
+  "status": "hratelné",
+  "period": {
+    "first": "2026-11-21",
+    "last": "2026-12-11",
+    "active_weeks": 3
+  },
+  "stack": [
+    "Dart",
+    "Flutter",
+    "Flame",
+    "Go",
+    "TypeScript",
+    "Node.js",
+    "Babylon.js",
+    "Vite",
+    "Xcode projekt",
+    "Android",
+    "Lokalizace (.arb)",
+    "Docker",
+    "Docker Compose",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-21",
+      "sha": "83fcb14c7c",
+      "what": "První commit: citypack pipeline, 2.5D world engine, drive core a aplikace (+14876 −0).",
+      "why_interesting": "Celý základ hry vznikl v jediném velkém commitu v první den projektu."
+    },
+    {
+      "date": "2026-11-21",
+      "sha": "9eae3b43a8",
+      "what": "M0: herní čísla jen z tuning.yaml, logika bez UI, deterministický balíček.",
+      "why_interesting": "Autor si od začátku hlídá, aby se ladicí hodnoty nerozesely po kódu."
+    },
+    {
+      "date": "2026-11-23",
+      "sha": "90221d6aa0",
+      "what": "M2-S9 dávka A: vektory minihry, parita pro web hotová (F-047…F-053).",
+      "why_interesting": "Minihry se nahrávají webem a přenášejí do Flutteru, takže obě verze hry sedí."
+    },
+    {
+      "date": "2026-12-10",
+      "sha": "7ef29a35b0",
+      "what": "Gamepad v2 a drive v8: plyn na R2, boost a ruční brzda na páčce, nové mapování.",
+      "why_interesting": "Hra se ovládá ovladačem na iPhonu, plyn i brzda jsou přemapované podle dogfoodingu."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "d43bb3d704",
+      "what": "Shared: pět nových měst – Havana, Paris, London, Berlin, Rome (M13–M17 bod 1).",
+      "why_interesting": "Přidání města je popsané jako postup v README a jde opakovat pro další města."
+    }
+  ],
+  "skills": [
+    "Flutter a Flame herní smyčka",
+    "Dvouklientová architektura (web + Flutter nad sdílenou vrstvou)",
+    "Go CLI pro zpracování map (citypack)",
+    "Práce s Overture Maps a výškovými daty",
+    "Správa paritních testů mezi klienty",
+    "Plánování přes Markdown plány a progress YAML"
+  ],
+  "toolkit_used": [
+    "Claude (Co-Authored-By u 887 commitů)",
+    "metro CLI (metro sync, metro gen, metro progress)",
+    "citypack (Go CLI)",
+    "DuckDB se spatial rozšířením",
+    "protoc",
+    "GitHub Actions",
+    "fastlane"
+  ],
+  "toolkit_born": [
+    "metro CLI – sdílená vrstva, generování kódu a sync do klientů",
+    "citypack – stavba a publikace balíčků měst přes GitHub Releases"
+  ],
+  "fails": [
+    {
+      "date": "2026-12-06",
+      "sha": "0cc291b22d",
+      "what": "Smoke jízdy na CI software GPU spouštěly CPU guard; opraveno vynucením Q2."
+    },
+    {
+      "date": "2026-12-10",
+      "sha": "7ef29a35b0",
+      "what": "Dogfooding ovladače na iPhonu ukázal chyby HUD a kolize s neviditelnými auty (plán 09, D1–D4)."
+    }
+  ],
+  "playable": {
+    "kind": "web",
+    "hint": "https://lioilsources.github.io/GTT/ (nejlíp na telefonu); ?city=prague\u0026route=petrin"
+  },
+  "snippet_candidates": [
+    {
+      "path": "packages/shared_gen/lib/src/tuning.g.dart",
+      "why": "Generovaný kód z tuning.yaml: ukazuje jediný zdroj herních čísel napříč klienty."
+    },
+    {
+      "path": "tools/citypack",
+      "why": "Go CLI, které staví a validuje balíčky měst z Overture dat."
+    },
+    {
+      "path": "web/src/main.ts",
+      "why": "Vstupní bod webového klienta v Babylon.js, jeden z nejčastěji měněných souborů."
+    }
+  ],
+  "quotes": [
+    "M0: game numbers only from tuning.yaml, UI-free logic, deterministic pack",
+    "shared: M8-S4 games together (coop v6, protocol 4, contract v2, economy v4)",
+    "gamepad v2 and drive v8 - throttle on R2, stick boost/handbrake, new mapping (plan 09 G2)"
+  ],
+  "related": [
+    "Prompts/00-METROPOLE_PLAN.md",
+    "Prompts/08-METROPOLE_GAMEPAD_PLAN.md",
+    "Prompts/09-METROPOLE_GAMEPAD2_PLAN.md",
+    "Prompts/07-METROPOLE_COOP_PLAN.md",
+    "docs/citypack.md",
+    "docs/metro.md"
+  ],
+  "open_questions": [
+    "Motivace projektu není v podkladech; pole why_interesting u většiny událostí je proto stručné a vychází jen z commitů.",
+    "Na co autor cílí s tituly Spolu (koop) a s rozšířením na další města – co je plánovaný konec, není zřejmé.",
+    "Jaký je aktuální stav Spolu na serveru (plán 07 zmiňuje, že nasazení čeká na pokyn Ol1na)?",
+    "Která verze je v obchodě (TestFlight 2026-12-09 zmíněn, App Store ne)?"
+  ],
+  "confidence": 0.6,
+  "_meta": {
+    "backend": "claude-cli",
+    "model": "haiku",
+    "bundle_sha256": "3991ee8df0e8a36284aa38a5835ad1b560ed92f918386df7a75647d1f5c08c98",
+    "created": "2026-12-11T10:52:11Z",
+    "attempts": 1,
+    "in_tokens": 16229,
+    "out_tokens": 1905,
+    "seconds": 11.279798083
+  }
+}

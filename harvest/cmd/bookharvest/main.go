@@ -8,6 +8,7 @@ import (
 	"flag"
 	"fmt"
 	"log/slog"
+	"net/http"
 	"os"
 	"os/signal"
 	"path/filepath"
@@ -31,11 +32,17 @@ Tier 0 (GitHub, run from the repo root; reads .env):
   summary  data/raw/_summary.md (≤ 150 lines)
   tier0    all of the above in order
 
+Tier 1:
+  weeks    two sentences per week → data/weeks.md (-backend, -model)
+  index    data/index.md (≤ 15 000 tokens) from cards (-out cards dir), weeks.md, first_seen, sweeps
+  pilot-review  side-by-side review of card sets (-dirs a,b -names A,B -only repos -out file)
+  cards    repo cards from bundle.md (-backend litellm|claude-cli, -model, -out, -only a,b, -retries)
+
 Build-time:
   qr     render book/assets/qr/<id>.svg for every row of play/links.csv
   diary  render book/assets/diary/<name>.svg from book/diary/<name>.csv
 
-Planned: ingest link cards atlas stats factcheck astro
+Planned: ingest link atlas stats factcheck astro
 `
 
 func main() {
@@ -50,8 +57,10 @@ func main() {
 		err = runQR(os.Args[2:])
 	case "diary":
 		err = runDiary(os.Args[2:])
-	case "repos", "sync", "extract", "global", "scrub", "bundle", "summary", "tier0":
+	case "repos", "sync", "extract", "global", "scrub", "bundle", "summary", "tier0", "cards", "weeks", "index":
 		err = runTier0(os.Args[1], os.Args[2:])
+	case "pilot-review":
+		err = runPilotReview(os.Args[2:])
 	case "-h", "--help", "help":
 		fmt.Print(usage)
 		return
@@ -146,7 +155,12 @@ func runTier0(cmd string, args []string) error {
 	until := fs.String("until", "2026-12-24", "window end, inclusive (D2)")
 	workers := fs.Int("workers", 6, "parallel repos")
 	force := fs.Bool("force", false, "ignore the repo@HEAD cache")
-	only := fs.String("only", "", "extract: just this repo")
+	only := fs.String("only", "", "extract: just this repo; cards: comma-separated repos")
+	backend := fs.String("backend", "litellm", "cards: litellm | claude-cli")
+	model := fs.String("model", "", "cards: model (default openclaw-default for litellm, haiku for claude-cli)")
+	outDir := fs.String("out", "data/cards", "cards: output dir")
+	retries := fs.Int("retries", 1, "cards: extra attempts after failed validation")
+	escalate := fs.String("escalate", "", "cards: claude-cli model for cards that still fail (e.g. sonnet)")
 	fs.Parse(args)
 	s, err := time.Parse("2006-01-02", *since)
 	if err != nil {
@@ -181,6 +195,29 @@ func runTier0(cmd string, args []string) error {
 		"scrub":   func() error { return harvest.Scrub(ctx, c) },
 		"bundle":  func() error { return harvest.Bundle(c) },
 		"summary": func() error { return harvest.Summary(c) },
+		"weeks": func() error {
+			be, err := newBackend(*backend, *model)
+			if err != nil {
+				return err
+			}
+			return harvest.Weeks(ctx, c, be)
+		},
+		"index": func() error { return harvest.Index(c, *outDir) },
+		"cards": func() error {
+			be, err := newBackend(*backend, *model)
+			if err != nil {
+				return err
+			}
+			var sel []string
+			if *only != "" {
+				sel = strings.Split(*only, ",")
+			}
+			opts := harvest.CardsOptions{Backend: be, OutDir: *outDir, Only: sel, Retries: *retries}
+			if *escalate != "" {
+				opts.Escalate = &harvest.ClaudeCLI{ModelName: *escalate, WorkDir: os.TempDir()}
+			}
+			return harvest.Cards(ctx, c, opts)
+		},
 	}
 	if cmd != "tier0" {
 		return steps[cmd]()
@@ -192,4 +229,43 @@ func runTier0(cmd string, args []string) error {
 		}
 	}
 	return nil
+}
+
+func runPilotReview(args []string) error {
+	fs := flag.NewFlagSet("pilot-review", flag.ExitOnError)
+	dirs := fs.String("dirs", "data/pilot/haiku,data/pilot/qwen36", "card dirs")
+	names := fs.String("names", "A: Haiku,B: qwen36 (SPARK)", "labels")
+	only := fs.String("only", "", "repos (default run/pilot.txt)")
+	out := fs.String("out", "editorial/pilot/F2_PILOT_REVIEW.md", "output")
+	fs.Parse(args)
+	sel := *only
+	if sel == "" {
+		b, err := os.ReadFile("run/pilot.txt")
+		if err != nil {
+			return err
+		}
+		sel = strings.TrimSpace(string(b))
+	}
+	return harvest.PilotReview(strings.Split(*dirs, ","), strings.Split(*names, ","), strings.Split(sel, ","), *out)
+}
+
+func newBackend(name, model string) (harvest.Backend, error) {
+	switch name {
+	case "litellm":
+		if model == "" {
+			model = envOr("LITELLM_MODEL", "openclaw-default")
+		}
+		base := os.Getenv("LITELLM_BASE_URL")
+		if base == "" {
+			return nil, fmt.Errorf("LITELLM_BASE_URL is not set (.env)")
+		}
+		return &harvest.LiteLLM{BaseURL: base, APIKey: os.Getenv("LITELLM_API_KEY"), ModelName: model,
+			HTTP: &http.Client{Timeout: 10 * time.Minute}}, nil
+	case "claude-cli":
+		if model == "" {
+			model = "haiku"
+		}
+		return &harvest.ClaudeCLI{ModelName: model, WorkDir: os.TempDir()}, nil
+	}
+	return nil, fmt.Errorf("unknown backend %q", name)
 }

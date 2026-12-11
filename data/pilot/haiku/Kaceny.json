@@ -1,0 +1,131 @@
+{
+  "repo": "Kaceny",
+  "one_liner": "Portrétní arkádová střílečka pro iOS a Android: kačeny letí shora dolů a hráč je sestřeluje tapem během 90 sekund.",
+  "kid_liner": "Kačny lítají shora dolů a ty na ně klepáš prstem, dokud běží devadesát vteřin.",
+  "category": "hra",
+  "status": "hratelné",
+  "period": {
+    "first": "2026-10-29",
+    "last": "2026-11-23",
+    "active_weeks": 5
+  },
+  "stack": [
+    "Flutter",
+    "Flame",
+    "Dart",
+    "Android",
+    "Xcode projekt",
+    "Nákupy v aplikaci",
+    "Lokalizace (.arb)",
+    "GitHub Actions",
+    "Node.js",
+    "TypeScript",
+    "Vite",
+    "Babylon.js"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-29",
+      "sha": "431b4cf16e",
+      "what": "První commit: hra Kačeny v1 jako portrétní střílečka ve Flutter + Flame.",
+      "why_interesting": "Celá první verze hry přišla v jednom commitu (+7244 řádků)."
+    },
+    {
+      "date": "2026-10-30",
+      "sha": "ff27f863aa",
+      "what": "Skiny: 112 AI generovaných stylů kachen a pozadí, výběr a první animované kačeny.",
+      "why_interesting": "Největší přírůstek obsahu (+1560 řádků) den po založení repozitáře."
+    },
+    {
+      "date": "2026-11-06",
+      "sha": "3ee89d0dd6",
+      "what": "Příprava vydání do obchodů: 8 jazyků, skin packy jako nákupy v aplikaci, store listing.",
+      "why_interesting": "Nejrozsáhlejší commit v repu (+3918 řádků), zavádí nákupy v aplikaci."
+    },
+    {
+      "date": "2026-11-08",
+      "sha": "a377d7a991",
+      "what": "Balíček všech placených packů: jeden produkt za 4,99 USD odemkne všechny placené packy.",
+      "why_interesting": "Zjednodušení nákupů: jeden produkt místo více placených packů (+264 −152)."
+    },
+    {
+      "date": "2026-11-23",
+      "sha": "756f3b4b19",
+      "what": "Web (Babylon.js) F1: pravidla, spawner a náhodné letové dráhy v golden vektorech.",
+      "why_interesting": "V repu přibyla druhá platforma, webová verze v Babylon.js (+20473 −13)."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Flame",
+    "Dart",
+    "vydávání do App Store a Google Play",
+    "CI na GitHub Actions",
+    "lokalizace do 8 jazyků"
+  ],
+  "toolkit_used": [
+    "Claude (Co-Authored-By v 26 commitech)",
+    "Wan 2.2 (image-to-video)",
+    "AI generované grafiky"
+  ],
+  "toolkit_born": [
+    "CLAUDE.md (přidán 2026-11-17)",
+    "Prompts/00-KACENY_PLAN.md (handoff plán)"
+  ],
+  "fails": [
+    {
+      "date": "2026-10-30",
+      "sha": "5175f7a84d",
+      "what": "Oprava černé obrazovky na konci kola a při pauze."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "558092b505",
+      "what": "CI pro iOS přepnuto na xcode-27 runner (iOS 27 SDK, ITMS-90725)."
+    }
+  ],
+  "playable": {
+    "kind": "store",
+    "hint": null
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/game/logic/",
+      "why": "Čistý Dart s unit testy: HitResolver implementuje pravidla hitboxu a časové tolerance z plánu (§3.2–3.3)."
+    },
+    {
+      "path": "lib/ui/game_screen.dart",
+      "why": "GameWidget obalený Listener: výstřel se spouští na pointer-down, ne na tap."
+    },
+    {
+      "path": "lib/config/game_config.dart",
+      "why": "Všechna laditelná čísla hry na jednom místě (hitbox, latence, spawner, kombo, zásobník)."
+    }
+  ],
+  "quotes": [
+    "Kačeny v1: Flutter+Flame portrait duck shooter",
+    "Skins: 112 AI-generated duck + background styles, picker, first animated ducks",
+    "All-packs bundle: one $4.99 product unlocks every paid pack"
+  ],
+  "related": [
+    "Moorhuhn (inspirace principem; plán výslovně nepoužívá jeho název ani grafiku)"
+  ],
+  "open_questions": [
+    "Je hra už v obchodech? Podklady mají přípravu vydání a verze 1.0.2, ale žádný potvrzený odkaz na obchod.",
+    "Proč vznikla hra a proč je v repu webová verze v Babylon.js? Motivace v podkladech chybí.",
+    "Zůstanou leaderboard ID z README jako placeholdery (kaceny.alltime), nebo už byla nastavena v App Store Connect a Play Console?",
+    "Co znamená 'F0 audit and spike' a 'F1' ve webové větvi? Podklady obsahují jen názvy commitů.",
+    "Jaký je plán pro reálnou grafiku a zvuky (assets/SPRITES.md, SfxCatalog)? README je uvádí jako otevřené."
+  ],
+  "confidence": 0.6,
+  "_meta": {
+    "backend": "claude-cli",
+    "model": "haiku",
+    "bundle_sha256": "f79d2fc6dc3d22a9293aec8cbc4692ef7bf2708eab5d43058fdb4e8362ed7db3",
+    "created": "2026-12-11T10:52:46Z",
+    "attempts": 2,
+    "in_tokens": 12963,
+    "out_tokens": 6718,
+    "seconds": 34.561928125
+  }
+}

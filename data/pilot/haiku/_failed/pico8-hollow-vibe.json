@@ -1,0 +1,98 @@
+{
+  "repo": "pico8-hollow-vibe",
+  "one_liner": "Plošinovka v PICO-8 (Lua) inspirovaná Hollow Knight/Dead Cells, vznikající živě v 2h vibe-coding sessions s dětmi; hra se nasazuje na retro handheldy.",
+  "kid_liner": "Hra o skákání a bojování, kterou jsme s dětmi dělali na dvě hodiny a hrajeme ji na retro handheldech.",
+  "category": "hra",
+  "status": "hratelné",
+  "period": {
+    "first": "2026-08-14",
+    "last": "2026-11-17",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Lua",
+    "PICO-8",
+    "Shell",
+    "Markdown"
+  ],
+  "beats": [
+    {
+      "date": "2026-08-14",
+      "sha": "0463dc49dc",
+      "what": "Initial scaffold: vibe-coding session plan, handheld sync pipeline",
+      "why_interesting": "Založení repozitáře s rozpisem session a skriptem pro nasazení na handheldy."
+    },
+    {
+      "date": "2026-08-14",
+      "sha": "ac7e4ab132",
+      "what": "docs: add Session 2 plan (bosses, weapons, music) + backlog",
+      "why_interesting": "Plán druhé session a sekce Backlog pro nápady od dětí."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "b704feb271",
+      "what": "chore(conventions): add settings, gitignore block, CLAUDE.md, placeholder handheld IPs",
+      "why_interesting": "Zavedení CLAUDE.md a konfigurace pro Claude Code; první výskyt Claude v repozitáři."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "e214f1bc16",
+      "what": "Merge pull request #1 from lioilsources/chore/conventions",
+      "why_interesting": "Sloučení konvenční větve přes pull request."
+    }
+  ],
+  "skills": [
+    "PICO-8 (Lua)",
+    "vibe-coding",
+    "správa repozitáře (PR, .gitignore)"
+  ],
+  "toolkit_used": [
+    "Claude Code"
+  ],
+  "toolkit_born": [
+    "scripts/push_to_carts.sh",
+    ".claude/settings.json"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "V PICO-8 spustit: load ninja.p8, run"
+  },
+  "snippet_candidates": [
+    {
+      "path": "ninja.p8",
+      "why": "Hlavní cart hry, živě vyvíjený během session."
+    },
+    {
+      "path": "scripts/push_to_carts.sh",
+      "why": "Hromadné nahrání verze cartu na všechny handheldy."
+    }
+  ],
+  "quotes": [
+    "Initial scaffold: vibe-coding session plan, handheld sync pipeline",
+    "docs: add Session 2 plan (bosses, weapons, music) + backlog",
+    "chore(conventions): add settings, gitignore block, CLAUDE.md, placeholder handheld IPs"
+  ],
+  "related": [],
+  "open_questions": [
+    "Kdo je autor PR větve lioilsources/chore/conventions a je to uživatel repozitáře?",
+    "Který commit nese Co-Authored-By Claude (1 z 4)?",
+    "Je hra aktuálně hratelná, nebo zůstala u prototypu po Session 2?",
+    "Proč byla konvenční větev sloučena přes pull request?",
+    "Byl plán Session 2 (bosses, weapons, music) realizován v commitech?"
+  ],
+  "confidence": 0.7,
+  "_meta": {
+    "backend": "claude-cli",
+    "model": "haiku",
+    "bundle_sha256": "9b60388001fbbd49d2e3c1ec8788e7a25a740102edfdcb848bf97fe812ddbd3a",
+    "created": "2026-12-11T10:53:11Z",
+    "attempts": 2,
+    "in_tokens": 5317,
+    "out_tokens": 4760,
+    "seconds": 25.357524833,
+    "errors": [
+      "one_liner: 1–20 slov (má 22)"
+    ]
+  }
+}

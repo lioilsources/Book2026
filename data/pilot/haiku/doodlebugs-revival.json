@@ -1,0 +1,142 @@
+{
+  "repo": "doodlebugs-revival",
+  "one_liner": "Multiplayer 2D arkáda s biplány z první světové války: LAN, couch co-op i mobily.",
+  "kid_liner": "Létáš s historickými letadly a sestřeluješ kamarády. Jeden zásah stačí!",
+  "category": "hra",
+  "status": "hratelné",
+  "period": {
+    "first": "2020-11-02",
+    "last": "2026-12-06",
+    "active_weeks": 26
+  },
+  "stack": [
+    "C#",
+    "Unity 6000.3.13f1",
+    "Netcode for GameObjects 2.11.0",
+    "Unity Input System 1.19.0",
+    "ParrelSync",
+    "GitHub Actions",
+    "fastlane",
+    "Firebase App Distribution",
+    "Android",
+    "iOS"
+  ],
+  "beats": [
+    {
+      "date": "2023-08-27",
+      "sha": "8e94c07bd1",
+      "what": "host-client režim: síťový pohyb letadel",
+      "why_interesting": "první síťová verze hry v podkladech (Netcode)"
+    },
+    {
+      "date": "2025-12-26",
+      "sha": "4b3728092d",
+      "what": "[CLAUDE] Make game playable on local desktops for 2 players (#1)",
+      "why_interesting": "první commit v podkladech s označením [CLAUDE]; hra hratelná pro dva lokální hráče"
+    },
+    {
+      "date": "2025-12-30",
+      "sha": "9b0c96853c",
+      "what": "iOS build succeeded under XCode 26 and Unity 6",
+      "why_interesting": "první mobilní build v podkladech"
+    },
+    {
+      "date": "2026-01-04",
+      "sha": "103757b54b",
+      "what": "v0.2.0-alpha",
+      "why_interesting": "první tagovaný alpha release v podkladech"
+    },
+    {
+      "date": "2026-06-24",
+      "sha": "54e6f55485",
+      "what": "Add native P2P local coop fallback for mobile data (iOS/Android)",
+      "why_interesting": "lokální co-op přes P2P jako záložní varianta pro mobilní data"
+    }
+  ],
+  "skills": [
+    "Unity",
+    "C# gameplay",
+    "síťový multiplayer (Netcode, LAN discovery)",
+    "P2P na mobilu (MultipeerConnectivity)",
+    "shadery",
+    "CI/CD (GitHub Actions)",
+    "podpisování iOS/Android buildů",
+    "fastlane"
+  ],
+  "toolkit_used": [
+    "Claude (Co-Authored-By u 195 commitů)",
+    "CLAUDE.md",
+    "ParrelSync",
+    "gpt-5 (zmíněn v commitu 1dcb3a37fc)",
+    "GitHub Actions",
+    "fastlane",
+    "Firebase App Distribution"
+  ],
+  "toolkit_born": [
+    "CLAUDE.md (2025-12-09)",
+    "GitHub Actions release workflow (2026-04-10, 7256962b58)"
+  ],
+  "fails": [
+    {
+      "date": "2026-01-05",
+      "sha": "2e50df613e",
+      "what": "commit 'outline shader looks bad' (+5117 −5)"
+    },
+    {
+      "date": "2026-07-10",
+      "sha": "dfc2d62599",
+      "what": "oprava Multipeer session handshaku na iOS a přidání opakovaných pokusů o připojení klienta"
+    },
+    {
+      "date": "2026-07-28",
+      "sha": "beafdd9f13",
+      "what": "oprava nečitelného Android workflow a vysvětlení selhání importu p12; následovalo dalších několik CI oprav podpisu"
+    }
+  ],
+  "playable": {
+    "kind": "none",
+    "hint": "Unity 6000.3.13f1; otevřít Assets/Doodlebugs/Scenes/Scene01.unity, Play → Start Host"
+  },
+  "snippet_candidates": [
+    {
+      "path": "Assets/Doodlebugs/Scripts/PlayerController.cs",
+      "why": "nejčastěji měněný skript (52 commitů), řízení letadla"
+    },
+    {
+      "path": "Assets/Doodlebugs/Scripts/GameState/MatchManager.cs",
+      "why": "skript stavu zápasu (19 commitů)"
+    },
+    {
+      "path": "Assets/Doodlebugs/Scripts/Bullet.cs",
+      "why": "střelba a zásahy (20 commitů)"
+    }
+  ],
+  "quotes": [
+    "[CLAUDE] Make game playable on local desktops for 2 players (#1)",
+    "iOs build succeeded under XCode 26 and Unity 6",
+    "Add native P2P local coop fallback for mobile data (iOS/Android)"
+  ],
+  "related": [
+    "ChasingPlanes_Unity3D (oussamabonnor1) — přesunutý a přepracovaný kód (fbe34f24aa)",
+    "GallacticKittens — studijní reference (558aa708e5, 5a0af86fbb)"
+  ],
+  "open_questions": [
+    "Motivace projektu není v podkladech; why_interesting je odvozen jen z commitů.",
+    "Je hra publikovaná v obchodě? Commit eee437f835 připravuje App Store podklady, ale vydání není doloženo; status proto zůstává 'hratelné'.",
+    "active_weeks = 26 počítá jen týdny viditelné v podkladech (text je zkrácen), skutečná hodnota může být vyšší.",
+    "Co je 'Happy Coder' v commitu a9ec545eeb? Je to nástroj, nebo jen autor/popis?",
+    "Které nástroje používal autor mimo Claude (gpt-5 jen zmíněn v commitu 1dcb3a37fc)?",
+    "Metadata uvádí poslední push 2026-12-10, poslední vlastní commit je 2026-12-06; použit commit."
+  ],
+  "confidence": 0.7,
+  "_meta": {
+    "backend": "claude-cli",
+    "model": "haiku",
+    "bundle_sha256": "841b2541d5c4dac6832b08abb28368116cc7b5c8aca9164a47cb1207f865a6a2",
+    "created": "2026-12-11T10:52:27Z",
+    "attempts": 1,
+    "in_tokens": 10954,
+    "out_tokens": 6110,
+    "seconds": 27.356048375
+  }
+}
