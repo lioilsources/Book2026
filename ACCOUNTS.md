@@ -26,7 +26,7 @@ Třídy soukromí: **public** veřejné, **own** vlastní neveřejné, **3p** t�
 | 10 | `nintendo` | Rodokmen inspirace | Historie nákupů z webu účtu; hodiny z profilu konzole. Export neexistuje → ručně `data/inbox/nintendo/games.csv` (hra, datum koupě, hodiny) | own | P5 | **Udělat (Ol1n)**, smí počkat |
 | 11 | `claude-code` — transkripty | Jak se mluví s agentem | Lokální `~/.claude/projects/**/*.jsonl`; jen zprávy uživatele | own | P2 | Na MacBooku 504 souborů, nejstarší 2026-10. Starší chybí, viz níže |
 | 12 | `mail` — štítek obchody/účtenky | Data byrokracie a nákladů | Ruční export jednoho štítku (Takeout → Gmail jen se štítkem, nebo .eml) | own | P4 | **Udělat (Ol1n)** |
-| 13 | `claude-chat` — aplikace Claude | Zrod nápadů: první prompt o projektu | claude.ai → Settings → Privacy → Export data (zip s `conversations.json`); bereme jen Ol1novy zprávy | own | P2 | **Udělat (Ol1n)**: vyžádat export |
+| 13 | `claude-chat` — aplikace Claude | Zrod nápadů: první prompt o projektu | claude.ai → Settings → Privacy → Export data (zip s `conversations.json`); bereme jen Ol1novy zprávy | own | P2 | **Udělat (Ol1n)**: vyžádat export. Pozor: export paměti (#14) není export konverzací |
 | 14 | `claude-memory` | Rejstřík projektů, aliasy | Hotovo: `data/inbox/claude-memory/` (export + `aliases.yaml`) | own; soubory o lidech a kariéře ne | P1 | ✅ uloženo 2026-12-11 |
 | 15 | `grafana` — telemetrie Sparku | Pohled stroje: GPU, pády, migrace | Prometheus `query_range` → CSV, nebo CSV z panelu | own | P4 | Čeká na adaptér; zjistit retenci |
 | 16 | `photo` — fotky z mobilu | Fyzický svět | Ruční výběr ~50 fotek do `data/inbox/photo/` | own; lidé se souhlasem | P5 | **Udělat (Ol1n)**, před F4 |
@@ -47,4 +47,4 @@ Nintendo a fotky smí počkat do F4.
 
 ## Transkripty Claude Code
 
-Na tomhle Macu zbyly jen sessions od 2026-10 (504 souborů). Starší Claude Code smazal podle `cleanupPeriodDays`. Další ztrátu zastaví vyšší hodnota v nastavení. Zbylé sessions je třeba hledat na ostatních strojích (M2, SPARK) a sesbírat je dřív, než se smažou.
+Na tomhle Macu zbyly jen sessions od 2026-10 (504 souborů). Starší Claude Code smazal podle `cleanupPeriodDays`. Na MacBooku je od 2026-12-11 `cleanupPeriodDays: 3650`, takže se tu už nemaže. Na M2 a SPARKu stejné nastavení zatím chybí. Zbylé sessions je třeba hledat na ostatních strojích (M2, SPARK) a sesbírat je dřív, než se smažou.
