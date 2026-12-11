@@ -2,7 +2,7 @@
 
 ## F0 — hotovo 2026-12-11
 
-- **Rozhodnutí:** D1–D12 platí podle defaultů. D2 Ol1n potvrdil 2026-12-11: uzávěrka 2026-12-24, bez posunu na konec roku Koně. Repo „Kniha" = `Book2026` (soukromé).
+- **Rozhodnutí:** D1–D12 platí podle defaultů. D2 Ol1n potvrdil 2026-12-11: uzávěrka 2026-12-24, bez posunu na konec roku Koně. Repo „Kniha" = `Book2026`, od 2026-12-11 veřejné (rozhodnutí Ol1na).
 - **Kostra repa** podle §10. Konvence přes sdílený `align-repo.sh` (stack go).
 - **Quarto spike:** brána splněna. `book/chapters/00-spike.qmd` má všechny bloky (`diary`, `play`, `video`, `hood`, `unlock`, `mission`) a projde do:
   - HTML: hra se načte na tlačítko, video je vložené, `hood` je rozbalovací, mise mají zaškrtávátko v localStorage, heatmapa má tooltipy;
