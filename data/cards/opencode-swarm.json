@@ -1,0 +1,91 @@
+{
+  "repo": "opencode-swarm",
+  "one_liner": "OpenCode multi-agent coding swarm on local vLLM models",
+  "kid_liner": "opencode-swarm",
+  "category": "infra",
+  "status": "nápad",
+  "period": {
+    "first": "2026-10-27",
+    "last": "2026-10-27",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Python",
+    "vLLM",
+    "OpenCode"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-27",
+      "sha": "a934fc1fd4",
+      "what": "Swarm config: agents, skills, env presets, 5 examples (69 souborů)",
+      "why_interesting": "Založení repozitáře a kompletní konfigurace multi-agent systému (swarm) pro lokální vLLM modely. Vytvoření struktury agentů, dovedností a příkladů."
+    },
+    {
+      "date": "2026-10-27",
+      "sha": "3d9eb472f9",
+      "what": "README, toolshim smoke helper, director/validator prompt fixes from smoke test (6 souborů)",
+      "why_interesting": "Dokumentace a opravy promptů pro ředitele a validátora na základě výsledků dýmového testu (smoke test). Přidání pomocného skriptu pro testování nástrojů."
+    },
+    {
+      "date": "2026-10-27",
+      "sha": "a934fc1fd4",
+      "what": "Swarm config: agents, skills, env presets, 5 examples (69 souborů)",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-10-27",
+      "sha": "3d9eb472f9",
+      "what": "README, toolshim smoke helper, director/validator prompt fixes from smoke test (6 souborů)",
+      "why_interesting": "null"
+    }
+  ],
+  "skills": [
+    "python",
+    "llm",
+    "devops"
+  ],
+  "toolkit_used": [
+    "git",
+    "bash"
+  ],
+  "toolkit_born": [
+    "vLLM",
+    "OpenCode"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Repozitář obsahuje konfiguraci pro OpenCode, nikoliv samotný kód aplikace v Pythonu, ale slouží k řízení agentů, kteří mohou pracovat s kódem v různých jazycích."
+  },
+  "snippet_candidates": [
+    {
+      "path": ".opencode/agents/director.md",
+      "why": "Klíčový agent pro rozdělování úloh"
+    },
+    {
+      "path": "AGENTS.md",
+      "why": "Globální pravidla pro agenty"
+    }
+  ],
+  "quotes": [
+    "Swarm config: agents, skills, env presets, 5 examples",
+    "README, toolshim smoke helper, director/validator prompt fixes from smoke test"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč jsou v podkladech uvedeny technologie Flutter, Go, Node.js a TypeScript, pokud je hlavní jazyk Python a repozitář slouží jako konfigurace pro OpenCode? Jsou to závislosti příkladů nebo agentů?",
+    "Kdo jsou autoři commitů? V podkladech chybí jména komitujících, pouze SHA a data."
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "d7ba26c540ef2da318f0ed259e4986bbb1b81be4e294c57c34361dc07383ad6c",
+    "created": "2026-12-11T14:51:22Z",
+    "attempts": 1,
+    "in_tokens": 2586,
+    "out_tokens": 1012,
+    "seconds": 28.964497084
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "repo": "Pass",
+  "one_liner": "Jeden nákup, který odemkne všechny prémiové funkce ve všech appkách Ol1n na App Store a Google Play.",
+  "kid_liner": "Ol1n Pass",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-01",
+    "last": "2026-11-17",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Go",
+    "Flutter",
+    "Docker",
+    "Docker Compose",
+    "Makefile"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-01",
+      "sha": "57379350ec",
+      "what": "Ol1n Pass: Flutter package, pass-api, passctl, landing and docs",
+      "why_interesting": "Založení repozitáře a vytvoření základní infrastruktury projektu (Flutter balíček, Go API, CLI nástroj, landing page a dokumentace). První commit s 87 soubory."
+    },
+    {
+      "date": "2026-11-01",
+      "sha": "8d98d99636",
+      "what": "catalog: real unlock values from App Store Connect",
+      "why_interesting": "Naplnění katalogu reálnými daty z App Store Connect, což je zdroj pravdy pro hodnotu unlocků v jednotlivých aplikacích."
+    },
+    {
+      "date": "2026-11-06",
+      "sha": "b3c2f03594",
+      "what": "catalog: Mirror Booth ships as com.ab.mirrorbooth on Google Play",
+      "why_interesting": "Aktualizace katalogu o specifický identifikátor balíčku pro aplikaci Mirror Booth na Google Play."
+    },
+    {
+      "date": "2026-11-07",
+      "sha": "5ecb3f6e09",
+      "what": "pass-api: start without a RevenueCat key",
+      "why_interesting": "Změna v konfiguraci API serveru, aby mohl běžet bez nutnosti okamžitého nastavení klíče RevenueCat."
+    },
+    {
+      "date": "2026-11-07",
+      "sha": "998e1c1299",
+      "what": "deploy: build on JODA and expose through a dedicated tunnel",
+      "why_interesting": "Nastavení deploymentu na platformě JODA s vystavením služby přes dedikovaný tunel."
+    },
+    {
+      "date": "2026-11-07",
+      "sha": "13cd59df9c",
+      "what": "Pass at 49.99 USD; show the value anchor only above the price",
+      "why_interesting": "Finální nastavení ceny Passu na 49,99 USD a úprava zobrazení hodnotového kotvení (value anchor) v UI."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Flutter",
+    "Docker",
+    "Makefile"
+  ],
+  "toolkit_used": [
+    "2026-11-01"
+  ],
+  "toolkit_born": [
+    "2026-11-01"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Ol1n Pass: one purchase that unlocks every Ol1n app on the App Store and Google Play"
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje hlavní popis funkcionality a architektury."
+    },
+    {
+      "path": "Prompts/00-PASS_PLAN.md",
+      "why": "Obsahuje detailní plán implementace a rozhodnutí o produktu."
+    }
+  ],
+  "quotes": [
+    "Ol1n Pass: Flutter package, pass-api, passctl, landing and docs",
+    "catalog: real unlock values from App Store Connect",
+    "catalog: Mirror Booth ships as com.ab.mirrorbooth on Google Play"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'poslední push: 2026-12-10', ale poslední commit je z 2026-11-17?",
+    "Které konkrétní 'cizí' commity nebo commity botů chybí ve výčtu vlastních commitů, když je uvedeno 0 cizích a 0 botů?",
+    "Proč nejsou k dispozici statistiky +/- (přidáno/smazáno řádků)?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "48d388f2de1fd728dfa3bb9ee555082d58ecdb76c99bd1b71c9100f0df6c6c15",
+    "created": "2026-12-11T14:52:42Z",
+    "attempts": 1,
+    "in_tokens": 5238,
+    "out_tokens": 1270,
+    "seconds": 36.602762292
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "repo": "BioDefenseRogue",
+  "one_liner": "Edukativní roguelike ve Flutteru a Flame: hráč jako imunitní buňka ničí patogeny, součástí je Kniha imunity.",
+  "kid_liner": "Hraješ za malou buňku, která v těle bojuje s bacily a viry.",
+  "category": "hra",
+  "status": "hratelné",
+  "period": {
+    "first": "2026-06-04",
+    "last": "2026-11-23",
+    "active_weeks": 12
+  },
+  "stack": [
+    "Dart",
+    "Flutter",
+    "Flame",
+    "Android",
+    "Xcode",
+    "CMake",
+    "CocoaPods",
+    "GitHub Actions",
+    "fastlane",
+    "ARB lokalizace"
+  ],
+  "beats": [
+    {
+      "date": "2026-06-04",
+      "sha": "eeea7c56b0",
+      "what": "Vznikl hratelný prototyp IMMUNORUN (Fáze 0).",
+      "why_interesting": "Hned první den vývoje je v historii herní plán i hratelný základ, který mapuje imunologii na roguelike mechaniky."
+    },
+    {
+      "date": "2026-08-30",
+      "sha": "c1b0ee0e96",
+      "what": "Přibyla meta-progrese s paměťovými buňkami, vakcinací a ukládáním postupu.",
+      "why_interesting": "Realizuje myšlenku z plánu, že očkování a imunologická paměť fungují jako postup mezi jednotlivými hrami."
+    },
+    {
+      "date": "2026-10-16",
+      "sha": "8172bd5bd4",
+      "what": "Do hry přibyla čtečka Knihy imunity s kapitolami, boxy, hesly a nastavením velikosti písma.",
+      "why_interesting": "Hra se rozšířila o samostatný vzdělávací obsah v rámci téže aplikace."
+    },
+    {
+      "date": "2026-11-08",
+      "sha": "b850021028",
+      "what": "Do hry se dostaly fotorealistické ikony buněk a patogenů.",
+      "why_interesting": "Grafika prošla zkouškou stylu, výběrem variant a opakovanými pokusy, než se dostala do hry."
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "8e9b9985b4",
+      "what": "Hra a texty pro obchody byly lokalizovány do 45 jazyků.",
+      "why_interesting": "Jde o velký skok v dosahu, v jediném commitu přibylo 11 862 řádků."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "03307e0e03",
+      "what": "Přibyly anonymní herní statistiky přes ol1n_telemetry.",
+      "why_interesting": "Hra začala umožňovat měření hraní. Zásady soukromí a odpovědi pro obchody byly sepsány už dříve."
+    }
+  ],
+  "skills": [
+    "vývoj her ve Flutteru a Flame",
+    "herní design založený na imunologii",
+    "tvorba vzdělávacího obsahu",
+    "generování a výběr grafiky pomocí AI modelů",
+    "lokalizace",
+    "CI/CD a vydávání mobilních aplikací",
+    "testování"
+  ],
+  "toolkit_used": [
+    "Claude",
+    "CLAUDE.md",
+    "Qwen-Image",
+    "BiRefNet",
+    "flux-schnell",
+    "GitHub Actions",
+    "fastlane",
+    "ol1n_telemetry"
+  ],
+  "toolkit_born": [],
+  "fails": [
+    {
+      "date": "2026-07-31",
+      "sha": "261172c89f",
+      "what": "Release workflow pro iOS padal, protože chyběl Podfile."
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "c9d0ee9e96",
+      "what": "Oprava chyby ve vlnách: vlna se mohla vyčistit, zatímco se nepřítel ještě načítal."
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "b28dba8551",
+      "what": "Bylo nutné opravit hitboxy, aby ležely na středu komponenty."
+    }
+  ],
+  "playable": {
+    "kind": "none",
+    "hint": null
+  },
+  "snippet_candidates": [
+    {
+      "path": "domain/lore.dart",
+      "why": "Registr pojmů, ze kterého UI čte názvy a který má vlastní test."
+    },
+    {
+      "path": "immunorun/lib/config/balance.dart",
+      "why": "Soubor s největším počtem commitů (24), soustřeďuje herní vyvážení a limity."
+    },
+    {
+      "path": "immunorun/lib/game/immuno_game.dart",
+      "why": "Jeden z nejčastěji měněných souborů (22 commitů), pravděpodobně jádro herní logiky."
+    }
+  ],
+  "quotes": [
+    "feat: IMMUNORUN Fáze 0 — playable prototype",
+    "fix: vlna se nevyčistí, dokud se nepřítel načítá (#27)",
+    "feat: efekt plavani v roztoku — mikroskopovy drift kamery + overlay shader"
+  ],
+  "related": [
+    "Distribution",
+    "ol1n_telemetry"
+  ],
+  "open_questions": [
+    "Proč projekt vznikl a pro koho je určen?",
+    "Je aplikace veřejně dostupná v App Store nebo Google Play? Releasy a příprava pro obchody to samy nedokazují.",
+    "Kde si lze hru zahrát nebo prohlédnout ukázku (odkaz, video)?",
+    "Co vedlo k přidání Knihy imunity do hry?",
+    "Je Kniha imunity už schválená pro vydání do obchodů (brána BOOK_RELEASE)?",
+    "Jsou Distribution a ol1n_telemetry samostatné související repozitáře?"
+  ],
+  "confidence": 0.82,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "6c8f1d6dfaad55833db2d5cfbd8814a65e912224914fcb3d77fce153875027fb",
+    "created": "2026-12-11T14:40:03Z",
+    "attempts": 3,
+    "in_tokens": 24693,
+    "out_tokens": 5977,
+    "seconds": 96.547308209,
+    "escalated_to": "sonnet"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "repo": "webtoon-content",
+  "one_liner": "Správa obsahu pro čtečku Toonfork: katalog, obaly a zipy balíčků.",
+  "kid_liner": "webtoon-content",
+  "category": "obsah",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-24",
+    "last": "2026-11-22",
+    "active_weeks": 5
+  },
+  "stack": [],
+  "beats": [
+    {
+      "date": "2026-10-24",
+      "sha": "61d7937429",
+      "what": "Catalog schema 2: harlequin-1, harlequin-2 (50 stories each), bundles, covers (104 souborů)",
+      "why_interesting": "Založení repozitáře a definice struktury obsahu pro první dvě série (Romantika). Vytvoření základního katalogu a obalů pro 104 příběhů. Motivace: Inicializace projektu Toonfork content packs."
+    },
+    {
+      "date": "2026-10-25",
+      "sha": "e1134d1ca8",
+      "what": "Catalog v4: harlequin-1/2 v2 packs with panel face boxes (1 souborů)",
+      "why_interesting": "Rychlá iterace na verzi 2 balíčků Romantika s přidáním vizuálního prvku (panel face boxes). Motivace: Vylepšení formátu obsahu pro čtečku."
+    },
+    {
+      "date": "2026-10-25",
+      "sha": "9a21faa617",
+      "what": "Catalog v6: kids-1 (19 stories) and superhero-1 (38 stories) packs (58 souborů)",
+      "why_interesting": "Rozšíření obsahu o nové žánry: Pro děti a Superhrdinové. Motivace: Zbohatšení nabídky čtečky o další cílové skupiny."
+    },
+    {
+      "date": "2026-10-25",
+      "sha": "02ab8674e4",
+      "what": "Catalog: kids-1 and superhero-1 v2 with motion loops (1 souborů)",
+      "why_interesting": "Aktualizace nových žánrů na verzi 2 s podporou pohybových smyček (motion loops). Motivace: Přidání dynamických prvků do statického obsahu."
+    },
+    {
+      "date": "2026-10-25",
+      "sha": "c36d2a5b56",
+      "what": "Catalog v10: gamebook Sára a černá koruna (beta, free) (11 souborů)",
+      "why_interesting": "První vstup do světa interaktivních knih (gamebook). Motivace: Testování podpory interaktivního obsahu v čtečce."
+    },
+    {
+      "date": "2026-11-01",
+      "sha": "93f6796482",
+      "what": "Catalog v11: gamebook Učit se mlčet (free) (30 souborů)",
+      "why_interesting": "Další gamebook přidaný do katalogu. Motivace: Rozšiřování nabídky interaktivních titulů."
+    }
+  ],
+  "skills": [
+    "json",
+    "content_management",
+    "version_control"
+  ],
+  "toolkit_used": [
+    "git",
+    "github_pages"
+  ],
+  "toolkit_born": [],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Repozitář slouží jako zdroj dat pro aplikaci, nikoliv jako hratelná hra."
+  },
+  "snippet_candidates": [
+    {
+      "path": "catalog.json",
+      "why": "Centrální soubor obsahující metadata o všech balíčcích, nejvíce modifikovaný (22 commitů)."
+    }
+  ],
+  "quotes": [
+    "Catalog schema 2: harlequin-1, harlequin-2 (50 stories each), bundles, covers",
+    "Catalog v4: harlequin-1/2 v2 packs with panel face boxes",
+    "Catalog v6: kids-1 (19 stories) and superhero-1 (38 stories) packs"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč bylo v commitu 2026-11-07 (9beedc1cfa) sníženo jazykové pokrytí u Sára z 12 na 5?",
+    "Jaký byl důvod změny cenové politiky u gamebooků v commitu 2026-11-07 (173fd9269a) a 2026-11-22 (4c60623a17)?",
+    "Co přesně znamenají 'panel face boxes' v kontextu formátu PACK_FORMAT.md?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "0b31621970902cc740be00d4750de2ec6a18cf9fdc8ab4ce9740715beba51c45",
+    "created": "2026-12-11T15:00:49Z",
+    "attempts": 1,
+    "in_tokens": 2602,
+    "out_tokens": 1347,
+    "seconds": 38.889623916
+  }
+}

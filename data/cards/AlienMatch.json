@@ -1,0 +1,116 @@
+{
+  "repo": "AlienMatch",
+  "one_liner": "Seznamka beze slov: symetrická mimozemská tvář, ručně psané stickers, matching podle nálady",
+  "kid_liner": "AlienMatch",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-09",
+    "last": "2026-11-22",
+    "active_weeks": 3
+  },
+  "stack": [
+    "Flutter",
+    "Go",
+    "Postgres",
+    "Docker",
+    "Caddy"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-09",
+      "sha": "ca38169074",
+      "what": "Bootstrap MIMO backend core: mood state, matching matrix, DB guard",
+      "why_interesting": "Založení jádra backendu s důrazem na stav nálady a bezpečnost databáze."
+    },
+    {
+      "date": "2026-11-09",
+      "sha": "6dfcb14529",
+      "what": "Rename to AlienMatch; beacon-only profiles and voice-only check-ins",
+      "why_interesting": "Změna konceptu na anonymní identitu (beacon-only) a hlasový check-in bez textu."
+    },
+    {
+      "date": "2026-11-09",
+      "sha": "f618a0dcc5",
+      "what": "Add backend CI: vet, tests with Postgres, sqlc diff",
+      "why_interesting": "Automatizace kvality kódu a testování s databází od začátku."
+    },
+    {
+      "date": "2026-11-09",
+      "sha": "29bc8f455b",
+      "what": "Add places without tracking: catalog, constellations, k-anonymity",
+      "why_interesting": "Implementace katalogu míst s důrazem na anonymitu (k-anonymity) bez sledování GPS."
+    },
+    {
+      "date": "2026-11-09",
+      "sha": "e8089d2105",
+      "what": "Fix Prague catalog fetch and keep secondary schools out of edu",
+      "why_interesting": "Úprava datového zdroje pro Prahu, vyloučení středních škol z kategorie vzdělání."
+    },
+    {
+      "date": "2026-11-09",
+      "sha": "4d21934403",
+      "what": "Add Flutter app with wordless onboarding, radar and account API",
+      "why_interesting": "První verze mobilní aplikace s konceptem 'bez slov' a radarem."
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Flutter",
+    "Go",
+    "Postgres",
+    "Docker",
+    "CI/CD"
+  ],
+  "toolkit_used": [
+    "GitHub Actions",
+    "Docker Compose",
+    "Xcode",
+    "Android SDK"
+  ],
+  "toolkit_born": [
+    "CLAUDE.md",
+    "Plán v Markdownu"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Seznamka pro Mimozemšťany (MIMO)"
+  },
+  "snippet_candidates": [
+    {
+      "path": "backend/cmd/alienmatch-api/main.go",
+      "why": "Hlavní vstupní bod backendu, nejvíce commitů."
+    },
+    {
+      "path": "app/lib/api/api.dart",
+      "why": "Klíčová součást frontendu pro komunikaci s backendem."
+    }
+  ],
+  "quotes": [
+    "Bootstrap MIMO backend core: mood state, matching matrix, DB guard",
+    "Rename to AlienMatch; beacon-only profiles and voice-only check-ins",
+    "Add places without tracking: catalog, constellations, k-anonymity"
+  ],
+  "related": [
+    "MirrorBooth",
+    "HandWrittenStickers",
+    "BiPolarMonitor"
+  ],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'poslední push: 2026-11-28', ale poslední commit je z 2026-11-22?",
+    "Co přesně znamená 'v okně knihy 39 vlastních, 0 cizích' v kontextu 39 celkových commitů?",
+    "Jaký je vztah mezi 'SPARKem' zmíněným v README a 'DGX Spark' v plánu?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "dcc8a0582a6b3f4a852fbd33f1ae49946f8b36403930f37e0651dcd8de298f4c",
+    "created": "2026-12-11T14:36:33Z",
+    "attempts": 1,
+    "in_tokens": 4448,
+    "out_tokens": 1248,
+    "seconds": 36.795327291
+  }
+}

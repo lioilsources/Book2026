@@ -1,0 +1,110 @@
+{
+  "repo": "agenttune",
+  "one_liner": "Evoluční smyčka pro lokální coding model na SPARKu: eval → data → LoRA trénink → eval → povýšení.",
+  "kid_liner": "agenttune",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-02",
+    "last": "2026-11-28",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Go",
+    "Python"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-02",
+      "sha": "4703526762",
+      "what": "Phase 0: data inventory, environment status and decisions",
+      "why_interesting": "Založení repozitáře a definice počátečního stavu (inventura dat, status prostředí, rozhodnutí). První commit projektu."
+    },
+    {
+      "date": "2026-11-02",
+      "sha": "6a0f6e5bc1",
+      "what": "Eval harness in Go: rule checks, task format, runner, six pilot tasks",
+      "why_interesting": "Implementace jádra evaluačního frameworku v Go s pilotními úlohami."
+    },
+    {
+      "date": "2026-11-06",
+      "sha": "615935fe9b",
+      "what": "evalctl draft: find Flutter packages in subdirectories",
+      "why_interesting": "Rozšíření eval harnessu o detekci Flutter balíčků."
+    },
+    {
+      "date": "2026-11-06",
+      "sha": "45f9855324",
+      "what": "evals: 19 more tasks (25 total), 7 of them Flutter",
+      "why_interesting": "Signifikantní rozšíření sady testovacích úloh (celkem 25)."
+    },
+    {
+      "date": "2026-11-06",
+      "sha": "7ba4de3668",
+      "what": "gitignore: bin/",
+      "why_interesting": "Úprava gitignore pro ignorování binárních souborů."
+    },
+    {
+      "date": "2026-11-06",
+      "sha": "c770cab3c5",
+      "what": "evals: OpenCode harness for OpenAI-compatible endpoints",
+      "why_interesting": "Přidání podpory pro OpenAI-kompatibilní endpointy v eval harnessu."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Python",
+    "LoRA",
+    "Eval harness",
+    "Data scrubbing"
+  ],
+  "toolkit_used": [
+    "Go",
+    "Python",
+    "CLAUDE.md"
+  ],
+  "toolkit_born": [
+    "Go",
+    "CLAUDE.md"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Repozitář obsahuje evaluační smyčku a nástroje pro přípravu dat (SFT/DPO) pro fine-tuning lokálního agenta."
+  },
+  "snippet_candidates": [
+    {
+      "path": "cmd/evalctl/main.go",
+      "why": "Hlavní entry point eval harnessu v Go."
+    },
+    {
+      "path": "data/agentdata/build.py",
+      "why": "Klíčový skript pro buildování datových sad."
+    },
+    {
+      "path": "evals/harness/opencode.sh",
+      "why": "Skript pro běh evaluačních úloh v OpenCode."
+    }
+  ],
+  "quotes": [
+    "Phase 0: data inventory, environment status and decisions",
+    "Eval harness in Go: rule checks, task format, runner, six pilot tasks",
+    "evalctl draft: find Flutter packages in subdirectories"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč jsou statistiky +/- k dispozici pouze pro klon bez blobů?",
+    "Jaké jsou konkrétní rozpory s repo ‹soukromé› uvedené v docs/DECISIONS.md?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "e341d440469ac1f2d9256ae5f52087845e46f23f73a808409f37b13681487a45",
+    "created": "2026-12-11T14:35:56Z",
+    "attempts": 1,
+    "in_tokens": 1984,
+    "out_tokens": 1160,
+    "seconds": 33.133255292
+  }
+}

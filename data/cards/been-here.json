@@ -1,0 +1,120 @@
+{
+  "repo": "been-here",
+  "one_liner": "Flutter aplikace pro zobrazování fotek z míst, kde jste již byli, s důrazem na soukromí a on-device zpracování.",
+  "kid_liner": "been-here",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-09-20",
+    "last": "2026-11-22",
+    "active_weeks": 4
+  },
+  "stack": [
+    "flutter",
+    "dart",
+    "riverpod",
+    "drift",
+    "photo_manager",
+    "geolocator",
+    "native_geofence",
+    "flutter_local_notifications",
+    "camera",
+    "flutter_map"
+  ],
+  "beats": [
+    {
+      "date": "2026-09-20",
+      "sha": "795c272db7",
+      "what": "Phase 0: scaffold, schema, geo core and photo library fakes",
+      "why_interesting": "Založení projektu, definice datového schématu a základní infrastruktura pro práci s fotkami a geolokací."
+    },
+    {
+      "date": "2026-09-20",
+      "sha": "6542d82da3",
+      "what": "Phase 1: index the photo library",
+      "why_interesting": "Implementace jádrové funkcionality: indexování fotografické knihovny uživatele do lokální databáze."
+    },
+    {
+      "date": "2026-09-20",
+      "sha": "ec1881caf3",
+      "what": "Phase 2: the Here screen",
+      "why_interesting": "Vytvoření hlavní uživatelské obrazovky, která zobrazuje fotky z místa, kde se uživatel právě nachází."
+    },
+    {
+      "date": "2026-09-20",
+      "sha": "ee14ec4b84",
+      "what": "Phase 3: places, and the ones worth ignoring",
+      "why_interesting": "Implementace logiky pro seskupování míst (clustering) a automatické tlumení často navštěvovaných lokalit (domov/práce)."
+    },
+    {
+      "date": "2026-09-20",
+      "sha": "1002f21665",
+      "what": "Fix: the app could never ask for location on iOS",
+      "why_interesting": "Kritická oprava umožňující správné fungování geolokace na iOS."
+    },
+    {
+      "date": "2026-09-20",
+      "sha": "2382b1c883",
+      "what": "Phase 4: let the app notice for you",
+      "why_interesting": "Implementace geofencingových notifikací, které uživatele upozorní na návrat na známá místa."
+    }
+  ],
+  "skills": [
+    "flutter",
+    "dart",
+    "sqlite",
+    "geolocation",
+    "ios",
+    "android"
+  ],
+  "toolkit_used": [
+    "riverpod",
+    "drift",
+    "photo_manager",
+    "geolocator",
+    "native_geofence",
+    "flutter_local_notifications",
+    "camera",
+    "flutter_map"
+  ],
+  "toolkit_born": [
+    "flutter",
+    "dart"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Flutter, iOS + Android"
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/features/here/here_screen.dart",
+      "why": "Hlavní UI komponenta pro zobrazení fotek na místě."
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "why": "Dokumentace architektury aplikace."
+    }
+  ],
+  "quotes": [
+    "Phase 0: scaffold, schema, geo core and photo library fakes",
+    "Phase 1: index the photo library",
+    "Phase 2: the Here screen"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč bylo rozhodnuto ponechat mapu vypnutou ve výchozím stavu, přestože je součástí MVP?",
+    "Jaké jsou konkrétní technické důvody pro použití `drift` (SQLite) místo jiných řešení pro on-device databázi?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "f52af68cb63658ac3c479d907985a6485945fe65cd84d6d27dd7f7af66ebcef6",
+    "created": "2026-12-11T14:38:26Z",
+    "attempts": 1,
+    "in_tokens": 5826,
+    "out_tokens": 1205,
+    "seconds": 33.356604417
+  }
+}

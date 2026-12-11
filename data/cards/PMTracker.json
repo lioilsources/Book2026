@@ -1,0 +1,125 @@
+{
+  "repo": "PMTracker",
+  "one_liner": "Flutter + Supabase time tracker for construction/field teams — geofenced time tracking, manager dashboards, offline-first",
+  "kid_liner": "PMTracker",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-06-18",
+    "last": "2026-12-01",
+    "active_weeks": 26
+  },
+  "stack": [
+    "Flutter",
+    "Supabase",
+    "PostgreSQL",
+    "PostGIS",
+    "Riverpod",
+    "GoRouter",
+    "Geolocator",
+    "PowerSync",
+    "GitHub Actions",
+    "Fastlane"
+  ],
+  "beats": [
+    {
+      "date": "2026-06-18",
+      "sha": "28153ca24f",
+      "what": "feat: initial MVP — Flutter time tracker + Supabase backend",
+      "why_interesting": "Iniciální commit projektu, nastavení základní architektury (Flutter + Supabase). Popisuje se jako MVP pro stavební týmy s geofencingem a offline podporou. Klíčové je, že se jedná o začátek vývoje produktu, který řeší problém ověřování přítomnosti na stavbě bez neustálého sledování polohy (privacy by design). V podkladech není explicitně uvedeno, proč byl zvolen právě tento stack, ale README naznačuje, že volba Supabase a PostGIS je dána potřebou RLS a prostorových dotazů pro geofencing."
+    },
+    {
+      "date": "2026-08-28",
+      "sha": "1352bbcf28",
+      "what": "docs: add investor pitch to README",
+      "why_interesting": "Přidání investorského pitchu (české verze) do README. Dokumentace začíná reflektovat obchodní stránku produktu (problém, řešení, proč to může vyhrát). Zmiňuje se 'Privacy by design' jako prodejní argument a 'Offline-first' architektura s PowerSync. Ukazuje to posun od čistě technického vývoje k přípravě na komerční nasazení/piloty."
+    },
+    {
+      "date": "2026-08-28",
+      "sha": "7db4fb030a",
+      "what": "docs: add English investor pitch alongside the Czech one",
+      "why_interesting": "Rozšíření dokumentace o anglickou verzi investorského pitchu. Potvrzuje mezinárodní ambice nebo potřebu komunikace s mezinárodními investory/partnery. Obsah je shodný s českou verzí, zdůrazňuje klíčové hodnoty: ověřitelnost místo důvěry, ochranu soukromí (neukládání souřadnic) a offline režim."
+    },
+    {
+      "date": "2026-09-14",
+      "sha": "660e9bcf47",
+      "what": "chore(app): upgrade to Riverpod 3 and add platform permissions",
+      "why_interesting": "Technický skok na Riverpod 3 a přidání oprávnění platformy. Změna stavové správy je významná pro stabilitu a výkon aplikace. Přidání oprávnění souvisí s funkcionalitou geolokace a trackingu času, což je jádro produktu. V podkladech není uvedeno, proč k upgradu došlo právě teď (např. bezpečnostní záplata, nová funkce), ale je to jeden z nejrušnějších dnů (4 commity)."
+    },
+    {
+      "date": "2026-09-14",
+      "sha": "1c94c06b69",
+      "what": "feat: use Supabase publishable/secret keys, add setup scripts",
+      "why_interesting": "Implementace bezpečnějšího přístupu k Supabase (publishable/secret keys) a přidání skriptů pro nastavení. To je kritický krok pro produkční nasazení a bezpečnost (RLS). V podkladech není uvedeno, proč se mění přístup k klíčům (např. únik, nová bezpečnostní politika Supabase), ale je to součást přípravy na nasazení."
+    },
+    {
+      "date": "2026-09-14",
+      "sha": "be68c26cc6",
+      "what": "fix(db): break RLS recursion between jobs and job_assignments",
+      "why_interesting": "Oprava kritické chyby v Row Level Security (RLS) databáze, která způsobovala rekurzi. RLS je klíčové pro bezpečnost dat (role member/manager/admin). Tato chyba by mohla vést k pádu aplikace nebo neočekávanému chování při přístupu k datům. V podkladech není uvedeno, jak dlouho chyba trvala nebo jaký dopad měla na uživatele."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Supabase",
+    "PostgreSQL",
+    "PostGIS",
+    "Riverpod",
+    "GoRouter",
+    "Geolocator",
+    "PowerSync",
+    "GitHub Actions",
+    "Fastlane"
+  ],
+  "toolkit_used": [
+    "2026-06-18",
+    "2026-09-30",
+    "2026-11-17"
+  ],
+  "toolkit_born": [
+    "2026-06-18"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje kompletní popis projektu, stack, strukturu, spuštění, role, geofencing a investorský pitch. Je to hlavní zdroj informací o produktu."
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "why": "Zmíněno v README jako architektonická rozhodnutí. Mohlo by obsahovat důvody pro volbu technologií."
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "Přidán v pozdní fázi (2026-11-17), pravděpodobně obsahuje konvence pro AI asistenta, což může odhalit workflow vývoje."
+    }
+  ],
+  "quotes": [
+    "feat: initial MVP — Flutter time tracker + Supabase backend",
+    "docs: add investor pitch to README",
+    "docs: add English investor pitch alongside the Czech one"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl zvolen konkrétní okamžik pro upgrade na Riverpod 3 (2026-09-14)?",
+    "Proč došlo k nutnosti opravy RLS rekurze (2026-09-14) a jaký byl její dopad?",
+    "Proč se mění přístup k Supabase klíčům (2026-09-14) a co to řeší?",
+    "Kdy bude aktivován offline režim (PowerSync) a proč je odložen do Fáze 2?",
+    "Jaké jsou konkrétní pilotní firmy pro nasazení?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "941012eee9e79ba7c5eed8ad45292f7defed6d773e2d1ce1964e95308128be94",
+    "created": "2026-12-11T14:53:39Z",
+    "attempts": 1,
+    "in_tokens": 3757,
+    "out_tokens": 1885,
+    "seconds": 57.675040791
+  }
+}

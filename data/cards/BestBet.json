@@ -1,0 +1,116 @@
+{
+  "repo": "BestBet",
+  "one_liner": "Hokejový pravděpodobnostní model a datová pipeline pro analýzu edge proti trhu na okrajových ligách.",
+  "kid_liner": "BestBet",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-05",
+    "last": "2026-11-18",
+    "active_weeks": 3
+  },
+  "stack": [
+    "Go",
+    "Postgres",
+    "Docker Compose",
+    "Makefile",
+    "sqlc"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-05",
+      "sha": "3d96ec7a75",
+      "what": "M0 hockey ingest: schema, sources, merge rules, coverage report",
+      "why_interesting": "Založení projektu, definice datového modelu a pravidel slučování zdrojů pro hokejová data."
+    },
+    {
+      "date": "2026-11-06",
+      "sha": "2510dfd8ad",
+      "what": "Rename project to BestBet",
+      "why_interesting": "Oficiální přejmenování projektu z pracovního názvu 'Vlna' na BestBet."
+    },
+    {
+      "date": "2026-11-06",
+      "sha": "e244e38466",
+      "what": "Move Postgres to JODA: no Docker on the dev Mac",
+      "why_interesting": "Klíčové rozhodnutí o infrastruktuře: přesun databáze na server JODA kvůli omezením vývojového Maca."
+    },
+    {
+      "date": "2026-11-08",
+      "sha": "7ee4baa8e0",
+      "what": "M1b F1: market-as-prior layers, coach ingest, A1 report",
+      "why_interesting": "Rozšíření modelu o vrstvy využívající tržní kurzy jako prior a ingest trenérských dat."
+    },
+    {
+      "date": "2026-11-12",
+      "sha": "9b243b4cbd",
+      "what": "L1: skater lines from the NHL boxscore",
+      "why_interesting": "Začlenění detailních dat o sestavách hráčů (skaters) z NHL boxscore do modelu."
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "65cb792cab",
+      "what": "L2: nhl-lineups stores published NHL lineups before the start",
+      "why_interesting": "Implementace ukládání oficiálních sestav NHL publikovaných před zápasem."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Postgres",
+    "Docker Compose",
+    "sqlc",
+    "Golang-migrate"
+  ],
+  "toolkit_used": [
+    "Go",
+    "Postgres",
+    "Docker Compose",
+    "Makefile",
+    "sqlc",
+    "Golang-migrate",
+    "CLAUDE.md"
+  ],
+  "toolkit_born": [
+    "Go",
+    "Docker Compose",
+    "Makefile",
+    "CLAUDE.md",
+    "Plán v Markdownu"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Model porovnává 'vlnu' (momentum + soupiska) týmů s trhem. Aplikace nepřijímá sázky, slouží jako predikční nástroj nebo affiliate."
+  },
+  "snippet_candidates": [
+    {
+      "path": "cmd/ingest-hockey/main.go",
+      "why": "Hlavní entry point CLI nástroje pro ingestaci dat."
+    },
+    {
+      "path": "internal/ingest/ingest.go",
+      "why": "Jádro logiky pro slučování zdrojů a zápis dat."
+    }
+  ],
+  "quotes": [
+    "M0 hockey ingest: schema, sources, merge rules, coverage report",
+    "Rename project to BestBet",
+    "Move Postgres to JODA: no Docker on the dev Mac"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl zvolen Go místo původně plánovaného Sparku pro trénink a backtest?",
+    "Jaké jsou konkrétní výsledky ablace brankářské vrstvy pro Allsvenskan?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "cf1e25b32e8feaf5c7f72dc44678fbabd9696d5732ae0bfac0d310ca161cb9d8",
+    "created": "2026-12-11T14:40:08Z",
+    "attempts": 2,
+    "in_tokens": 11222,
+    "out_tokens": 4213,
+    "seconds": 126.028955791
+  }
+}

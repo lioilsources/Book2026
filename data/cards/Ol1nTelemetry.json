@@ -1,0 +1,88 @@
+{
+  "repo": "Ol1nTelemetry",
+  "one_liner": "Anonymous, dictionary-checked usage measurement for ol1n Flutter apps",
+  "kid_liner": "Ol1nTelemetry",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-14",
+    "last": "2026-11-14",
+    "active_weeks": 1
+  },
+  "stack": [
+    "dart",
+    "flutter"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-14",
+      "sha": "40d5b55311",
+      "what": "Add ol1n_telemetry 0.1.0, extracted from Kirian's client (+5302 −0)",
+      "why_interesting": "Vznik balíčku vytažením obecných částí z klienta Kirianu. Implementace anonymního měření bez trvalého identifikátoru a závislostí kromě Flutter SDK. Zavedení slovníkové kontroly událostí a protokolu v1 pro StoreMetrics."
+    },
+    {
+      "date": "2026-11-14",
+      "sha": "fca15ee2b9",
+      "what": "Keep CI analyze clean on Flutter 3.41 and current stable (+21 −12)",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-11-14",
+      "sha": "40d5b55311",
+      "what": "Add ol1n_telemetry 0.1.0, extracted from Kirian's client (+5302 −0)",
+      "why_interesting": "Vznik balíčku vytažením obecných částí z klienta Kirianu. Implementace anonymního měření bez trvalého identifikátoru a závislostí kromě Flutter SDK. Zavedení slovníkové kontroly událostí a protokolu v1 pro StoreMetrics."
+    },
+    {
+      "date": "2026-11-14",
+      "sha": "fca15ee2b9",
+      "what": "Keep CI analyze clean on Flutter 3.41 and current stable (+21 −12)",
+      "why_interesting": "null"
+    }
+  ],
+  "skills": [
+    "dart",
+    "flutter",
+    "ci-cd"
+  ],
+  "toolkit_used": [
+    "github-actions",
+    "flutter"
+  ],
+  "toolkit_born": [
+    "2026-11-14"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Balíček je určen pro Flutter aplikace ol1n, měří používání anonymně a posílá data na StoreMetrics."
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/ol1n_telemetry.dart",
+      "why": "Hlavní API pro inicializaci a trackování událostí."
+    },
+    {
+      "path": "example/lib/telemetry_dictionary.dart",
+      "why": "Ukázka definice slovníku událostí, což je klíčový bezpečnostní prvek."
+    }
+  ],
+  "quotes": [
+    "Add ol1n_telemetry 0.1.0, extracted from Kirian's client",
+    "Keep CI analyze clean on Flutter 3.41 and current stable"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl commit 'Keep CI analyze clean' proveden ve stejný den jako inicializace repozitáře a co konkrétně CI analýza vyžadovala za úpravy?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "2cc83f28cbac6b843abd14894036d47c5fd16a9aa4f2c48d362a8320bae1b0e7",
+    "created": "2026-12-11T14:51:22Z",
+    "attempts": 1,
+    "in_tokens": 2835,
+    "out_tokens": 1023,
+    "seconds": 29.8560555
+  }
+}

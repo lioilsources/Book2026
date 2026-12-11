@@ -1,0 +1,124 @@
+{
+  "repo": "Rozhledna",
+  "one_liner": "LAN hub obrazovek a oken (Rust + QUIC + VideoToolbox)",
+  "kid_liner": "Rozhledna",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-22",
+    "last": "2026-12-10",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Rust",
+    "Flutter",
+    "QUIC",
+    "VideoToolbox",
+    "macOS",
+    "Linux",
+    "Window Management"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-22",
+      "sha": "59208b1b6d",
+      "what": "Fáze 0: spike agent/viewer, QUIC, VideoToolbox, měření latence",
+      "why_interesting": "Založení repozitáře a zahájení vývoje MVP s klíčovými technologiemi (QUIC, VideoToolbox). První commit, který inicializuje projekt a měří latenci."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "cb6c3435b7",
+      "what": "Uzavření Fáze 0: brány G1–G3, checklist",
+      "why_interesting": "Oficiální dokončení fáze spike a měření. Přechod od experimentování k implementaci funkcionality (T1.1+). Definice kritérií úspěchu pro další fázi."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "5a3ef214f6",
+      "what": "T1.2 rz-agent (mTLS, párování, víc streamů, AgentStatus, tray), rzctl; DECISIONS uzavření Fáze 0 a T1.1",
+      "why_interesting": "Implementace základní bezpečnosti (mTLS, párování) a správy stavu agenta. Klíčový krok pro spolehlivé připojení mezi hubem a agenty."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "e8b3e0dcf5",
+      "what": "T1.5 rz-hub-core (sessions, reconnect, decode, input, events) + rz-hub-ffi C ABI",
+      "why_interesting": "Vytvoření jádra hubu a C ABI pro Flutter. Bez tohoto rozhraní by nebylo možné propojit Rust logiku s UI v Dartu."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "e041247ce1",
+      "what": "T1.6 hub UI (Flutter): stroje, párování, grid, vstup, TierController; cargo xtask hub",
+      "why_interesting": "První funkční uživatelské rozhraní hubu. Implementace mřížky (grid) pro zobrazení obrazovek a základní ovládací prvky."
+    },
+    {
+      "date": "2026-11-23",
+      "sha": "53af7cd181",
+      "what": "Agent neztratí poslední stav obrazovky (trailing frame za throttlem a backpressure)",
+      "why_interesting": "Oprava kritické chyby při ztrátě dat při vysokém zatížení nebo backpressure. Zajišťuje plynulost obrazu a konzistenci stavu."
+    }
+  ],
+  "skills": [
+    "Rust",
+    "QUIC",
+    "VideoToolbox",
+    "Flutter",
+    "macOS",
+    "Linux",
+    "Window Management"
+  ],
+  "toolkit_used": [
+    "Rust",
+    "QUIC",
+    "VideoToolbox",
+    "Flutter",
+    "macOS",
+    "Linux",
+    "Window Management"
+  ],
+  "toolkit_born": [
+    "Rust",
+    "QUIC",
+    "VideoToolbox",
+    "Flutter"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Rust + QUIC + VideoToolbox"
+  },
+  "snippet_candidates": [
+    {
+      "path": "crates/rz-hub-core/src/session.rs",
+      "why": "Jádro hubu, správa session, reconnect, decode, input, events."
+    },
+    {
+      "path": "crates/rz-agent/src/main.rs",
+      "why": "Hlavní proces agenta, capture, enkódování, injekce vstupu."
+    },
+    {
+      "path": "hub/lib/model.dart",
+      "why": "Model pro Flutter UI hubu, správa stavu obrazovek a oken."
+    }
+  ],
+  "quotes": [
+    "Fáze 0: spike agent/viewer, QUIC, VideoToolbox, měření latence",
+    "Uzavření Fáze 0: brány G1–G3, checklist",
+    "T1.2 rz-agent (mTLS, párování, víc streamů, AgentStatus, tray), rzctl; DECISIONS uzavření Fáze 0 a T1.1"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'v okně knihy 38 vlastních, 0 cizích, 0 botů'? Co znamená 'okno knihy'?",
+    "Kdo je 'Opus' a 'Ol1n' zmínění v plánu? Jsou to lidé nebo aliasy?",
+    "Proč je cílová verze openSUSE Leap 16.0 uvedena pro Linux, když aktuální stabilní verze je nižší?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "3a6cd66c487f2981cf00755f36445b066965815d446303bd1192de15f6ec7709",
+    "created": "2026-12-11T14:55:36Z",
+    "attempts": 1,
+    "in_tokens": 5340,
+    "out_tokens": 1517,
+    "seconds": 41.138443792
+  }
+}

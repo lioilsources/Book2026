@@ -1,0 +1,110 @@
+{
+  "repo": "Kosmomat",
+  "one_liner": "Založení projektu KosmoMat, nastavení CI/CD pro Flutter/iOS a implementace harvesteru pro ověřování vědeckých zdrojů.",
+  "kid_liner": "infrastuktura",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-22",
+    "last": "2026-12-10",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Go",
+    "Flutter",
+    "SQLite",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-22",
+      "sha": "eec563a13c",
+      "what": "Add KosmoMat M0 golden sample and M1 Flutter reader",
+      "why_interesting": "Založení repozitáře a implementace kostry (M0) i čtečky (M1) v jednom commitu. Vytvoření zlatého vzorku pro encyklopedii vesmíru s offline funkcionalitou."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "90729293e9",
+      "what": "Pin CI Flutter to 3.47.x to match the app's Dart SDK constraint",
+      "why_interesting": "Klíčová úprava CI/CD pipeline pro zajištění kompatibility mezi vývojovým prostředím a produkční aplikací."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "23d92d98b3",
+      "what": "ci(ios): build on the xcode-27 runner (iOS 27 SDK, ITMS-90725)",
+      "why_interesting": "Příprava infrastruktury pro vydání na iOS App Store s využitím nejnovějšího SDK a splněním požadavků distribuce."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "744a9f0782",
+      "what": "Add harvester and verify works metadata against Crossref/arXiv",
+      "why_interesting": "Implementace jádra systému pro ověřování zdrojů (M2). Automatizované ověřování metadat vědeckých prací proti externím databázím."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "15086b712c",
+      "what": "Add M2 evaluation set, planted errors and the verify step",
+      "why_interesting": "Vytvoření evaluační sady s uměle vloženými chybami pro testování přesnosti automatického ověřování metadat."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "df2ff53c9b",
+      "what": "Ignore Python bytecode caches",
+      "why_interesting": "Údržba repozitáře: odstranění šumu z verzování souborů generovaných Pythonem."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Flutter",
+    "CI/CD",
+    "Data Verification"
+  ],
+  "toolkit_used": [
+    "Crossref API",
+    "arXiv OAI-PMH"
+  ],
+  "toolkit_born": [
+    "harvester",
+    "kosmolint",
+    "kosmobuild"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Projekt kombinuje mobilní aplikaci s backendem pro ověřování faktů."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje definici projektu a příkazy pro spuštění nástrojů."
+    },
+    {
+      "path": "Prompts/00-KOSMOMAT_PLAN.md",
+      "why": "Obsahuje podrobný plán vývoje, redakční ústavu a seznam milníků."
+    }
+  ],
+  "quotes": [
+    "Add KosmoMat M0 golden sample and M1 Flutter reader",
+    "Pin CI Flutter to 3.47.x to match the app's Dart SDK constraint",
+    "ci(ios): build on the xcode-27 runner (iOS 27 SDK, ITMS-90725)"
+  ],
+  "related": [
+    "docs/EDITORIAL.md",
+    "docs/SCHEMA.md",
+    "docs/SOURCES.md"
+  ],
+  "open_questions": [
+    "Proč je v metadata uvedeno 12 commitů, ale v detailu po týdnech je vidět pouze 12 commitů rozdělených do dvou dnů (8 + 4)? Chybí detaily k commitům z 2026-12-10 v sekci 'Vlastní commity po týdnech' pro úplnost popisu 'what'?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "d69e327737bd6e6568ff625a2aaed23c9a6c818b5670790cb8b29b9474f28ff9",
+    "created": "2026-12-11T14:46:47Z",
+    "attempts": 1,
+    "in_tokens": 3332,
+    "out_tokens": 1319,
+    "seconds": 37.49291925
+  }
+}

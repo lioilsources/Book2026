@@ -1,0 +1,162 @@
+{
+  "repo": "MirrorBooth",
+  "one_liner": "Real-time face mirror app — symmetric face preview for iOS \u0026 Android",
+  "kid_liner": "MirrorBooth",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-04-25",
+    "last": "2026-11-22",
+    "active_weeks": 17
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "GLSL",
+    "Firebase",
+    "Python",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-04-25",
+      "sha": "9ddaf9354b",
+      "what": "feat: initial MirrorBooth app — real-time face mirror with two CameraPreview panels (+3069 −0)",
+      "why_interesting": "Založení projektu, implementace jádra aplikace s dvěma panely pro zrcadlení obličeje v reálném čase."
+    },
+    {
+      "date": "2026-04-27",
+      "sha": "d80caf06c9",
+      "what": "feat: real-time GLSL filters — pencil, comic, cel-shade, glitch, pixel art (+582 −7)",
+      "why_interesting": "Rozšíření funkčnosti o real-time grafické filtry pomocí GLSL, což je klíčová funkce pro vizuální aplikaci."
+    },
+    {
+      "date": "2026-06-26",
+      "sha": "3c375a7185",
+      "what": "Add Firebase google-services.json for Android (+67 −0)",
+      "why_interesting": "Integrace Firebase pro Android, což naznačuje přípravu na analýzu, notifikace nebo backendové služby."
+    },
+    {
+      "date": "2026-07-01",
+      "sha": "9352b0c2f0",
+      "what": "chore: bump version to 2.0.0 (+1 −1)",
+      "why_interesting": "Velký skok verze (2.0.0), pravděpodobně zahrnující významné změny architektury nebo funkcí (desktop support viz následující commity)."
+    },
+    {
+      "date": "2026-08-26",
+      "sha": "48318d1edd",
+      "what": "feat: freemium — paid Art/Fantasy collections + 4 new free filters (+923 −24)",
+      "why_interesting": "Zavedení monetizačního modelu (freemium/IAP), změna business logiky aplikace."
+    },
+    {
+      "date": "2026-09-29",
+      "sha": "03e2b281c5",
+      "what": "docs: plán ToyShaders (seed korpus + Shadertoy adaptér + auto-integrace) na main (+78 −0)",
+      "why_interesting": "Zahájení projektu ShaderGen v2, automatizace generování shaderů pomocí LLM a Shadertoy, což je unikátní technický přístup."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Dart",
+    "GLSL",
+    "CI/CD (GitHub Actions)",
+    "Firebase",
+    "IAP (In-App Purchases)",
+    "LLM Pipeline (Python)"
+  ],
+  "toolkit_used": [
+    "2026-04-25",
+    "2026-04-26",
+    "2026-04-27",
+    "2026-04-28",
+    "2026-05-03",
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-09",
+    "2026-05-10",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-06-26",
+    "2026-06-29",
+    "2026-06-30",
+    "2026-07-01",
+    "2026-07-02",
+    "2026-07-03",
+    "2026-07-15",
+    "2026-07-16",
+    "2026-07-23",
+    "2026-07-29",
+    "2026-08-01",
+    "2026-08-02",
+    "2026-08-05",
+    "2026-08-20",
+    "2026-08-23",
+    "2026-08-26",
+    "2026-09-25",
+    "2026-09-27",
+    "2026-09-29",
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-15",
+    "2026-10-26",
+    "2026-10-31",
+    "2026-11-04",
+    "2026-11-06",
+    "2026-11-07",
+    "2026-11-08",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-20",
+    "2026-11-22"
+  ],
+  "toolkit_born": [
+    "2026-04-25"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "mirrorbooth/lib/features/mirror_preview/mirror_preview_screen.dart",
+      "why": "Nejvíce commitů (19), klíčový soubor pro hlavní UI funkčnost."
+    },
+    {
+      "path": "mirrorbooth/pubspec.yaml",
+      "why": "Nejvíce commitů (36), obsahuje závislosti a verze, klíčový pro build."
+    }
+  ],
+  "quotes": [
+    "feat: initial MirrorBooth app — real-time face mirror with two CameraPreview panels",
+    "feat: real-time GLSL filters — pencil, comic, cel-shade, glitch, pixel art",
+    "feat: freemium — paid Art/Fantasy collections + 4 new free filters"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'poslední push: 2026-11-28', ale poslední commit je z 2026-11-22?",
+    "Jaký je přesný důvod pro časté merge commity z vět 'claude/...' (např. #11-#20)? Jsou to automatické PR od AI asistenta?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "c04794f462240dbf53000bdc8bdb2f0785a98dc2d3849d637c2560e1d3a32ad8",
+    "created": "2026-12-11T14:48:26Z",
+    "attempts": 1,
+    "in_tokens": 8798,
+    "out_tokens": 2029,
+    "seconds": 60.351917625
+  }
+}

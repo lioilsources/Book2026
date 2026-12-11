@@ -1,0 +1,111 @@
+{
+  "repo": "Kaceny",
+  "one_liner": "Portrait arcade duck shooter pro iOS a Android postavený na Flutteru a Flame engine.",
+  "kid_liner": "Kaceny",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-29",
+    "last": "2026-11-23",
+    "active_weeks": 5
+  },
+  "stack": [
+    "Flutter",
+    "Flame",
+    "Dart",
+    "Node.js",
+    "TypeScript",
+    "Babylon.js",
+    "Vite"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-29",
+      "sha": "431b4cf16e",
+      "what": "Vytvoření repozitáře, inicializace Flutter projektu s Flame engine, nastavení portrait orientace.",
+      "why_interesting": "Založení herního jádra a definice základního technického stacku (Flutter + Flame)."
+    },
+    {
+      "date": "2026-10-29",
+      "sha": "81ff34d149",
+      "what": "Přidání specifikace sprite a úprava README.",
+      "why_interesting": "Definice vizuálních assetů pro hru."
+    },
+    {
+      "date": "2026-10-29",
+      "sha": "8725652c52",
+      "what": "Potvrzení finálního názvu projektu 'Kačeny'.",
+      "why_interesting": "Zabránění právních problémů s ochrannou známkou Moorhuhn."
+    },
+    {
+      "date": "2026-10-30",
+      "sha": "ff27f863aa",
+      "what": "Implementace 112 AI generovaných skinů kačen, pozadí a animovaných kachen.",
+      "why_interesting": "Masivní generování vizuálního obsahu pomocí AI (Wan 2.2)."
+    },
+    {
+      "date": "2026-10-30",
+      "sha": "05db1e7129",
+      "what": "Generování plných animací křídel z obrázků pomocí Wan 2.2.",
+      "why_interesting": "Využití image-to-video pro animaci statických AI generovaných assetů."
+    },
+    {
+      "date": "2026-10-30",
+      "sha": "3675c7de23",
+      "what": "Vytvoření store screenshotů ze simulatoru a přidání dalších skinů.",
+      "why_interesting": "Příprava marketingových materiálů pro obchody s aplikacemi."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Flame",
+    "Dart",
+    "AI Asset Generation",
+    "iOS/Android Deployment"
+  ],
+  "toolkit_used": [
+    "Wan 2.2 (image-to-video)",
+    "AI generování spriteů"
+  ],
+  "toolkit_born": [
+    "tool/gen_sfx.dart",
+    "tool/asc_store.py",
+    "tool/play_store.py"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Hra je plně funkční arcade shooter s lokálním i online leaderboardem."
+  },
+  "snippet_candidates": [
+    {
+      "path": "Prompts/00-KACENY_PLAN.md",
+      "why": "Obsahuje detailní specifikaci herních mechanik, vstupů a architektury."
+    },
+    {
+      "path": "README.md",
+      "why": "Poskytuje přehled o struktuře kódu, ladění a otevřených bodech."
+    }
+  ],
+  "quotes": [
+    "Kačeny v1: Flutter+Flame portrait duck shooter",
+    "Skins: 112 AI-generated duck + background styles, picker, first animated ducks",
+    "Skins: full wing beats from Wan 2.2 image-to-video"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'poslední push: 2026-12-10', ale poslední commit v podkladech je z 2026-11-23?",
+    "Jaký je přesný rozsah 'real art' a 'real SFX', které jsou v README uvedeny jako otevřené body?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "f79d2fc6dc3d22a9293aec8cbc4692ef7bf2708eab5d43058fdb4e8362ed7db3",
+    "created": "2026-12-11T14:46:09Z",
+    "attempts": 1,
+    "in_tokens": 4319,
+    "out_tokens": 1224,
+    "seconds": 37.689428125
+  }
+}

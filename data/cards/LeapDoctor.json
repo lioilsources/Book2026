@@ -1,0 +1,95 @@
+{
+  "repo": "LeapDoctor",
+  "one_liner": "MCP server pro bezpečnou správu openSUSE Leap 16 s GNOME, Waylandem a Btrfs se Snapperem.",
+  "kid_liner": "Pomocník, díky kterému se umělá inteligence může bezpečněji starat o počítač a vracet chyby.",
+  "category": "nástroj",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-02-21",
+    "last": "2026-02-22",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Go",
+    "Makefile",
+    "MCP",
+    "openSUSE Leap 16",
+    "Btrfs",
+    "Snapper"
+  ],
+  "beats": [
+    {
+      "date": "2026-02-21",
+      "sha": "918e8c929f",
+      "what": "Projekt začíná první verzí v jazyce Go s Makefilem; commit zahrnuje 31 souborů.",
+      "why_interesting": "README popisuje výchozí nápad: nechat Claude Code aktualizovat nový desktop se Suse Leap."
+    },
+    {
+      "date": "2026-02-21",
+      "sha": "918e8c929f",
+      "what": "LeapDoctor v1 je uveden jako MCP server pro bezpečnou správu systému SUSE Leap 16.",
+      "why_interesting": "README počítá s MCP nástroji pro příkazy a hledání logů a se Snapperem jako záchrannou sítí."
+    },
+    {
+      "date": "2026-02-22",
+      "sha": "944c96d23b",
+      "what": "Přibyla dokumentace k integraci s Claude Code (změna v jednom souboru).",
+      "why_interesting": "Navazuje na původní záměr používat server společně s Claude Code."
+    }
+  ],
+  "skills": [
+    "programování v Go",
+    "návrh MCP serveru",
+    "správa Linuxového systému",
+    "dokumentace integrace"
+  ],
+  "toolkit_used": [
+    "Claude Code"
+  ],
+  "toolkit_born": [
+    "LeapDoctor (MCP server)"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": null
+  },
+  "snippet_candidates": [
+    {
+      "path": "internal/guard/guard.go",
+      "why": "Podle názvu může obsahovat ochranné kontroly pro bezpečnou správu; obsah je třeba ověřit."
+    },
+    {
+      "path": "internal/mcp/server.go",
+      "why": "Podle cesty jde pravděpodobně o jádro MCP serveru; obsah je třeba ověřit."
+    },
+    {
+      "path": "internal/exec/runner.go",
+      "why": "Podle názvu pravděpodobně řeší spouštění příkazů; obsah je třeba ověřit."
+    }
+  ],
+  "quotes": [
+    "LeapDoctor v1: MCP server for safe SUSE Leap 16 system administration",
+    "doc: claude code integration"
+  ],
+  "related": [],
+  "open_questions": [
+    "V podkladech jsou jen dva vlastní commity, proto první dva milníky vycházejí ze stejného commitu 918e8c929f. Existují podrobnější mezikroky?",
+    "Co obsahoval třetí, cizí commit a kdo byl jeho autorem?",
+    "Byl server vyzkoušen na skutečném systému, včetně návratu přes Snapper?",
+    "Narazil vývoj na nějaké problémy nebo slepé uličky?",
+    "Pokračuje projekt po 2026-02-22, nebo je uspaný?"
+  ],
+  "confidence": 0.75,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "e5bc57a57e3249444183a5e073360ccd4cd6175ddfe789a3558f180ea39d1897",
+    "created": "2026-12-11T14:47:26Z",
+    "attempts": 3,
+    "in_tokens": 3772,
+    "out_tokens": 3870,
+    "seconds": 63.902700208,
+    "escalated_to": "sonnet"
+  }
+}

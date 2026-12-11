@@ -1,0 +1,121 @@
+{
+  "repo": "AudioScanner",
+  "one_liner": "Akustická mapa místnosti z mikrofonu telefonu — Flutter/iOS, ARKit pozice, Farinova dekonvoluce log sweepem, export FRD do REW",
+  "kid_liner": "AudioScanner",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-09-23",
+    "last": "2026-11-28",
+    "active_weeks": 10
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "iOS (Swift)",
+    "Android (Kotlin)",
+    "ARKit",
+    "ARCore",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-09-23",
+      "sha": "dc496412d5",
+      "what": "Vytvoření repozitáře a základní struktura projektu AudioScanner.",
+      "why_interesting": "Založení projektu s cílem vytvořit relativní akustickou mapu místnosti pomocí mobilního telefonu a ARKitu. Je to nástroj pro vizualizaci akustických vlastností, nikoliv náhrada za kalibrované měřicí vybavení jako REW."
+    },
+    {
+      "date": "2026-09-23",
+      "sha": "ea9a154299",
+      "what": "Implementace návrhu konfigurace z LiDAR geometrie a měření.",
+      "why_interesting": "Rozšíření funkcionalit o využití LiDAR pro geometrii místnosti a integraci s naměřenými akustickými daty pro lepší návrh umístění reproduktorů a posluchače."
+    },
+    {
+      "date": "2026-09-23",
+      "sha": "ad5a2ae2e5",
+      "what": "Android podpora: AudioRecord UNPROCESSED, ARCore bez rendereru, roviny místo RoomPlan.",
+      "why_interesting": "Adaptace pro Android, kde chybí RoomPlan. Místo toho se používají ARCore roviny pro detekci stěn, což omezuje geometrické informace na viditelné plochy, ale stačí pro pojmenování módů."
+    },
+    {
+      "date": "2026-09-25",
+      "sha": "8bf26db19b",
+      "what": "ci: release pipeline for TestFlight + Firebase (Distribution golden)",
+      "why_interesting": "Nastavení automatizovaného vydávání aplikací (CI/CD) pro iOS (TestFlight) a Firebase Distribution, což umožňuje rychlé testování a distribuci beta verzí."
+    },
+    {
+      "date": "2026-09-29",
+      "sha": "6c80a8244e",
+      "what": "docs: plán dotažení proti REW a Dirac Live",
+      "why_interesting": "Dokumentace plánovaných funkcí pro srovnání a doplnění chybějících funkcí oproti profesionálním nástrojům REW a Dirac Live, včetně EQ a modelování filtrů."
+    },
+    {
+      "date": "2026-09-29",
+      "sha": "e81fa3743a",
+      "what": "feat: odezva s fází, graf, vyhlazování a nastavitelné okno",
+      "why_interesting": "Implementace Farinovy dekonvoluce pro získání impulzní odezvy s fází, včetně vizualizace a nastavitelného gatingu pro izolaci přímého zvuku a prvních odrazů."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Dart",
+    "iOS",
+    "Android",
+    "ARKit",
+    "ARCore",
+    "DSP",
+    "FFT",
+    "Farina dekonvoluce",
+    "REW export"
+  ],
+  "toolkit_used": [
+    "2026-09-23",
+    "2026-09-25",
+    "2026-09-29",
+    "2026-10-02",
+    "2026-11-28"
+  ],
+  "toolkit_born": [
+    "2026-09-23"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/dsp/impulse_response.dart",
+      "why": "Klíčový modul pro DSP výpočty, včetně dekonvoluce a analýzy impulzní odezvy."
+    },
+    {
+      "path": "lib/ar/ar_tracking.dart",
+      "why": "Modul pro integraci ARKit/ARCore pro sledování pozice telefonu."
+    },
+    {
+      "path": "lib/signal/log_sweep.dart",
+      "why": "Implementace generování logaritmického sweepu pro Farinovu dekonvoluci."
+    }
+  ],
+  "quotes": [
+    "feat: AudioScanner — akustická mapa místnosti z mikrofonu telefonu",
+    "feat: návrh konfigurace z LiDAR geometrie a měření",
+    "Android — AudioRecord UNPROCESSED, ARCore bez rendereru, roviny místo RoomPlan"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je výška v 3D mraku bodů vynechána a používá se pouze 2D půdorys?",
+    "Jaké jsou konkrétní limity přesnosti ARKit trackingu pro akustické mapování v různých typech místností?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "c79ea336ba50c7218283248b7ed5324809f9d3bd65d7bd5f529fce342cacbcd7",
+    "created": "2026-12-11T14:38:02Z",
+    "attempts": 2,
+    "in_tokens": 10095,
+    "out_tokens": 3026,
+    "seconds": 89.111206834
+  }
+}

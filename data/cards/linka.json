@@ -1,0 +1,103 @@
+{
+  "repo": "linka",
+  "one_liner": "Go backend a Web UI pro správu scénářů, RAG botů a clusterů s definovanými kontrakti.",
+  "kid_liner": "linka",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Go",
+    "Node.js",
+    "TypeScript",
+    "Vite",
+    "Docker Compose"
+  ],
+  "beats": [
+    {
+      "date": "2026-12-11",
+      "sha": "2f0d5d3e8b",
+      "what": "Add contracts v1, inventory and base config",
+      "why_interesting": "Založení repozitáře a definice základních kontraktů a inventáře."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "de9d126d31",
+      "what": "Remove host-specific names before publishing",
+      "why_interesting": "Úprava konfigurace pro odstranění hardcodovaných názvů hostitelů."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "468a01ce0f",
+      "what": "Contract 1.1: optional heroes map in scenario.yaml",
+      "why_interesting": "Rozšíření kontraktu o volitelnou mapu hrdinů ve scénáři."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "cea5b54667",
+      "what": "Add web UI (stage, call, ask, review, flow, dashboard, director, join) and contracts 1.1",
+      "why_interesting": "Přidání webového rozhraní s kompletní sadou funkcí a aktualizace kontraktů."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "dd8247718e",
+      "what": "Add Go backend: seed, live pipeline, assist, RAG bots, clusters, runbooks, director, bundle",
+      "why_interesting": "Implementace Go backendu s klíčovými komponentami jako RAG boti, pipeline a správa clusterů."
+    }
+  ],
+  "skills": [
+    "Go",
+    "TypeScript",
+    "Docker Compose",
+    "Vite"
+  ],
+  "toolkit_used": [
+    "CLAUDE.md"
+  ],
+  "toolkit_born": [
+    "CLAUDE.md"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Repozitář obsahuje Go backend a Web UI pro správu scénářů a RAG botů."
+  },
+  "snippet_candidates": [
+    {
+      "path": "CLAUDE.md",
+      "why": "Dokumentace pro AI asistenta, pravděpodobně obsahuje kontext projektu."
+    },
+    {
+      "path": "contracts/api.md",
+      "why": "Definice API kontraktů, klíčové pro integraci."
+    },
+    {
+      "path": "cmd/linka/main.go",
+      "why": "Hlavní vstupní bod Go backendu."
+    }
+  ],
+  "quotes": [
+    "Add contracts v1, inventory and base config",
+    "Remove host-specific names before publishing",
+    "Contract 1.1: optional heroes map in scenario.yaml"
+  ],
+  "related": [],
+  "open_questions": [
+    "Jaký je přesný účel a architektura 'RAG bots' v rámci backendu?",
+    "Jakým způsobem jsou 'clusters' spravovány a nasazovány?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "5d7e375a9149d06bc959fdb8064da15fc822dff92a084b54afd306debc163ffd",
+    "created": "2026-12-11T14:47:08Z",
+    "attempts": 1,
+    "in_tokens": 884,
+    "out_tokens": 1050,
+    "seconds": 29.468759708
+  }
+}

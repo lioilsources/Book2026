@@ -1,0 +1,110 @@
+{
+  "repo": "doodlebugs-revival",
+  "one_liner": "2D multiplayerová arkádová letecká bitva z první světové války s fyzikou, lokálním WiFi multiplayerem a couch co-opem.",
+  "kid_liner": "doodlebugs-revival",
+  "category": "hra",
+  "status": "hratelné",
+  "period": {
+    "first": "2023-07-15",
+    "last": "2026-12-06",
+    "active_weeks": 28
+  },
+  "stack": [
+    "Unity 6000.3.13f1",
+    "Unity Netcode for GameObjects 2.11.0",
+    "Unity Input System 1.19.0",
+    "ParrelSync",
+    "GitHub Actions",
+    "fastlane"
+  ],
+  "beats": [
+    {
+      "date": "2023-07-15",
+      "sha": "1ddbaa1054",
+      "what": "Aktualizace Unity na verzi 2022.3.4.f1",
+      "why_interesting": "Založení vývojového prostředí pro novou verzi enginu, což je klíčový krok pro budoucí kompatibilitu a funkce projektu. Změna je významná objemem souborů (+720 řádků). Zde je vidět přechod od původního kódu k aktivnímu vývoji vlastní verze hry."
+    },
+    {
+      "date": "2023-08-27",
+      "sha": "80a207db0e",
+      "what": "Aktualizace TextMesh Pro",
+      "why_interesting": "Zavedení podpory pro pokročilou typografii v Unity. Změna je masivní (+58 760 řádků), což naznačuje integraci velkého balíčku nebo assetu, který je nezbytný pro UI a komunikaci ve hře. Ukazuje na přípravu infrastruktury pro uživatelské rozhraní."
+    },
+    {
+      "date": "2026-07-06",
+      "sha": "ca1e66f44b",
+      "what": "Oprava chyby LAN split-brain: dvě zařízení se již nestávají hostiteli",
+      "why_interesting": "Kritická oprava síťové logiky, která zajišťuje stabilitu multiplayeru. Bez této změny by docházelo ke konfliktům při připojování, což by znemožňovalo hru. Ukazuje na řešení komplexních distribuovaných systémových problémů v reálném čase."
+    }
+  ],
+  "skills": [
+    "Unity",
+    "C#",
+    "Network Programming",
+    "Game Design",
+    "Mobile Development"
+  ],
+  "toolkit_used": [
+    "Unity",
+    "C#",
+    "GitHub Actions",
+    "fastlane",
+    "ParrelSync",
+    "Unity Netcode for GameObjects",
+    "Unity Input System"
+  ],
+  "toolkit_born": [
+    "Unity",
+    "Android",
+    "GitHub Actions",
+    "fastlane",
+    "CLAUDE.md"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Hra je plně hratelná na desktopu (macOS/Windows) s podporou klávesnice a gamepadu, lokální multiplayer až pro 4 hráče. Na mobilních zařízeních (iOS/Android) je hra hratelná s gyroskopickým ovládáním, touch ovládáním a WiFi multiplayerem (až 20 hráčů)."
+  },
+  "snippet_candidates": [
+    {
+      "path": "Assets/Doodlebugs/Scripts/PlayerController.cs",
+      "why": "Nejvíce commitů (52), klíčový soubor pro ovládání letounu."
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "43 commitů, dokumentace architektury a instrukce pro AI asistenta."
+    },
+    {
+      "path": "Assets/Doodlebugs/Scripts/UI/GameHUD.cs",
+      "why": "35 commitů, klíčový pro uživatelské rozhraní a zobrazení stavu hry."
+    }
+  ],
+  "quotes": [
+    "update to Unity 2022.3.4.f1",
+    "update TextMesh Pro",
+    "Fix LAN split-brain: two devices no longer both become host"
+  ],
+  "related": [
+    "Unity",
+    "C#",
+    "multiplayer",
+    "arcade",
+    "WWI"
+  ],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'poslední push: 2026-12-10', ale v commitech je poslední datum 2026-12-06? Je to chyba v datech nebo jsou commity z 10.12. vynechány?",
+    "Jaký je přesný význam '315 vlastních' commitů v okně knihy? Jsou to pouze commity autora nebo zahrnují i AI asistenty?",
+    "Proč je v seznamu technologií uveden 'Android: 2025-12-30', ale první Android build v commitech je až 2026-01-01? Je to datum prvního úspěšného buildu nebo začátku práce na Androidu?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "841b2541d5c4dac6832b08abb28368116cc7b5c8aca9164a47cb1207f865a6a2",
+    "created": "2026-12-11T14:43:43Z",
+    "attempts": 2,
+    "in_tokens": 17993,
+    "out_tokens": 2818,
+    "seconds": 84.606702209
+  }
+}

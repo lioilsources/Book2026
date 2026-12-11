@@ -1,0 +1,86 @@
+{
+  "repo": "sneberg.cz",
+  "one_liner": "Web fotografa Michala Šneberga na Astro s automatizací přes Clauda.",
+  "kid_liner": "Web fotografa Michala Šneberga postavený na Astro s automatizací přes GitHub Issues a Clauda.",
+  "category": "web",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-06",
+    "last": "2026-10-11",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Astro",
+    "TypeScript",
+    "Node.js",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-06",
+      "sha": "4db7fe26e8",
+      "what": "Static rebuild of sneberg.cz in Astro",
+      "why_interesting": "Iniciace projektu, nasazení statického webu na Astro."
+    },
+    {
+      "date": "2026-10-10",
+      "sha": "e5518a5d52",
+      "what": "Add vibe loop (@claude issues, Cloudflare Pages PR previews)",
+      "why_interesting": "Zavedení automatizace pomocí Clauda a náhledů PR."
+    },
+    {
+      "date": "2026-10-11",
+      "sha": "74154ed55c",
+      "what": "Post the preview link on the originating issue too",
+      "why_interesting": "Vylepšení UX automatizace zpětnou vazbou do issue."
+    }
+  ],
+  "skills": [
+    "Astro",
+    "TypeScript",
+    "GitHub Actions",
+    "Node.js"
+  ],
+  "toolkit_used": [
+    "2026-10-06"
+  ],
+  "toolkit_born": [
+    "2026-10-06"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Statický web fotografa s AI asistentem."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Popis projektu a workflow"
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "Dokumentace pro AI asistenta"
+    }
+  ],
+  "quotes": [
+    "Static rebuild of sneberg.cz in Astro",
+    "Add vibe loop (@claude issues, Cloudflare Pages PR previews)",
+    "Post the preview link on the originating issue too"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč bylo zvoleno Astro místo jiného frameworku?",
+    "Jaký byl důvod pro integraci Clauda do workflow?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "c8cf0e411506d5a6f83267c357b9d0b6da534327c80def7462cb6914d91f2212",
+    "created": "2026-12-11T14:56:47Z",
+    "attempts": 2,
+    "in_tokens": 3575,
+    "out_tokens": 1793,
+    "seconds": 52.151313833
+  }
+}

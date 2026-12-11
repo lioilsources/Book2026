@@ -1,0 +1,119 @@
+{
+  "repo": "PromoClown",
+  "one_liner": "OpenClaw promo agent pro Ol1n's apps s human-in-the-loop schvalováním v Telegramu a publikací přes Postiz",
+  "kid_liner": "PromoClown",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-09-11",
+    "last": "2026-12-08",
+    "active_weeks": 14
+  },
+  "stack": [
+    "Go",
+    "Docker",
+    "Postiz",
+    "Telegram",
+    "SQLite",
+    "vLLM",
+    "LiteLLM"
+  ],
+  "beats": [
+    {
+      "date": "2026-09-11",
+      "sha": "3a8ea1b47e",
+      "what": "Vytvoření repozitáře a první commit s popisem agenta",
+      "why_interesting": "Založení projektu a definice hlavní funkce (publikování po schválení v Telegramu). Implementace plánu z Markdownu. Nasazení krok za krokem v RUNBOOKu."
+    },
+    {
+      "date": "2026-09-11",
+      "sha": "2eba801d75",
+      "what": "Dokumentace: stažení modelu agenta s HF_HUB_DISABLE_XET=1",
+      "why_interesting": "Specifická konfigurace pro stažení modelu Qwen3.6 na DGX Sparku, důležitá pro správné fungování agenta."
+    },
+    {
+      "date": "2026-09-14",
+      "sha": "6d00b658a1",
+      "what": "docs: community sources plan; fix Postiz credentials mode and gateway drop-in",
+      "why_interesting": "Rozšíření plánu o zdroje komunity a oprava způsobu ukládání přihlašovacích údajů Postizu a konfigurace gateway."
+    },
+    {
+      "date": "2026-09-14",
+      "sha": "0c87c2565f",
+      "what": "deploy(spark): config patches, gateway restart before cron add, runbook corrections",
+      "why_interesting": "Opravy konfigurace na Sparku, restart gateway před přidáním cron jobů a úpravy v manuálu pro správné nasazení."
+    },
+    {
+      "date": "2026-09-14",
+      "sha": "935d5b9980",
+      "what": "docs(plan): Telegram channel + community monitor, WeChat verdict, LINE/Kakao/WhatsApp",
+      "why_interesting": "Plánování rozšíření o další sociální sítě a monitorování komunity, včetně rozhodnutí o WeChatu."
+    },
+    {
+      "date": "2026-09-15",
+      "sha": "2f86b0ac22",
+      "what": "workspace(agents): forbid a custom exec PATH — it's a hard security block",
+      "why_interesting": "Zvýšení bezpečnosti: zakázání vlastního PATH pro exec, což je kritický bezpečnostní prvek pro agenta."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Docker",
+    "Docker Compose",
+    "Makefile",
+    "CLAUDE.md",
+    "Markdown"
+  ],
+  "toolkit_used": [
+    "Postiz",
+    "Telegram",
+    "vLLM",
+    "LiteLLM",
+    "SQLite"
+  ],
+  "toolkit_born": [
+    "PromoClown"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Agent publikuje až po schválení v Telegramu"
+  },
+  "snippet_candidates": [
+    {
+      "path": "docs/RUNBOOK.md",
+      "why": "Nejvíce commitů (15), klíčová dokumentace pro nasazení"
+    },
+    {
+      "path": "projects.yaml",
+      "why": "11 commitů, definice projektů agenta"
+    },
+    {
+      "path": "cmd/promo-tribute/main.go",
+      "why": "10 commitů, hlavní logika pro tribute feature"
+    }
+  ],
+  "quotes": [
+    "PromoClown: OpenClaw promo agent with human-approved publishing",
+    "docs(runbook): download the agent model with HF_HUB_DISABLE_XET=1",
+    "docs: community sources plan; fix Postiz credentials mode and gateway drop-in"
+  ],
+  "related": [
+    "Prompts/00-OPENCLAW_PROMO_PLAN.md"
+  ],
+  "open_questions": [
+    "Proč je v plánu zmíněn WeChat verdict?",
+    "Jaké jsou detaily 'community sources plan'?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "ec16f787597574c14aaf1f3f5b4fef55ac0ca5625b7fe3e369b024e9b81458e0",
+    "created": "2026-12-11T14:54:52Z",
+    "attempts": 2,
+    "in_tokens": 14187,
+    "out_tokens": 2488,
+    "seconds": 76.191955834
+  }
+}

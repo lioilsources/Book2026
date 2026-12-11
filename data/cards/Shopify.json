@@ -1,0 +1,123 @@
+{
+  "repo": "Shopify",
+  "one_liner": "Chat-first e-shop s LLM asistentem a automaticky generovanými filtry.",
+  "kid_liner": "ChatShop",
+  "category": "experiment",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-07-22",
+    "last": "2026-11-17",
+    "active_weeks": 18
+  },
+  "stack": [
+    "Python",
+    "TypeScript",
+    "SvelteKit",
+    "FastAPI",
+    "PostgreSQL",
+    "pgvector",
+    "Docker"
+  ],
+  "beats": [
+    {
+      "date": "2026-07-22",
+      "sha": "f822d9bcd0",
+      "what": "Initial scaffold: ChatShop — chat-first e-shop with dynamic filters",
+      "why_interesting": "Založení projektu, definice architektury chat-first e-shopu s dynamickými filtry."
+    },
+    {
+      "date": "2026-07-22",
+      "sha": "dc939670e4",
+      "what": "Iteration 1: connect brain to AiStack gateway on DGX Spark",
+      "why_interesting": "První propojení logiky s LLM backendem na hardwaru DGX Spark."
+    },
+    {
+      "date": "2026-07-22",
+      "sha": "65035d5adf",
+      "what": "Fix embeddings call for LiteLLM: explicit encoding_format=float",
+      "why_interesting": "Klíčová oprava formátu embeddingů pro správnou funkčnost vyhledávání."
+    },
+    {
+      "date": "2026-08-28",
+      "sha": "a8816a73d7",
+      "what": "docs: add investor pitch to README",
+      "why_interesting": "Formalizace obchodního modelu a řešení problému pro investory."
+    },
+    {
+      "date": "2026-08-28",
+      "sha": "608415ed66",
+      "what": "docs: add English investor pitch alongside the Czech one",
+      "why_interesting": "Rozšíření dostupnosti pitchu pro mezinárodní publikum."
+    },
+    {
+      "date": "2026-11-16",
+      "sha": "5da2f4ea15",
+      "what": "Plans: ImageMarket as the first real ChatShop catalogue",
+      "why_interesting": "Definice prvního reálného katalogu pro validaci konceptu."
+    }
+  ],
+  "skills": [
+    "Python",
+    "TypeScript",
+    "SvelteKit",
+    "Docker",
+    "LLM/RAG"
+  ],
+  "toolkit_used": [
+    "Node.js",
+    "TypeScript",
+    "Python",
+    "SvelteKit",
+    "Vite",
+    "Docker",
+    "Docker Compose",
+    "Caddy",
+    "CLAUDE.md"
+  ],
+  "toolkit_born": [
+    "Node.js",
+    "TypeScript",
+    "Python",
+    "SvelteKit",
+    "Vite",
+    "Docker",
+    "Docker Compose",
+    "Caddy"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "E-shop, kde chat ovládá galerii a filtry se generují samy."
+  },
+  "snippet_candidates": [
+    {
+      "path": "apps/web/src/lib/types.ts",
+      "why": "Definice datových modelů pro chat a produkty."
+    },
+    {
+      "path": "services/brain/brain/chat.py",
+      "why": "Jádro logiky chatu a RAG vyhledávání."
+    }
+  ],
+  "quotes": [
+    "Initial scaffold: ChatShop — chat-first e-shop with dynamic filters",
+    "Iteration 1: connect brain to AiStack gateway on DGX Spark",
+    "Fix embeddings call for LiteLLM: explicit encoding_format=float"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl zvolen konkrétní hardware DGX Spark pro produkční LLM místo cloudových API?",
+    "Jaký je přesný mechanismus 'ingest pipeline' pro odvození filtrů z webu?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "7e9f7f6363ca146cd5d2cb64609e48286e2c8d94e9c7c3b6ea250ed1f88545b7",
+    "created": "2026-12-11T14:56:23Z",
+    "attempts": 1,
+    "in_tokens": 3858,
+    "out_tokens": 1191,
+    "seconds": 35.109820916
+  }
+}

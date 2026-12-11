@@ -1,0 +1,110 @@
+{
+  "repo": "ol1n.now",
+  "one_liner": "Statický 'app store' pro distribuci vlastních aplikací hostovaný na GitHub Pages.",
+  "kid_liner": "static app store",
+  "category": "web",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-06-29",
+    "last": "2026-12-08",
+    "active_weeks": 24
+  },
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "GitHub Pages",
+    "Cloudflare",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-06-29",
+      "sha": "b6812cc91d",
+      "what": "Initial commit: ol1n.now static app store (+1107 −0)",
+      "why_interesting": "Založení repozitáře a vytvoření základní struktury projektu."
+    },
+    {
+      "date": "2026-06-29",
+      "sha": "af102f649e",
+      "what": "Fix domain to olin.now (was ol1n.now typo) (+5 −5)",
+      "why_interesting": "Oprava překlepu v doméně, která je klíčová pro identitu projektu."
+    },
+    {
+      "date": "2026-06-29",
+      "sha": "3fd9931eda",
+      "what": "Remove cloudflared tunnel (using GitHub Pages custom domain instead) (+10 −48)",
+      "why_interesting": "Zjednodušení architektury odstraněním cloudflared tunelu ve prospěch GitHub Pages."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "22df8c3eda",
+      "what": "Redesign around logo: cream theme, parallax brand backdrop (+46 −50)",
+      "why_interesting": "Základní vizuální redesign a nastavení brand identity."
+    },
+    {
+      "date": "2026-07-02",
+      "sha": "f46899df43",
+      "what": "ci(pages): deploy via GitHub Actions from main (retire flaky gh-pages legacy build) (+22 −12)",
+      "why_interesting": "Přechod na moderní CI/CD pipeline přes GitHub Actions."
+    },
+    {
+      "date": "2026-07-03",
+      "sha": "c51795a668",
+      "what": "Support short videos in the screenshot gallery (+50 −11)",
+      "why_interesting": "Rozšíření funkcionalit galerie o podporu videí."
+    }
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "GitHub Actions",
+    "Makefile"
+  ],
+  "toolkit_used": [
+    "ffmpeg",
+    "Cloudflare"
+  ],
+  "toolkit_born": [
+    "GitHub Actions",
+    "Makefile",
+    "CLAUDE.md"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Pouze HTML"
+  },
+  "snippet_candidates": [
+    {
+      "path": "scripts/build-site.sh",
+      "why": "Hlavní skript pro generování statického webu."
+    },
+    {
+      "path": "Makefile",
+      "why": "Definice klíčových příkazů pro build, deploy a správu aplikací."
+    }
+  ],
+  "quotes": [
+    "Initial commit: ol1n.now static app store",
+    "Fix domain to olin.now (was ol1n.now typo)",
+    "Remove cloudflared tunnel (using GitHub Pages custom domain instead)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč bylo doméně původně přiřazeno jméno 'ol1n.now' a následně opraveno na 'olin.now'?",
+    "Jaké konkrétní problémy způsoboval 'flaky gh-pages legacy build', který byl nahrazen GitHub Actions?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "cb88e0a0d9605371b22069e202795dce009415301bf456662ce724efe3d8b309",
+    "created": "2026-12-11T14:49:24Z",
+    "attempts": 1,
+    "in_tokens": 11107,
+    "out_tokens": 1118,
+    "seconds": 34.950700459
+  }
+}

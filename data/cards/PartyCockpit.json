@@ -1,0 +1,135 @@
+{
+  "repo": "PartyCockpit",
+  "one_liner": "Live show aplikace pro party s AI restylingem selfie, DJ frontou a živými streamy hostů na velkém plátně.",
+  "kid_liner": "PartyCockpit",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-03",
+    "last": "2026-11-17",
+    "active_weeks": 3
+  },
+  "stack": [
+    "Go",
+    "SvelteKit",
+    "React 19",
+    "TypeScript",
+    "Vite",
+    "Docker",
+    "SQLite",
+    "WebRTC",
+    "ComfyUI"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-03",
+      "sha": "473328f697",
+      "what": "PartyCockpit M0–M2: stage, cockpit, guest PWA, Restyler restyle, DJfy",
+      "why_interesting": "Založení repozitáře a implementace základních funkcí (M0-M2). První commit obsahuje 65 souborů, což naznačuje masivní počáteční nárůst kódu, pravděpodobně generovaný AI (Claude), jak naznačují metadata o 19 commitech s Co-Authored-By."
+    },
+    {
+      "date": "2026-11-03",
+      "sha": "ca681262c6",
+      "what": "M3: live phone streams on the stage (P2P WebRTC, no LiveKit)",
+      "why_interesting": "Implementace živých streamů z telefonů hostů na plátno. Zajímavé je rozhodnutí nepoužít LiveKit (jak bylo původně v plánu) a jít cestou P2P WebRTC, což snižuje závislosti na externích serverech."
+    },
+    {
+      "date": "2026-11-03",
+      "sha": "05e98f24cd",
+      "what": "M4: living pictures and guest dances (ComfyUI on the L40S)",
+      "why_interesting": "Přidání pokročilých AI funkcí: živé portréty a tanec hostů. Integrace s ComfyUI na hardwaru L40S ukazuje na specifické požadavky na GPU výkon pro generativní obsah."
+    },
+    {
+      "date": "2026-11-04",
+      "sha": "b404d4b853",
+      "what": "M4: verified ComfyUI workflows and driver from the L40S",
+      "why_interesting": "Validace a otestování workflow pro ComfyUI. Praktický krok zajišťující, že AI funkce fungují s daným hardwarem."
+    },
+    {
+      "date": "2026-11-04",
+      "sha": "b2ecd2b698",
+      "what": "M7: recap, shader interlude and the pre-party checks",
+      "why_interesting": "Implementace rekapitulace večera a vizuálních efektů (shadery). Přidání mechanismu před-party checků naznačuje snahu o robustnost před spuštěním akce."
+    },
+    {
+      "date": "2026-11-04",
+      "sha": "39deffb4bc",
+      "what": "M7: live subtitles via the Translator and the StyleMap sweep",
+      "why_interesting": "Real-time titulky a integrace StyleMap. Ukazuje na komplexitu multimediální synchronizace během show."
+    }
+  ],
+  "skills": [
+    "Go",
+    "SvelteKit",
+    "React",
+    "TypeScript",
+    "WebRTC",
+    "Docker",
+    "ComfyUI",
+    "SQLite"
+  ],
+  "toolkit_used": [
+    "Go",
+    "SvelteKit",
+    "React 19",
+    "TypeScript",
+    "Vite",
+    "Docker",
+    "SQLite",
+    "WebRTC",
+    "ComfyUI",
+    "PixiJS",
+    "Claude Code"
+  ],
+  "toolkit_born": [
+    "Go",
+    "Node.js",
+    "TypeScript",
+    "SvelteKit",
+    "Vite",
+    "Docker",
+    "Docker Compose",
+    "Makefile"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Go backend s vestavěnou Svelte/React appkou a SQLite. Spustí se na Mac Mini, Windows mini PC nebo Raspberry Pi 5 v LAN."
+  },
+  "snippet_candidates": [
+    {
+      "path": "backend/internal/api/handlers.go",
+      "why": "Nejvíce commitů (12), pravděpodobně jádro API logiky pro všechny role (Stage, Cockpit, Guest)."
+    },
+    {
+      "path": "frontend/src/cockpit/Cockpit.svelte",
+      "why": "Klíčová komponenta pro operátora, 11 commitů, pravděpodobně obsahuje logiku pro přepínání scén a správu show."
+    },
+    {
+      "path": "DECISIONS.md",
+      "why": "11 commitů, dokumentuje klíčová technická rozhodnutí (např. změna streamování, bezpečnostní opatření)."
+    }
+  ],
+  "quotes": [
+    "PartyCockpit M0–M2: stage, cockpit, guest PWA, Restyler restyle, DJfy",
+    "M3: live phone streams on the stage (P2P WebRTC, no LiveKit)",
+    "M4: living pictures and guest dances (ComfyUI on the L40S)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč bylo původní rozhodnutí použít LiveKit pro streamy změněno na P2P WebRTC bez SFU?",
+    "Jaké jsou specifické požadavky na hardware L40S pro ComfyUI workflow a zda je nutný pro všechny nasazení?",
+    "Jakým způsobem je řešena škálovatelnost P2P WebRTC streamů při větším počtu hostů (až 3x3 mřížka)?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "3e0e9bc2bb1087aeaf06d8ef4d77689a7b16fbe74dcdb2914e78388b1496a99c",
+    "created": "2026-12-11T14:52:23Z",
+    "attempts": 1,
+    "in_tokens": 6324,
+    "out_tokens": 1645,
+    "seconds": 48.935080292
+  }
+}

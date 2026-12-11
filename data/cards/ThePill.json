@@ -1,0 +1,118 @@
+{
+  "repo": "ThePill",
+  "one_liner": "Antistresová aplikace pro Android a iOS, která změkčuje ostré příchozí zprávy a koučuje uživatele před odesláním vlastních zpráv pomocí LLM.",
+  "kid_liner": "The Pill — antistresová apka: změkčení ostrých zpráv a kouč před odesláním",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-02",
+    "last": "2026-12-08",
+    "active_weeks": 6
+  },
+  "stack": [
+    "Dart",
+    "Flutter",
+    "Go",
+    "Xcode",
+    "Android",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-02",
+      "sha": "0ebaa7f876",
+      "what": "Vytvoření repozitáře, plánu, eval formátu, scénáře rozhovoru a kostry pill-core.",
+      "why_interesting": "Založení projektu s jasným plánem a eval metodikou od prvního dne."
+    },
+    {
+      "date": "2026-11-04",
+      "sha": "6a498575a3",
+      "what": "Ladění promptů na Sparku, syntetický dev set prochází cíli.",
+      "why_interesting": "Rychlé ověření funkčnosti modelu na syntetických datech."
+    },
+    {
+      "date": "2026-11-04",
+      "sha": "9368210e95",
+      "what": "Flutter apka a klávesnice-kouč (fáze 1b, kostra).",
+      "why_interesting": "Implementace klíčové funkcionality 'kouče' přímo v UI."
+    },
+    {
+      "date": "2026-11-04",
+      "sha": "b6814e5a65",
+      "what": "iOS target PillKeyboard v Xcode projektu.",
+      "why_interesting": "Nastavení nativního rozšíření klávesnice pro iOS."
+    },
+    {
+      "date": "2026-11-06",
+      "sha": "e44c84eee3",
+      "what": "Ikona (červená a modrá pilulka), oprava Info.plist klávesnice.",
+      "why_interesting": "Vizuální identita a technické detaily pro App Store."
+    },
+    {
+      "date": "2026-11-06",
+      "sha": "26a5f5b3da",
+      "what": "Distribution pipeline: CI, release iOS (TestFlight) a Android (Firebase).",
+      "why_interesting": "Automatizace vydávání aplikací od rané fáze vývoje."
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Flutter",
+    "Go",
+    "Xcode",
+    "Android",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "toolkit_used": [
+    "Dart",
+    "Flutter",
+    "Go",
+    "Xcode",
+    "Android",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "toolkit_born": [
+    "Docker",
+    "GitHub Actions",
+    "fastlane"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Aplikace funguje na principu klasifikace tónu zprávy a jejího přepsání nebo koučinku."
+  },
+  "snippet_candidates": [
+    {
+      "path": "core/cmd/pill-core/main.go",
+      "why": "Hlavní vstupní bod serverové části aplikace."
+    },
+    {
+      "path": "app/lib/src/home_screen.dart",
+      "why": "Hlavní uživatelské rozhraní aplikace."
+    }
+  ],
+  "quotes": [
+    "The Pill: plán, eval formát, scénář rozhovoru a kostra pill-core",
+    "pill-core: ladění promptů na Sparku, syntetický dev set prochází cíli",
+    "app: Flutter apka a klávesnice-kouč (fáze 1b, kostra)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Jaké jsou konkrétní metriky úspěšnosti 'změkčování' zpráv v produkčním nasazení?",
+    "Jakým způsobem je řešena ochrana osobních údajů při posílání textů na server Spark?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "64d0b98f3369debbd39be45d984dd6d20dc35760f394656be365536ab6b69868",
+    "created": "2026-12-11T14:58:08Z",
+    "attempts": 1,
+    "in_tokens": 6652,
+    "out_tokens": 1261,
+    "seconds": 36.00347075
+  }
+}

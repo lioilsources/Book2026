@@ -1,0 +1,102 @@
+{
+  "repo": "Naproti-content",
+  "one_liner": "Vývoj grafiky, obsazení a balíčků pro hru Naproti, včetně zvuků a vizuálních stylů pro svět Farma.",
+  "kid_liner": "Naproti-content",
+  "category": "obsah",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-30",
+    "last": "2026-12-07",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Python",
+    "Git"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-30",
+      "sha": "4c5fca3492",
+      "what": "Skeleton of the Naproti art repo (3 souborů)",
+      "why_interesting": "Založení repozitáře a struktury pro grafiku a obsazení hry Naproti. První commit, který definuje počáteční stav projektu."
+    },
+    {
+      "date": "2026-11-30",
+      "sha": "079410d653",
+      "what": "Art request M0: style check Farma first, then Farma cast, guides, dice, worlds, voices (1 souborů)",
+      "why_interesting": "Definice priorit a pořadí tvorby obsahu (M0). Stanovení, že se nejprve řeší styl a obsazení pro svět 'Farma', následně ostatní prvky."
+    },
+    {
+      "date": "2026-12-01",
+      "sha": "627f2a4844",
+      "what": "Art request: any Farma style is fine, L40S picks and continues (1 souborů)",
+      "why_interesting": "Uvolnění restrikcí pro styl světa Farma. Autor (L40S) má na výběr libovolný styl a rozhodne o dalším postupu, což urychluje vývoj."
+    },
+    {
+      "date": "2026-12-02",
+      "sha": "457147571d",
+      "what": "Style check S0+S1 for Farma, pick k4 patchwork (151 souborů)",
+      "why_interesting": "Masivní přidání souborů (151) pro stylizační kontrolu. Výběr konkrétního vizuálního stylu ('k4 patchwork') pro svět Farma, což je klíčový milník pro vizuální identitu."
+    },
+    {
+      "date": "2026-12-02",
+      "sha": "fa5293fb4a",
+      "what": "Farma L1: cast, figures, portraits, board, props (19 souborů)",
+      "why_interesting": "Rozpracování obsahu pro svět Farma na úrovni L1. Přidání obsazení, postav, portrétů, herní desky a rekvizit. Rozšiřuje se funkčnost hry."
+    },
+    {
+      "date": "2026-12-02",
+      "sha": "d6756a9944",
+      "what": "Farma audio and Sova voice: code SFX, ACE-Step music loop, Piper/Kokoro voice, babble (8 souborů)",
+      "why_interesting": "Integrace zvukové složky pro svět Farma. Implementace zvukových efektů, hudební smyčky a hlasových modelů (Sova, Piper/Kokoro). První krok k multimediálnímu zážitku."
+    }
+  ],
+  "skills": [
+    "Python",
+    "Git",
+    "Asset Management",
+    "Audio Integration"
+  ],
+  "toolkit_used": [
+    "Git",
+    "GitHub Releases"
+  ],
+  "toolkit_born": [],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Hra Naproti, konkrétně svět Farma s plným obsazením, grafikou a zvuky."
+  },
+  "snippet_candidates": [
+    {
+      "path": "content/style.yaml",
+      "why": "Definuje společné zadání obrazu pro celý projekt."
+    },
+    {
+      "path": "content/worlds/farma/cast.yaml",
+      "why": "Obsahuje detailní obsazení pro klíčový svět Farma."
+    }
+  ],
+  "quotes": [
+    "Skeleton of the Naproti art repo",
+    "Art request M0: style check Farma first, then Farma cast, guides, dice, worlds, voices",
+    "Art request: any Farma style is fine, L40S picks and continues"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč nebyly zahrnuty commity s označením 'Merge pull request' do hlavního přehledu událostí, přestože tvoří významnou část historie?",
+    "Jaký je konkrétní význam 'k4 patchwork' ve stylu Farma a jak ovlivňuje další světové balíčky?",
+    "Které konkrétní '16 dalších releasů' bylo zmíněno v metadata, ale nejsou detailně rozepsány v přehledu commitů?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "12ecc376acfab107e37361edcbafa563d495129fe6b2a8f0f5525e3ed74ecbc3",
+    "created": "2026-12-11T14:49:26Z",
+    "attempts": 1,
+    "in_tokens": 2190,
+    "out_tokens": 1409,
+    "seconds": 43.149566458
+  }
+}

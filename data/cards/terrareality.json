@@ -1,0 +1,132 @@
+{
+  "repo": "terrareality",
+  "one_liner": "TerraReality – long-term rental platform (CEE). Go + SvelteKit + Astro + Flutter.",
+  "kid_liner": "TerraReality",
+  "category": "web",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-14",
+    "last": "2026-12-01",
+    "active_weeks": 10
+  },
+  "stack": [
+    "Go",
+    "SvelteKit",
+    "Astro",
+    "Flutter",
+    "Docker",
+    "TypeScript",
+    "Python",
+    "Node.js",
+    "Xcode",
+    "Android",
+    "Vite",
+    "Lokalizace (.arb)",
+    "Docker Compose",
+    "Caddy",
+    "GitHub Actions",
+    "Makefile",
+    "CLAUDE.md"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-14",
+      "sha": "86e5887d6b",
+      "what": "docs: scope v0.3 and implementation plan v1",
+      "why_interesting": "Založení repozitáře a definice rozsahu projektu v0.3 a implementačního plánu v1. První commit označen jako M0 (monorepo scaffold). Všechny commity v tento den jsou vlastní (87 celkem v okně knihy, 0 cizích/botů). Datum vytvoření repozitáře i prvního commitu je totožné (2026-10-14). Motivace: Počáteční nastavení architektury a dokumentace pro platformu TerraReality (CEE long-term rental). Co z podkladů neplyne: Proč byl zvolen tento konkrétní rozsah v0.3, null."
+    },
+    {
+      "date": "2026-10-15",
+      "sha": "50f70168a5",
+      "what": "leasing: leases, signatures, schedule, ledger, bank matching, lifecycle (M6 backend)",
+      "why_interesting": "Implementace jádra byznys logiky pro pronájmy (M6), včetně podpisů, rozvrhu, ledru a bankovního matchingu. Tento commit přidal přes 21 000 řádků kódu (+21314), což naznačuje komplexní backendovou logiku. Datum: 2026-10-15. Motivace: Realizace klíčové funkcionality pro správu nájemních smluv a plateb. Co z podkladů neplyne: Detaily o tom, jak byl řešen bank matching technicky, null."
+    },
+    {
+      "date": "2026-10-16",
+      "sha": "6c54fb325d",
+      "what": "infra(nas): beta staging on the NAS behind a Cloudflare Tunnel",
+      "why_interesting": "První nasazení beta verze na NAS (infra/nas) za Cloudflare Tunnel. Tento commit (+234 −23) značí posun od lokálního vývoje k veřejně dostupnému staging prostředí. Datum: 2026-10-16. Motivace: Umožnění testování beta verze uživateli nebo týmem mimo lokální síť. Co z podkladů neplyne: Důvody pro výběr NAS jako cíle pro staging, null."
+    },
+    {
+      "date": "2026-11-10",
+      "sha": "ebbefa2679",
+      "what": "Docker on JODA: dev deps there, full stacks qa and prod (scripts/joda.sh)",
+      "why_interesting": "Zavedení skriptu `joda.sh` pro správu Docker kontejnerů na serveru JODA. Oddělení dev závislostí na JODA od lokálního vývoje a definice profilů qa a prod. Tento commit (+326 −94) je součástí refaktoringu infrastruktury. Datum: 2026-11-10. Motivace: Zjednodušení nasazení a správy prostředí (qa/prod) na dedikovaném serveru JODA. Co z podkladů neplyne: Proč byl zvolen právě server JODA a jaké jsou jeho specifické vlastnosti, null."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "295cb9dbc0",
+      "what": "K1a: tenancy, audit and flags from ol1n_platform_kit",
+      "why_interesting": "Integrace komponent z externího balíčku `ol1n_platform_kit` (verze v0.2.0). Commit K1a zavádí tenancy, audit a flagy. Tento commit (+97 −234) ukazuje na údržbu a aktualizaci závislostí na společný platformní kit. Datum: 2026-11-28. Motivace: Aktualizace na novou verzi platformního kitu pro získání funkcí tenancy a auditu. Co z podkladů neplyne: Co přesně obsahuje `ol1n_platform_kit` a proč byl vytvořen, null."
+    },
+    {
+      "date": "2026-12-01",
+      "sha": "f7fecd2a60",
+      "what": "Mobil: release pipeline TestFlight + Android (#61)",
+      "why_interesting": "Nastavení release pipeline pro mobilní aplikaci (TestFlight pro iOS a Android). Tento commit (+394 −27) je klíčový pro vydání aplikace uživatelům. Datum: 2026-12-01. Motivace: Umožnění beta testování a následného vydání mobilní aplikace. Co z podkladů neplyne: Detaily o procesu schvalování v App Store/Play Store, null."
+    }
+  ],
+  "skills": [
+    "Go",
+    "SvelteKit",
+    "Astro",
+    "Flutter",
+    "Docker",
+    "TypeScript",
+    "Python"
+  ],
+  "toolkit_used": [
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-11-10",
+    "2026-11-28",
+    "2026-12-01"
+  ],
+  "toolkit_born": [
+    "2026-10-14"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Platforma pro dlouhodobé pronájmy v CEE, zaměřená na Prahu, s podporou map, chatu, digitálních smluv a plateb."
+  },
+  "snippet_candidates": [
+    {
+      "path": "apps/web",
+      "why": "Hlavní web aplikace (SvelteKit 3) pro vyhledávání, administraci pronajímatele, portál nájemce a backoffice."
+    },
+    {
+      "path": "services/api",
+      "why": "Backend API napsaný v Go, včetně workerů (River + Temporal) a migrací."
+    },
+    {
+      "path": "apps/mobile",
+      "why": "Mobilní aplikace napsaná ve Flutteru."
+    }
+  ],
+  "quotes": [
+    "docs: scope v0.3 and implementation plan v1",
+    "leasing: leases, signatures, schedule, ledger, bank matching, lifecycle (M6 backend)",
+    "infra(nas): beta staging on the NAS behind a Cloudflare Tunnel"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl zvolen rozsah v0.3 a implementační plán v1 jako výchozí stav?",
+    "Jak byl technicky řešen bank matching v modulu leasing?",
+    "Jaké specifické vlastnosti má server JODA, že byl zvolen pro staging a dev?",
+    "Co přesně obsahuje externí balíček `ol1n_platform_kit` a proč byl vytvořen?",
+    "Jak probíhal proces schvalování mobilní aplikace v App Store a Play Store?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "0493463f5aae0c78db7de22e7fc39e1148277ecbd51e48c4f7f79c8e9b3a218d",
+    "created": "2026-12-11T14:58:02Z",
+    "attempts": 1,
+    "in_tokens": 4764,
+    "out_tokens": 2074,
+    "seconds": 59.715440666
+  }
+}

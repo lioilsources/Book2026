@@ -1,0 +1,98 @@
+{
+  "repo": "callcenter-synth",
+  "one_liner": "Generátor syntetických dat pro call centrum s podporou LLM a audio simulace.",
+  "kid_liner": "callcenter-synth",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Python"
+  ],
+  "beats": [
+    {
+      "date": "2026-12-11",
+      "sha": "d0afadc83f",
+      "what": "Add dataset contract v1",
+      "why_interesting": "První commit repozitáře, definice kontraktu pro dataset."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "e8942ab515",
+      "what": "Add dataset generator: world, KB, hero scripts, audio, history, day, LLM, check",
+      "why_interesting": "Přidání generátoru datasetu s rozsáhlou sadou skriptů a modulů."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "289ae31dec",
+      "what": "Pass customer facts to LLM prompt, lower mix gain, public-repo hygiene",
+      "why_interesting": "Zlepšení vstupů pro LLM a úpravy audia, plus úklid repozitáře."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "2c0a0804af",
+      "what": "H1: replace 'Hm.' turn that Whisper hallucinates on",
+      "why_interesting": "Oprava specifického problému s halucinacemi modelu Whisper pro hrdinu H1."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "213f1206d6",
+      "what": "Contract 1.1: optional heroes map in scenario.yaml",
+      "why_interesting": "Rozšíření kontraktu o volitelnou mapu hrdinů v konfiguračním souboru."
+    }
+  ],
+  "skills": [
+    "Python",
+    "LLM integrace",
+    "Audio processing",
+    "Data generation"
+  ],
+  "toolkit_used": [
+    "CLAUDE.md"
+  ],
+  "toolkit_born": [
+    "2026-12-11"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Repozitář obsahuje generátory pro svět, znalostní bázi, hrdiny, audio a historii."
+  },
+  "snippet_candidates": [
+    {
+      "path": "src/synth/llm.py",
+      "why": "Klíčový modul pro interakci s LLM."
+    },
+    {
+      "path": "src/synth/audio.py",
+      "why": "Modul pro generování nebo zpracování audio dat."
+    },
+    {
+      "path": "contracts/dataset.md",
+      "why": "Definice struktury generovaných dat."
+    }
+  ],
+  "quotes": [
+    "Add dataset contract v1",
+    "Add dataset generator: world, KB, hero scripts, audio, history, day, LLM, check",
+    "Pass customer facts to LLM prompt, lower mix gain, public-repo hygiene"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je datum vytvoření v budoucnosti (2026)?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "d78ba343c7e140194a6841702582f294c9b3009435a9619879ef90a10df6abdd",
+    "created": "2026-12-11T14:41:05Z",
+    "attempts": 2,
+    "in_tokens": 1674,
+    "out_tokens": 4000,
+    "seconds": 120.805218375
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "repo": "rymomat-packs",
+  "one_liner": "Zavádí katalog a atribuci pro české rýmové packy (cs-v1) pro aplikaci RymoMat.",
+  "kid_liner": "060037c58a",
+  "category": "infra",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-11-28",
+    "last": "2026-11-28",
+    "active_weeks": 1
+  },
+  "stack": [],
+  "beats": [
+    {
+      "date": "2026-11-28",
+      "sha": "060037c58a",
+      "what": "Add cs-v1 pack catalog and attribution",
+      "why_interesting": "První a jediný commit repozitáře, který zavádí katalog packů a atribuci pro českou verzi (cs-v1). Zmiňuje se v něm 3 soubory, což odpovídá struktuře projektu (README, catalog.json, atribuce). Je to základní infrastruktura pro distribuci datových balíčků aplikace RymoMat pod licencí CC BY-SA 4.0. V commitu je uvedeno Co-Authored-By s Claude, což naznačuje asistenci AI při tvorbě tohoto úvodního obsahu nebo struktury repozitáře."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "060037c58a",
+      "what": "Add cs-v1 pack catalog and attribution",
+      "why_interesting": "První a jediný commit repozitáře, který zavádí katalog packů a atribuci pro českou verzi (cs-v1). Zmiňuje se v něm 3 soubory, což odpovídá struktuře projektu (README, catalog.json, atribuce). Je to základní infrastruktura pro distribuci datových balíčků aplikace RymoMat pod licencí CC BY-SA 4.0. V commitu je uvedeno Co-Authored-By s Claude, což naznačuje asistenci AI při tvorbě tohoto úvodního obsahu nebo struktury repozitáře."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "060037c58a",
+      "what": "Add cs-v1 pack catalog and attribution",
+      "why_interesting": "První a jediný commit repozitáře, který zavádí katalog packů a atribuci pro českou verzi (cs-v1). Zmiňuje se v něm 3 soubory, což odpovídá struktuře projektu (README, catalog.json, atribuce). Je to základní infrastruktura pro distribuci datových balíčků aplikace RymoMat pod licencí CC BY-SA 4.0. V commitu je uvedeno Co-Authored-By s Claude, což naznačuje asistenci AI při tvorbě tohoto úvodního obsahu nebo struktury repozitáře."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "060037c58a",
+      "what": "Add cs-v1 pack catalog and attribution",
+      "why_interesting": "První a jediný commit repozitáře, který zavádí katalog packů a atribuci pro českou verzi (cs-v1). Zmiňuje se v něm 3 soubory, což odpovídá struktuře projektu (README, catalog.json, atribuce). Je to základní infrastruktura pro distribuci datových balíčků aplikace RymoMat pod licencí CC BY-SA 4.0. V commitu je uvedeno Co-Authored-By s Claude, což naznačuje asistenci AI při tvorbě tohoto úvodního obsahu nebo struktury repozitáře."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "060037c58a",
+      "what": "Add cs-v1 pack catalog and attribution",
+      "why_interesting": "První a jediný commit repozitáře, který zavádí katalog packů a atribuci pro českou verzi (cs-v1). Zmiňuje se v něm 3 soubory, což odpovídá struktuře projektu (README, catalog.json, atribuce). Je to základní infrastruktura pro distribuci datových balíčků aplikace RymoMat pod licencí CC BY-SA 4.0. V commitu je uvedeno Co-Authored-By s Claude, což naznačuje asistenci AI při tvorbě tohoto úvodního obsahu nebo struktury repozitáře."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "060037c58a",
+      "what": "Add cs-v1 pack catalog and attribution",
+      "why_interesting": "První a jediný commit repozitáře, který zavádí katalog packů a atribuci pro českou verzi (cs-v1). Zmiňuje se v něm 3 soubory, což odpovídá struktuře projektu (README, catalog.json, atribuce). Je to základní infrastruktura pro distribuci datových balíčků aplikace RymoMat pod licencí CC BY-SA 4.0. V commitu je uvedeno Co-Authored-By s Claude, což naznačuje asistenci AI při tvorbě tohoto úvodního obsahu nebo struktury repozitáře."
+    }
+  ],
+  "skills": [
+    "git",
+    "markdown",
+    "json"
+  ],
+  "toolkit_used": [
+    "git",
+    "markdown"
+  ],
+  "toolkit_born": [
+    "git"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "060037c58a"
+  },
+  "snippet_candidates": [
+    {
+      "path": "catalog.json",
+      "why": "Centrální soubor pro správu packů"
+    },
+    {
+      "path": "ATTRIBUTION-cs.md",
+      "why": "Licenční a autorští údaje pro českou verzi"
+    }
+  ],
+  "quotes": [
+    "Add cs-v1 pack catalog and attribution"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'v okně knihy 1 vlastních, 0 cizích, 0 botů', když je celkový počet commitů 1 a je označen jako vlastní? Není to redundance?",
+    "Kde přesně v repozitáři je definován formát packu (`docs/PACK_FORMAT.md`)? Podklady zmiňují, že je v repu RymoMat, ale je tento odkaz v README správně funkční nebo je to jen referenční text?",
+    "Proč je datum vytvoření a posledního pushu 2026-11-28, což je v budoucnosti oproti aktuálnímu datu? Je to testovací repozitář nebo chyba v datech?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "313d831ff0f2b5791cb0fcfd2e474e34948075ae16cb3817cceeb6fb3aa6ac57",
+    "created": "2026-12-11T14:56:14Z",
+    "attempts": 1,
+    "in_tokens": 758,
+    "out_tokens": 1811,
+    "seconds": 51.154656
+  }
+}

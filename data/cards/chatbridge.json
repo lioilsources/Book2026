@@ -1,0 +1,119 @@
+{
+  "repo": "chatbridge",
+  "one_liner": "Twitch chat → Go bridge → Luanti mod. Streamer neinstaluje nic.",
+  "kid_liner": "chatbridge",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-08-04",
+    "last": "2026-11-17",
+    "active_weeks": 3
+  },
+  "stack": [
+    "Go",
+    "Lua",
+    "Twitch IRC",
+    "Luanti"
+  ],
+  "beats": [
+    {
+      "date": "2026-08-04",
+      "sha": "1d28249b91",
+      "what": "Phase 0: service skeleton — config, /healthz, slog, graceful shutdown (8 souborů)",
+      "why_interesting": "Založení základní architektury služby s podporou zdravého stavu a graceful shutdown. První commit repozitáře."
+    },
+    {
+      "date": "2026-08-04",
+      "sha": "47b070ba86",
+      "what": "Phase 1: Twitch ingest — anonymous IRC with self-healing reconnect (5 souborů)",
+      "why_interesting": "Implementace připojení k Twitch IRC s automatickým obnovováním spojení."
+    },
+    {
+      "date": "2026-08-04",
+      "sha": "8ed2a3c469",
+      "what": "Phase 2: parser, action catalog and rate limits (7 souborů)",
+      "why_interesting": "Přidání logiky pro parsování zpráv, katalog akcí a ochranu proti spamu (rate limits)."
+    },
+    {
+      "date": "2026-08-04",
+      "sha": "71161f05ce",
+      "what": "Phase 3: in-memory event queue and GET /events (4 souborů)",
+      "why_interesting": "Vytvoření fronty událostí v paměti a vystavení HTTP endpointu pro jejich čtení."
+    },
+    {
+      "date": "2026-08-04",
+      "sha": "690ca5366c",
+      "what": "Phase 4: Luanti mod — polls /events over HTTP and spawns (4 souborů)",
+      "why_interesting": "Propojení Go bridge s Luanti hrou prostřednictvím HTTP polling a spawnování entit."
+    },
+    {
+      "date": "2026-08-04",
+      "sha": "8cdbf6ca05",
+      "what": "DoggioWars catalog + optional fallback spawn point (4 souborů)",
+      "why_interesting": "Přidání specifického obsahu (DoggioWars) a mechanismu pro fallback spawnu."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Lua",
+    "IRC",
+    "HTTP",
+    "Twitch API"
+  ],
+  "toolkit_used": [
+    "Go",
+    "Lua",
+    "Twitch IRC",
+    "Luanti"
+  ],
+  "toolkit_born": [
+    "Go",
+    "Lua"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Streamer neinstaluje nic."
+  },
+  "snippet_candidates": [
+    {
+      "path": "cmd/chatbridge/main.go",
+      "why": "Hlavní vstupní bod Go aplikace, nejvíce commitů (5)."
+    },
+    {
+      "path": "mod/chatbridge/init.lua",
+      "why": "Hlavní skript Luanti modu, klíčový pro integraci (3 commity)."
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "Dokumentace pro AI asistenta, 3 commity."
+    }
+  ],
+  "quotes": [
+    "Phase 0: service skeleton — config, /healthz, slog, graceful shutdown",
+    "Phase 1: Twitch ingest — anonymous IRC with self-healing reconnect",
+    "Phase 2: parser, action catalog and rate limits"
+  ],
+  "related": [
+    "CLAUDE.md",
+    "go.mod",
+    "mod/chatbridge/init.lua"
+  ],
+  "open_questions": [
+    "Proč je v metadata uvedeno 9 vlastních commitů, ale v seznamu vlastních commitů po týdnech je pouze 6 commitů v W32, 1 ve W35 a 2 ve W47 (celkem 9)? Chybí detaily k těmto commitům?",
+    "Statistiky +/- nejsou k dispozici. Lze je získat jiným způsobem?",
+    "Které konkrétní soubory byly změněny v commitu 20e6d4b6a0 (Phase 5) a df5fc491f5 (chore/conventions)?",
+    "Jaký je přesný význam '0 cizích' a '0 botů' v kontextu 8 commitů s Claude v Co-Authored-By?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "584dcf7c9080fbeaafcff9b6ac929e7d0b8040192978ebf137e7f0c3b1af9b24",
+    "created": "2026-12-11T14:40:27Z",
+    "attempts": 1,
+    "in_tokens": 1073,
+    "out_tokens": 1385,
+    "seconds": 40.4044235
+  }
+}

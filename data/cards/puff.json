@@ -1,0 +1,111 @@
+{
+  "repo": "puff",
+  "one_liner": "Minimalistická neonová fyzikální hra s dynamickou eskalací obtížnosti a rychlými vydáními.",
+  "kid_liner": "Minimalist neon physics toy: hold, drag, release.",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-09-03",
+    "last": "2026-11-24",
+    "active_weeks": 13
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Flame",
+    "Forge2D",
+    "Babylon.js"
+  ],
+  "beats": [
+    {
+      "date": "2026-09-03",
+      "sha": "e0255bef6a",
+      "what": "Založení projektu, palety, ladící knoflíky, registrace shaderů.",
+      "why_interesting": "Založení projektu a implementace základního herního smyčky (hold, drag, release) v jednom dni. Rychlý prototypování fází 0-8 včetně renderování, zvuku a UI."
+    },
+    {
+      "date": "2026-09-04",
+      "sha": "9c356919f5",
+      "what": "Store pipeline: nová ikona, CI/CD workflow, skutečné podepisování Android vydání.",
+      "why_interesting": "Rychlý přesun od prototypu k produkčnímu vydání. Nastavení automatizace pro App Store a Google Play."
+    },
+    {
+      "date": "2026-09-06",
+      "sha": "b6f9437ed7",
+      "what": "Release 1.0.2",
+      "why_interesting": "Rychlé iterace na vylepšení pozadí (shadery pro vakuum, vzduch, vodu) a opravy fyziky vody. Tři vydání za dva dny."
+    },
+    {
+      "date": "2026-10-13",
+      "sha": "a86b5fd588",
+      "what": "Heat: runs escalate with time",
+      "why_interesting": "Zavedení dynamické obtížnosti a vizuální eskalace ('Heat'). Hra se časem stává 'těžší', hlasitější a explozivnější, aniž by se měnila základní pravidla prodloužením hry."
+    },
+    {
+      "date": "2026-10-26",
+      "sha": "f5ce4a4752",
+      "what": "Localize the app UI into the store listing languages",
+      "why_interesting": "Masivní lokalizace UI do 19 jazyků, což odpovídá cílení na globální trh a ASO strategii."
+    },
+    {
+      "date": "2026-11-07",
+      "sha": "71867f0c58",
+      "what": "Release 1.3.0: Game Center, weekly challenge, store hooks",
+      "why_interesting": "Rozšíření o Game Center, týdenní výzvy a hluboké odkazy. Připravuje hru na A/B testy a udržování hráčské základny."
+    }
+  ],
+  "skills": [
+    "flutter",
+    "dart",
+    "game-dev",
+    "ci-cd",
+    "localization"
+  ],
+  "toolkit_used": [
+    "Node.js",
+    "TypeScript",
+    "Vite",
+    "Babylon.js"
+  ],
+  "toolkit_born": [
+    "Flutter",
+    "Flame",
+    "Forge2D"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Hra je plně hratelná od prvního commitu (2026-09-03) díky implementaci core loopu a renderování."
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/game/sim/heat.dart",
+      "why": "Implementace křivky eskalace obtížnosti (Heat), která škáluje vizuální a zvukové efekty v čase."
+    },
+    {
+      "path": "lib/game/components/spawner.dart",
+      "why": "Logika spawnování tvarů, která se mění s 'Heat' úrovní."
+    }
+  ],
+  "quotes": [
+    "Phase 0: Flutter project, palette, tuning knobs, shader registration",
+    "Phase 1: core loop - hold, drag, release",
+    "Store pipeline: new icon, CI/CD workflows, real Android release signing"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč bylo v rámci 'Heat' plánu rozhodnuto škálovat pouze vizuální a zvukové efekty a ne základní mechaniku prodloužením hry?",
+    "Jaký byl konkrétní důvod pro tak častá vydání (1.0.0 až 1.0.4) v prvním týdnu?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "2190057b3336d13b2725c74232af88fa7b7145719c562c3b2a3bb740ba29edd4",
+    "created": "2026-12-11T14:55:23Z",
+    "attempts": 2,
+    "in_tokens": 15231,
+    "out_tokens": 2669,
+    "seconds": 78.924504208
+  }
+}

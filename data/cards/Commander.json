@@ -1,0 +1,90 @@
+{
+  "repo": "Commander",
+  "one_liner": "Dvoupanelový správce souborů ovládaný tahem myši pro začátečníky, napsaný v Rustu.",
+  "kid_liner": "Commander",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-12-01",
+    "last": "2026-12-10",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Rust",
+    "egui",
+    "eframe",
+    "libmpv",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-12-01",
+      "sha": "8fc3e44363",
+      "what": "Initial plan and repo skeleton",
+      "why_interesting": "Založení repozitáře a inicializační plán. První commit projektu Commander, který definuje strukturu a zadání aplikace (verze 5 plánu). Vytvořeno 6 souborů, včetně `Prompts/01-COMMANDER_PLAN.md` a `CLAUDE.md`."
+    },
+    {
+      "date": "2026-12-02",
+      "sha": "1df5e0271a",
+      "what": "F8: packages, release workflow, icon and licence list",
+      "why_interesting": "Implementace fáze F8 (Balení a vydání). Přidán workflow pro vydání (`release.yml`), ikony a seznam licencí. Tento commit spouští proces tvorby balíčků pro macOS, Windows a Linux a je označen jako první commit na vydávání (fastlane/release)."
+    },
+    {
+      "date": "2026-12-03",
+      "sha": "d41a309fb5",
+      "what": "F6: video and sound through libmpv loaded at run time",
+      "why_interesting": "Implementace fáze F6 (Video a zvuk). Přidána podpora pro přehrávání multimédií pomocí knihovny libmpv, která se načítá za běhu. Tento commit je součástí nejrušnějšího dne (31 commitů) a souvisí s řešením licenčních otázek (LGPL) a měřením rizika S3."
+    }
+  ],
+  "skills": [
+    "Rust",
+    "egui",
+    "libmpv",
+    "GitHub Actions",
+    "Cross-platform (Windows, macOS, Linux)"
+  ],
+  "toolkit_used": [
+    "Rust",
+    "GitHub Actions",
+    "CLAUDE.md",
+    "Markdown"
+  ],
+  "toolkit_born": [
+    "2026-12-01"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Dvoupanelový správce souborů ovládaný tahem myši — pro začátečníky"
+  },
+  "snippet_candidates": [
+    {
+      "path": "Prompts/01-COMMANDER_PLAN.md",
+      "why": "Úplné zadání aplikace, definuje architekturu, fáze a pravidla vývoje."
+    },
+    {
+      "path": "README.md",
+      "why": "Popis funkčnosti, spuštění a licencí."
+    }
+  ],
+  "quotes": [
+    "Initial plan and repo skeleton",
+    "F8: packages, release workflow, icon and licence list",
+    "F6: video and sound through libmpv loaded at run time"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'v okně knihy 52 vlastních, 0 cizích', ale v seznamu commitů je vidět pouze 26 vybraných z 50 za týden W49 plus 2 za W50? Chybí detailní rozbor všech 52 commitů pro výběr 'beats'?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "5343087d413729296e7fcd080d1a91b3ca3f2390e7a6f1cf3c68b735e2b3e233",
+    "created": "2026-12-11T14:42:33Z",
+    "attempts": 2,
+    "in_tokens": 11479,
+    "out_tokens": 2919,
+    "seconds": 88.200301333
+  }
+}

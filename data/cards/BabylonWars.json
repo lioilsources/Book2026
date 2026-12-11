@@ -1,0 +1,114 @@
+{
+  "repo": "BabylonWars",
+  "one_liner": "Webová verze hry BabylonWars s voxelovými ostrovy, plným 6DoF letem a podporou pro více platforem.",
+  "kid_liner": "BabylonWars",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-20",
+    "last": "2026-12-11",
+    "active_weeks": 4
+  },
+  "stack": [
+    "TypeScript",
+    "Babylon.js",
+    "Vite",
+    "Node.js",
+    "Capacitor"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-20",
+      "sha": "c874c56c35",
+      "what": "Vytvoření repozitáře a počáteční spike pro Babylon.js s plným 6DoF letem a naklápějícím se horizontem.",
+      "why_interesting": "Založení projektu s důrazem na specifickou fyziku letu (6DoF) a vizuální efekty (tilting horizon), které odlišují hru od konkurence (Luanti)."
+    },
+    {
+      "date": "2026-11-20",
+      "sha": "19bb521856",
+      "what": "Implementace voxelové vrstvy s texturami, ambientním stínováním (AO), raycastem a editací světa.",
+      "why_interesting": "Klíčový krok pro přechod od grafického spike k funkční hře; zahrnutí vlastního mesheru a kolizí."
+    },
+    {
+      "date": "2026-11-20",
+      "sha": "0327b6f564",
+      "what": "Oprava děr na přechodech LOD: děti rozděleného uzlu vždy kryjí rodiče.",
+      "why_interesting": "Technická oprava kritického vizuálního bugu v voxelovém systému, který by narušil herní zážitek."
+    },
+    {
+      "date": "2026-11-20",
+      "sha": "da6fdec421",
+      "what": "Přidání dekorací ostrovů, tekutin a příkazu /island.",
+      "why_interesting": "Rozšíření herního světa o vizuální prvky a možnost generování různých biomů na vyžádání."
+    },
+    {
+      "date": "2026-11-20",
+      "sha": "b2db3dd450",
+      "what": "Implementace simulace s podrežimem, paritou s klasickým modelem, kolizemi a triky.",
+      "why_interesting": "Zavedení herní logiky a fyziky, která zajišťuje konzistenci mezi různými ovládacími režimy."
+    },
+    {
+      "date": "2026-11-21",
+      "sha": "20a8f11c6a",
+      "what": "Přidání HUD, mapy, nastavení, i18n, oblohy, světlometu, impostorů a zvuku.",
+      "why_interesting": "Komplexní rozšíření uživatelského rozhraní a prostředí hry, včetně podpory více jazyků a realistické oblohy."
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "Babylon.js",
+    "WebGL",
+    "Vite",
+    "Capacitor",
+    "Cloudflare Workers"
+  ],
+  "toolkit_used": [
+    "Babylon.js",
+    "Vite",
+    "TypeScript",
+    "Cloudflare Workers",
+    "Capacitor"
+  ],
+  "toolkit_born": [
+    "Babylon.js",
+    "Vite",
+    "TypeScript"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Hra je plně hratelná s podporou klávesnice, myši, gamepadu a dotyku."
+  },
+  "snippet_candidates": [
+    {
+      "path": "src/game/main.ts",
+      "why": "Hlavní vstupní bod hry, pravděpodobně obsahuje inicializaci Babylon.js scény a herní smyčku."
+    },
+    {
+      "path": "src/sim/sim.ts",
+      "why": "Obsahuje simulaci fyziky a herní logiky, oddělenou od grafické vrstvy."
+    }
+  ],
+  "quotes": [
+    "F0: Babylon.js spike with 6DoF flight and tilting horizon",
+    "F1: voxel layer with textures, AO, raycast and world edits",
+    "F2: island decorations, liquids and /island command"
+  ],
+  "related": [],
+  "open_questions": [
+    "Jaké jsou konkrétní technické detaily implementace 'greedy mesheru s LOD'?",
+    "Proč byl zvolen konkrétní seed pro svět a jak ovlivňuje generování ostrovů?",
+    "Jaké jsou budoucí plány na multiplayer funkce mimo již implementované?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "6d3138a31ab4a49c10aa7c2af676f1297420a810bbe1761a69c34b51788125c8",
+    "created": "2026-12-11T14:38:30Z",
+    "attempts": 1,
+    "in_tokens": 5491,
+    "out_tokens": 1390,
+    "seconds": 39.899845708
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "repo": "Kittens",
+  "one_liner": "Mobilní speed karetní hra ve stylu Výbušných koťátek s engine v Dartu a UI ve Flutteru.",
+  "kid_liner": "Kittens",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-09-10",
+    "last": "2026-12-01",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Dart",
+    "Flutter",
+    "Xcode",
+    "Android",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-09-10",
+      "sha": "9361905427",
+      "what": "Fáze 0: fuse_core – engine, pravidla v1, boti, CLI sim, replay",
+      "why_interesting": "Založení jádra hry (engine, pravidla, boti) a nástrojů pro simulaci a replay. První commit repozitáře."
+    },
+    {
+      "date": "2026-09-10",
+      "sha": "3c07299ca6",
+      "what": "Fáze 1: Flutter appka Kittens – stůl, swipe, doutnák, puppet mode, DebugPanel",
+      "why_interesting": "Implementace uživatelského rozhraní a základní interakce (swipe, timer) pro mobilní platformu."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "7bc40ffaf8",
+      "what": "chore(conventions): add settings, gitignore block, CLAUDE.md",
+      "why_interesting": "Standardizace vývojového prostředí a přidání dokumentace pro AI asistenta (CLAUDE.md)."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "ccae49d8c6",
+      "what": "Merge pull request #2 from lioilsources/chore/conventions",
+      "why_interesting": "Sloučení změn konvencí do hlavní větve."
+    },
+    {
+      "date": "2026-12-01",
+      "sha": "420808f470",
+      "what": "Release pipeline: TestFlight + Android (#3)",
+      "why_interesting": "Nastavení automatizovaného vydávání aplikací (CI/CD) pro iOS (TestFlight) a Android."
+    },
+    {
+      "date": "2026-12-01",
+      "sha": "730e151cd9",
+      "what": "App icon: replace default Flutter icon (iOS, Android, web)",
+      "why_interesting": "Vizuální úprava aplikace nahrazením výchozích ikon za vlastní pro všechny platformy."
+    }
+  ],
+  "skills": [
+    "dart",
+    "flutter",
+    "ci-cd",
+    "mobile-development"
+  ],
+  "toolkit_used": [
+    "fastlane",
+    "flutter",
+    "dart"
+  ],
+  "toolkit_born": [
+    "CLAUDE.md"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Fáze 0 a 1 jsou dokončeny. Lze spustit CLI simulaci nebo Flutter appku."
+  },
+  "snippet_candidates": [
+    {
+      "path": "fuse_core",
+      "why": "Obsahuje čistý Dart engine, model, pravidla a boty."
+    },
+    {
+      "path": "app",
+      "why": "Obsahuje Flutter aplikaci s UI komponentami (stůl, swipe, timer)."
+    }
+  ],
+  "quotes": [
+    "Fáze 0: fuse_core – engine, pravidla v1, boti, CLI sim, replay",
+    "Fáze 1: Flutter appka Kittens – stůl, swipe, doutnák, puppet mode, DebugPanel",
+    "chore(conventions): add settings, gitignore block, CLAUDE.md"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč chybí statistiky +/- (klon bez blobů)?",
+    "Kdo je 'lioilsources' v merge requestu?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "bfe300c75a87b79440f9e264cf750dfd0c5599e13fb54a575d7001f41b067e1f",
+    "created": "2026-12-11T14:46:38Z",
+    "attempts": 1,
+    "in_tokens": 1570,
+    "out_tokens": 1166,
+    "seconds": 33.051469875
+  }
+}

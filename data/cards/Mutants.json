@@ -1,0 +1,101 @@
+{
+  "repo": "Mutants",
+  "one_liner": "Kooperativní mobilní karetní hra pro děti",
+  "kid_liner": "Kooperativní karetní hra pro děti – skládání mutantů",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-09-10",
+    "last": "2026-12-01",
+    "active_weeks": 2
+  },
+  "stack": [
+    "flutter",
+    "dart"
+  ],
+  "beats": [
+    {
+      "date": "2026-09-10",
+      "sha": "c9d8ffa620",
+      "what": "Mutant phase 0: mutant_core engine, rules, bots and sim",
+      "why_interesting": "Založení herní logiky a simulace"
+    },
+    {
+      "date": "2026-09-10",
+      "sha": "d186c4e9be",
+      "what": "Pace the build with timed pot dealing; calibrate drain and chaos",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-09-10",
+      "sha": "6509fc212b",
+      "what": "Rarity: mutation bonus only when a mutation overwrites a slot",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-09-10",
+      "sha": "c9904954ac",
+      "what": "Phase 1: Flutter feel prototype with placeholder visuals",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-12-01",
+      "sha": "061a5fafde",
+      "what": "Release pipeline: TestFlight, Android, macOS (#2)",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-12-01",
+      "sha": "558004f0c2",
+      "what": "App icon: replace default Flutter icon (iOS, Android, web)",
+      "why_interesting": "null"
+    }
+  ],
+  "skills": [
+    "flutter",
+    "dart"
+  ],
+  "toolkit_used": [
+    "flutter",
+    "dart"
+  ],
+  "toolkit_born": [
+    "2026-09-10"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "mutant_core/lib/src/engine/engine.dart",
+      "why": "Herní engine"
+    },
+    {
+      "path": "mutant_core/lib/src/model/game_state.dart",
+      "why": "Stav hry"
+    }
+  ],
+  "quotes": [
+    "Mutant phase 0: mutant_core engine, rules, bots and sim",
+    "Pace the build with timed pot dealing; calibrate drain and chaos",
+    "Rarity: mutation bonus only when a mutation overwrites a slot"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je motivace u většiny commitů null?",
+    "Co přesně znamená 'calibrate drain and chaos' v kontextu hry?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "b6a6d9624fad84ce5a5b54e6017a380c6f241d8486430329a4ddb8fdab76334e",
+    "created": "2026-12-11T14:48:49Z",
+    "attempts": 1,
+    "in_tokens": 1317,
+    "out_tokens": 913,
+    "seconds": 25.916630125
+  }
+}

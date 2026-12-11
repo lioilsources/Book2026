@@ -1,0 +1,95 @@
+{
+  "repo": "Avatar",
+  "one_liner": "Face Avatar Studio: Flutter app + Go API + ComfyUI na DGX Sparku s vynuceným licenčním registrem.",
+  "kid_liner": "Avatar",
+  "category": "appka",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-09-21",
+    "last": "2026-11-17",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Go",
+    "Flutter",
+    "ComfyUI",
+    "SDXL",
+    "DGX Spark"
+  ],
+  "beats": [
+    {
+      "date": "2026-09-21",
+      "sha": "393828cde4",
+      "what": "Face Avatar Studio: fáze 0 a fáze 1 (LoRA track)",
+      "why_interesting": "Vytvoření kompletního prototypu Face Avatar Studio zahrnujícího Flutter aplikaci, Go API a integraci s ComfyUI na DGX Sparku. Implementace dvouvrstvého přístupu k identitě (instant track a LoRA trénink) a vynucování licencí v kódu."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "a237304851",
+      "what": "chore(conventions): add CLAUDE.md, settings deny list and gitignore block",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "6e931fd410",
+      "what": "Merge pull request #1 from lioilsources/chore/conventions",
+      "why_interesting": "null"
+    }
+  ],
+  "skills": [
+    "Go",
+    "Flutter",
+    "ComfyUI",
+    "SDXL",
+    "LoRA"
+  ],
+  "toolkit_used": [
+    "MediaPipe",
+    "DINOv2",
+    "CLIP"
+  ],
+  "toolkit_born": [
+    "Makefile",
+    "CLAUDE.md"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "api/cmd/avatar-api/main.go",
+      "why": "Vstupní bod Go backendu."
+    },
+    {
+      "path": "app/lib/services/quality_gate.dart",
+      "why": "Implementace kontroly kvality fotky přímo na zařízení (on-device)."
+    },
+    {
+      "path": "scripts/train_lora_sdxl.py",
+      "why": "Skript pro trénink per-user LoRA modelů."
+    }
+  ],
+  "quotes": [
+    "Face Avatar Studio: fáze 0 a fáze 1 (LoRA track)",
+    "chore(conventions): add CLAUDE.md, settings deny list and gitignore block",
+    "Merge pull request #1 from lioilsources/chore/conventions"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl v rámci merge commitu (6e931fd410) změněn počet souborů na 0?",
+    "Jaké konkrétní technické překážky vedly k tomu, že LoRA trénink trvá 8,7 minuty a má velikost 44,5 MB, což nesplňuje cíle Fáze 1?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "55a724456202d287afa96c35571b91465afe9e290381ce59da39dae312d4cba5",
+    "created": "2026-12-11T14:37:50Z",
+    "attempts": 1,
+    "in_tokens": 4401,
+    "out_tokens": 964,
+    "seconds": 28.259214333
+  }
+}

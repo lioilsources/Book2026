@@ -1,0 +1,115 @@
+{
+  "repo": "ol1nplay",
+  "one_liner": "Elfton Player: Bit-perfect ASIO music player for Windows 11 with Go engine and Flutter UI",
+  "kid_liner": "Bit-perfect ASIO music player for Windows 11: Go engine, Flutter desktop UI and phone remote",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-10",
+    "last": "2026-11-17",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Dart",
+    "Go",
+    "Flutter",
+    "CMake",
+    "Makefile",
+    "GitHub Actions",
+    "Xcode",
+    "Android"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-10",
+      "sha": "78d31aa594",
+      "what": "Ol1nPlay: bit-perfect ASIO player — engine, shared protocol, desktop and remote apps",
+      "why_interesting": "Založení repozitáře s kompletní architekturou (Go engine, Flutter UI, remote). Implementace klíčové vlastnosti: bit-perfect ASIO výstup bez mezilehlé úpravy signálu (file → decoder → RAM → ASIO → DAC). Vytvoření sdíleného protokolu pro komunikaci mezi desktopovou aplikací a telefonním ovladačem přes WebSocket."
+    },
+    {
+      "date": "2026-10-11",
+      "sha": "fb6584435d",
+      "what": "Elfton Player: name, speaker icon, release workflow, screenshot harness",
+      "why_interesting": "Přejmenování projektu na Elfton Player a nastavení automatizace pro vydávání verzí (fastlane/release). Přidání ikon a nástrojů pro snímání obrazovky."
+    },
+    {
+      "date": "2026-10-11",
+      "sha": "b2b8b4a8a2",
+      "what": "icon: the E-with-play-button artwork on every platform",
+      "why_interesting": "Implementace vizuální identity (ikona 'E' s tlačítkem přehrát) napříč všemi podporovanými platformami."
+    },
+    {
+      "date": "2026-10-11",
+      "sha": "6d172c5016",
+      "what": "windows: closing the launching terminal no longer stops the player",
+      "why_interesting": "Oprava chování na Windows, kdy uzavření terminálu spouštěcího procesu dříve ukončovalo přehrávač. Zajištění stability běhu aplikace."
+    },
+    {
+      "date": "2026-10-11",
+      "sha": "aa6ff73c96",
+      "what": "engine: mono through one speaker, loudness overview for the seek bar",
+      "why_interesting": "Implementace funkce pro poslech mono signálu přes jeden reproduktor (pro testování fází/systému) a vizualizace hlasitosti stopy v posuvníku pro lepší orientaci v tichých pasážích."
+    },
+    {
+      "date": "2026-10-11",
+      "sha": "513b0a8a8f",
+      "what": "ui: loudness seek strip, Stereo·Mono·L·R switch, Black theme, favorites filter",
+      "why_interesting": "Rozšíření uživatelského rozhraní o přepínač režimů (Stereo/Mono/L/R), černé téma a filtr oblíbených skladeb. Propojení UI s novými engine funkcemi."
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Go",
+    "Flutter",
+    "ASIO",
+    "WASAPI",
+    "FFmpeg",
+    "SQLite",
+    "WebSocket"
+  ],
+  "toolkit_used": [
+    "2026-10-10"
+  ],
+  "toolkit_born": [
+    "2026-10-10"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Bit-perfect ASIO output, no streaming, no upsampling, no volume, no EQ. Signal path: file → decoder → RAM → ASIO → DAC."
+  },
+  "snippet_candidates": [
+    {
+      "path": "engine/playback/player.go",
+      "why": "Soubor s největším počtem commitů (4), pravděpodobně jádro přehrávače."
+    },
+    {
+      "path": "engine/api/server.go",
+      "why": "Soubor s největším počtem commitů (5), implementace API serveru."
+    },
+    {
+      "path": "app_desktop/lib/core/engine_launcher.dart",
+      "why": "Klíčový soubor pro spouštění Go enginu z Flutter aplikace."
+    }
+  ],
+  "quotes": [
+    "Ol1nPlay: bit-perfect ASIO player — engine, shared protocol, desktop and remote apps",
+    "Elfton Player: name, speaker icon, release workflow, screenshot harness",
+    "icon: the E-with-play-button artwork on every platform"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je motivace pro jednotlivé commity v okně knihy (W41, W42, W47) uvedena jako null? Podklady obsahují pouze zprávy commitů, nikoliv podrobné vysvětlení 'proč' za každou změnou mimo hlavní architekturu."
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "e1babf4696427d69e2aee3e0095b9509a6fcff2abe7b92233fb9ffa450baf486",
+    "created": "2026-12-11T14:50:52Z",
+    "attempts": 1,
+    "in_tokens": 3156,
+    "out_tokens": 1461,
+    "seconds": 39.355038542
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "repo": "AiController",
+  "one_liner": "Modular AI inference stack s dynamickým přepínáním backendů pro vLLM a diffusers na hardwaru DGX Spark.",
+  "kid_liner": "null",
+  "category": "infra",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-05-28",
+    "last": "2026-11-17",
+    "active_weeks": 3
+  },
+  "stack": [
+    "Go",
+    "vLLM",
+    "diffusers",
+    "DGX Spark"
+  ],
+  "beats": [
+    {
+      "date": "2026-05-28",
+      "sha": "87fcc19665",
+      "what": "rename: nim-model-manager → inference-manager, AiStack → AiController (+1134 −0)",
+      "why_interesting": "Založení repozitáře a přejmenování projektu na AiController, což definuje jeho hlavní roli jako řídicího prvku pro AI inference stack."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "aa93cd36c4",
+      "what": "docs: add CLAUDE.md (+70 −0)",
+      "why_interesting": "Přidání dokumentace pro AI asistenta (Claude), což naznačuje využití AI v procesu vývoje nebo konfigurace."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "f834173277",
+      "what": "chore(conventions): replace home paths in docs with placeholders (+10 −10)",
+      "why_interesting": "Úprava dokumentace pro odstranění specifických cest k domovským adresářům, což zlepšuje přenositelnost a bezpečnost dokumentace."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "e2afdca496",
+      "what": "Merge pull request #2 from lioilsources/chore/conventions (+0 −0)",
+      "why_interesting": "Sloučení pull requestu obsahujícího úpravy konvencí, což potvrzuje proces code review a spolupráce."
+    }
+  ],
+  "skills": [
+    "go",
+    "docker",
+    "llm",
+    "devops"
+  ],
+  "toolkit_used": [
+    "CLAUDE.md"
+  ],
+  "toolkit_born": [
+    "Go",
+    "Makefile"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Repozitář obsahuje Go kód pro správu inference stacku a dokumentaci pro AI asistenty."
+  },
+  "snippet_candidates": [
+    {
+      "path": "inference-manager/cmd/manager/main.go",
+      "why": "Hlavní vstupní bod aplikace napsané v Go."
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "Dokumentace specifická pro AI asistenta, klíčová pro pochopení kontextu vývoje."
+    }
+  ],
+  "quotes": [
+    "rename: nim-model-manager → inference-manager, AiStack → AiController",
+    "docs: add CLAUDE.md",
+    "chore(conventions): replace home paths in docs with placeholders"
+  ],
+  "related": [],
+  "open_questions": [
+    "Jaký je konkrétní účel souboru CLAUDE.md a jaké instrukce pro AI asistenta obsahuje?",
+    "Proč došlo k přejmenování z 'nim-model-manager' na 'inference-manager' a z 'AiStack' na 'AiController'?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "49abcfdab2f27aee79d7cf7907e1d4871fd5ad4a90b20161af16f2cfec728372",
+    "created": "2026-12-11T14:35:53Z",
+    "attempts": 1,
+    "in_tokens": 861,
+    "out_tokens": 1039,
+    "seconds": 29.668644625
+  }
+}

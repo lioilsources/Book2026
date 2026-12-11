@@ -1,0 +1,114 @@
+{
+  "repo": "DJfy",
+  "one_liner": "Mobilní DJ aplikace s chytrým playlistem, multi-deck ovládáním a party režimem, postavená na Flutteru.",
+  "kid_liner": "DJfy",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-05-24",
+    "last": "2026-11-28",
+    "active_weeks": 27
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Docker",
+    "CMake",
+    "Xcode",
+    "Android",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-05-24",
+      "sha": "4daf91e62e",
+      "what": "Initial implementation of DJ Deckify Flutter app",
+      "why_interesting": "Založení projektu, počáteční nastavení Flutter aplikace pro DJ deck."
+    },
+    {
+      "date": "2026-05-24",
+      "sha": "8f3c495ca7",
+      "what": "Switch audio source to Jamendo for POC",
+      "why_interesting": "Změna zdroje audia pro účely proof-of-concept."
+    },
+    {
+      "date": "2026-05-24",
+      "sha": "6a35e335bf",
+      "what": "Fix audio playback: resolve SoundCloud CDN URL before loading",
+      "why_interesting": "Klíčová oprava pro fungování přehrávání ze SoundCloudu."
+    },
+    {
+      "date": "2026-05-24",
+      "sha": "f8057de762",
+      "what": "Fix seek: add progress slider, fix duration not propagating to DeckReady",
+      "why_interesting": "Implementace seeku a fix propagace délky stopy do UI decku."
+    },
+    {
+      "date": "2026-06-07",
+      "sha": "e403698b71",
+      "what": "feat: stem filters (Drums/Melody/Vocals) per deck via flutter_soloud EQ",
+      "why_interesting": "Pokročilá funkce pro mixáž – filtrace stemů (bicí, melodie, vokály) na jednotlivých deckech."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "fda07f304c",
+      "what": "docs: add CLAUDE.md",
+      "why_interesting": "Dokumentace pro AI asistenta (Claude), pravděpodobně pro automatizaci vývoje."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "toolkit_used": [
+    "2026-05-24",
+    "2026-06-30",
+    "2026-07-02",
+    "2026-10-30",
+    "2026-11-13"
+  ],
+  "toolkit_born": [
+    "2026-05-24"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Mobile DJ app with smart playlist — Flutter"
+  },
+  "snippet_candidates": [
+    {
+      "path": "Prompts/00-DJ_DECK_PLAN.md",
+      "why": "Obsahuje detailní architekturu aplikace, datové modely a plány integrací API (Last.fm, SoundCloud, GetSongBPM)."
+    },
+    {
+      "path": "Prompts/01-PARTY_PLAN.md",
+      "why": "Vysvětluje strategii 'Party Mode', rozdíly oproti Spotify a architekturu host/guest/relay."
+    }
+  ],
+  "quotes": [
+    "Initial implementation of DJ Deckify Flutter app",
+    "Switch audio source to Jamendo for POC",
+    "Fix audio playback: resolve SoundCloud CDN URL before loading"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl v POC použit Jamendo a později přecházeno na SoundCloud/Last.fm?",
+    "Jaké jsou detaily implementace Go relay pro party režim?",
+    "Jaké jsou konkrétní technické detaily 'scratch voice' a dekódování PCM?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "a56ef9f09f897cd115976fd78fbdd9e5de3c497f3a3e2b58e7941a6eb425a6f6",
+    "created": "2026-12-11T14:42:27Z",
+    "attempts": 1,
+    "in_tokens": 6202,
+    "out_tokens": 1233,
+    "seconds": 37.194475208
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "repo": "FotballSimulator",
+  "one_liner": "Simulátor kopání do míče (volej) ve Godotu s portem na mobilní platformy přes Flutter.",
+  "kid_liner": "FotballSimulator",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-09-08",
+    "last": "2026-11-28",
+    "active_weeks": 12
+  },
+  "stack": [
+    "Godot 4.7",
+    "GDScript",
+    "Flutter",
+    "Dart",
+    "GitHub Actions",
+    "Fastlane"
+  ],
+  "beats": [
+    {
+      "date": "2026-09-08",
+      "sha": "3d9c376f76",
+      "what": "Initial commit: FotballSimulator Godot project (+1755 −0)",
+      "why_interesting": "Založení projektu, vytvoření jádra hry ve Godotu podle plánu VOLLEY_PLAN.md (kontakt model, fyzika). Vznik struktury scény a skriptů pro simulaci kopání do míče."
+    },
+    {
+      "date": "2026-09-08",
+      "sha": "4d22a1b286",
+      "what": "Add ROADMAP.md: project audit, testing and improvement roadmap (+208 −1)",
+      "why_interesting": "Definování strategie testování a vylepšování projektu, což koreluje s požadavkem na headless testy trajektorií uvedenými v plánu."
+    },
+    {
+      "date": "2026-09-08",
+      "sha": "acebf5d9ca",
+      "what": "Fix B1–B4 from ROADMAP: stuck slow-mo, incoming ball velocity, goal from tuning, swipe sample cap (+378 −83)",
+      "why_interesting": "První iterace ladění fyzikálního modelu a UX (timing okno, rychlost míče, ladění konstant v tuning.gd). Řešení kritických chyb v simulaci."
+    },
+    {
+      "date": "2026-09-30",
+      "sha": "450be1c7fa",
+      "what": "Merge pull request #1 from lioilsources/claude/projekt-kontrola-roadmapa-dyhi7m (+0 −0)",
+      "why_interesting": "Kontrola souladu s plánem (ROADMAP), pravděpodobně refaktoring nebo úprava dokumentace na základě auditu."
+    },
+    {
+      "date": "2026-10-23",
+      "sha": "3dfb757890",
+      "what": "Add Flutter port (iOS/Android) with release CI from Distribution (+4097 −0)",
+      "why_interesting": "Zásadní milník: portování hry na mobilní platformy (iOS/Android) pomocí Flutteru. Implementace CI/CD pipeline pro vydávání aplikací (fastlane/release)."
+    },
+    {
+      "date": "2026-10-27",
+      "sha": "43e0331c5a",
+      "what": "ci: re-align with Distribution (Flutter 3.44.x) (+3 −3)",
+      "why_interesting": "Úprava CI konfigurace pro kompatibilitu s konkrétní verzí Flutteru, zajištění stability buildu."
+    }
+  ],
+  "skills": [
+    "gdscript",
+    "flutter",
+    "dart",
+    "godot",
+    "ci-cd",
+    "physics_simulation"
+  ],
+  "toolkit_used": [
+    "Godot",
+    "Flutter",
+    "GitHub Actions",
+    "Fastlane",
+    "Xcode",
+    "Android Studio/Gradle"
+  ],
+  "toolkit_born": [
+    "Godot",
+    "Flutter",
+    "GitHub Actions"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Hra je plně hratelná na webu (GitHub Pages) a mobilních zařízeních."
+  },
+  "snippet_candidates": [
+    {
+      "path": "volley/scripts/core/contact_model.gd",
+      "why": "Jádro hry: čistá funkce pro výpočet impulsu a spinu při kontaktu nohy s míčem."
+    },
+    {
+      "path": "volley/scripts/core/ball_physics.gd",
+      "why": "Implementace vlastní fyzikální integrace (drag + Magnus) bez spoléhání na vestavěný RigidBody3D."
+    }
+  ],
+  "quotes": [
+    "Initial commit: FotballSimulator Godot project",
+    "Add Flutter port (iOS/Android) with release CI from Distribution"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadatech uveden jazyk Dart, když je jádro hry ve GDScriptu a port ve Flutteru (Dart)?",
+    "Jaký byl konkrétní důvod pro změnu verzí Flutteru v CI (3.44.x vs 3.50.x)?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "54cae1a38c6dc66034b9b4cc46174296700f3970567ffbc9d710f9f6044b1bda",
+    "created": "2026-12-11T14:44:19Z",
+    "attempts": 1,
+    "in_tokens": 2816,
+    "out_tokens": 1355,
+    "seconds": 41.917128292
+  }
+}

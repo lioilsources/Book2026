@@ -1,0 +1,83 @@
+{
+  "repo": "ol1n_store_kit",
+  "one_liner": "Sdílené pomocné funkce pro obchody s aplikacemi, určené pro Flutter appky Ol1n.",
+  "kid_liner": "Krabička hotových dílků, které můžou různé appky Ol1n používat společně.",
+  "category": "nástroj",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-11-17",
+    "last": "2026-11-17",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Dart",
+    "Flutter"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-17",
+      "sha": "fb0373d9e1",
+      "what": "Vznikla verze 0.1.0 s výzvou k hodnocení (review prompt).",
+      "why_interesting": "Repozitář má soubory review_prompt.dart a review_policy.dart a také test policy_test.dart."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "fb0373d9e1",
+      "what": "Ve stejném commitu přibyly odkazy do obchodů (store links) a karta s nabídkou vyšší verze (upsell card).",
+      "why_interesting": "Podle popisu repozitáře jde o sdílené pomůcky pro více Flutter aplikací."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "fb0373d9e1",
+      "what": "Součástí prvního commitu je i zjišťování zdroje instalace (install attribution).",
+      "why_interesting": ""
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Flutter"
+  ],
+  "toolkit_used": [
+    "Claude"
+  ],
+  "toolkit_born": [
+    "ol1n_store_kit"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": null
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/src/review_policy.dart",
+      "why": "Podle názvu obsahuje pravidla pro výzvu k hodnocení; obsah souboru v podkladech není."
+    },
+    {
+      "path": "lib/src/attribution.dart",
+      "why": "Podle názvu a commit zprávy se týká zdroje instalace; obsah souboru v podkladech není."
+    }
+  ],
+  "quotes": [
+    "ol1n_store_kit 0.1.0: review prompt, store links, upsell card, install attribution"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč knihovna vznikla a jaký problém měla vyřešit?",
+    "Které aplikace Ol1n ji používají? Je už nasazená v provozu?",
+    "Podle jakých pravidel se zobrazuje výzva k hodnocení?",
+    "Je zajímavost jednotlivých částí něco, co chce autor v knize zdůraznit? Všechny události pocházejí z jediného commitu."
+  ],
+  "confidence": 0.6,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "e1220fd33ab3814efa30130fc205b497d24a4604d9a55c011dbb6b6a18984ad7",
+    "created": "2026-12-11T14:52:27Z",
+    "attempts": 3,
+    "in_tokens": 2990,
+    "out_tokens": 7370,
+    "seconds": 182.80523375,
+    "escalated_to": "sonnet"
+  }
+}

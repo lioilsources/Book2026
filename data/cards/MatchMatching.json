@@ -1,0 +1,110 @@
+{
+  "repo": "MatchMatching",
+  "one_liner": "P2P matchmaking playground s on-screen loggingem pro ladění na fyzických zařízeních.",
+  "kid_liner": "P2P matchmaking playground s on-screen loggingem pro ladění na fyzických zařízeních.",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-07-31",
+    "last": "2026-07-31",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Dart",
+    "Flutter",
+    "Xcode",
+    "Android",
+    "CMake"
+  ],
+  "beats": [
+    {
+      "date": "2026-07-31",
+      "sha": "2020ee1def",
+      "what": "Initial commit: MatchMatching P2P playground",
+      "why_interesting": "Vytvoření cross-platform playgroundu pro testování P2P host/client matchmakingu s důrazem na on-screen logging pro ladění na fyzických zařízeních bez konzole. Implementace transport-agnostického stavového automatu pro logiku matchmakingu (volba hostitele, reconnect, RTT) v Dartu, zatímco nativní vrstvy (Swift/Kotlin) slouží jako 'hloupé' trubky pro Multipeer, Nearby a LAN transporty."
+    },
+    {
+      "date": "2026-07-31",
+      "sha": "2020ee1def",
+      "what": "Initial commit: MatchMatching P2P playground",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-07-31",
+      "sha": "2020ee1def",
+      "what": "Initial commit: MatchMatching P2P playground",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-07-31",
+      "sha": "2020ee1def",
+      "what": "Initial commit: MatchMatching P2P playground",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-07-31",
+      "sha": "2020ee1def",
+      "what": "Initial commit: MatchMatching P2P playground",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-07-31",
+      "sha": "2020ee1def",
+      "what": "Initial commit: MatchMatching P2P playground",
+      "why_interesting": "null"
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Flutter",
+    "Xcode",
+    "Android",
+    "CMake"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Xcode",
+    "Android",
+    "CMake"
+  ],
+  "toolkit_born": [
+    "2026-07-31"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/src/orchestrator/lobby_orchestrator.dart",
+      "why": "Transport-agnostický stavový automat pro matchmaking logiku."
+    },
+    {
+      "path": "docs/PROTOCOL.md",
+      "why": "Jazykově nezávislý protokol pro wire-compatibility."
+    },
+    {
+      "path": "docs/TEST-MATRIX.md",
+      "why": "Manuální kontrolní seznam pro testování na zařízeních."
+    }
+  ],
+  "quotes": [
+    "Initial commit: MatchMatching P2P playground"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 1 commit, ale v sekcích je zmíněno více souborů a technologií?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "bc612fc516aa570bbbb423d991e7f27de62af34a8d27db37b78849e456538c93",
+    "created": "2026-12-11T14:48:43Z",
+    "attempts": 2,
+    "in_tokens": 2693,
+    "out_tokens": 3229,
+    "seconds": 94.936834583
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "repo": "PoetryStream",
+  "one_liner": "Flutter aplikace pro streamování české poezie s nákupy v aplikaci a CI/CD pipeline.",
+  "kid_liner": "PoetryStream",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-02-14",
+    "last": "2026-11-22",
+    "active_weeks": 47
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Riverpod",
+    "Hive",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-02-14",
+      "sha": "73dce1fda2",
+      "what": "feat: PoetryStream Flutter app — Phase 1 complete",
+      "why_interesting": "Založení projektu, první commit."
+    },
+    {
+      "date": "2026-02-14",
+      "sha": "18cf4dd4cb",
+      "what": "feat: poem persistence in Hive + bundled poems from YAML",
+      "why_interesting": "Implementace ukládání dat a načítání obsahu."
+    },
+    {
+      "date": "2026-02-15",
+      "sha": "88cf3c24c1",
+      "what": "feat: browsing mode redesign + text overflow fix + poem list",
+      "why_interesting": "Základní redesign UI a seznamu básní."
+    },
+    {
+      "date": "2026-02-16",
+      "sha": "9d5fe4d0d3",
+      "what": "in app purchase",
+      "why_interesting": "Implementace nákupu v aplikaci."
+    },
+    {
+      "date": "2026-02-16",
+      "sha": "5c48057d14",
+      "what": "default free poems",
+      "why_interesting": "Nastavení výchozích zdarma dostupných básní."
+    },
+    {
+      "date": "2026-02-17",
+      "sha": "89376d7183",
+      "what": "fix strofa delimiting",
+      "why_interesting": "Oprava logiky rozdělování strof."
+    }
+  ],
+  "skills": [
+    "flutter",
+    "dart",
+    "github_actions",
+    "in_app_purchases",
+    "localization"
+  ],
+  "toolkit_used": [
+    "2026-02-14",
+    "2026-04-11",
+    "2026-04-15",
+    "2026-10-26"
+  ],
+  "toolkit_born": [
+    "2026-02-14"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Flutter / Dart"
+  },
+  "snippet_candidates": [
+    {
+      "path": "poetry_stream/pubspec.yaml",
+      "why": "Zdroj závislostí a verzí."
+    },
+    {
+      "path": ".github/workflows/release-android.yml",
+      "why": "Nejvíce commitů, klíčová CI/CD logika."
+    }
+  ],
+  "quotes": [
+    "feat: PoetryStream Flutter app — Phase 1 complete",
+    "feat: poem persistence in Hive + bundled poems from YAML",
+    "feat: browsing mode redesign + text overflow fix + poem list"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl název aplikace změněn na 'Poesie Simona Clinae' a následně zpět/na jiný?",
+    "Jaký byl konkrétní důvod pro časté změny verzí v dubnu 2026 (v0.0.2-beta až v0.0.8-beta)?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "bb4055b741021c8bae0468057781d071e1124efe50ee406a89e29a5493c1d28b",
+    "created": "2026-12-11T14:53:21Z",
+    "attempts": 1,
+    "in_tokens": 5453,
+    "out_tokens": 1071,
+    "seconds": 31.632967833
+  }
+}

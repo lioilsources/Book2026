@@ -1,0 +1,106 @@
+{
+  "repo": "Webtoon",
+  "one_liner": "Interaktivní nekonečný webtoon s AI generováním",
+  "kid_liner": "2026-10-17",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-17",
+    "last": "2026-11-24",
+    "active_weeks": 7
+  },
+  "stack": [
+    "Dart",
+    "Go",
+    "Python",
+    "Flutter",
+    "Postgres",
+    "Docker"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-17",
+      "sha": "66d067bcf0",
+      "what": "Vytvoření repozitáře, inicializace M0 spike v Pythonu a M1 Go backendu.",
+      "why_interesting": "Založení projektu a definice základní architektury (Python pro AI spike, Go pro backend). Všechny soubory byly přidány najednou (+12724 řádků)."
+    },
+    {
+      "date": "2026-10-17",
+      "sha": "67b4fc7cce",
+      "what": "Vylepšení promptů pro M0 spike: shot-aware prompts a konfigurace IP-Adapteru.",
+      "why_interesting": "Řešení specifického problému generování obrázků, kdy close-ups vyřazovaly designové tagy mimo rám. První iterace úprav AI pipeline."
+    },
+    {
+      "date": "2026-10-17",
+      "sha": "57ac52ac8d",
+      "what": "Implementace Flutter čtečky (M1/M2) a import demo backendu.",
+      "why_interesting": "První funkční klient pro čtenáře. Zároveň s tím byla přidána ukázka práce s backendem a seznamem kampaní."
+    },
+    {
+      "date": "2026-10-17",
+      "sha": "644bc95c89",
+      "what": "Přidání nástrojů pro autory (M3) a shot-aware promptů do backendu.",
+      "why_interesting": "Rozšíření backendu o funkce pro autory světa a integrace vylepšených promptů přímo do serverové logiky."
+    },
+    {
+      "date": "2026-10-17",
+      "sha": "b12837fe9f",
+      "what": "Ověření nástrojů pro autory proti živému backendu: opravy CORS, web build, náhrada snack.",
+      "why_interesting": "První integrace a ladění mezi frontendem a backendem. Řešení kritických problémů s CORS a dostupností LiteLLM."
+    },
+    {
+      "date": "2026-10-17",
+      "sha": "4696100a94",
+      "what": "Bezpečnostní prahy pro dětské světy: odmítání WD14 'sensitive' (\u003e0.5).",
+      "why_interesting": "Implementace kontroly obsahu specificky pro dětský obsah, což vyžaduje přísnější filtry než pro obecný obsah."
+    }
+  ],
+  "skills": [
+    "python",
+    "go",
+    "flutter",
+    "ai_generation"
+  ],
+  "toolkit_used": [
+    "2026-10-17"
+  ],
+  "toolkit_born": [
+    "2026-10-17"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "m0/prompts.py",
+      "why": "Klíčový soubor pro generování promptů do AI, často měněn."
+    },
+    {
+      "path": "backend/cmd/webtoon/main.go",
+      "why": "Hlavní vstupní bod backendu, nejvíce commitů."
+    }
+  ],
+  "quotes": [
+    "Webtoon: M0 spike (Python) + M1 Go backend",
+    "m0: shot-aware prompts (close-ups drop out-of-frame design tags), configurable IP-Adapter",
+    "app: Flutter reader (M1/M2) + backend import-demo and campaign list"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl IP-Adapter v prvním nastavení považován za rozbíjející obraz a jaké konkrétní měření to potvrdilo?",
+    "Jaké jsou přesné technické detaily 'story state JSON' pro paměť kampaně?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "46da9d72a70ff3f185a302d5aa6d487849b0feb78300879abf98960770853425",
+    "created": "2026-12-11T15:00:34Z",
+    "attempts": 1,
+    "in_tokens": 8040,
+    "out_tokens": 1256,
+    "seconds": 36.798286625
+  }
+}

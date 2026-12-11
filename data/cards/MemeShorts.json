@@ -1,0 +1,97 @@
+{
+  "repo": "MemeShorts",
+  "one_liner": "Automatizovaná roura v Go pro převod meme šablon na 9:16 shorty s vlastními postavami a ffmpeg kompozicí.",
+  "kid_liner": "MemeShorts",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-04",
+    "last": "2026-11-17",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Go",
+    "ffmpeg",
+    "SQLite",
+    "flux-schnell",
+    "ComfyUI",
+    "LLM (llm.ol1n.com)"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-04",
+      "sha": "c861fdc8d9",
+      "what": "Vytvoření repozitáře MemeShorts. Implementace hlavní roury (ingest, classify, storyboard, generate, animate, compose, qa) v Go. Přidání Makefile, plánů (GRAPHICS_PLAN.md, MEME_SHORTS_PLAN.md), konfigurace (.env.example, .gitignore) a základních assetů (fonty, emoce, mapa postav).",
+      "why_interesting": "Založení projektu s komplexní architekturou pro generování vertikálních videí z meme šablon s důrazem na konzistenci postav pomocí knihovny místo generování na letoucí. Implementace idempotentní roury s cache a manifesty."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "17fe7757cc",
+      "what": "Chore: Zarovnání repozitáře se sdílenými konvencemi. Úprava 6 souborů.",
+      "why_interesting": "Údržba a standardizace struktury projektu."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "402f8c1abc",
+      "what": "Merge pull request #1 from lioilsources/chore/conventions",
+      "why_interesting": "Sloučení změn z konvencí do hlavní větve."
+    }
+  ],
+  "skills": [
+    "Go",
+    "ffmpeg",
+    "LLM integration",
+    "Image generation (flux-schnell, ComfyUI)",
+    "Video processing"
+  ],
+  "toolkit_used": [
+    "DGX Spark",
+    "AiStack",
+    "Imgflip API",
+    "Reddit API"
+  ],
+  "toolkit_born": [
+    "MemeShorts"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "make build \u0026\u0026 ./bin/memeshorts run --meme imgflip:181913649 --recipe kenburns --text \"Writing unit tests\""
+  },
+  "snippet_candidates": [
+    {
+      "path": "cmd/memeshorts/main.go",
+      "why": "Hlavní vstupní bod aplikace."
+    },
+    {
+      "path": "Makefile",
+      "why": "Definice build a test procesů."
+    },
+    {
+      "path": "Prompts/00-MEME_SHORTS_PLAN.md",
+      "why": "Detailní specifikace architektury a stage detailů."
+    }
+  ],
+  "quotes": [
+    "MemeShorts: roura mem → 9:16 short, knihovna postav, G0/G1 lab",
+    "chore(conventions): align repo with shared conventions",
+    "Merge pull request #1 from lioilsources/chore/conventions"
+  ],
+  "related": [],
+  "open_questions": [
+    "Jaké jsou konkrétní technické detaily implementace 'library' logiky v kódu Go?",
+    "Jak probíhá integrace s LLM pro klasifikaci a generování textů (konkrétní API volání)?",
+    "Jaké jsou přesné limity a chybové stavy při volání DGX Spark (flux-schnell/ComfyUI)?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "f5cdeb7b7c37337d46da48fadf0352d9f36223219a1c8ae2951d256614e44357",
+    "created": "2026-12-11T14:47:54Z",
+    "attempts": 1,
+    "in_tokens": 4900,
+    "out_tokens": 1096,
+    "seconds": 33.891913583
+  }
+}

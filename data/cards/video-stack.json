@@ -1,0 +1,113 @@
+{
+  "repo": "video-stack",
+  "one_liner": "ComfyUI video stack na DGX Spark — Wan 2.2, workflow knihovna, benchmarky",
+  "kid_liner": "video-stack",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-07-31",
+    "last": "2026-11-17",
+    "active_weeks": 16
+  },
+  "stack": [
+    "python",
+    "comfyui",
+    "wan-2.2",
+    "dgx-spark"
+  ],
+  "beats": [
+    {
+      "date": "2026-07-31",
+      "sha": "8f2a3df2e2",
+      "what": "Phase 0: environment audit (read-only)",
+      "why_interesting": "Založení repozitáře a audit prostředí. Bezprostřední motivace nevymýšlet: null. open_questions: [Proč byl audit označen jako read-only a co přesně obsahoval?]"
+    },
+    {
+      "date": "2026-07-31",
+      "sha": "af9b3acdbf",
+      "what": "Phase 1: SageAttention 2.2.0, launch flags, Wan nodes",
+      "why_interesting": "Implementace optimalizací pro generování videa. open_questions: [Proč byla vybrána verze 2.2.0 SageAttention?]"
+    },
+    {
+      "date": "2026-08-01",
+      "sha": "7ab8860dd8",
+      "what": "Phase 2: Wan 2.2 models (Tier A+B), TI2V-5B baseline 164 s @ 480p/33f",
+      "why_interesting": "Nasazení základních modelů a vytvoření benchmarku. open_questions: [Jaké byly kritéria pro zařazení modelů do Tier A+B?]"
+    },
+    {
+      "date": "2026-08-01",
+      "sha": "24dd6e5317",
+      "what": "Phase 3: workflow library + 12-run benchmark matrix (0 failures)",
+      "why_interesting": "Vytvoření knihovny workflow a úspěšný benchmark. open_questions: [Proč bylo zvoleno právě 12 běhů pro benchmark?]"
+    },
+    {
+      "date": "2026-08-01",
+      "sha": "cac4548cef",
+      "what": "Store workflows as bare API node maps, wrap at POST time",
+      "why_interesting": "Změna formátu ukládání workflow pro efektivnější zpracování. open_questions: [Jaký byl technický důvod pro změnu formátu na API node maps?]"
+    },
+    {
+      "date": "2026-08-01",
+      "sha": "94b4865ae2",
+      "what": "Tier D: fun_control verified (v2v driving video works), camera+vace workflows staged",
+      "why_interesting": "Ověření pokročilých funkcí ovládání videa. open_questions: [Co přesně znamená 'fun_control' a jak funguje?]"
+    }
+  ],
+  "skills": [
+    "python",
+    "comfyui",
+    "video-generation",
+    "benchmarking"
+  ],
+  "toolkit_used": [
+    "git",
+    "ssh",
+    "cloudflared"
+  ],
+  "toolkit_born": [
+    "validate.py",
+    "api2ui.py",
+    "bin/spark-video",
+    "serve.py"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "ComfyUI video stack na DGX Spark"
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Popis projektu"
+    },
+    {
+      "path": "validate.py",
+      "why": "Klíčový nástroj pro validaci workflow"
+    }
+  ],
+  "quotes": [
+    "Phase 0: environment audit (read-only)",
+    "Phase 1: SageAttention 2.2.0, launch flags, Wan nodes",
+    "Phase 2: Wan 2.2 models (Tier A+B), TI2V-5B baseline 164 s @ 480p/33f"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl environment audit označen jako read-only?",
+    "Proč byla vybrána verze 2.2.0 SageAttention?",
+    "Jaká byla kritéria pro zařazení modelů do Tier A+B?",
+    "Proč bylo zvoleno právě 12 běhů pro benchmark?",
+    "Jaký byl technický důvod pro změnu formátu workflow na API node maps?",
+    "Co přesně znamená 'fun_control' a jak funguje?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "919ad88473389bbc591444d38f04f8438e86a22ebf9075c0b0ed849ffdad0898",
+    "created": "2026-12-11T15:00:10Z",
+    "attempts": 1,
+    "in_tokens": 9336,
+    "out_tokens": 1309,
+    "seconds": 40.108298083
+  }
+}

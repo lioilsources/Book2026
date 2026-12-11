@@ -1,0 +1,96 @@
+{
+  "repo": "factory-gate",
+  "one_liner": "Evidence gate pro software factory s důrazem na auditovatelnost a nezávislé ověřování.",
+  "kid_liner": "Evidence gate pro software factory s důrazem na auditovatelnost a nezávislé ověřování.",
+  "category": "nástroj",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-11-19",
+    "last": "2026-11-24",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Go",
+    "Makefile"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-19",
+      "sha": "773043bc27",
+      "what": "Phase 0: scaffold, agent rules, progress and build log",
+      "why_interesting": "Založení repozitáře a definice základních pravidel pro agenta."
+    },
+    {
+      "date": "2026-11-20",
+      "sha": "32ba838d87",
+      "what": "Phase 2: gate core (config from base, worktree overlay, build/invariants/budget checks, verdict, evidence, audit)",
+      "why_interesting": "Implementace jádra brány, které odděluje pravidla od kódu."
+    },
+    {
+      "date": "2026-11-20",
+      "sha": "1561429f0e",
+      "what": "Phase 3: role contract, completion adapter, file protocol, record and replay, implementer prompt",
+      "why_interesting": "Propojení brány s agentem a zavedení protokolu pro komunikaci."
+    },
+    {
+      "date": "2026-11-20",
+      "sha": "72d1a25a59",
+      "what": "Phase 4: demo script, seeded shortcut patch, default recording",
+      "why_interesting": "Vytvoření demonstrace včetně záměrně oslabeného invariantu."
+    },
+    {
+      "date": "2026-11-24",
+      "sha": "0504bdfe12",
+      "what": "Phase 7: static gate evals (gate eval, 11 hand-written cases, make eval)",
+      "why_interesting": "Ověření funkčnosti brány na ručně napsaných případech."
+    }
+  ],
+  "skills": [
+    "Go",
+    "CLI",
+    "Testing",
+    "Security"
+  ],
+  "toolkit_used": [
+    "Go"
+  ],
+  "toolkit_born": [
+    "Makefile",
+    "CLAUDE.md"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "make demo"
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje klíčovou designovou pravidlo: 'The gate takes its rules from base, never from the change under test.'"
+    },
+    {
+      "path": "FACTORY_PLAN.md",
+      "why": "Definuje cíl projektu: 'a software factory does not produce code, it produces changes that arrive with evidence.'"
+    }
+  ],
+  "quotes": [
+    "Phase 0: scaffold, agent rules, progress and build log",
+    "Phase 2: gate core (config from base, worktree overlay, build/invariants/budget checks, verdict, evidence, audit)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč bylo rozhodnuto nepoužít skutečná data ani fiktivní jména společností?",
+    "Jaké konkrétní technické překážky vedly k tomu, že nebyly postaveny role test autora a plánovače?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "015c37b940993652d1a06e10e960bc9d713a0e8b0e0bc5cfefd97bfd34cd7b8a",
+    "created": "2026-12-11T14:44:19Z",
+    "attempts": 2,
+    "in_tokens": 12141,
+    "out_tokens": 2356,
+    "seconds": 73.701572958
+  }
+}

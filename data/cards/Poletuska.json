@@ -1,0 +1,93 @@
+{
+  "repo": "Poletuska",
+  "one_liner": "Klidná flutter hra o včelce sbírající pyl čtyřmi ročními obdobími (HTML/Canvas)",
+  "kid_liner": "Poletuška",
+  "category": "hra",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-08-04",
+    "last": "2026-11-17",
+    "active_weeks": 2
+  },
+  "stack": [
+    "HTML",
+    "Canvas",
+    "JavaScript"
+  ],
+  "beats": [
+    {
+      "date": "2026-08-04",
+      "sha": "fc141c998c",
+      "what": "Poletuška — chill flutter game about collecting pollen through the seasons",
+      "why_interesting": "První commit repozitáře, vytvoření hry jako jednoho souboru HTML/Canvas bez externích závislostí, implementace 12 druhů pylu a 4 ročních období."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "06b5065837",
+      "what": "Merge pull request #1 from lioilsources/chore/conventions",
+      "why_interesting": "Sloučení úprav konvencí, které zahrnovaly přidání nastavení a .gitignore."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "5eaf90afd8",
+      "what": "chore(conventions): add settings, gitignore block and drop local path",
+      "why_interesting": "Technická údržba: přidání souboru .claude/settings.json a úprava .gitignore pro odstranění lokálních cest."
+    }
+  ],
+  "skills": [
+    "HTML",
+    "Canvas 2D",
+    "JavaScript",
+    "Procedurální grafika",
+    "Responsive design (dotyk/klávesnice)"
+  ],
+  "toolkit_used": [
+    "git",
+    "ComfyUI"
+  ],
+  "toolkit_born": [
+    "ComfyUI",
+    "Apple Silicon"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Otevři poletuska.html v prohlížeči"
+  },
+  "snippet_candidates": [
+    {
+      "path": "poletuska.html",
+      "why": "Hlavní a jediný zdrojový soubor hry."
+    },
+    {
+      "path": "PLAN.md",
+      "why": "Plán generování assetů přes ComfyUI."
+    },
+    {
+      "path": "assets/PROMPTS.md",
+      "why": "Hotové prompty pro generování grafiky."
+    }
+  ],
+  "quotes": [
+    "Poletuška — chill flutter game about collecting pollen through the seasons",
+    "chore(conventions): add settings, gitignore block and drop local path",
+    "Merge pull request #1 from lioilsources/chore/conventions"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v popisu uvedeno 'flutter hra', když technologie je čistý HTML/Canvas bez závislostí?",
+    "Kdo je 'lioilsources' v URL merge requestu?",
+    "Jaké konkrétní 'nastavení' byla přidána do .claude/settings.json?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "ae192e8a3fc83f0bf967152231b7dcb2748829b69fb9db9e86d62df581729412",
+    "created": "2026-12-11T14:53:31Z",
+    "attempts": 1,
+    "in_tokens": 1275,
+    "out_tokens": 927,
+    "seconds": 27.732131666
+  }
+}

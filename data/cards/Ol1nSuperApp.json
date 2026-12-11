@@ -1,0 +1,114 @@
+{
+  "repo": "Ol1nSuperApp",
+  "one_liner": "Multiplatformní aplikace (Flutter/Go) s backendem pro UseNet a kryptoměny, automatizovaným vydáváním a AI integrací.",
+  "kid_liner": "Ol1nSuperApp",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-04-17",
+    "last": "2026-11-22",
+    "active_weeks": 6
+  },
+  "stack": [
+    "Go",
+    "Flutter",
+    "Docker",
+    "GitHub Actions",
+    "Nim"
+  ],
+  "beats": [
+    {
+      "date": "2026-04-17",
+      "sha": "f882a7f000",
+      "what": "Initial commit: Ol1nSuperApp base",
+      "why_interesting": "Založení projektu s rozsáhlým počtem souborů (+8303), což naznačuje kompletní počáteční strukturu aplikace."
+    },
+    {
+      "date": "2026-04-20",
+      "sha": "5a4e824e89",
+      "what": "Add ol1n-vault backend: UseNet archive with crypto payments",
+      "why_interesting": "Přidání backendu s podporou kryptoměn a UseNet archivu, což je specifická funkční oblast."
+    },
+    {
+      "date": "2026-05-04",
+      "sha": "6eb8240ba4",
+      "what": "Add GitHub Actions: Android release + iOS TestFlight",
+      "why_interesting": "Implementace automatizovaného vydávání aplikací (CI/CD) pro mobilní platformy."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "c58b2928ae",
+      "what": "docs: add CLAUDE.md",
+      "why_interesting": "Dokumentace pro AI asistenta, pravděpodobně pro zlepšení kontextu při vývoji."
+    },
+    {
+      "date": "2026-07-03",
+      "sha": "28572ee206",
+      "what": "wip ollama-\u003enim",
+      "why_interesting": "Práce na změně technologie pro AI modul (přechod z Ollamy na Nim), označeno jako work-in-progress."
+    },
+    {
+      "date": "2026-10-21",
+      "sha": "5825c35f4d",
+      "what": "Workflows from Distribution golden templates",
+      "why_interesting": "Aktualizace CI/CD workflowů na základě standardizovaných šablon."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Flutter",
+    "Docker",
+    "GitHub Actions",
+    "CI/CD",
+    "Nim"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Go",
+    "Xcode",
+    "Android SDK",
+    "CMake",
+    "Makefile"
+  ],
+  "toolkit_born": [
+    "Docker",
+    "GitHub Actions"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Projekt kombinuje mobilní frontend s Go backendem a specifickými technologiemi jako Nim a UseNet."
+  },
+  "snippet_candidates": [
+    {
+      "path": "superol1n/cmd/server/main.go",
+      "why": "Hlavní vstupní bod backendu v Go."
+    },
+    {
+      "path": ".github/workflows/release-ios.yml",
+      "why": "Klíčový soubor pro automatizaci vydávání iOS aplikace."
+    }
+  ],
+  "quotes": [
+    "Initial commit: Ol1nSuperApp base",
+    "Add ol1n-vault backend: UseNet archive with crypto payments",
+    "Add GitHub Actions: Android release + iOS TestFlight"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl zvolen přechod z Ollamy na Nim?",
+    "Jaký je přesný rozsah 'crypto payments' v backendu?",
+    "Byly změny v CI/CD workflowech v říjnu úspěšně nasazeny do produkce?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "05728cefe072d98c511d4f72a934c22ece028c74f286556c644cfeb730e8373e",
+    "created": "2026-12-11T14:50:53Z",
+    "attempts": 1,
+    "in_tokens": 1300,
+    "out_tokens": 1183,
+    "seconds": 31.289093708
+  }
+}

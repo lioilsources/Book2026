@@ -1,0 +1,111 @@
+{
+  "repo": "GTT",
+  "one_liner": "Grand Theft Turbo: vertikální hra na skutečných mapách s minihrami a kooperací.",
+  "kid_liner": "Grand Theft Turbo: vertikální hra na skutečných mapách s minihrami a kooperací.",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-21",
+    "last": "2026-12-11",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Flutter",
+    "Babylon.js",
+    "Go",
+    "Docker"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-21",
+      "sha": "83fcb14c7c",
+      "what": "Iniciace projektu: pipeline citypack, světový engine, jádro jízdy a aplikace.",
+      "why_interesting": "Založení celého repozitáře a definice základní architektury (2.5D engine, deterministický pack)."
+    },
+    {
+      "date": "2026-11-21",
+      "sha": "be519ae8ad",
+      "what": "První publikování městského balíčku NYC do packs.lock.",
+      "why_interesting": "První funkční výstup pipeline citypack a začátek verzování datových balíčků."
+    },
+    {
+      "date": "2026-11-21",
+      "sha": "68fb4d1df8",
+      "what": "Implementace prvních minihier pro web (Oko, Dama, Desetitisic, atd.).",
+      "why_interesting": "Zahájení implementace vertikálního feedu minihier, klíčové pro herní loop."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "979266abb7",
+      "what": "Implementace modulu počasí pro web (déšť, mlha, mokré silnice).",
+      "why_interesting": "Zvýšení vizuální kvality a atmosféry hry v klientovi Babylon.js."
+    },
+    {
+      "date": "2026-11-23",
+      "sha": "2033ec8989",
+      "what": "Přidání 40 aut pro NYC s vlastními tvary pro každou třídu.",
+      "why_interesting": "Rozšíření obsahu hry a detailní práce na artu vozidel."
+    },
+    {
+      "date": "2026-11-29",
+      "sha": "e3c8c87785",
+      "what": "Založení sdílené vrstvy pro kooperativní mód (Spolu) – specifikace a protobufy.",
+      "why_interesting": "Zahájení implementace sociální vrstvy hry a sítě pro multiplayer."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Dart",
+    "TypeScript",
+    "Babylon.js",
+    "Go",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "toolkit_used": [
+    "fastlane",
+    "duckdb",
+    "protoc"
+  ],
+  "toolkit_born": [
+    "citypack",
+    "metro"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Hra je plně hratelná v prohlížeči i nativně, obsahuje 15 měst, 48 minihier a 58 aut."
+  },
+  "snippet_candidates": [
+    {
+      "path": "Prompts/00-METROPOLE_PLAN.md",
+      "why": "Základní plán projektu."
+    },
+    {
+      "path": "docs/metro.md",
+      "why": "Dokumentace sdílené vrstvy."
+    }
+  ],
+  "quotes": [
+    "M0: citypack pipeline, 2.5D world engine, drive core and app",
+    "Add METROPOLE_DUALSTACK_PLAN (second client in web/)",
+    "M0: game numbers only from tuning.yaml, UI-free logic, deterministic pack"
+  ],
+  "related": [],
+  "open_questions": [
+    "Jaký je přesný význam zkratky 'R7' a 'R10' v kontextu pravidel hry (např. rating, interní specifikace)?",
+    "Proč je v metadata uvedeno '0 cizích' commitů, když je 2044 celkem a 1888 vlastních? Kde jsou zbylé?",
+    "Jaký je konkrétní důvod pro použití 'duckdb' v nástroji citypack kromě spatial rozšíření?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "3991ee8df0e8a36284aa38a5835ad1b560ed92f918386df7a75647d1f5c08c98",
+    "created": "2026-12-11T14:45:44Z",
+    "attempts": 2,
+    "in_tokens": 25623,
+    "out_tokens": 2880,
+    "seconds": 85.196991083
+  }
+}

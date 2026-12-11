@@ -1,0 +1,138 @@
+{
+  "repo": "Ol1nLLM",
+  "one_liner": "Flutter aplikace pro chat s LLM s důrazem na Image Studio a multiplatformní distribuci",
+  "kid_liner": "Ol1nLLM",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-04-07",
+    "last": "2026-12-10",
+    "active_weeks": 40
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Python",
+    "SvelteKit",
+    "Node.js",
+    "Docker",
+    "GitHub Actions",
+    "CMake",
+    "Xcode",
+    "Android"
+  ],
+  "beats": [
+    {
+      "date": "2026-04-07",
+      "sha": "e02c2daea3",
+      "what": "Vytvoření projektu",
+      "why_interesting": "Založení repozitáře a první commit inicializující Flutter aplikaci pro llm-lab. Současně proběhly první fixy Android buildu a CI workflow, což naznačuje rychlý start vývoje s důrazem na funkční build pipeline od prvního dne. Vytvořeny také první alfa releasy (v0.0.3-alpha až v0.0.5-alpha). Zmíněna technologie Flutter a Xcode projekt."
+    },
+    {
+      "date": "2026-04-13",
+      "sha": "5efd858d46",
+      "what": "Cross-platform CI/CD",
+      "why_interesting": "Rozšíření CI/CD workflow o iOS, macOS, Windows a Linux. Toto je klíčový milník pro multiplatformní distribuci, který předchází pozdějšímu rozšíření o desktopové buildy a ruční spouštění workflow. Datum prvního výskytu GitHub Actions v podkladech."
+    },
+    {
+      "date": "2026-04-23",
+      "sha": "15d544fd46",
+      "what": "Migrace backendu",
+      "why_interesting": "Základní změna architektury: migrace z Ollamy na NIM/LiteLLM backend (OpenAI-compatible API). Změna ovlivnila jádro komunikace s LLM. Současně aktualizováno ikoně aplikace."
+    },
+    {
+      "date": "2026-04-27",
+      "sha": "6cf38783b9",
+      "what": "Markdown a unified release",
+      "why_interesting": "Přidání renderování markdownu, pineapple ikony a fixu vstupu. Důležité je také sjednocení release workflow, což koreluje s metadata 'první commit na vydávání (fastlane/release)'. Vytvořen release v0.1.0-alpha."
+    },
+    {
+      "date": "2026-05-04",
+      "sha": "36b4ac9d8f",
+      "what": "TestFlight upload",
+      "why_interesting": "Rozdělení release workflow a přidání uploadu do TestFlightu. Toto potvrzuje strategii distribuce popsanou v README (iOS do TestFlightu, Android do Firebase App Distribution) a oddělení debug/release buildů."
+    },
+    {
+      "date": "2026-05-05",
+      "sha": "0f8f2afcd2",
+      "what": "Statická persona systémová prompta",
+      "why_interesting": "Přidání statických persona systémových promptů (CZ) a jejich propojení do chat flow s UX pickerem. Začátek implementace systému osobností (personas), který byl později rozšířen o 'Probuzení' a varianty."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Python",
+    "SvelteKit",
+    "Node.js",
+    "Docker",
+    "GitHub Actions",
+    "CMake",
+    "Xcode",
+    "Android"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Python",
+    "SvelteKit",
+    "Node.js",
+    "Docker",
+    "GitHub Actions",
+    "CMake",
+    "Xcode",
+    "Android"
+  ],
+  "toolkit_born": [
+    "2026-04-07"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Flutter, Dart, Go, Python, SvelteKit"
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje klíčové informace o distribuci, bezpečnosti tokenů a technickém stacku (Flutter, CI/CD)."
+    },
+    {
+      "path": "docs/STYLEMAP_PLAN.md",
+      "why": "Detailní plán pro 'Style Map' widget, který ukazuje architekturu (Python backend, Flutter frontend) a budoucí směřování projektu."
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "Mentioned as having 86 commits, likely contains AI coding guidelines or context."
+    }
+  ],
+  "quotes": [
+    "Initial Flutter chat app for llm-lab",
+    "Add GitHub Actions release builds for iOS, macOS, Windows, and Linux",
+    "migrate: Ollama → NIM/LiteLLM backend (OpenAI-compatible API)"
+  ],
+  "related": [
+    "https://docs.flutter.dev/get-started/learn-flutter",
+    "https://docs.flutter.dev/get-started/codelab"
+  ],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'v okně knihy 433 vlastních', ale celkový počet commitů je také 433? Znamená to, že repozitář je čistě vlastní bez merge commitů od externích přispěvatelů?",
+    "V podkladech chybí SHA pro většinu release tagů (v0.0.3-alpha až v1.15.0). Lze pro ně určit SHA z kontextu commitů 'chore: bump v...'?",
+    "Jaký je přesný důvod pro použití Cloudflare Access tokenů v release buildech a proč se binárky nenahrávají veřejně, když je repo veřejné?",
+    "Kdo je 'Opus' zmíněný v STYLEMAP_PLAN.md a jaký je vztah k Ol1nLLM?",
+    "Proč je v metadata uvedeno 'commity s Claude v Co-Authored-By: 332', což je vysoké procento z celkových 433 commitů? Byl Claude primárním vývojářem?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "fefcce2f2f1f4fe92f29ff08d201097a23ad146f5e32baa047666778ba8ca939",
+    "created": "2026-12-11T14:51:34Z",
+    "attempts": 2,
+    "in_tokens": 22701,
+    "out_tokens": 3075,
+    "seconds": 89.459733209
+  }
+}

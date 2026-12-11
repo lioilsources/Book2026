@@ -1,0 +1,118 @@
+{
+  "repo": "Hajanek",
+  "one_liner": "Usínací meditace pro děti na motivy klasických pohádek s hlasem rodiče.",
+  "kid_liner": "Hajánek",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-20",
+    "last": "2026-12-02",
+    "active_weeks": 7
+  },
+  "stack": [
+    "Flutter",
+    "Go",
+    "Docker",
+    "AiStack",
+    "Spark"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-20",
+      "sha": "3852ffa298",
+      "what": "Vytvoření repozitáře Hajánek s MVP komponentami: app (Flutter), api (Go), forge (Go CLI), content (pohádky) a ambient smyčky.",
+      "why_interesting": "Založení projektu s komplexní architekturou (Flutter + Go) a definováním základního obsahu (10 pohádek, 8 smyček) v jednom dni."
+    },
+    {
+      "date": "2026-10-20",
+      "sha": "34b0f120f9",
+      "what": "Změna směru (pivot) hlasu: výchozí systémový TTS telefonu nahrazen klonováním hlasu rodiče přes AiStack.",
+      "why_interesting": "Klíčové rozhodnutí o UX: místo syntetického hlasu se staví na klonování hlasu rodiče, což vyžaduje změnu v architektuře workeru."
+    },
+    {
+      "date": "2026-10-20",
+      "sha": "468e187587",
+      "what": "Dockerizace API a Spark workera, přidání deploy skriptu.",
+      "why_interesting": "Zavedení kontejnerizace pro backend a workera, což umožňuje reprodukovatelné nasazení na JODA/Spark."
+    },
+    {
+      "date": "2026-10-20",
+      "sha": "9dc853f2fc",
+      "what": "Worker: jedna TTS vzorkovna na větu, kontrola vzorků, nastavení tempa přes atempo.",
+      "why_interesting": "Optimalizace generování hlasu pro kvalitu a rychlost, zajištění konzistence výstupu."
+    },
+    {
+      "date": "2026-10-20",
+      "sha": "b396e1919d",
+      "what": "Worker: kontrola vzorků na písmeno, měření krátkých vzorků s paddingem.",
+      "why_interesting": "Detailní vylepšení kvality TTS výstupu na nízké úrovni, snaha eliminovat artefakty."
+    },
+    {
+      "date": "2026-10-21",
+      "sha": "7b26578bfd",
+      "what": "App: text nahrávání je začátek Červené Karkulky, zobrazen jako text písně.",
+      "why_interesting": "První implementace UI pro nahrávání hlasu s vizuální podporou (lyrics style) pro konkrétní pohádku."
+    }
+  ],
+  "skills": [
+    "flutter",
+    "go",
+    "docker",
+    "tts",
+    "voice_cloning"
+  ],
+  "toolkit_used": [
+    "Docker",
+    "Go",
+    "Flutter",
+    "AiStack",
+    "Spark",
+    "Caddy",
+    "GitHub Actions"
+  ],
+  "toolkit_born": [
+    "Docker",
+    "Go",
+    "Flutter"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "app/lib/features/voice/voice_screen.dart",
+      "why": "Soubor s 7 commity, pravděpodobně klíčový pro UI nahrávání hlasu."
+    },
+    {
+      "path": "app/lib/main.dart",
+      "why": "Soubor s 9 commity, vstupní bod aplikace, pravděpodobně obsahuje inicializaci hlasových zdrojů."
+    },
+    {
+      "path": "app/lib/core/strings.dart",
+      "why": "Soubor s 10 commity, pravděpodobně obsahuje lokalizované řetězce pro hlasové funkce."
+    }
+  ],
+  "quotes": [
+    "Hajánek MVP: app, api, forge, content, ambient loops",
+    "Voice pivot: phone TTS by default, parent voice cloned via AiStack",
+    "Deploy: ffprobe in API image, dockerized Spark worker, deploy.sh"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl zvolen pivot na klonování hlasu přes AiStack místo jiných TTS engineů v rané fázi?",
+    "Jaké byly konkrétní technické překážky při implementaci kontroly vzorků na písmeno v workeru?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "940ed592a4006b43ffafc68146ab2513e2caaf46c5198176c48a509ce47ca85c",
+    "created": "2026-12-11T14:45:02Z",
+    "attempts": 1,
+    "in_tokens": 8812,
+    "out_tokens": 1390,
+    "seconds": 42.772358
+  }
+}

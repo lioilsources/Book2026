@@ -1,0 +1,112 @@
+{
+  "repo": "Restyler",
+  "one_liner": "Aplikace pro stylování obrázků s podporou lokálního parseru a CI/CD pipeline.",
+  "kid_liner": "Restyler",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-31",
+    "last": "2026-11-22",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Dart",
+    "Flutter",
+    "Xcode",
+    "Android",
+    "GitHub Actions",
+    "Makefile"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-31",
+      "sha": "329ce50df4",
+      "what": "feat: Restyler app, standalone from MangaPrompts (+22028 −0)",
+      "why_interesting": "Vytvoření samostatné aplikace Restyler odděleně od projektu MangaPrompts. Zavedení základní struktury projektu včetně Flutteru, Xcode projektu, Androidu, Makefile a CLAUDE.md. Začátek vydávání pomocí fastlane/release."
+    },
+    {
+      "date": "2026-10-31",
+      "sha": "e9d700e3c5",
+      "what": "feat: bundle the parser models in the app (+206 −561)",
+      "why_interesting": "Balení modelů parseru přímo do aplikace, což snižuje závislosti na externích zdrojích."
+    },
+    {
+      "date": "2026-11-01",
+      "sha": "be1af48eb8",
+      "what": "feat: device gate, parser that fits a 4 GB iPhone (+457 −51)",
+      "why_interesting": "Implementace hardwarové kontroly (device gate) a optimalizace parseru pro běh na zařízeních s nízkou pamětí (4 GB RAM), konkrétně iPhone."
+    },
+    {
+      "date": "2026-11-01",
+      "sha": "51903dcd37",
+      "what": "feat: app icon, a booth strip with three looks (+0 −0)",
+      "why_interesting": "Přidání ikony aplikace a vizuálního prvku 'booth strip' s třemi vzhledy."
+    },
+    {
+      "date": "2026-11-01",
+      "sha": "87ee28b587",
+      "what": "feat: app icon is a red-haired woman with blue eyes (+38 −37)",
+      "why_interesting": "Specifikace designu ikony aplikace (rudovláska s modrýma očima)."
+    },
+    {
+      "date": "2026-11-02",
+      "sha": "28dbe68256",
+      "what": "ci: TestFlight and Firebase release workflows (+403 −4)",
+      "why_interesting": "Nastavení CI/CD pipeline pro vydávání aplikací přes TestFlight a Firebase."
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Flutter",
+    "CI/CD",
+    "Mobile Development"
+  ],
+  "toolkit_used": [
+    "2026-10-31",
+    "2026-11-01",
+    "2026-11-02",
+    "2026-11-13",
+    "2026-11-17",
+    "2026-11-20",
+    "2026-11-22"
+  ],
+  "toolkit_born": [
+    "2026-10-31"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Dart, Flutter"
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/providers/booth_provider.dart",
+      "why": "Nejvíce commitů (7), klíčový pro logiku 'booth'."
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "Nejvíce commitů (7), dokumentace a konvence projektu."
+    }
+  ],
+  "quotes": [
+    "feat: Restyler app, standalone from MangaPrompts",
+    "feat: device gate, parser that fits a 4 GB iPhone",
+    "ci: TestFlight and Firebase release workflows"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč bylo rozhodnuto oddělit aplikaci Restyler od projektu MangaPrompts?",
+    "Jaké konkrétní optimalizace umožnily parseru běžet na 4GB iPhonech?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "c6649bd2e163d2345ab0cdde29b6b2f84c3358e694ba397bff01c82ea9077b74",
+    "created": "2026-12-11T14:54:55Z",
+    "attempts": 1,
+    "in_tokens": 2121,
+    "out_tokens": 1301,
+    "seconds": 38.760317916
+  }
+}

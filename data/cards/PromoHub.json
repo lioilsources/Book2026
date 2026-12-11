@@ -1,0 +1,100 @@
+{
+  "repo": "PromoHub",
+  "one_liner": "Go service pro monitoring promo účtů a cross-posting přes Apify a IFTTT s ručním schvalováním.",
+  "kid_liner": "PromoHub",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-29",
+    "last": "2026-11-17",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Go",
+    "Docker",
+    "Postgres",
+    "Apify",
+    "IFTTT"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-29",
+      "sha": "ee220398a1",
+      "what": "promohub phase 1: Apify/IFTTT webhook hub",
+      "why_interesting": "Založení projektu a implementace základního hubu pro integraci s Apify a IFTTT. Vytvoření 44 souborů najednou naznačuje rychlý prototyp nebo generovaný základní kód pro fázi 1 dle plánu."
+    },
+    {
+      "date": "2026-11-01",
+      "sha": "563d52b84e",
+      "what": "apps: track Ol1n Pass keywords and landing link",
+      "why_interesting": "Rozšíření datového modelu o specifické sledování klíčových slov a cílových odkazů pro 'Ol1n Pass'. Jde o konkrétní business logiku pro monitoring vlastních účtů."
+    },
+    {
+      "date": "2026-11-03",
+      "sha": "a5e9f9bfd0",
+      "what": "Verify Apify dataset mapping against real actor runs",
+      "why_interesting": "Validace datových mapování Apify proti reálným běhům actorů. Kritický krok pro spolehlivost sběru dat, který předchází plné automatizaci."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "78cd748f3b",
+      "what": "chore(conventions): add shared Claude settings and gitignore block",
+      "why_interesting": "Úprava konvencí pro vývoj s AI asistentem (Claude) a úprava gitignore. Ukazuje na iterativní vylepšování vývojového prostředí a toolingu."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "17857def03",
+      "what": "Merge pull request #7 from lioilsources/chore/conventions",
+      "why_interesting": "Sloučení PR týkající se konvencí. Spojeno s předchozím commitem, uzavírá úpravu vývojového nastavení."
+    }
+  ],
+  "skills": [
+    "go",
+    "docker",
+    "postgres",
+    "api-integration"
+  ],
+  "toolkit_used": [
+    "Postgres",
+    "Apify",
+    "IFTTT"
+  ],
+  "toolkit_born": [
+    "Docker",
+    "Docker Compose",
+    "Makefile"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Go service pro monitoring a cross-posting"
+  },
+  "snippet_candidates": [
+    {
+      "path": "Prompts/00-PROMO_HUB_PLAN.md",
+      "why": "Obsahuje detailní architekturu, rozhodnutí o technologiích (Go, Postgres, Apify, IFTTT) a fáze vývoje."
+    }
+  ],
+  "quotes": [
+    "promohub phase 1: Apify/IFTTT webhook hub",
+    "apps: track Ol1n Pass keywords and landing link",
+    "Verify Apify dataset mapping against real actor runs"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v plánu zmíněno 'žádný Python', ale v metadatech chybí explicitní verze Go (jen 1.23+ v plánu)?",
+    "Jaké jsou konkrétní 'otevřené otázky pro Ol1na' z plánu, které nebyly v commit zprávacích řešeny?",
+    "Proč chybí statistiky +/- (kladné/záporné změny) v podkladech?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "b6fd1a8bc3ce17d49da5699735db77e2bcdd1476bcfadb44e4128889bf487a48",
+    "created": "2026-12-11T14:54:16Z",
+    "attempts": 1,
+    "in_tokens": 2298,
+    "out_tokens": 1187,
+    "seconds": 36.614453042
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "repo": "Translator",
+  "one_liner": "Real-time translation app for face-to-face conversations using Flutter, Go, and AI models.",
+  "kid_liner": "Translator",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-31",
+    "last": "2026-11-22",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Flutter",
+    "Go",
+    "Python",
+    "Docker",
+    "NVIDIA GPU"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-31",
+      "sha": "5c40821395",
+      "what": "Přidej překladač pro rozhovor u stolu",
+      "why_interesting": "Založení repozitáře a implementace základní funkčnosti překladače pro rozhovor u stolu. Vytvoření struktury projektu zahrnující Flutter appku, Go orchestrátor a Python workery pro ASR/TTS. Nastavení Dockeru a Makefile pro vývojové prostředí."
+    },
+    {
+      "date": "2026-11-01",
+      "sha": "37d545ca3f",
+      "what": "Přidej nasazení na L40S a build pro iPhone",
+      "why_interesting": "Rozšíření infrastruktury o podporu hardwaru NVIDIA L40S pro běh modelu Qwen3-30B-A3B a Whisper. Přidání skriptů pro nasazení na GPU serveru a nastavení CI/CD pro build iOS aplikace. Začátek práce na vydávání přes fastlane."
+    },
+    {
+      "date": "2026-11-01",
+      "sha": "e96b855fa6",
+      "what": "Přidej ikonu appky",
+      "why_interesting": "Dokončení vizuální identity mobilní aplikace přidáním ikony. Součást přípravy na publikování v obchodech."
+    },
+    {
+      "date": "2026-11-01",
+      "sha": "e75cbcc862",
+      "what": "Přidej klonování hlasu, knihovnu hlasů a výběr serveru",
+      "why_interesting": "Implementace pokročilé funkce klonování hlasu pomocí knihovny XTTS-v2. Přidání uživatelského rozhraní pro výběr hlasu a serveru. Pozorování, že licence CPML je nekomerční, což vyžaduje budoucí náhradu komerčním modelem."
+    },
+    {
+      "date": "2026-11-01",
+      "sha": "e9fe27cbda",
+      "what": "Přidej čtení historie a zálohu na SPARKu",
+      "why_interesting": "Implementace mechanismu pro čtení historie konverzací a zálohování dat na serveru SPARK. Nastavení fallbacku a health checků pro přepínání mezi serverem a zálohou."
+    },
+    {
+      "date": "2026-11-01",
+      "sha": "cda42f298d",
+      "what": "app: render store screenshots from the app's own widgets",
+      "why_interesting": "Automatizace generování screenshotů pro obchody s aplikacemi přímo z widgetů Flutter aplikace. Zjednodušení procesu přípravy materiálu pro publikování."
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Flutter",
+    "Go",
+    "Python",
+    "Docker",
+    "CI/CD",
+    "AI/ML Integration"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Go",
+    "Python",
+    "Docker",
+    "GitHub Actions",
+    "Makefile",
+    "Xcode",
+    "Android Studio"
+  ],
+  "toolkit_born": [
+    "Flutter",
+    "Go",
+    "Python",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Translator"
+  },
+  "snippet_candidates": [
+    {
+      "path": "app/lib/core/platform.dart",
+      "why": "Klíčový soubor pro platformní integraci v Flutter aplikaci, často měněn kvůli podpoře iOS/Android."
+    },
+    {
+      "path": "server/cmd/translator/main.go",
+      "why": "Hlavní vstupní bod Go orchestrátoru, řídí logiku překládání a komunikaci s workery."
+    },
+    {
+      "path": "deploy/l40s/up.sh",
+      "why": "Skript pro nasazení na GPU serveru, ukazuje integraci s hardwarovou infrastrukturou."
+    }
+  ],
+  "quotes": [
+    "Přidej překladač pro rozhovor u stolu",
+    "Přidej nasazení na L40S a build pro iPhone",
+    "Přidej ikonu appky"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byla zvolena architektura s HTTP místo gRPC/NATS/Redis pro komunikaci mezi workery?",
+    "Jaký je plán na náhradu nekomerčního modelu XTTS-v2 v budoucnu?",
+    "Proč je TTS brzděno `time.sleep(1.0)` v AiStack?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "c539e157d5f368dc25765ee9091bab7891b58d27fea418c02b906d6ea9211800",
+    "created": "2026-12-11T15:00:27Z",
+    "attempts": 2,
+    "in_tokens": 6399,
+    "out_tokens": 3447,
+    "seconds": 102.360312833
+  }
+}

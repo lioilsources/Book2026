@@ -1,0 +1,102 @@
+{
+  "repo": "DeepFakes",
+  "one_liner": "Mobilní aplikace (Flutter) + backend (Go) pro ověřování pravosti médií, analýzu teploty textu a ověření tvrzení se zdroji.",
+  "kid_liner": "DeepFakes",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-12",
+    "last": "2026-12-01",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Dart",
+    "Go",
+    "Flutter",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-12",
+      "sha": "7997fce486",
+      "what": "M0 research: sources, models, eval set tooling, LLM benchmark",
+      "why_interesting": "Založení projektu, definice rozsahu (zdroje, modely, benchmark). První commit repozitáře."
+    },
+    {
+      "date": "2026-11-12",
+      "sha": "cbb58f4dc8",
+      "what": "M0: record model download, add real-image manifest (68 photos)",
+      "why_interesting": "Zahájení práce na datových sadách pro validaci (reálné fotky)."
+    },
+    {
+      "date": "2026-11-12",
+      "sha": "efdf3722a6",
+      "what": "M1: temperature API (Go, SSE) and Flutter app",
+      "why_interesting": "Implementace klíčové funkcionality M1 (teplota textu) v backendu i frontendu."
+    },
+    {
+      "date": "2026-11-12",
+      "sha": "584935f252",
+      "what": "eval: re-collect CS/SK without duplicate texts",
+      "why_interesting": "Čištění evaluační sady pro češtinu a slovenštinu."
+    },
+    {
+      "date": "2026-11-12",
+      "sha": "6e3f064ec1",
+      "what": "M1: smaller parallel blocks, relocate misattributed quotes, trust declared West Slavic lang",
+      "why_interesting": "Úpravy logiky zpracování textu a jazykové detekce."
+    },
+    {
+      "date": "2026-11-12",
+      "sha": "635ad6e3e7",
+      "what": "app: Distribution release pipeline, Android signing, privacy/support pages",
+      "why_interesting": "Příprava na vydání aplikace (Android signing, privacy pages)."
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Go",
+    "Flutter",
+    "Docker",
+    "CI/CD"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Go",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "toolkit_born": [
+    "Flutter",
+    "Go",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "null"
+  },
+  "snippet_candidates": [],
+  "quotes": [
+    "M0 research: sources, models, eval set tooling, LLM benchmark",
+    "M0: record model download, add real-image manifest (68 photos)",
+    "M1: temperature API (Go, SSE) and Flutter app"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je repozitář nazván 'DeepFakes', ale popis i README hovoří o aplikaci 'Pravdoměr'?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "db38eaf0794b0dd38e5e7ecfc2e45cc8f4d4ebc409dd70bd31d25ccd69aae823",
+    "created": "2026-12-11T14:41:57Z",
+    "attempts": 1,
+    "in_tokens": 3438,
+    "out_tokens": 1055,
+    "seconds": 32.344755208
+  }
+}

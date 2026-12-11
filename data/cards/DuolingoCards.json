@@ -1,0 +1,112 @@
+{
+  "repo": "DuolingoCards",
+  "one_liner": "Cross-platform flashcard app s AI generováním obsahu a offline podporou.",
+  "kid_liner": "Aplikace na učení slovíček s AI generovanými kartičkami a spaced repetition.",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-01-18",
+    "last": "2026-12-03",
+    "active_weeks": 47
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "GitHub Actions",
+    "fastlane"
+  ],
+  "beats": [
+    {
+      "date": "2026-01-18",
+      "sha": "ecb371f5ae",
+      "what": "inicializace projektu, iOS build",
+      "why_interesting": "Založení repozitáře a první funkční build pro iOS."
+    },
+    {
+      "date": "2026-01-19",
+      "sha": "1531052bdd",
+      "what": "backend balíčků a inicializace nákupu v aplikaci",
+      "why_interesting": "Zavedení obchodního modelu a datové vrstvy pro obsah."
+    },
+    {
+      "date": "2026-01-25",
+      "sha": "b6feb049a0",
+      "what": "AI backend pro překlady a obrázky",
+      "why_interesting": "Zavedení automatizace generování obsahu pomocí AI."
+    },
+    {
+      "date": "2026-01-27",
+      "sha": "55ead2a950",
+      "what": "přidání balíčku 50 plemen psů a koček",
+      "why_interesting": "Rozšíření obsahu o specifickou doménu (zvířata)."
+    },
+    {
+      "date": "2026-02-12",
+      "sha": "b09872b70b",
+      "what": "generátor kvízů pro geografii přes OpenStreetMap",
+      "why_interesting": "Integrace externích datových zdrojů (OSM) pro dynamický obsah."
+    },
+    {
+      "date": "2026-02-12",
+      "sha": "4222a67114",
+      "what": "generátor kvízů pro Pokémony přes PokéAPI",
+      "why_interesting": "Další integrace externího API pro rozšíření nabídky."
+    }
+  ],
+  "skills": [
+    "flutter",
+    "dart",
+    "go",
+    "ci-cd",
+    "in-app-purchase",
+    "ai-integration"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Go",
+    "GitHub Actions",
+    "fastlane"
+  ],
+  "toolkit_born": [
+    "CLAUDE.md",
+    "Makefile",
+    "fastlane"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Flutter/Dart, Go backend"
+  },
+  "snippet_candidates": [
+    {
+      "path": "quiz-generator/cmd/content/main.go",
+      "why": "Jádro generátoru obsahu v Go."
+    },
+    {
+      "path": "lib/screens/home_screen.dart",
+      "why": "Hlavní uživatelské rozhraní aplikace."
+    }
+  ],
+  "quotes": [
+    "Happy Coder init ios build",
+    "deck backend and in-app-purchase init",
+    "ai backend for translations and images works"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč se název aplikace měnil z DuolingoCards na Lexify?",
+    "Jaký byl konkrétní důvod pro odstranění backendu v červnu 2026?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "953d42e5c399b328612a420c7f835f975b47f0c32e172fdad0a73e739a6d32ad",
+    "created": "2026-12-11T14:43:05Z",
+    "attempts": 1,
+    "in_tokens": 9479,
+    "out_tokens": 1060,
+    "seconds": 31.938568667
+  }
+}

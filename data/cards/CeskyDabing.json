@@ -1,0 +1,120 @@
+{
+  "repo": "CeskyDabing",
+  "one_liner": "Lokální AI dabing dětských seriálů EN → CS",
+  "kid_liner": "CeskyDabing",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-27",
+    "last": "2026-12-03",
+    "active_weeks": 6
+  },
+  "stack": [
+    "Go",
+    "Python",
+    "Docker",
+    "SQLite",
+    "FastAPI",
+    "FFmpeg"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-27",
+      "sha": "2ae21b8780",
+      "what": "M0: kostra orchestrátoru dub + worker separate",
+      "why_interesting": "Založení projektu a implementace základní architektury orchestrátoru a prvního workera pro separaci zvuku."
+    },
+    {
+      "date": "2026-11-12",
+      "sha": "ca1f2c421a",
+      "what": "chore(conventions): align repo with shared rules",
+      "why_interesting": "Standardizace struktury repozitáře a konvencí pro vývoj."
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "5ceb9147bd",
+      "what": "feat(run): metrics JSON for sparkctl, keep going across episodes",
+      "why_interesting": "Rozšíření CLI o metriky a možnost průběžného zpracování více dílů bez přerušení."
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "ce207d3845",
+      "what": "fix: gofmt config test; gate checks untracked Go files too",
+      "why_interesting": "Zlepšení quality gate procesu před pushem, aby se zachytila i nekompletní úpravy kódu."
+    },
+    {
+      "date": "2026-11-14",
+      "sha": "49e7a07e90",
+      "what": "feat(transcribe): asr worker and transcribe step",
+      "why_interesting": "Implementace automatického rozpoznávání řeči (ASR) jako klíčového kroku pipeline."
+    },
+    {
+      "date": "2026-11-14",
+      "sha": "3571e66440",
+      "what": "feat(identify): match speakers to series characters via cast.yaml",
+      "why_interesting": "Implementace logiky pro identifikaci postav na základě embeddingů a metadat seriálu."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Python",
+    "Docker",
+    "FastAPI",
+    "SQLite",
+    "FFmpeg"
+  ],
+  "toolkit_used": [
+    "sqlc",
+    "golang-migrate",
+    "oapi-codegen",
+    "cobra",
+    "uvicorn"
+  ],
+  "toolkit_born": [
+    "Go",
+    "Python",
+    "Docker",
+    "Docker Compose",
+    "Makefile"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Go orchestrátor + Python model workers"
+  },
+  "snippet_candidates": [
+    {
+      "path": "cmd/dub/run.go",
+      "why": "Nejvíce commitů (10), jádro orchestrace běhu."
+    },
+    {
+      "path": "internal/store/db/queries.sql.go",
+      "why": "Klíčová data pro stav pipeline."
+    },
+    {
+      "path": "workers/separate",
+      "why": "První implementovaný worker, základ architektury."
+    }
+  ],
+  "quotes": [
+    "M0: kostra orchestrátoru dub + worker separate",
+    "chore(conventions): align repo with shared rules",
+    "feat(run): metrics JSON for sparkctl, keep going across episodes"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byly v W47 (16.11.) mergeovány všechny feature branche najednou?",
+    "Jaký je konkrétní důvod pro fix instalace torch 2.10 v W48?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "e007a6db6826c18e178f21768c53135c64afeb5caba0b4f146d38daaf952ec87",
+    "created": "2026-12-11T14:39:46Z",
+    "attempts": 1,
+    "in_tokens": 4593,
+    "out_tokens": 1181,
+    "seconds": 36.912361625
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "repo": "tmobile-sandbox",
+  "one_liner": "Provisioning GPUaaS sandboxu s L40S, vLLM, ComfyUI, Whisper a více demo use casů.",
+  "kid_liner": "Provisioning GPUaaS sandboxu s L40S, vLLM, ComfyUI, Whisper a více demo use casů.",
+  "category": "infra",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-10-26",
+    "last": "2026-11-08",
+    "active_weeks": 3
+  },
+  "stack": [
+    "Go",
+    "Python",
+    "Docker",
+    "Docker Compose",
+    "vLLM",
+    "ComfyUI",
+    "Whisper",
+    "Prometheus",
+    "Grafana"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-26",
+      "sha": "81b2710e2b",
+      "what": "L40S GPUaaS sandbox: provisioning, demos 1-3, UC1 matrika OCR + QLoRA",
+      "why_interesting": "Založení repozitáře a kompletní provisioning sandboxu s prvními demy."
+    },
+    {
+      "date": "2026-10-26",
+      "sha": "fdcd6512a9",
+      "what": "Infra: vLLM profil L (Qwen3-30B-A3B), záloha bez venv, crashwatch",
+      "why_interesting": "Rozšíření infrastruktury o specifický profil vLLM a mechanismy spolehlivosti."
+    },
+    {
+      "date": "2026-10-26",
+      "sha": "c5f726a5b0",
+      "what": "Prompts: provisioning plán a plán use casů (UC4 kola 2 a 3)",
+      "why_interesting": "Strategické plánování dalších use casů a provisioningu."
+    },
+    {
+      "date": "2026-10-26",
+      "sha": "153640446e",
+      "what": "UC9: dávková extrakce Registru smluv (568 tis. smluv, 162 tis./h) + report",
+      "why_interesting": "Implementace high-throughput batch extrakce dat s vysokým výkonem."
+    },
+    {
+      "date": "2026-10-26",
+      "sha": "e634c3783b",
+      "what": "UC3: lc0 analýza Lichess puzzle DB (17,6 M pozic/h), kvízy pro Chess4Princesses + report",
+      "why_interesting": "Využití GPU pro náročnou analýzu šachových pozic a generování kvízů."
+    },
+    {
+      "date": "2026-10-26",
+      "sha": "c2b32ba3cf",
+      "what": "UC4: headless Kirian + PPO (kolo 1), kolo 2 vystřílej vše, kolo 3 kampaň s obchodem + report",
+      "why_interesting": "Iterativní trénink agenta pomocí PPO pro hru Kirian."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Python",
+    "Docker",
+    "Docker Compose",
+    "vLLM",
+    "ComfyUI",
+    "Whisper",
+    "Monitoring",
+    "Benchmarking"
+  ],
+  "toolkit_used": [
+    "Go",
+    "Python",
+    "Docker",
+    "Docker Compose",
+    "vLLM",
+    "ComfyUI",
+    "Whisper",
+    "Prometheus",
+    "Grafana"
+  ],
+  "toolkit_born": [
+    "Docker",
+    "Docker Compose",
+    "vLLM",
+    "ComfyUI",
+    "Whisper",
+    "Prometheus",
+    "Grafana"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Repozitář slouží jako sandbox pro testování GPU aplikací na L40S."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Hlavní dokumentace projektu a přehled funkcí."
+    },
+    {
+      "path": "Prompts/00-TMOBILE_SANDBOX_PROVISION_PLAN.md",
+      "why": "Detailní plán provisioningu a řešení problémů s HW."
+    },
+    {
+      "path": "Prompts/01-L40S_BEYOND_LLM_USECASES_PLAN.md",
+      "why": "Plán use casů a metodika benchmarkování."
+    }
+  ],
+  "quotes": [
+    "L40S GPUaaS sandbox: provisioning, demos 1-3, UC1 matrika OCR + QLoRA",
+    "Infra: vLLM profil L (Qwen3-30B-A3B), záloha bez venv, crashwatch",
+    "Prompts: provisioning plán a plán use casů (UC4 kola 2 a 3)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'jazyk: HTML', když repozitář obsahuje Go, Python a skripty?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "ebe847461f917806d798d90950859b229d9026f3498490d21ae2b3d0d43e76d7",
+    "created": "2026-12-11T14:59:30Z",
+    "attempts": 2,
+    "in_tokens": 16299,
+    "out_tokens": 2973,
+    "seconds": 87.282889416
+  }
+}

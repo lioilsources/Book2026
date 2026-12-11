@@ -1,0 +1,116 @@
+{
+  "repo": "Ol1nDevBot",
+  "one_liner": "Discord bot pro Ol1n server: deploye, store releases, metriky, changelog, milníky",
+  "kid_liner": "Ol1nDevBot",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-09-30",
+    "last": "2026-09-30",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Go",
+    "Docker",
+    "Docker Compose",
+    "GitHub Actions",
+    "Makefile",
+    "Markdown"
+  ],
+  "beats": [
+    {
+      "date": "2026-09-30",
+      "sha": "5430e7a476",
+      "what": "Ol1nBot: Discord bot for the Ol1n server (phases 0–3)",
+      "why_interesting": "Iniciální commit repozitáře, který zavádí kompletní architekturu Discord Bota pro server Ol1n. Implementuje fáze 0 až 3, což zahrnuje skeleton, deploy hooky, integrace s Apple App Store Connect a Google Play, metriky, changelog generovaný LLM a systém milníků. Bot je navržen jako samostatná Go binárka bez CGO, využívající SQLite a Docker Compose, s důrazem na idempotentní správu Discord kanálů a spolehlivost přes outbox pattern a retry logiku."
+    },
+    {
+      "date": "2026-09-30",
+      "sha": "5430e7a476",
+      "what": "Ol1nBot: Discord bot for the Ol1n server (phases 0–3)",
+      "why_interesting": "Iniciální commit repozitáře, který zavádí kompletní architekturu Discord Bota pro server Ol1n. Implementuje fáze 0 až 3, což zahrnuje skeleton, deploy hooky, integrace s Apple App Store Connect a Google Play, metriky, changelog generovaný LLM a systém milníků. Bot je navržen jako samostatná Go binárka bez CGO, využívající SQLite a Docker Compose, s důrazem na idempotentní správu Discord kanálů a spolehlivost přes outbox pattern a retry logiku."
+    },
+    {
+      "date": "2026-09-30",
+      "sha": "5430e7a476",
+      "what": "Ol1nBot: Discord bot for the Ol1n server (phases 0–3)",
+      "why_interesting": "Iniciální commit repozitáře, který zavádí kompletní architekturu Discord Bota pro server Ol1n. Implementuje fáze 0 až 3, což zahrnuje skeleton, deploy hooky, integrace s Apple App Store Connect a Google Play, metriky, changelog generovaný LLM a systém milníků. Bot je navržen jako samostatná Go binárka bez CGO, využívající SQLite a Docker Compose, s důrazem na idempotentní správu Discord kanálů a spolehlivost přes outbox pattern a retry logiku."
+    },
+    {
+      "date": "2026-09-30",
+      "sha": "5430e7a476",
+      "what": "Ol1nBot: Discord bot for the Ol1n server (phases 0–3)",
+      "why_interesting": "Iniciální commit repozitáře, který zavádí kompletní architekturu Discord Bota pro server Ol1n. Implementuje fáze 0 až 3, což zahrnuje skeleton, deploy hooky, integrace s Apple App Store Connect a Google Play, metriky, changelog generovaný LLM a systém milníků. Bot je navržen jako samostatná Go binárka bez CGO, využívající SQLite a Docker Compose, s důrazem na idempotentní správu Discord kanálů a spolehlivost přes outbox pattern a retry logiku."
+    },
+    {
+      "date": "2026-09-30",
+      "sha": "5430e7a476",
+      "what": "Ol1nBot: Discord bot for the Ol1n server (phases 0–3)",
+      "why_interesting": "Iniciální commit repozitáře, který zavádí kompletní architekturu Discord Bota pro server Ol1n. Implementuje fáze 0 až 3, což zahrnuje skeleton, deploy hooky, integrace s Apple App Store Connect a Google Play, metriky, changelog generovaný LLM a systém milníků. Bot je navržen jako samostatná Go binárka bez CGO, využívající SQLite a Docker Compose, s důrazem na idempotentní správu Discord kanálů a spolehlivost přes outbox pattern a retry logiku."
+    },
+    {
+      "date": "2026-09-30",
+      "sha": "5430e7a476",
+      "what": "Ol1nBot: Discord bot for the Ol1n server (phases 0–3)",
+      "why_interesting": "Iniciální commit repozitáře, který zavádí kompletní architekturu Discord Bota pro server Ol1n. Implementuje fáze 0 až 3, což zahrnuje skeleton, deploy hooky, integrace s Apple App Store Connect a Google Play, metriky, changelog generovaný LLM a systém milníků. Bot je navržen jako samostatná Go binárka bez CGO, využívající SQLite a Docker Compose, s důrazem na idempotentní správu Discord kanálů a spolehlivost přes outbox pattern a retry logiku."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Docker",
+    "Docker Compose",
+    "GitHub Actions",
+    "Makefile",
+    "Markdown"
+  ],
+  "toolkit_used": [
+    "Go",
+    "Docker",
+    "Docker Compose",
+    "GitHub Actions",
+    "Makefile",
+    "Markdown"
+  ],
+  "toolkit_born": [
+    "Go",
+    "Docker",
+    "Docker Compose",
+    "GitHub Actions",
+    "Makefile",
+    "Markdown"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Discord bot pro Ol1n server: deploye, store releases, metriky, changelog, milníky"
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje přehled funkcí, architektury a nastavení."
+    },
+    {
+      "path": "Prompts/00-DISCORD_BOT_PLAN.md",
+      "why": "Obsahuje detailní plán implementace a architekturu."
+    }
+  ],
+  "quotes": [
+    "Ol1nBot: Discord bot for the Ol1n server (phases 0–3)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v podkladech uvedeno 1 commit, ale v sekci 'Vlastní commity' je tento commit zmiňován jako jediný, zatímco v metadata je uvedeno 'commity: 1 celkem'? Zdá se, že data jsou konzistentní, ale otázka směřuje k ověření, zda nechybí historické commity před tímto prvním.",
+    "V podkladech je uvedeno 'commity s Claude v Co-Authored-By: 1', ale v commit zprávě není explicitně uvedeno 'Co-authored-by: Claude'. Je třeba ověřit, zda je metadata o spoluautorství spolehlivá nebo zda jde o automatické přidání AI asistentem bez explicitního tagu v commitu."
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "5e62de9ee08a5ba3eb3dda5f0f5181cb4eeef24551f7972840dd73aefc943381",
+    "created": "2026-12-11T14:50:22Z",
+    "attempts": 1,
+    "in_tokens": 4008,
+    "out_tokens": 1979,
+    "seconds": 55.700497417
+  }
+}

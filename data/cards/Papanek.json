@@ -1,0 +1,124 @@
+{
+  "repo": "Papanek",
+  "one_liner": "Offline kuchařka pro začátečníky, která vybírá recepty podle toho, co má uživatel doma, s možností nákupu placených balíčků receptů.",
+  "kid_liner": "Papanek",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-31",
+    "last": "2026-12-10",
+    "active_weeks": 8
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Postgres",
+    "pgvector",
+    "Docker",
+    "GitHub Actions",
+    "fastlane",
+    "Qwen-Image",
+    "L40S"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-31",
+      "sha": "66e41934d7",
+      "what": "Založení repozitáře: schémata databáze, ontologie surovin, parser a ingest nástroje.",
+      "why_interesting": "Založení projektu s jasnou architekturou (offline Flutter + Go pipeline pro obsah). První commit obsahuje základní strukturu pro budoucí generování obsahu z Wikibooks."
+    },
+    {
+      "date": "2026-11-04",
+      "sha": "923aab9d42",
+      "what": "Prvních 50 receptů zdarma a funkční iOS aplikace.",
+      "why_interesting": "První hmatatelná hodnota pro uživatele. Aplikace umí vybrat recepty podle toho, co má uživatel doma. Začátek fáze MVP."
+    },
+    {
+      "date": "2026-11-05",
+      "sha": "7f9c8a13c0",
+      "what": "Nastavení CI/CD pro automatické vydávání na TestFlight (iOS) a Firebase (Android).",
+      "why_interesting": "Automatizace vydávání je klíčová pro rychlé iterace. Umožňuje rychlé testování nových funkcí a oprav chyb reálnými uživateli."
+    },
+    {
+      "date": "2026-11-10",
+      "sha": "c71b629b39",
+      "what": "Lokalizace uživatelského rozhraní do 45 jazyků.",
+      "why_interesting": "Masivní rozšíření dosahu aplikace. Implementace plné lokalizace vyžadovala koordinaci souborů .arb a registraci locale pro iOS."
+    },
+    {
+      "date": "2026-11-12",
+      "sha": "3fa356cbf6",
+      "what": "Implementace nákupu v aplikaci (IAP) pro placené balíčky receptů.",
+      "why_interesting": "Zavedení monetizačního modelu. Uživatelé mohou odemykat další kuchyně jako non-consumable nákupy. Zároveň implementace logiky zamčených receptů."
+    },
+    {
+      "date": "2026-11-16",
+      "sha": "e042fffd73",
+      "what": "Změna vizuálního stylu: místo komiksových obrázků generované fotky jídel pomocí AI (Qwen-Image na L40S).",
+      "why_interesting": "Klíčová změna v UX. Generování fotek pomocí AI na dedikovaném hardwaru (L40S) umožňuje škálovatelné vytváření kvalitních vizuálů pro recepty a kroky."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Postgres",
+    "Docker",
+    "GitHub Actions",
+    "fastlane"
+  ],
+  "toolkit_used": [
+    "make",
+    "docker",
+    "fastlane",
+    "git"
+  ],
+  "toolkit_born": [
+    "papanek-onto",
+    "papanek-ingest",
+    "papanek-export",
+    "papanek-enrich"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Aplikace je plně offline, data jsou v appce. Nákupy odemykají obsah."
+  },
+  "snippet_candidates": [
+    {
+      "path": "app/lib/main.dart",
+      "why": "Hlavní vstupní bod aplikace, pravděpodobně obsahuje inicializaci stavu a navigaci."
+    },
+    {
+      "path": "seed/ingredients.yaml",
+      "why": "Zdroj dat pro ontologii surovin, generovaný z dílčích souborů."
+    },
+    {
+      "path": "tools/papanek-ingest",
+      "why": "Nástroj pro extrakci receptů z externích zdrojů (Wikibooks, schema.org)."
+    }
+  ],
+  "quotes": [
+    "Založení Papánka: schémata, ontologie, parser a ingest",
+    "Prvních 50 receptů zdarma a appka pro iOS",
+    "CI a release: TestFlight (iOS) a Firebase App Distribution (Android)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Jaké jsou konkrétní technické detaily integrace s pgvector pro vyhledávání receptů?",
+    "Jak probíhá synchronizace dat mezi offline aplikací a backendem (pokud nějaký je pro telemetrii)?",
+    "Jaké jsou přesné náklady na generování fotek AI na L40S pro jeden recept?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "cfd63b25d1797f008745773c6aed8dc94bded0cb8f21b27bfe99206d02962c26",
+    "created": "2026-12-11T14:53:35Z",
+    "attempts": 2,
+    "in_tokens": 15704,
+    "out_tokens": 4472,
+    "seconds": 133.361014333
+  }
+}

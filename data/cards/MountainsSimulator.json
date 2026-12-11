@@ -1,0 +1,104 @@
+{
+  "repo": "MountainsSimulator",
+  "one_liner": "Offline simulátor létání nad reálnými horami v Robloxu s generováním terénu z DEM dat.",
+  "kid_liner": "MountainSimulator",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-08-20",
+    "last": "2026-11-20",
+    "active_weeks": 10
+  },
+  "stack": [
+    "Go",
+    "Lua",
+    "Markdown"
+  ],
+  "beats": [
+    {
+      "date": "2026-08-20",
+      "sha": "01ace2758e",
+      "what": "Iniciace repozitáře: pipeline terrain-fetch a Roblox scaffolding",
+      "why_interesting": "Založení projektu s kompletní offline pipeline pro generování terénu z reálných dat a základní strukturou pro Roblox hru."
+    },
+    {
+      "date": "2026-08-20",
+      "sha": "57da1f15fa",
+      "what": "Zrušení pravidla jednotné výšky arény: sdílené vertikální měřítko 0,68 studu/m",
+      "why_interesting": "Klíčové rozhodnutí pro konzistenci vizuálního stylu napříč všemi pohořími."
+    },
+    {
+      "date": "2026-08-20",
+      "sha": "a0bb558a5a",
+      "what": "Generování samostatných .rblx souborů pro každou arénu s ochranou proti přepsání a povolením StreamingEnabled",
+      "why_interesting": "Zavedení robustního workflow pro export herních scénářů."
+    },
+    {
+      "date": "2026-08-20",
+      "sha": "3e65aabf8e",
+      "what": "Přidání kompasu s azimuty bodů zájmu a in-game mapy; aktualizátor skriptů pro uložené place",
+      "why_interesting": "Zlepšení navigace a UX pro hráče uvnitř simulátoru."
+    },
+    {
+      "date": "2026-08-20",
+      "sha": "c6aeff5315",
+      "what": "Vylepšení nástroje update-place: vyhledávání v bloku Properties položky Source",
+      "why_interesting": "Technická úprava pro spolehlivější aktualizaci herních objektů."
+    },
+    {
+      "date": "2026-08-20",
+      "sha": "4a2c305604",
+      "what": "Rozšíření rychlostního rozsahu od sightseeing po supersonický; spawn vedle hlavního vrcholu",
+      "why_interesting": "Herní design: definice dynamiky letu a startovní pozice."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Lua",
+    "Roblox Studio",
+    "Data Processing (DEM/Heightmaps)"
+  ],
+  "toolkit_used": [
+    "Roblox Studio",
+    "Go"
+  ],
+  "toolkit_born": [
+    "terrain-fetch"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Hra je plně offline, terén se předpočítává lokálně."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje hlavní popis projektu, architekturu a návod k použití."
+    },
+    {
+      "path": "TERRAIN_PLAN.md",
+      "why": "Detailní technický plán implementace offline pipeline a výběru dat."
+    }
+  ],
+  "quotes": [
+    "MountainsSimulator: terrain-fetch pipeline + Roblox scaffolding",
+    "Drop the uniform-arena-height rule: one shared vertical scale, 0.68 studs/m",
+    "Per-arena .rbxlx outputs with a clobber guard, StreamingEnabled on"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč bylo zvoleno vertikální měřítko 0,68 studu/m?",
+    "Jaké jsou přesné důvody pro volbu zoomu 12 pro všechna pohoří?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "eecab410721de202bd2512bd76298eeda8db665aca54a9a6abb8f13d168c9b28",
+    "created": "2026-12-11T14:48:56Z",
+    "attempts": 1,
+    "in_tokens": 3917,
+    "out_tokens": 1174,
+    "seconds": 36.01843075
+  }
+}

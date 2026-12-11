@@ -1,0 +1,116 @@
+{
+  "repo": "ApifySandbox",
+  "one_liner": "Apify sandbox pro leady, právní data a trading bot",
+  "kid_liner": "Apify sandbox pro leady, právní data a trading bot",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-18",
+    "last": "2026-11-17",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Go",
+    "Docker",
+    "Makefile",
+    "CLAUDE.md",
+    "Markdown"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-18",
+      "sha": "f628f361bd",
+      "what": "Apify sandbox: leads, TerraReality ingest, webhook monitor, Go Actor (48 souborů)",
+      "why_interesting": "Založení repozitáře a implementace základní infrastruktury pro fáze 1 až 3 (leady, TerraReality, webhook, Go Actor). První commit obsahuje 48 souborů, což naznačuje rozsáhlý počáteční nárůst kódu a struktury projektu."
+    },
+    {
+      "date": "2026-10-18",
+      "sha": "3f9384a84e",
+      "what": "Add Apify schedule definition, log schedule creation (2 souborů)",
+      "why_interesting": "Přidání definice plánovače Apify a logování jeho vytváření. Jde o technický detail nastavení automatizace běhů."
+    },
+    {
+      "date": "2026-10-18",
+      "sha": "8b053e33af",
+      "what": "README: drop LAN address of the LLM endpoint (1 souborů)",
+      "why_interesting": "Úprava README s odstraněním LAN adresy LLM endpointu. Pravděpodobně bezpečnostní úprava nebo úprava dokumentace pro veřejné použití."
+    },
+    {
+      "date": "2026-10-19",
+      "sha": "f19f6a53ca",
+      "what": "Tradebot plan, data layer and backtest; FINDINGS re-checks and plugin issue #27 (11 souborů)",
+      "why_interesting": "Implementace plánu pro trading bota, datové vrstvy a backtestu. Zároveň revize zjištění (FINDINGS) a řešení problému s pluginem #27. Rozšiřuje projekt o finanční/obchodní komponentu."
+    },
+    {
+      "date": "2026-10-24",
+      "sha": "3ad6378085",
+      "what": "Plan for Czech legal-data Actors: e-Sbírka, building notices, ÚOHS and courts (1 souborů)",
+      "why_interesting": "Přidání plánu pro Actory zpracovávající česká právní data (e-Sbírka, stavební řízení, ÚOHS, soudy). Rozšiřuje doménu projektu o právní analýzy."
+    },
+    {
+      "date": "2026-10-25",
+      "sha": "9e6a59d18b",
+      "what": "FINDINGS: first fully automatic Phase 1b run, token rotation (1 souborů)",
+      "why_interesting": "Záznam o prvním plně automatizovaném běhu fáze 1b a rotaci tokenů. Důležitý milník v automatizaci a bezpečnosti."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Docker",
+    "Apify",
+    "MCP",
+    "Data Engineering"
+  ],
+  "toolkit_used": [
+    "Go",
+    "Docker",
+    "Makefile",
+    "CLAUDE.md",
+    "Markdown"
+  ],
+  "toolkit_born": [
+    "Go",
+    "Docker",
+    "Makefile"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje přehled stavu projektu, fáze implementace a návod na použití."
+    },
+    {
+      "path": "Prompts/00-APIFY_PLAN.md",
+      "why": "Základní plán projektu ApifySandbox."
+    },
+    {
+      "path": "Prompts/01-TRADING_BOT_PLAN.md",
+      "why": "Detailní plán pro trading bot, včetně architektury a rozpočtu."
+    }
+  ],
+  "quotes": [
+    "Apify sandbox: leads, TerraReality ingest, webhook monitor, Go Actor",
+    "Add Apify schedule definition, log schedule creation",
+    "README: drop LAN address of the LLM endpoint"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl v commitu f19f6a53ca řešen plugin issue #27 a jaký to mělo dopad na projekt?",
+    "Jaké konkrétní změny přinesla rotace tokenů v commitu 9e6a59d18b?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "52fa8d2357d1c6b17c0c95889f13609458d93cfafab590e45e6bf014cce7b3fb",
+    "created": "2026-12-11T14:37:55Z",
+    "attempts": 2,
+    "in_tokens": 14387,
+    "out_tokens": 3054,
+    "seconds": 92.808180833
+  }
+}

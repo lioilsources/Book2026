@@ -1,0 +1,110 @@
+{
+  "repo": "Ring",
+  "one_liner": "Mobilní multiplayer hra s fyzikou prstenu na sdíleném zařízení.",
+  "kid_liner": "Ring",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-05-16",
+    "last": "2026-08-05",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Supabase",
+    "Xcode",
+    "CMake"
+  ],
+  "beats": [
+    {
+      "date": "2026-05-16",
+      "sha": "f4a9f82f1e",
+      "what": "Initial commit: CONTACT — multiplayer ring physics game (+6616 −0)",
+      "why_interesting": "Založení repozitáře a implementace jádra hry s fyzikou a multiplayer podporou."
+    },
+    {
+      "date": "2026-05-16",
+      "sha": "6e6b44efe9",
+      "what": "ci: add Android debug APK build with artifact upload (+73 −0)",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-05-16",
+      "sha": "150f34dbc9",
+      "what": "fix: resolve all compile errors and analyzer warnings (+55 −36)",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-05-16",
+      "sha": "5e8e551234",
+      "what": "fix: correct physics smoke tests to match actual class API (+16 −20)",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-05-16",
+      "sha": "bd9826afdd",
+      "what": "fix(test): offset finger from ring center so fingerForce is non-zero (+1 −1)",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-05-16",
+      "sha": "8d813209fa",
+      "what": "feat: add SandboxPage for offline physics testing (+98 −1)",
+      "why_interesting": "null"
+    }
+  ],
+  "skills": [
+    "flutter",
+    "dart",
+    "supabase",
+    "physics",
+    "multiplayer"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Supabase",
+    "Xcode",
+    "CMake",
+    "GitHub Actions"
+  ],
+  "toolkit_born": [
+    "Flutter",
+    "Supabase"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "contact/lib/features/game/physics/flick_detector.dart",
+      "why": "Klíčová logika pro detekci pohybu prstu."
+    },
+    {
+      "path": "contact/lib/features/game/network/broadcast_service.dart",
+      "why": "Implementace realtime komunikace přes Supabase."
+    }
+  ],
+  "quotes": [
+    "Initial commit: CONTACT — multiplayer ring physics game",
+    "ci: add Android debug APK build with artifact upload"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byly v prvním dni provedeny čtyři opravy (fix) hned po inicializaci?",
+    "Jaký byl konkrétní důvod pro náhradu 2D prstenu za 3D torus v commitu ef5810981b?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "d1c61370d7f3bd3cf6b0e92e4ba2386050aa35725f7064a728b8eb8c36307e81",
+    "created": "2026-12-11T14:55:48Z",
+    "attempts": 2,
+    "in_tokens": 3074,
+    "out_tokens": 2022,
+    "seconds": 56.431548458
+  }
+}

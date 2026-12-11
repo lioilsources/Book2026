@@ -1,0 +1,125 @@
+{
+  "repo": "Kiran",
+  "one_liner": "Cross-platform 2D vertical-scrolling space shooter s roguelike smyčkou, portovaný z TyrianVB do Flutteru s AI generovanými assety.",
+  "kid_liner": "Kiran",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-03-02",
+    "last": "2026-12-08",
+    "active_weeks": 48
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Flame",
+    "Go",
+    "GLSL",
+    "GitHub Actions",
+    "fastlane"
+  ],
+  "beats": [
+    {
+      "date": "2026-03-02",
+      "sha": "3c695454a8",
+      "what": "Initial commit - original TyrianVB files",
+      "why_interesting": "Založení repozitáře přenosem původního kódu TyrianVB."
+    },
+    {
+      "date": "2026-03-03",
+      "sha": "d52b81a42f",
+      "what": "Port TyrianVB to Flutter/Flame for Android/iOS",
+      "why_interesting": "Základní přechod na moderní stack (Flutter/Flame) pro mobilní platformy."
+    },
+    {
+      "date": "2026-03-16",
+      "sha": "4675c670bb",
+      "what": "feat: skin system — pipeline, 12 skins, selector UI",
+      "why_interesting": "Implementace dynamického systému vizuálních stylů (skinů) s podporou generování assetů."
+    },
+    {
+      "date": "2026-03-21",
+      "sha": "bd34e256cb",
+      "what": "init desktop landscape mode",
+      "why_interesting": "Rozšíření podpory na desktopová zařízení s orientací na výšku a podporou gamepadu."
+    },
+    {
+      "date": "2026-04-10",
+      "sha": "4dcff066df",
+      "what": "ci: add GitHub Actions release workflow for all platforms",
+      "why_interesting": "Automatizace vydávání verzí pro všechny podporované platformy."
+    },
+    {
+      "date": "2026-06-01",
+      "sha": "e263e35a19",
+      "what": "chore: rename bundle ID from com.tyrianvb.tyrianMobile to com.ol1n.kiran",
+      "why_interesting": "Přejmenování aplikace na Kiran a změna identifikátoru balíčku."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Dart",
+    "Flame Engine",
+    "Go",
+    "GLSL Shaders",
+    "CI/CD (GitHub Actions)",
+    "AI Asset Generation (ComfyUI/Flux)"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Dart",
+    "Flame",
+    "Go",
+    "GLSL",
+    "GitHub Actions",
+    "fastlane",
+    "ComfyUI",
+    "ElevenLabs"
+  ],
+  "toolkit_born": [
+    "Flutter",
+    "Flame",
+    "Go (pipeline)",
+    "CMake",
+    "Xcode",
+    "Android SDK",
+    "GitHub Actions",
+    "fastlane"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Hra je plně hratelná na iOS, Androidu, Windows, Linuxu a macOS."
+  },
+  "snippet_candidates": [
+    {
+      "path": "tyrian_mobile/lib/game/tyrian_game.dart",
+      "why": "Hlavní herní smyčka a logika."
+    },
+    {
+      "path": "pipeline/internal/generator/prompts.go",
+      "why": "Logika pro generování AI assetů."
+    }
+  ],
+  "quotes": [
+    "Initial commit - original TyrianVB files",
+    "Port TyrianVB to Flutter/Flame for Android/iOS",
+    "feat: skin system — pipeline, 12 skins, selector UI"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč došlo k přejmenování z TyrianVB na Kiran?",
+    "Jaké jsou konkrétní technické výzvy při portování VB6 logiky do Dartu?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "935080b1f771ef123b7f8cc6cd3fb1beebe252f8c0714f7733e40f0872b07779",
+    "created": "2026-12-11T14:46:22Z",
+    "attempts": 1,
+    "in_tokens": 10186,
+    "out_tokens": 1214,
+    "seconds": 37.645006542
+  }
+}

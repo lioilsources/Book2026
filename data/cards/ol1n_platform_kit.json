@@ -1,0 +1,85 @@
+{
+  "repo": "ol1n_platform_kit",
+  "one_liner": "Sdílený Go platform kit pro TerraReality a MegaJob s podporou tenancy, auditu, notifikací a storage.",
+  "kid_liner": "ol1n_platform_kit",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-27",
+    "last": "2026-11-28",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Go",
+    "PostgreSQL",
+    "S3",
+    "Centrifugo"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-28",
+      "sha": "90896f6266",
+      "what": "K1b: notify (templates, outbox, push, web push)",
+      "why_interesting": "Zavedení systému notifikací s podporou push a web push."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "ff0458c6b1",
+      "what": "K1c: storage (S3) and realtime (Centrifugo)",
+      "why_interesting": "Integrace úložiště S3 a realtime komunikace přes Centrifugo."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "a4f4a11010",
+      "what": "K1d: ruian (address points) and typstdoc (PDF)",
+      "why_interesting": "Podpora pro RUIAN a generování PDF pomocí Typst."
+    }
+  ],
+  "skills": [
+    "Go",
+    "PostgreSQL",
+    "S3",
+    "Centrifugo",
+    "Docker"
+  ],
+  "toolkit_used": [
+    "2026-11-27"
+  ],
+  "toolkit_born": [
+    "2026-11-27"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Podívej se na commity, které přidávají nové funkcionality (notify, storage, ruian)."
+  },
+  "snippet_candidates": [
+    {
+      "path": "internal/kittest/integration_test.go",
+      "why": "Obsahuje integrační testy pro platform kit."
+    },
+    {
+      "path": "sqlc/contract.sql",
+      "why": "Definuje smlouvu pro tabulky a funkce, které musí aplikace poskytnout."
+    }
+  ],
+  "quotes": [
+    "K1b: notify (templates, outbox, push, web push)",
+    "K1c: storage (S3) and realtime (Centrifugo)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byly vybrané právě tyto tři commity jako nejzajímavější?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "db3176eec7b76b9cea2a7dd74641ebebd3acbeb75f2e02e7fa3984b7f9219da0",
+    "created": "2026-12-11T14:50:13Z",
+    "attempts": 2,
+    "in_tokens": 3248,
+    "out_tokens": 2124,
+    "seconds": 59.541800917
+  }
+}

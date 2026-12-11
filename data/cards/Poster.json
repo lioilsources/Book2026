@@ -1,0 +1,86 @@
+{
+  "repo": "Poster",
+  "one_liner": "Generátor barevných A4 plakátů pro sérii aplikací „Ananas\u0026Bananas“ s podporou editoru a dávkového buildu PDF.",
+  "kid_liner": "null",
+  "category": "web",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-10",
+    "last": "2026-11-13",
+    "active_weeks": 2
+  },
+  "stack": [
+    "HTML",
+    "Python",
+    "Playwright",
+    "Markdown"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-10",
+      "sha": "1ede14e76e",
+      "what": "Add poster editor and PDF build",
+      "why_interesting": "Vytvoření základní infrastruktury pro generování plakátů (editor a build skripty). První vlastní commit repozitáře."
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "6066ca871e",
+      "what": "Attributed App Store QR, Play-only apps, cover QR to developer pages",
+      "why_interesting": "Korekce QR kódů pro obchody s aplikacemi. Nahrazení nefunkčního vyhledávání přímými odkazy na vývojářské stránky, aby uživatelé našli aplikace."
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "ba97cf6659",
+      "what": "Add plan, harvested assets, built artifact and generated PDFs",
+      "why_interesting": "Dokončení projektu: přidání plánu, stažení assetů, vygenerování artefaktů a finálních PDF souborů."
+    }
+  ],
+  "skills": [
+    "python",
+    "html",
+    "markdown"
+  ],
+  "toolkit_used": [
+    "2026-11-10",
+    "2026-11-13"
+  ],
+  "toolkit_born": [
+    "2026-11-10"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "posters/build.py",
+      "why": "Hlavní skript pro dávkový build PDF přes Playwright."
+    },
+    {
+      "path": "posters/harvest.py",
+      "why": "Skript pro stahování dat z olin.now."
+    }
+  ],
+  "quotes": [
+    "Add poster editor and PDF build",
+    "Attributed App Store QR, Play-only apps, cover QR to developer pages",
+    "Add plan, harvested assets, built artifact and generated PDFs"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno, že jazyk repozitáře je HTML, když se používá Python a Markdown?",
+    "Kdo je autorem plánu v Prompts/00-POSTER_PLAN.md?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "7415a5a4a43aed82d1ffba9529ee3c07fd11932fa7f85dcd1cf8c14db5c450a2",
+    "created": "2026-12-11T14:53:50Z",
+    "attempts": 1,
+    "in_tokens": 2293,
+    "out_tokens": 855,
+    "seconds": 28.274308125
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "repo": "Book2026",
+  "one_liner": "Založení repozitáře Book2026, příprava na veřejnost a implementace nástroje pro sběr dat z GitHubu.",
+  "kid_liner": "Založení projektu a nástrojů pro sběr dat",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-12-11",
+    "last": "2026-12-11",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Go",
+    "Quarto",
+    "Markdown"
+  ],
+  "beats": [
+    {
+      "date": "2026-12-11",
+      "sha": "81c778e8e1",
+      "what": "F0: repo skeleton, Quarto spike, accounts inventory",
+      "why_interesting": "Založení repozitáře a první technický spike (Quarto). Vytvoření inventáře účtů jako základu pro sběr dat. Klíčový okamžik zahájení projektu \"Rok ohnivého koně\"."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "7353d19f49",
+      "what": "ACCOUNTS: transcript retention set on MacBook, memory vs chat export",
+      "why_interesting": "Konfigurace zachovávání přepisů (transkriptů) na lokálním stroji. Rozlišení mezi exportem z paměti a chatu, což naznačuje důraz na strukturovaná data pro pozdější analýzu a psaní knihy."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "c722ac7d32",
+      "what": "Prepare for public visibility",
+      "why_interesting": "Příprava repozitáře na veřejné zveřejnění. Pravděpodobně úprava `.gitignore`, smazání citlivých dat nebo úprava metadat před tím, než se stane součástí veřejné knihy."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "6c19e1d706",
+      "what": "STATUS: repo is public",
+      "why_interesting": "Aktualizace stavu projektu na \"veřejný\". Formální potvrzení, že repozitář `Book2026` je nyní přístupný pro čtenáře a potenciální přispěvatele."
+    },
+    {
+      "date": "2026-12-11",
+      "sha": "61cbcc4f8e",
+      "what": "F1a: bookharvest Tier 0 over GitHub",
+      "why_interesting": "Implementace nástroje `bookharvest` pro automatizovaný sběr dat z GitHubu (Tier 0 pipeline). Velký objem změn (+15621 řádků) naznačuje napsání hlavní logiky pro extrakci metrik repozitářů, které tvoří páteř datové části knihy."
+    }
+  ],
+  "skills": [
+    "git",
+    "quarto",
+    "go",
+    "data_collection"
+  ],
+  "toolkit_used": [
+    "Quarto",
+    "GitHub CLI"
+  ],
+  "toolkit_born": [
+    "bookharvest"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Repozitař Book2026 slouží jako základ pro knihu-deník o roce s NVIDIA DGX Spark a Claude Code. První týden byl věnován nastavení infrastruktury, přípravě na veřejné zveřejnění a napsání skriptu pro sběr dat."
+  },
+  "snippet_candidates": [
+    {
+      "path": "harvest/cmd/bookharvest/main.go",
+      "why": "Hlavní soubor nástroje pro sběr dat, který byl vytvořen v rámci automatizace (Tier 0)."
+    },
+    {
+      "path": "Prompts/00-KNIHA_PLAN.md",
+      "why": "Obsahuje detailní plán projektu, rozhodnutí o rozsahu a struktuře knihy."
+    }
+  ],
+  "quotes": [
+    "F0: repo skeleton, Quarto spike, accounts inventory",
+    "ACCOUNTS: transcript retention set on MacBook, memory vs chat export",
+    "Prepare for public visibility"
+  ],
+  "related": [],
+  "open_questions": [
+    "Jaké konkrétní citlivé údaje byly odstraněny při přípravě na veřejnou viditelnost (commit c722ac7d32)?",
+    "Jaké jsou přesné technické požadavky na 'Quarto spike' v prvním commitu?",
+    "Jakým způsobem se liší 'memory' a 'chat export' v kontextu účtů (commit 7353d19f49)?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "2d97e1339e3830a0ce4bbe6bea160e3f7bd5783785be7aa3f481ac76cc2c91f7",
+    "created": "2026-12-11T14:39:10Z",
+    "attempts": 1,
+    "in_tokens": 2959,
+    "out_tokens": 1319,
+    "seconds": 39.169765
+  }
+}

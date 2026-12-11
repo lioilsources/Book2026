@@ -1,0 +1,97 @@
+{
+  "repo": "ProcreationWeb",
+  "one_liner": "Portfolio web postavený na Astro, Tailwind a Dockeru s nasazením na GitHub Pages.",
+  "kid_liner": "ProcreationWeb",
+  "category": "web",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-03-30",
+    "last": "2026-03-30",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Astro",
+    "Tailwind CSS",
+    "Docker",
+    "GitHub Actions",
+    "Node.js"
+  ],
+  "beats": [
+    {
+      "date": "2026-03-30",
+      "sha": "321bf7ce78",
+      "what": "feat: initial ProCreation portfolio — Astro 5 + Tailwind + Docker (86 souborů)",
+      "why_interesting": "První commit repozitáře, inicializace projektu s použitím Astro 5, Tailwind a Dockeru. Změna 86 souborů naznačuje kompletní nastavení základní struktury portfolia."
+    },
+    {
+      "date": "2026-03-30",
+      "sha": "4ed005028c",
+      "what": "docs: add migration plan to Prompts/ (1 souborů)",
+      "why_interesting": "Přidání dokumentace s plánem migrace. Změna pouze jednoho souboru v adresáři Prompts naznačuje přípravnou fázi nebo strategický dokument."
+    },
+    {
+      "date": "2026-03-30",
+      "sha": "6951dd3d84",
+      "what": "ci: add GitHub Pages workflow + fix base path for /ProcreationWeb/ (2 souborů)",
+      "why_interesting": "Konfigurace CI/CD pro nasazení na GitHub Pages a oprava základní cesty URL. Klíčový commit pro automatizaci vydávání a správné fungování webu."
+    }
+  ],
+  "skills": [
+    "Astro",
+    "Tailwind",
+    "Docker",
+    "GitHub Actions",
+    "Node.js"
+  ],
+  "toolkit_used": [
+    "Astro",
+    "Tailwind CSS",
+    "Docker",
+    "GitHub Actions",
+    "Node.js"
+  ],
+  "toolkit_born": [
+    "Docker",
+    "GitHub Actions"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Repozitář obsahuje pouze HTML jazyk, ale využívá Astro a Tailwind."
+  },
+  "snippet_candidates": [
+    {
+      "path": "astro.config.mjs",
+      "why": "Hlavní konfigurační soubor Astro projektu, pravděpodobně obsahuje nastavení pluginů a výstupů."
+    },
+    {
+      "path": "Dockerfile",
+      "why": "Definice kontejneru pro aplikaci, klíčový pro Docker integraci zmíněnou v popisu."
+    },
+    {
+      "path": ".github/workflows/deploy-pages.yml",
+      "why": "Workflow pro automatizované nasazení na GitHub Pages."
+    }
+  ],
+  "quotes": [
+    "feat: initial ProCreation portfolio — Astro 5 + Tailwind + Docker",
+    "docs: add migration plan to Prompts/",
+    "ci: add GitHub Pages workflow + fix base path for /ProcreationWeb/"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč jsou v metadata uvedena data 2026-03-30, která jsou v budoucnosti oproti aktuálnímu datu?",
+    "Jaký je konkrétní obsah souboru '00-PLAN-migration.md' a jak souvisí s migrací?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "c14fcbea401472a9fac5e75f1ad0e009c4dc120e4d492f82c0532736f5fb2a25",
+    "created": "2026-12-11T14:54:04Z",
+    "attempts": 1,
+    "in_tokens": 859,
+    "out_tokens": 1054,
+    "seconds": 32.680977625
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "repo": "TradingBot",
+  "one_liner": "Výzkumný systém pro predikci kurzů a cen komodit na základě zpráv, který neobchoduje.",
+  "kid_liner": "TradingBot",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-12-09",
+    "last": "2026-12-10",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Go",
+    "Python",
+    "Docker",
+    "Postgres",
+    "LLM (Claude/Spark)"
+  ],
+  "beats": [
+    {
+      "date": "2026-12-09",
+      "sha": "bae7941e2b",
+      "what": "F0: data pipeline skeleton (Go services, notebook worker, deploy)",
+      "why_interesting": "Založení projektu a struktury datové pipeline."
+    },
+    {
+      "date": "2026-12-09",
+      "sha": "59351bc4f6",
+      "what": "Deploy via tb deploy; hourly coverage for Pt/Pd",
+      "why_interesting": "Implementace nasazení a rozšíření pokrytí komodit."
+    },
+    {
+      "date": "2026-12-09",
+      "sha": "4e37c225c1",
+      "what": "Tune live run on the NAS: Dukascopy throttling, queue alert, feed timeouts",
+      "why_interesting": "Optimalizace stability připojení k datovým zdrojům."
+    },
+    {
+      "date": "2026-12-10",
+      "sha": "34b34fb296",
+      "what": "Make the Dukascopy backfill survive feed outages",
+      "why_interesting": "Zvýšení robustnosti historického načítání dat."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Python",
+    "Docker",
+    "Docker Compose",
+    "Postgres"
+  ],
+  "toolkit_used": [
+    "Go",
+    "Python",
+    "Docker",
+    "Docker Compose"
+  ],
+  "toolkit_born": [
+    "2026-12-09"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Systém sbírá zprávy, generuje kartu dopadu pomocí LLM, predikuje ceny a měří chybu predikce pro ladění parametrů."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje hlavní popis funkčnosti a architektury."
+    },
+    {
+      "path": "Prompts/00-TRADINGBOT_PLAN.md",
+      "why": "Detailní plán implementace a definice cílů."
+    }
+  ],
+  "quotes": [
+    "F0: data pipeline skeleton (Go services, notebook worker, deploy)",
+    "Deploy via tb deploy; hourly coverage for Pt/Pd",
+    "Tune live run on the NAS: Dukascopy throttling, queue alert, feed timeouts"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je cílem pouze výzkum a explicitně se vylučuje obchodování?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "9032b328e3d64095b07608509c32e859c15c0c26369e362ef6d1d2d35eda8ad3",
+    "created": "2026-12-11T14:59:05Z",
+    "attempts": 2,
+    "in_tokens": 6618,
+    "out_tokens": 1919,
+    "seconds": 57.095031167
+  }
+}

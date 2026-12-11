@@ -1,0 +1,90 @@
+{
+  "repo": "heliograf-demo",
+  "one_liner": "Demo migrace heliograf.org na GitHub Pages s LASCO C3 viewerem a PWA.",
+  "kid_liner": "heliograf-demo",
+  "category": "web",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-13",
+    "last": "2026-12-04",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Python",
+    "GitHub Actions",
+    "Cloudflare R2"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-13",
+      "sha": "4b2996d90e",
+      "what": "heliograf.org demo: LASCO C3 viewer, last 7 days from NASA, PWA",
+      "why_interesting": "Založení repozitáře a implementace základního vieweru s PWA funkcemi pro demo migrace."
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "140002209f",
+      "what": "Show the latest frame only once loaded",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "0d379d2e64",
+      "what": "Update pipeline: mobile fixes from the full-site check, viewer keys",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-12-04",
+      "sha": "b255938881",
+      "what": "Add six archive channels served from R2 (2023-01 to 2026-11)",
+      "why_interesting": "Rozšíření o archivní data z Cloudflare R2 pokrývající období od roku 2023."
+    }
+  ],
+  "skills": [
+    "python",
+    "github-actions",
+    "pwa"
+  ],
+  "toolkit_used": [
+    "GitHub Actions"
+  ],
+  "toolkit_born": [
+    "GitHub Actions"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "site/index.html",
+      "why": "Nejvíce commitů (3), pravděpodobně hlavní struktura vieweru."
+    },
+    {
+      "path": ".github/workflows/deploy.yml",
+      "why": "Automatizace nasazení a stahování snímků z NASA."
+    }
+  ],
+  "quotes": [
+    "heliograf.org demo: LASCO C3 viewer, last 7 days from NASA, PWA",
+    "Show the latest frame only once loaded",
+    "Update pipeline: mobile fixes from the full-site check, viewer keys"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byly provedeny úpravy 'mobile fixes' a 'viewer keys' v commitu 0d379d2e64?",
+    "Jaký byl konkrétní důvod pro omezení zobrazení nejnovějšího snímku pouze jednou po načtení (commit 140002209f)?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "1bf555c1d2d0704e1ce6a257dd5a0942c3d4423a1192bf24f553c49d81228f9a",
+    "created": "2026-12-11T14:45:32Z",
+    "attempts": 1,
+    "in_tokens": 1225,
+    "out_tokens": 904,
+    "seconds": 24.444561208
+  }
+}

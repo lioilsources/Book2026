@@ -1,0 +1,119 @@
+{
+  "repo": "go-twitter-follower",
+  "one_liner": "Desktopová appka pro macOS v Go, která ukazuje statistiky účtů na Twitteru/X.",
+  "kid_liner": "Program na počítač, který ti ukáže, kdo tě na sociální síti sleduje a koho sleduješ ty.",
+  "category": "appka",
+  "status": "uspané",
+  "period": {
+    "first": "2026-02-15",
+    "last": "2026-02-22",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Go",
+    "Wails v2",
+    "SQLite",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Makefile",
+    "X API v2"
+  ],
+  "beats": [
+    {
+      "date": "2026-02-15",
+      "sha": "95c2a07339",
+      "what": "Přibyla appka pro macOS ve Wails v2 s úložištěm v SQLite a notifikacemi.",
+      "why_interesting": "Projekt s historií od roku 2023 tím dostal desktopové rozhraní."
+    },
+    {
+      "date": "2026-02-15",
+      "sha": "888c9af38d",
+      "what": "Přibyla podpora více účtů s přepínačem v rozhraní.",
+      "why_interesting": "V jedné appce lze přepínat mezi několika účty."
+    },
+    {
+      "date": "2026-02-15",
+      "sha": "aece9f98f9",
+      "what": "Přibyl režim v horní liště a skrytí okna při zavření.",
+      "why_interesting": "Appka se po zavření okna jen skryje a má své místo v menu baru."
+    },
+    {
+      "date": "2026-02-21",
+      "sha": "ac19b01d41",
+      "what": "Podle commit zprávy začaly fungovat informace o sledujících.",
+      "why_interesting": "README k tomuto dni uvádí statistiky seznamu sledujících s cenou 14 $ za 2K."
+    },
+    {
+      "date": "2026-02-22",
+      "sha": "b2e378f80e",
+      "what": "Přibyla měsíční cache a štítky seznamů, zmizel plánovač a záložka změn.",
+      "why_interesting": "Část dříve přidaných funkcí byla během týdne odstraněna."
+    },
+    {
+      "date": "2026-02-22",
+      "sha": "c26fc27ca5",
+      "what": "Přibyla záložka sledujících, sjednocená cache a statistiky po záložkách; appka se přejmenovala na XBoost.",
+      "why_interesting": "Projekt dostal nové jméno XBoost."
+    }
+  ],
+  "skills": [
+    "práce s X API v2",
+    "desktopová appka ve Wails",
+    "ukládání a cachování odpovědí v SQLite",
+    "podpora více účtů",
+    "integrace do menu baru na macOS"
+  ],
+  "toolkit_used": [
+    "Claude Code",
+    "CLAUDE.md",
+    "Wails v2",
+    "oapi-codegen"
+  ],
+  "toolkit_born": [],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": null
+  },
+  "snippet_candidates": [
+    {
+      "path": "db.go",
+      "why": "Podle názvu a commitů nejspíš obsahuje úložiště v SQLite; obsah je potřeba ověřit."
+    },
+    {
+      "path": "tray.go",
+      "why": "Podle názvu nejspíš řeší režim v menu baru; obsah je potřeba ověřit."
+    },
+    {
+      "path": "twitter.go",
+      "why": "Podle názvu nejspíš obsahuje komunikaci s X API; obsah je potřeba ověřit."
+    }
+  ],
+  "quotes": [
+    "followers info is working",
+    "add system tray (menu bar mode) with hide-on-close",
+    "monthly cache, remove scheduler/changes tab, list badges"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč ses k projektu z roku 2023 v únoru 2026 vrátil?",
+    "Proč zmizely plánovač a záložka změn?",
+    "Proč se appka přejmenovala na XBoost?",
+    "Používáš appku i po 22. 2. 2026, nebo je odložená?",
+    "README z roku 2023 zmiňuje, že se nepodařilo zprovoznit OAuth2 PKCE. Ke kterému commitu to patří a vyřešilo se to později?",
+    "Znamenají částky v README (např. 25 $ za 2,2K) náklady na volání X API?"
+  ],
+  "confidence": 0.8,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "73bbbc70e85e4aa8f18e85c3b207e28cdc8e7855833f0f29773125e2f3e5ee75",
+    "created": "2026-12-11T14:45:32Z",
+    "attempts": 3,
+    "in_tokens": 6647,
+    "out_tokens": 4903,
+    "seconds": 90.681598916,
+    "escalated_to": "sonnet"
+  }
+}

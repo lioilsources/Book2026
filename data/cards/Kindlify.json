@@ -1,0 +1,107 @@
+{
+  "repo": "Kindlify",
+  "one_liner": "Flutter aplikace pro nelineární čtení starých textů s integrací knihovny.",
+  "kid_liner": "Non-linear reader for ancient texts (Flutter)",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-06-30",
+    "last": "2026-12-04",
+    "active_weeks": 22
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Xcode",
+    "Android",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-06-30",
+      "sha": "6402fad626",
+      "what": "docs: add CLAUDE.md",
+      "why_interesting": "První commit repozitáře, přidání souboru pro AI asistenta."
+    },
+    {
+      "date": "2026-07-02",
+      "sha": "834dd27ab2",
+      "what": "chore: launcher icon, com.ol1n.kindlify, golden CI/release workflows",
+      "why_interesting": "Založení projektu, nastavení CI/CD a identifikátoru balíčku."
+    },
+    {
+      "date": "2026-07-02",
+      "sha": "6474e1f9b5",
+      "what": "test: replace stale template widget test with placeholder (fix CI analyze+test)",
+      "why_interesting": "Oprava CI pipeline nahrazením zastaralého testu."
+    },
+    {
+      "date": "2026-07-02",
+      "sha": "c0baa9d1b8",
+      "what": "fix(macos): network.client entitlement for outbound HTTP; bump v1.0.1",
+      "why_interesting": "První oprava pro macOS a první release (v1.0.1)."
+    },
+    {
+      "date": "2026-07-13",
+      "sha": "4d42c02a66",
+      "what": "feat(reader): summary reacts to chapter × intent; second demo book",
+      "why_interesting": "Implementace dynamického souhrnu v čtecím režimu."
+    },
+    {
+      "date": "2026-08-26",
+      "sha": "9fa4e9f102",
+      "what": "Build the macOS release, not debug",
+      "why_interesting": "Oprava build procesu pro macOS."
+    }
+  ],
+  "skills": [
+    "flutter",
+    "dart",
+    "ci_cd",
+    "localization"
+  ],
+  "toolkit_used": [
+    "fastlane/release",
+    "GitHub Actions"
+  ],
+  "toolkit_born": [
+    "CLAUDE.md",
+    "Claude skilly"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Flutter, Dart, ancient texts"
+  },
+  "snippet_candidates": [
+    {
+      "path": "pubspec.yaml",
+      "why": "Nejvíce commitů (11), definice závislostí projektu."
+    },
+    {
+      "path": "assets/bundles/index.json",
+      "why": "Dynamické načítání knihovních dat, 9 commitů."
+    }
+  ],
+  "quotes": [
+    "docs: add CLAUDE.md",
+    "chore: launcher icon, com.ol1n.kindlify, golden CI/release workflows",
+    "test: replace stale template widget test with placeholder (fix CI analyze+test)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč bylo staženo anglické vydání Zhuangzi?",
+    "Jaký je přesný význam 'second demo book' v commitu z 13.7.?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "971dce0caead6913e1f952e2d5c184686aaf239768a76d3f9a3d606e984034cb",
+    "created": "2026-12-11T14:46:04Z",
+    "attempts": 1,
+    "in_tokens": 3120,
+    "out_tokens": 1048,
+    "seconds": 31.253805917
+  }
+}

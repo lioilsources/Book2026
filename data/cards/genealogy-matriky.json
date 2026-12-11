@@ -1,0 +1,122 @@
+{
+  "repo": "genealogy-matriky",
+  "one_liner": "Nástroje pro stažení skenů matrik z ebadatelna.soapraha.cz, OCR extrakci dat pomocí Qwen a tvorbu interaktivního rodokmenu s analytikou.",
+  "kid_liner": "genealogy-matriky",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-07-03",
+    "last": "2026-11-17",
+    "active_weeks": 3
+  },
+  "stack": [
+    "Go",
+    "Node.js",
+    "TypeScript",
+    "Python",
+    "Vite",
+    "GitHub Actions",
+    "Makefile"
+  ],
+  "beats": [
+    {
+      "date": "2026-07-03",
+      "sha": "ea877b69aa",
+      "what": "Matriky: stahovač skenů + strukturovaná OCR extrakce",
+      "why_interesting": "Založení repozitáře a implementace základní pipeline pro stažení skenů a OCR extrakci. Vytvoření nástrojů `ebadatelna-dl` a `matrika-ocr` a začátek práce na genealogickém modulu a web UI."
+    },
+    {
+      "date": "2026-07-03",
+      "sha": "9e05e96e53",
+      "what": "Fix: koncové mezery v IN (inline komentáře v Makefile) + test na reálná data",
+      "why_interesting": "První oprava funkčnosti stahovače/Makefile a validace na reálných datech."
+    },
+    {
+      "date": "2026-07-03",
+      "sha": "16d01c7b8b",
+      "what": "Fix: pre-flight nezastavuj na neznámém modelu (jen na TrOCR)",
+      "why_interesting": "Oprava logiky pre-flight kontroly pro podporu různých OCR modelů."
+    },
+    {
+      "date": "2026-07-03",
+      "sha": "4c760f60b8",
+      "what": "OCR structured: robustnost proti výstupu Qwenu",
+      "why_interesting": "Zvýšení robustnosti parseru pro strukturovanou extrakci dat z výstupů modelu Qwen."
+    },
+    {
+      "date": "2026-07-03",
+      "sha": "18a7695f17",
+      "what": "Přidat genealogy modul a web UI: rodokmen a analytika nad OCR výstupy",
+      "why_interesting": "Rozšíření projektu o modul pro stavbu SQLite databáze osob, propojování a webové UI pro interaktivní rodokmen."
+    },
+    {
+      "date": "2026-07-03",
+      "sha": "c1a47aa273",
+      "what": "OCR: symetrické schéma oddaní + režim relint + split (volitelný)",
+      "why_interesting": "Rozšíření OCR schématu o typ 'oddaní' a přidání režimu pro relint a split dat."
+    }
+  ],
+  "skills": [
+    "Go",
+    "TypeScript",
+    "React",
+    "OCR",
+    "SQLite",
+    "GitHub Actions",
+    "Makefile"
+  ],
+  "toolkit_used": [
+    "Qwen",
+    "SQLite",
+    "React",
+    "Vite"
+  ],
+  "toolkit_born": [
+    "ebadatelna-dl",
+    "matrika-ocr",
+    "genealogy",
+    "web"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Repozitář obsahuje dva hlavní Go nástroje: stahovač skenů matrik a OCR extraktor. Data se zpracovávají do JSONL a následně do SQLite pro generování interaktivního rodokmenu a analytiky. Web je React aplikace nasazená na GitHub Pages."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje popis projektu, pipeline a použití nástrojů."
+    },
+    {
+      "path": "matrika-ocr/main.go",
+      "why": "Hlavní soubor pro OCR extrakci."
+    },
+    {
+      "path": "web/src/App.tsx",
+      "why": "Hlavní komponenta webového UI pro rodokmen."
+    }
+  ],
+  "quotes": [
+    "Matriky: stahovač skenů + strukturovaná OCR extrakce",
+    "Fix: koncové mezery v IN (inline komentáře v Makefile) + test na reálná data",
+    "Fix: pre-flight nezastavuj na neznámém modelu (jen na TrOCR)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'v okně knihy 29 vlastních, 0 cizích, 0 botů', když počet commitů je 29 a jsou zde merge commity?",
+    "Jaký je přesný význam 'okno knihy' v kontextu metadat?",
+    "Byly všechny commity provedeny s pomocí Claude (26 z 29 má Co-Authored-By s Claude)?",
+    "Proč jsou data (skeny, meta.json, OCR výstupy, databáze) neverzována a ignorována gitignore?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "983002cc8cf5ee34353575c16f48fc08eca7e65bc59070f71c474dd5f735818f",
+    "created": "2026-12-11T14:44:30Z",
+    "attempts": 1,
+    "in_tokens": 4077,
+    "out_tokens": 1470,
+    "seconds": 47.276909958
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "repo": "storyteller",
+  "one_liner": "Appka pomáhá rodiči vyprávět pohádku na dobrou noc: nabízí postavy, zápletky a konce, sama nevypráví.",
+  "kid_liner": "Zatočíš glóbem, vybereš postavy a dobrodružství a rodič ti vypráví vlastní pohádku.",
+  "category": "appka",
+  "status": "hratelné",
+  "period": {
+    "first": "2026-09-24",
+    "last": "2026-12-11",
+    "active_weeks": 10
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Python",
+    "SQLite + sqlite-vec",
+    "ComfyUI",
+    "Docker Compose",
+    "Postgres",
+    "Redis",
+    "Caddy",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-09-24",
+      "sha": "4ca2f01bcb",
+      "what": "Založeno monorepo s backendem v Go a funkčním stahovačem pohádek z Project Gutenberg.",
+      "why_interesting": "Začátek korpusu pohádek, ze kterého appka čerpá."
+    },
+    {
+      "date": "2026-09-25",
+      "sha": "2837657f56",
+      "what": "Otočný glóbus se stal domovskou obrazovkou a filtrem pohádek.",
+      "why_interesting": "Výběr země na planetě určuje, jaké postavy a motivy se nabídnou."
+    },
+    {
+      "date": "2026-09-27",
+      "sha": "2a7bd2e1cb",
+      "what": "Na zařízení běží embedder e5-small shodný s verzí v Pythonu.",
+      "why_interesting": "Podle plánu RAG appka za běhu nepoužívá LLM, vyhledává pomocí embeddingů v zařízení."
+    },
+    {
+      "date": "2026-10-07",
+      "sha": "02e274fba0",
+      "what": "Balíčky v2: regiony, validátor konzistence, 10 pohádek zdarma na region a placené díly po 50.",
+      "why_interesting": "Mění model obsahu: Česko už podle plánu není celé zdarma."
+    },
+    {
+      "date": "2026-10-18",
+      "sha": "b1c4980bc5",
+      "what": "Akce z pohádek se párují se zvuky z katalogu: e5 vybere kandidáty a LLM shodný zvuk, nebo žádný.",
+      "why_interesting": "Zvuky v Sufléru se vážou na to, co postava v pohádce dělá."
+    },
+    {
+      "date": "2026-10-24",
+      "sha": "c063ff71d3",
+      "what": "Přibyla koupě placených dílů v aplikaci, obnovení nákupů a zakládání produktů přes ASC API.",
+      "why_interesting": "Appka tím dostala placenou část obsahu."
+    }
+  ],
+  "skills": [
+    "vývoj mobilní appky ve Flutteru",
+    "vyhledávání pomocí embeddingů na zařízení",
+    "zpracování korpusu pohádek pomocí LLM",
+    "generování ilustrací",
+    "vykreslování interaktivního glóbu",
+    "balíčkování a distribuce obsahu",
+    "nákupy v aplikaci",
+    "CI pro vydávání na iOS"
+  ],
+  "toolkit_used": [
+    "Claude (Co-Authored-By u 132 commitů)",
+    "ComfyUI",
+    "flux-schnell",
+    "CuteKidFonts v0.1.1",
+    "GitHub Actions"
+  ],
+  "toolkit_born": [],
+  "fails": [
+    {
+      "date": "2026-09-24",
+      "sha": "a7c7d8af77",
+      "what": "První živý běh extrakce odhalil chyby v polích country_code a atu_code."
+    },
+    {
+      "date": "2026-10-11",
+      "sha": "6df6975cb3",
+      "what": "Ve free desítkách byly i texty, které nejsou pohádky; v 10 regionech se jich vyměnilo 18."
+    },
+    {
+      "date": "2026-10-27",
+      "sha": "63f716e252",
+      "what": "Bylo potřeba opravit verzi v pubspec: Android by jinak měl 1.1.0 a odmítl manifest."
+    }
+  ],
+  "playable": {
+    "kind": "none",
+    "hint": null
+  },
+  "snippet_candidates": [
+    {
+      "path": "app/lib/globe/globe_screen.dart",
+      "why": "Obrazovka otočného glóbu se stavem a gesty; soubor se často měnil."
+    },
+    {
+      "path": "rag/rag/build_pack.py",
+      "why": "Stavba balíčků pohádek; jeden z nejčastěji měněných souborů."
+    },
+    {
+      "path": "app/lib/rag/rag_store.dart",
+      "why": "Pravděpodobně přístup appky k datům balíčků na zařízení; obsah souboru v podkladech není."
+    }
+  ],
+  "quotes": [
+    "rag: originál napřed — karty, verbalizace a nápovědy z textu pohádky v cílovém jazyce",
+    "zvuky akcí v balíčcích a Sufléru: tlačítko = co postava udělá, ne kdo to je",
+    "validátor: předmluvy a dějepisné kapitoly nejsou pohádky (tale_kind.jsonl)"
+  ],
+  "related": [
+    "Lexify",
+    "CuteKidFonts",
+    "storyteller-content"
+  ],
+  "open_questions": [
+    "Je appka už zveřejněná v App Store nebo Google Play? Podklady ukazují přípravu vydání, ale schválení nepotvrzují.",
+    "Co se dělo od konce listopadu do 2026-12-11? Část seznamu commitů je vynechána.",
+    "Byl aktivní i týden W49? Počet 10 aktivních týdnů je spodní odhad.",
+    "Co bylo osobní motivací pro vznik appky?",
+    "Existuje veřejný odkaz nebo video, kde si lze appku vyzkoušet či prohlédnout?"
+  ],
+  "confidence": 0.8,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "64f725a88c17c9adaa6d64667eea28fde985bb45b386f68eb1337b30211e44de",
+    "created": "2026-12-11T14:59:14Z",
+    "attempts": 3,
+    "in_tokens": 37009,
+    "out_tokens": 7573,
+    "seconds": 147.098722333,
+    "escalated_to": "sonnet"
+  }
+}

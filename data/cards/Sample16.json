@@ -1,0 +1,107 @@
+{
+  "repo": "Sample16",
+  "one_liner": "Flutter sampler SMPL-16 s CI/CD a UX redesignem",
+  "kid_liner": "Flutter sampler SMPL-16 s CI/CD a UX redesignem",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-05-05",
+    "last": "2026-11-22",
+    "active_weeks": 5
+  },
+  "stack": [
+    "flutter",
+    "dart",
+    "github-actions",
+    "fastlane"
+  ],
+  "beats": [
+    {
+      "date": "2026-05-05",
+      "sha": "96b5fc5955",
+      "what": "feat: initial Flutter implementation of SMPL-16 sampler (+5902 −0)",
+      "why_interesting": "Založení repozitáře a první implementace jádra aplikace jako Flutter projektu s přidaným kódem přes 5900 řádků."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "65b2f7f534",
+      "what": "docs: add CLAUDE.md (+39 −0)",
+      "why_interesting": "Přidání dokumentačního souboru pro AI asistenta, což koreluje s vysokým počtem commitů s Claude v Co-Authored-By."
+    },
+    {
+      "date": "2026-07-13",
+      "sha": "603ae7dd9a",
+      "what": "feat: UX overhaul — one-shot pads, direct slot recording, live editing (+252 −100)",
+      "why_interesting": "Zásadní redesign uživatelského rozhraní zaměřený na interaktivitu (one-shot pads, live editing)."
+    },
+    {
+      "date": "2026-10-21",
+      "sha": "ce5c7e683e",
+      "what": "Bundle id com.ol1n.smpl16 (+14 −14)",
+      "why_interesting": "Konfigurace unikátního identifikátoru balíčku pro distribuci aplikace."
+    },
+    {
+      "date": "2026-11-20",
+      "sha": "b75a3e2ef8",
+      "what": "Align release workflows with Distribution golden (+171 −134)",
+      "why_interesting": "Synchronizace CI/CD workflowů pro iOS a Android s referenční 'Distribution golden' verzí."
+    },
+    {
+      "date": "2026-11-20",
+      "sha": "350e2e33a2",
+      "what": "Flutter 3.50.x: Gradle 9.3.1, AGP 9.1.1, Kotlin 2.4.0; release signing (+43 −12)",
+      "why_interesting": "Aktualizace kritických závislostí a nástrojů pro Android build (Gradle, AGP, Kotlin) a nastavení podepisování."
+    }
+  ],
+  "skills": [
+    "flutter",
+    "dart",
+    "ci-cd",
+    "android",
+    "ios"
+  ],
+  "toolkit_used": [
+    "flutter",
+    "github-actions",
+    "fastlane"
+  ],
+  "toolkit_born": [
+    "flutter",
+    "github-actions"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Aplikace je hudební sampler (SMPL-16) napsaný v Dartu/Flutteru."
+  },
+  "snippet_candidates": [
+    {
+      "path": "smpl16/lib/screens/slot_editor_screen.dart",
+      "why": "Soubor s největším pohybem v kódu aplikace (3 commity), pravděpodobně jádro UX."
+    },
+    {
+      "path": ".github/workflows/release-ios.yml",
+      "why": "Soubor s největším pohybem v CI/CD (5 commitů), klíčový pro distribuci."
+    }
+  ],
+  "quotes": [
+    "feat: initial Flutter implementation of SMPL-16 sampler",
+    "docs: add CLAUDE.md",
+    "feat: UX overhaul — one-shot pads, direct slot recording, live editing"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 15 vlastních commitů, ale v přehledu po týdnech je součet 16 commitů (včetně merge commitů)?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "342d3ba194be2cb0bec2de9877ab1d7fa7dd85ecfb6f1f29e4af5df6b052d38d",
+    "created": "2026-12-11T14:57:03Z",
+    "attempts": 2,
+    "in_tokens": 3189,
+    "out_tokens": 2977,
+    "seconds": 86.945434208
+  }
+}

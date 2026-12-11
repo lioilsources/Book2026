@@ -1,0 +1,110 @@
+{
+  "repo": "AiSwarmBattle",
+  "one_liner": "AI Swarm Battle: Multi-agent framework pro orchestraci a generování GLSL shaderů s využitím LLM.",
+  "kid_liner": "AI Swarm Battle: Multi-agent framework pro orchestraci a generování GLSL shaderů s využitím LLM.",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-06-03",
+    "last": "2026-11-17",
+    "active_weeks": 10
+  },
+  "stack": [
+    "Go",
+    "Python",
+    "GLSL",
+    "LLM (Qwen, Nemotron, Phi, Kimi)",
+    "Docker/Containerization (implied by NAS/DGX setup)"
+  ],
+  "beats": [
+    {
+      "date": "2026-06-03",
+      "sha": "e943e6458b",
+      "what": "init: ShaderBattle prompt suite + Nemotron swarm architecture plan",
+      "why_interesting": "Založení repozitáře a definice architektury pro multi-agent swarm orchestration framework. První commit obsahuje plán pro generování shaderů pomocí agentů Kimi a LangChain hybridu."
+    },
+    {
+      "date": "2026-06-04",
+      "sha": "c157562dbb",
+      "what": "faze 0",
+      "why_interesting": "Rozšíření projektu o fázi 0. V tomto dni se objevují první soubory v Go a Pythonu, což naznačuje začátek implementace infrastruktury nebo nástrojů pro ingest dat."
+    },
+    {
+      "date": "2026-06-14",
+      "sha": "8acbb7becb",
+      "what": "add architecture prompt for phase 1 planning",
+      "why_interesting": "Přidání promptu pro architekturu fáze 1. Tento commit slouží jako most mezi plánováním a konkrétní implementací, pravděpodobně pro automatizaci generování kódu nebo dokumentace pomocí LLM."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "a5b26a2b2b",
+      "what": "docs: add CLAUDE.md",
+      "why_interesting": "Přidání souboru CLAUDE.md. Tento soubor obvykle obsahuje instrukce pro AI asistenty (v tomto případě Claude), což potvrzuje, že repozitář je silně integrován s AI workflow pro vývoj."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "0dddc175d8",
+      "what": "chore(conventions): align settings, gitignore and docs with shared rules",
+      "why_interesting": "Úprava konvencí, gitignore a dokumentace pro soulad se sdílenými pravidly. Jde o údržbový commit, který standardizuje prostředí, ale neobsahuje funkční změny kódu."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "8f42b839fe",
+      "what": "Merge pull request #1 from lioilsources/chore/conventions",
+      "why_interesting": "Sloučení pull requestu pro konvence. Tento commit uzavřel změny provedené v předchozím commitu a formalizoval je do hlavní větve."
+    }
+  ],
+  "skills": [
+    "LLM Integration",
+    "Multi-Agent Systems",
+    "Go",
+    "Python",
+    "GLSL",
+    "DevOps"
+  ],
+  "toolkit_used": [
+    "Git",
+    "Markdown"
+  ],
+  "toolkit_born": [
+    "CLAUDE.md",
+    "OPUS_PLAN.md"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Repozitář se zaměřuje na boj (battle) mezi dvěma přístupy k generování shaderů: Kimi Agent Swarm vs. LangChain hybrid. Klíčovou metrikou je kvalita kódu (kompilace, robustnost) pro mobilní GLSL ES 3.0."
+  },
+  "snippet_candidates": [
+    {
+      "path": "Prompts/OPUS_PLAN.md",
+      "why": "Obsahuje detailní plán architektury, fázování a technických rozhodnutí pro celý projekt."
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "Definuje instrukce pro AI asistenty, což je klíčové pro pochopení workflow vývoje v tomto repozitáři."
+    }
+  ],
+  "quotes": [
+    "init: ShaderBattle prompt suite + Nemotron swarm architecture plan",
+    "faze 0",
+    "add architecture prompt for phase 1 planning"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v popisu projektu 'AiSwarmBattle', ale v plánu (OPUS_PLAN.md) se objevuje název 'ShaderBattle'? Jde o přejmenování projektu nebo specifickou podúlohu?",
+    "Které konkrétní LLM modely (kromě Qwen, Nemotron, Phi) byly v rámci 'Kimi Agent Swarm' použity a jaký byl jejich přesný role v orchestraci?",
+    "Jaký byl důvod pro použití Go pro orchestrátor a ingest, zatímco hlavní jazyk projektu je Python? Bylo to kvůli výkonu nebo existující knihovně?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "4c25ef4c60d487e5bb8e4182e844727e950ccc5dd9a0d33ab4dca8a482a4cbbd",
+    "created": "2026-12-11T14:36:48Z",
+    "attempts": 2,
+    "in_tokens": 3741,
+    "out_tokens": 2922,
+    "seconds": 85.056069417
+  }
+}

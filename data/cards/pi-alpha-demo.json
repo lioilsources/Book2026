@@ -1,0 +1,102 @@
+{
+  "repo": "pi-alpha-demo",
+  "one_liner": "Demo migrace pi-alpha.org na GitHub Pages s mobilní vrstvou a PWA funkcemi.",
+  "kid_liner": "pi-alpha-demo",
+  "category": "web",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-13",
+    "last": "2026-11-16",
+    "active_weeks": 2
+  },
+  "stack": [
+    "html",
+    "github-actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-13",
+      "sha": "90071d25e7",
+      "what": "pi-alpha.org demo: all mirror pages with the mobile layer at build time",
+      "why_interesting": "První commit na vydávání (fastlane/release), zahajuje migraci s 567 soubory."
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "02f7591493",
+      "what": "Update pipeline: inline style url(), dotted page names",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "b304a66b64",
+      "what": "Mobile: unfloat side boxes, tidy main page header",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "2733a38057",
+      "what": "Add PWA: install to home screen, offline reading",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-11-13",
+      "sha": "dd009a80df",
+      "what": "Update pipeline: mobile fixes from the full-site check, viewer keys",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-11-16",
+      "sha": "8551f2c231",
+      "what": "Load assets from Cloudflare R2; add Volby2025 maps",
+      "why_interesting": "null"
+    }
+  ],
+  "skills": [
+    "html",
+    "github-actions",
+    "pwa",
+    "cloudflare-r2"
+  ],
+  "toolkit_used": [
+    "github-actions"
+  ],
+  "toolkit_born": [
+    "github-actions"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje popis projektu a instrukce pro build."
+    },
+    {
+      "path": "scripts/build_site.sh",
+      "why": "Hlavní skript pro build stránky."
+    }
+  ],
+  "quotes": [
+    "pi-alpha.org demo: all mirror pages with the mobile layer at build time",
+    "Update pipeline: inline style url(), dotted page names",
+    "Mobile: unfloat side boxes, tidy main page header"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč jsou statistiky +/- chybějící?",
+    "Jaké jsou detaily plánované ostré migrace v repu Sunny?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "9022bdde09e007eb914922ea120dede7ca5e6764874b5ec723a3d27e7eb8b16b",
+    "created": "2026-12-11T14:52:50Z",
+    "attempts": 1,
+    "in_tokens": 1248,
+    "out_tokens": 946,
+    "seconds": 26.460000583
+  }
+}

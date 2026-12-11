@@ -1,0 +1,116 @@
+{
+  "repo": "EduRAG",
+  "one_liner": "Bilingual RAG pipeline pro vzdělávání 1. stupně ZŠ s podporou Go a Pythonu.",
+  "kid_liner": "EduRAG",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-04-04",
+    "last": "2026-07-03",
+    "active_weeks": 4
+  },
+  "stack": [
+    "Go",
+    "Python",
+    "Docker",
+    "Docker Compose",
+    "Makefile",
+    "SQLite",
+    "ChromaDB",
+    "Ollama",
+    "LangChain"
+  ],
+  "beats": [
+    {
+      "date": "2026-04-04",
+      "sha": "fdcdc23fca",
+      "what": "Initial commit: EduRAG bilingual RAG system",
+      "why_interesting": "Založení repozitáře a definice architektury bilingualního RAG systému pro vzdělávání."
+    },
+    {
+      "date": "2026-04-05",
+      "sha": "f75274416f",
+      "what": "fix wikipedia processing",
+      "why_interesting": "První oprava zpracování dat z Wikipedie, což je klíčový zdroj dat pro pipeline."
+    },
+    {
+      "date": "2026-04-05",
+      "sha": "af0e6b226c",
+      "what": "fix: wiki parser + dvoufázová architektura parse-all→SQL filter",
+      "why_interesting": "Zavedení dvoufázové architektury zpracování (nejprve parsování, pak SQL filtr), což naznačuje snahu o optimalizaci nebo správnost extrakce dat."
+    },
+    {
+      "date": "2026-04-15",
+      "sha": "25aac02099",
+      "what": "isolation init",
+      "why_interesting": "Iniciace izolace vývojového prostředí (pravděpodobně související s devcontainers, které se objevují později)."
+    },
+    {
+      "date": "2026-04-15",
+      "sha": "1987014513",
+      "what": "fixes",
+      "why_interesting": "Obecná oprava chyb v rámci série změn na začátku dubna."
+    },
+    {
+      "date": "2026-04-15",
+      "sha": "6512b2c999",
+      "what": "Merge branch 'main' of github.com:lioilsources/EduRAG",
+      "why_interesting": "Sloučení větví, což může signalizovat synchronizaci s externím zdrojem nebo interní refaktoring."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Python",
+    "Docker",
+    "RAG",
+    "Vector Store",
+    "Data Processing"
+  ],
+  "toolkit_used": [
+    "Go",
+    "Python",
+    "Docker",
+    "Docker Compose",
+    "Makefile"
+  ],
+  "toolkit_born": [
+    "2026-04-04"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Repozitář obsahuje Go vrstvu pro stahování a zpracování dat a Python vrstvu pro embeddingy a RAG."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje kompletní popis architektury, prerekvizit a quickstart příkazů."
+    },
+    {
+      "path": "cmd/downloader/main.go",
+      "why": "Nejvíce commitů (4), klíčová součást Go vrstvy pro stahování dat."
+    }
+  ],
+  "quotes": [
+    "Initial commit: EduRAG bilingual RAG system",
+    "fix wikipedia processing",
+    "fix: wiki parser + dvoufázová architektura parse-all→SQL filter"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'v okně knihy 8 vlastních, 0 cizích', ale v seznamu commitů je vidět merge z externího repozitáře 'lioilsources/EduRAG'?",
+    "Jaký je přesný význam 'isolation init' v commitu 25aac02099? Jde o Docker, DevContainer nebo něco jiného?",
+    "Co přesně opravil commit 'fixes' (1987014513)? Zpráva je velmi obecná."
+  ],
+  "confidence": 0.8,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "e33c5480ee32f820068dd2159b5a293c047cef5f9bf6e20cdb9adeef36f19e45",
+    "created": "2026-12-11T14:43:12Z",
+    "attempts": 1,
+    "in_tokens": 2217,
+    "out_tokens": 1260,
+    "seconds": 37.389489625
+  }
+}

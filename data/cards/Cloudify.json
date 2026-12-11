@@ -1,0 +1,113 @@
+{
+  "repo": "Cloudify",
+  "one_liner": "Cloudify: UseNet archival + share links + Gallerify native gallery binary generator",
+  "kid_liner": "Cloudify",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-05-27",
+    "last": "2026-06-30",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Go",
+    "Flutter",
+    "Docker",
+    "Makefile",
+    "CMake",
+    "Xcode",
+    "Android"
+  ],
+  "beats": [
+    {
+      "date": "2026-05-27",
+      "sha": "f370531795",
+      "what": "Initial Cloudify monorepo — UseNet archival + Gallerify (+10119 −0)",
+      "why_interesting": "Vytvoření monorepo pro UseNet archivaci a generátor galerie Gallerify. Zavedení technologie Go, Flutter, Xcode, Android, CMake, Docker, Makefile a souboru .gitignore. Všechny soubory v podadresáři cloudify-vault byly přidány v tomto commitu, což naznačuje kompletní inicializaci backendové části (Dockerfile, Makefile, main.go, konfigurační soubory, databázové migrace a handlery). Přítomnost souboru Prompts/01-cloudify-gallerify.md naznačuje definici promptů pro generování kódu nebo dokumentace. Všechny commity mají autora Claude v Co-Authored-By, což naznačuje silnou asistenci AI při tvorbě počáteční struktury projektu."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "1baaf1d0a8",
+      "what": "docs: add CLAUDE.md (+65 −0)",
+      "why_interesting": "Přidání dokumentačního souboru CLAUDE.md. Tento soubor slouží pravděpodobně k nastavení kontextu nebo instrukcí pro AI asistenta (Claude) pracujícího s tímto repozitářem. Jde o druhý a poslední commit v repozitáři, který také obsahuje autora Claude v Co-Authored-By."
+    },
+    {
+      "date": "2026-05-27",
+      "sha": "f370531795",
+      "what": "Initial Cloudify monorepo — UseNet archival + Gallerify (+10119 −0)",
+      "why_interesting": "Vytvoření monorepo pro UseNet archivaci a generátor galerie Gallerify. Zavedení technologie Go, Flutter, Xcode, Android, CMake, Docker, Makefile a souboru .gitignore. Všechny soubory v podadresáři cloudify-vault byly přidány v tomto commitu, což naznačuje kompletní inicializaci backendové části (Dockerfile, Makefile, main.go, konfigurační soubory, databázové migrace a handlery). Přítomnost souboru Prompts/01-cloudify-gallerify.md naznačuje definici promptů pro generování kódu nebo dokumentace. Všechny commity mají autora Claude v Co-Authored-By, což naznačuje silnou asistenci AI při tvorbě počáteční struktury projektu."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "1baaf1d0a8",
+      "what": "docs: add CLAUDE.md (+65 −0)",
+      "why_interesting": "Přidání dokumentačního souboru CLAUDE.md. Tento soubor slouží pravděpodobně k nastavení kontextu nebo instrukcí pro AI asistenta (Claude) pracujícího s tímto repozitářem. Jde o druhý a poslední commit v repozitáři, který také obsahuje autora Claude v Co-Authored-By."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Flutter",
+    "Docker",
+    "Makefile",
+    "CMake",
+    "Xcode",
+    "Android"
+  ],
+  "toolkit_used": [
+    "Go",
+    "Flutter",
+    "Docker",
+    "Makefile",
+    "CMake",
+    "Xcode",
+    "Android"
+  ],
+  "toolkit_born": [
+    "Go",
+    "Flutter",
+    "Docker",
+    "Makefile",
+    "CMake",
+    "Xcode",
+    "Android"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Cloudify"
+  },
+  "snippet_candidates": [
+    {
+      "path": "cloudify-vault/cmd/vault/main.go",
+      "why": "Hlavní vstupní bod backendové služby"
+    },
+    {
+      "path": "cloudify-vault/internal/db/migrations/001_init.sql",
+      "why": "Definice struktury databáze"
+    },
+    {
+      "path": "cloudify-vault/Dockerfile",
+      "why": "Definice kontejnerizace aplikace"
+    }
+  ],
+  "quotes": [
+    "Initial Cloudify monorepo — UseNet archival + Gallerify",
+    "docs: add CLAUDE.md"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v repozitáři soubor Prompts/01-cloudify-gallerify.md a co obsahuje?",
+    "Jaký je přesný účel souboru CLAUDE.md a jaké instrukce pro AI asistenta obsahuje?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "04a389d4e09df7a62a5ca4bdb051ba546ae4457fb3dab396a98b31ad04278a0c",
+    "created": "2026-12-11T14:41:14Z",
+    "attempts": 1,
+    "in_tokens": 838,
+    "out_tokens": 1541,
+    "seconds": 47.599258667
+  }
+}

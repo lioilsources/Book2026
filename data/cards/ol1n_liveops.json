@@ -1,0 +1,64 @@
+{
+  "repo": "ol1n_liveops",
+  "one_liner": "LiveOps for ol1n Flutter apps: review prompt, drop calendar, notification policy, settings rows. Sends nothing itself.",
+  "kid_liner": "null",
+  "category": "nástroj",
+  "status": "nápad",
+  "period": {
+    "first": "2026-12-06",
+    "last": "2026-12-06",
+    "active_weeks": 1
+  },
+  "stack": [],
+  "beats": [
+    {
+      "date": "2026-12-06",
+      "sha": "f8739669a4",
+      "what": "Initial commit (2 souborů)",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-12-06",
+      "sha": "f8739669a4",
+      "what": "Vytvoření .gitignore",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-12-06",
+      "sha": "f8739669a4",
+      "what": "Vytvoření LICENSE",
+      "why_interesting": "null"
+    }
+  ],
+  "skills": [],
+  "toolkit_used": [
+    "2026-12-06"
+  ],
+  "toolkit_born": [
+    "2026-12-06"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "null"
+  },
+  "snippet_candidates": [],
+  "quotes": [
+    "Initial commit"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'jazyk: —' a technologie jsou prázdné, když popis zmiňuje Flutter aplikace?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "7c08db9dc085ec77fe04237b3dbce9f7f11df90f75194e0e071b87637d50709b",
+    "created": "2026-12-11T14:49:13Z",
+    "attempts": 1,
+    "in_tokens": 493,
+    "out_tokens": 570,
+    "seconds": 17.337990916
+  }
+}

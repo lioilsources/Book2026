@@ -1,0 +1,99 @@
+{
+  "repo": "Alchymio",
+  "one_liner": "Mobilní hra o chemii pro děti (Fabrika, LAB, Lexikon) ve Flutteru.",
+  "kid_liner": "Mobilní hra o chemii pro děti 8–13 let s třemi částmi: Fabrika, LAB a Lexikon kouzel.",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-28",
+    "last": "2026-12-02",
+    "active_weeks": 3
+  },
+  "stack": [
+    "dart",
+    "flutter",
+    "flame"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-28",
+      "sha": "d2a9b65b79",
+      "what": "M0: chemistry core, content data and validator",
+      "why_interesting": "Založení jádra chemie, dat a validátoru. První commit repozitáře."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "727c474a51",
+      "what": "HANDOFF: record M0 commit",
+      "why_interesting": "Záznam dokončení milníku M0 do dokumentace HANDOFF."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "2c301b1f7d",
+      "what": "M1: LAB first table",
+      "why_interesting": "Implementace prvního herního rozhraní – laboratorního stolu."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "ba02699a17",
+      "what": "Merge pull request #1 from lioilsources/m1-lab",
+      "why_interesting": "Sloučení větve M1 do hlavní vývojové větve."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "a67a3857c4",
+      "what": "M2: Lexikon of spells, journal, notation levels, heating tools",
+      "why_interesting": "Přidání Lexikonu kouzel, deníku a nástrojů pro ohřev."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "a77c94c2b1",
+      "what": "Merge pull request #2 from lioilsources/m2-lexikon",
+      "why_interesting": "Sloučení větve M2 do hlavní vývojové větve."
+    }
+  ],
+  "skills": [
+    "dart",
+    "flutter",
+    "flame"
+  ],
+  "toolkit_used": [
+    "flutter",
+    "flame"
+  ],
+  "toolkit_born": [
+    "2026-11-28"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Hra je plně hratelná od milníku M1 (LAB) a M3 (Fabrika)."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Popis projektu a instrukce pro spuštění."
+    }
+  ],
+  "quotes": [
+    "M0: chemistry core, content data and validator",
+    "M1: LAB first table",
+    "M2: Lexikon of spells, journal, notation levels, heating tools"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl název projektu změněn z ChemoMat na Alchymio pro anglický trh?",
+    "Jaké konkrétní změny plánu jsou obsaženy v souboru CHEMOMAT_DECISIONS_PLAN.md?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "c7d3aa87edce65d7ee4e99a225e62167360969ebbde3493eead58a9c2a184b58",
+    "created": "2026-12-11T14:36:22Z",
+    "attempts": 1,
+    "in_tokens": 5187,
+    "out_tokens": 1045,
+    "seconds": 29.404095875
+  }
+}

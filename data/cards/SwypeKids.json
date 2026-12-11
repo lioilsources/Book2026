@@ -1,0 +1,115 @@
+{
+  "repo": "SwypeKids",
+  "one_liner": "Výuková hra pro děti 5–9 let. Učí písmena a slabiky swyp tahem po klávesnici s emoji.",
+  "kid_liner": "Výuková hra pro děti 5–9 let. Učí písmena a slabiky swyp tahem po klávesnici s emoji.",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-03-12",
+    "last": "2026-12-04",
+    "active_weeks": 42
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Xcode",
+    "Android",
+    "CMake",
+    "GitHub Actions",
+    "fastlane"
+  ],
+  "beats": [
+    {
+      "date": "2026-03-12",
+      "sha": "f6eee81789",
+      "what": "Vytvoření projektu (Flutter, Xcode, Android)",
+      "why_interesting": "Založení repozitáře a nastavení vývojového prostředí pro iOS a Android."
+    },
+    {
+      "date": "2026-03-15",
+      "sha": "f7664c9f35",
+      "what": "Implementace detekce tahu (swype)",
+      "why_interesting": "Klíčová funkce aplikace – řešení problému s zachycením pointeru na Flutteru pomocí `GestureDetector` a `CustomPainter`."
+    },
+    {
+      "date": "2026-04-01",
+      "sha": "b2ef5d906c",
+      "what": "Přidání dokumentace (README, CHANGELOG)",
+      "why_interesting": "Strukturování projektu a popis architektury pro budoucí vývojáře."
+    },
+    {
+      "date": "2026-05-12",
+      "sha": "97bccebb1c",
+      "what": "Multijazyčné slabiky a struktura lekcí",
+      "why_interesting": "Rozšíření podpory pro angličtinu, němčinu, španělštinu, italštinu, francouzštinu a čínštinu."
+    },
+    {
+      "date": "2026-05-12",
+      "sha": "c812d93d05",
+      "what": "Skládání vět a výběr jazyka",
+      "why_interesting": "Zavedení nového herního módu (Sentence Builder) a navigačního menu (hamburger drawer)."
+    },
+    {
+      "date": "2026-05-14",
+      "sha": "037d506875",
+      "what": "Oprava skloňování a přidání japonštiny/portugalštiny",
+      "why_interesting": "Zlepšení jazykové přesnosti v builderu vět a další expanze jazykové podpory."
+    }
+  ],
+  "skills": [
+    "flutter",
+    "dart",
+    "ios",
+    "android",
+    "ci-cd",
+    "localization"
+  ],
+  "toolkit_used": [
+    "GitHub Actions",
+    "fastlane"
+  ],
+  "toolkit_born": [
+    "CLAUDE.md"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Hra je plně funkční, podporuje 12 jazyků, má progresi, zvuky a animace."
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/main.dart",
+      "why": "Entry point aplikace, inicializace persistence, audia a jazyka."
+    },
+    {
+      "path": "lib/widgets/swype_painter.dart",
+      "why": "Implementace vizuální části detekce tahu (svítící čára)."
+    },
+    {
+      "path": "lib/data/keyboard_layout.dart",
+      "why": "Čistý Dart kód pro QWERTY layout a emoji, jádro herní logiky."
+    }
+  ],
+  "quotes": [
+    "real swype behaviour",
+    "Add project documentation: README, CHANGELOG, GALLERY",
+    "Add multilingual syllabaries (EN, DE, ES, IT, FR, ZH) + restructure lessons"
+  ],
+  "related": [],
+  "open_questions": [
+    "Kdo je hlavní autor/komunita za projektem?",
+    "Jaký je obchodní model (freemium, placená aplikace)?",
+    "Proč je datum vytvoření 2026?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "e54b9e45f3368f7fea9b714fe1af1dfb0df8f38fde0a99b0c8ed111370c87aca",
+    "created": "2026-12-11T14:57:32Z",
+    "attempts": 1,
+    "in_tokens": 8432,
+    "out_tokens": 1235,
+    "seconds": 36.663301208
+  }
+}

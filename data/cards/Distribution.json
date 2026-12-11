@@ -1,0 +1,110 @@
+{
+  "repo": "Distribution",
+  "one_liner": "Centralizované CI/CD assets a skripty pro Flutter projekty",
+  "kid_liner": "Distribuce CI/CD nástrojů pro Flutter projekty",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-06-27",
+    "last": "2026-12-03",
+    "active_weeks": 22
+  },
+  "stack": [
+    "Shell",
+    "GitHub Actions",
+    "Bitwarden",
+    "Apple Developer API",
+    "Google Play Console API"
+  ],
+  "beats": [
+    {
+      "date": "2026-06-27",
+      "sha": "50a079de06",
+      "what": "chore: initial commit — CI/CD Distribution tooling (+1851 −0)",
+      "why_interesting": "Založení repozitáře a nástrojů pro CI/CD distribuci."
+    },
+    {
+      "date": "2026-06-28",
+      "sha": "766074a69d",
+      "what": "docs: add DoodlebugsRevival to app overview table (+1 −0)",
+      "why_interesting": "První registrace aplikace do přehledu."
+    },
+    {
+      "date": "2026-06-29",
+      "sha": "a9ed0a160c",
+      "what": "fix(secrets): source iOS p12 from Bitwarden note, validate via OpenSSL 3 (+181 −25)",
+      "why_interesting": "Zásadní oprava načítání iOS certifikátů z Bitwardenu."
+    },
+    {
+      "date": "2026-06-29",
+      "sha": "e8e7495700",
+      "what": "fix(secrets): gh_secret was uploading literal \"-\" instead of stdin value (+78 −1)",
+      "why_interesting": "Oprava kritické chyby v mechanismu ukládání secretů do GitHubu."
+    },
+    {
+      "date": "2026-06-29",
+      "sha": "ff847ef129",
+      "what": "docs: rewrite Krok 4 (iOS signing) + add archive/TestFlight/Firebase traps (+58 −40)",
+      "why_interesting": "Vylepšení dokumentace a přidání varování před častými chybami."
+    },
+    {
+      "date": "2026-06-29",
+      "sha": "c4874440db",
+      "what": "feat(secrets): auto-set Firebase secrets (app id + service account) (+73 −14)",
+      "why_interesting": "Automatizace nastavení Firebase pro vývojáře."
+    }
+  ],
+  "skills": [
+    "shell",
+    "ci-cd",
+    "ios-distribution",
+    "android-distribution",
+    "bitwarden-integration"
+  ],
+  "toolkit_used": [
+    "flutter",
+    "xcode",
+    "bitwarden-cli"
+  ],
+  "toolkit_born": [
+    "scripts/setup-gh-secrets.sh",
+    "scripts/asc-check.py",
+    "scripts/asc-provision.py"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Repozitář slouží jako centrální zdroj pro CI/CD pipeline Flutter aplikací, spravuje klíče a profily."
+  },
+  "snippet_candidates": [
+    {
+      "path": "scripts/setup-gh-secrets.sh",
+      "why": "Hlavní skript pro automatizaci nastavení secretů."
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "Obsahuje přehled aplikací a instrukce pro AI asistenta."
+    }
+  ],
+  "quotes": [
+    "chore: initial commit — CI/CD Distribution tooling",
+    "fix(secrets): source iOS p12 from Bitwarden note, validate via OpenSSL 3",
+    "feat(secrets): auto-set Firebase secrets (app id + service account)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'v okně knihy 36 vlastních', ale v detailu commitů je vidět i merge PR (např. #3, #5, #8, #9)? Jsou tyto merge commity započítány do počtu 36?",
+    "Kdo je autorem původního 'initial commitu' 50a079de06? V metadata je zmínka '32 commity s Claude v Co-Authored-By', ale první commit má jen jednoho autora."
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "d9eb59eea0b04ee4dec1c4e9ecef6ea2cdd8d45bc1d64687254c7cb59a07b083",
+    "created": "2026-12-11T14:42:18Z",
+    "attempts": 1,
+    "in_tokens": 4202,
+    "out_tokens": 1294,
+    "seconds": 39.98407925
+  }
+}

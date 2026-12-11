@@ -1,0 +1,123 @@
+{
+  "repo": "PspData",
+  "one_liner": "Průzkum otevřených dat Poslanecké sněmovny s AI asistencí",
+  "kid_liner": "PspData",
+  "category": "infra",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Go",
+    "Python",
+    "SQLite",
+    "Claude AI"
+  ],
+  "beats": [
+    {
+      "date": "2026-12-07",
+      "sha": "6800cfa105",
+      "what": "R0–R1: polite fetcher, robots, data page and schema extraction (16 souborů)",
+      "why_interesting": "První commit repozitáře, zavádí základní infrastrukturu pro stahování dat a extrakci schématu. Implementace 'polite fetcheru' (slušného HTTP klienta) naznačuje důraz na etiku stahování dat (respektování robots.txt, throttling). Spolupráce s Claude (Co-Authored-By) je patrná hned od začátku, což naznačuje AI-assisted development workflow od prvního dne.\n\nOtázka: Jaký byl konkrétní důvod pro volbu architektury 'polite fetcheru' s takto přísnými limity (1 req/s, 3 pokusy) v porovnání s běžnými praktikami pro scrapování veřejných dat?\n\nOtázka: Proč bylo rozhodnuto o tak těsné integraci AI asistenta (Claude) do procesu od prvního commitu a jak to ovlivnilo strukturu kódu v `internal/fetch` a `internal/schema`?"
+    },
+    {
+      "date": "2026-12-07",
+      "sha": "e98840b853",
+      "what": "R0b–R2: Pravdomer snapshot, ZIP download, UNL inventory and SQLite load (10 souborů)",
+      "why_interesting": "Rozšíření o zpracování specifických formátů (UNL dekodér) a integraci s SQLite pro lokální ukládání dat. Zmínka 'Pravdomer snapshot' a 'ZIP download' ukazuje na snahu o vytvoření lokálního mirroru dat pro ověřování výroků. Opět silná stopa spolupráce s AI.\n\nOtázka: Jaký je technický důvod pro použití formátu UNL (cp1250, escape sekvence) a jaké specifické problémy s kódováním nebo strukturou dat Poslanecké sněmovny tento dekodér řeší?\n\nOtázka: Proč bylo zvoleno SQLite jako cílové úložiště pro 'UNL inventory' a 'ZIP download' místo jiných formátů (např. JSON Lines nebo Parquet), které by mohly být vhodnější pro další ML zpracování?"
+    },
+    {
+      "date": "2026-12-07",
+      "sha": "5a2d0707a4",
+      "what": "R3–R5, R8, R7 prep: links/counts, steno parser, audio index + AudioPSP sample, corpora, microtest scripts (28 souborů)",
+      "why_interesting": "Velký commit zahrnující parser stenozáznamů, práci s audio daty (AudioPSP vzorek) a přípravu ML mikrotestů. Zahrnutí 'steno parseru' a 'audio index' ukazuje na komplexní multimodální přístup (text + zvuk). Zmínka 'AudioPSP 24.01 (CC0, LINDAT)' v README naznačuje použití externích licenčně volných dat pro trénink nebo validaci.\n\nOtázka: Jak parser stenozáznamů (`internal/steno`) zpracovává neúplné nebo chybné záznamy z PS a jaké jsou hlavní výzvy při převodu stenografických záznamů na čitelný text pro ML modely?\n\nOtázka: Proč bylo rozhodnuto použít externí dataset 'AudioPSP 24.01 (CC0, LINDAT)' pro audio vzorek místo stahování přímo z PSP.cz, a jak to ovlivňuje validitu výsledků ML modelů?"
+    },
+    {
+      "date": "2026-12-07",
+      "sha": "04c7961756",
+      "what": "R6, handoff generator, README and CLAUDE.md, draft handoff prose (17 souborů)",
+      "why_interesting": "Vytvoření dokumentace (README, CLAUDE.md) a nástroje pro 'handoff' (předání výsledků). Zmínka 'handoff generator' a 'draft handoff prose' naznačuje automatizaci procesu dokumentace výsledků průzkumu. Tento commit slouží jako most mezi technickou implementací a prezentací výsledků.\n\nOtázka: Jaký je přesný formát a struktura 'handoff' dokumentu (`PSP_RECON_HANDOFF.md`) a jaké klíčové informace musí obsahovat pro úspěšné předání výsledků dalšímu týmu nebo modelu?\n\nOtázka: Proč bylo rozhodnuto o vytvoření samostatného 'handoff generatoru' místo generování dokumentace přímo v kódu nebo ručně, a jaké výhody tento automatizovaný přístup přináší?"
+    },
+    {
+      "date": "2026-12-07",
+      "sha": "6e4a600601",
+      "what": "R7a–R7c results, final heads, assembled PSP_RECON_HANDOFF.md (16 souborů)",
+      "why_interesting": "Sestavení finálního výstupu průzkumu (`PSP_RECON_HANDOFF.md`) a zahrnutí výsledků ML mikrotestů (R7a–R7c). Tento commit uzavírá fázi 'průzkumu' a připravuje data pro další fáze vývoje. Zmínka 'final heads' naznačuje kontrolu stavu repozitáře.\n\nOtázka: Jaké konkrétní výsledky ML mikrotestů (R7a–R7c) byly zahrnuty do finálního 'handoff' dokumentu a jaké metriky byly použity k vyhodnocení úspěšnosti modelů?\n\nOtázka: Jaký byl proces 'assembling' finálního dokumentu a jaké byly hlavní výzvy při integraci výsledků z různých zdrojů (data, ML testy, manuální rešerše) do jednoho konzistentního dokumentu?"
+    },
+    {
+      "date": "2026-12-07",
+      "sha": "2e69d2d338",
+      "what": "Handoff: record repo commit (2 souborů)",
+      "why_interesting": "Záznam commitu repozitáře do 'handoff' dokumentu. Tento commit slouží jako finální potvrzení stavu kódu a dat, které jsou základem pro předání výsledků. Je to technický krok zajišťující reprodukovatelnost.\n\nOtázka: Jaký je přesný mechanismus 'record repo commit' a jak je zajištěno, že SHA commitu v dokumentu odpovídá skutečnému stavu kódu v době předání?\n\nOtázka: Proč bylo rozhodnuto o explicitním záznamu SHA commitu do dokumentace a jak to pomáhá při pozdější validaci nebo reprodukcii výsledků?"
+    }
+  ],
+  "skills": [
+    "Go",
+    "Python",
+    "ML",
+    "Data Scraping",
+    "Audio Processing",
+    "AI-Assisted Development"
+  ],
+  "toolkit_used": [
+    "uv",
+    "pip",
+    "go build"
+  ],
+  "toolkit_born": [
+    "psp",
+    "ml/run_microtests.sh"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "PspData"
+  },
+  "snippet_candidates": [
+    {
+      "path": "internal/fetch/fetch.go",
+      "why": "Implementace 'polite fetcheru' s důrazem na etiku stahování dat."
+    },
+    {
+      "path": "internal/steno/steno.go",
+      "why": "Parser stenozáznamů, klíčový pro zpracování textových dat z PS."
+    },
+    {
+      "path": "ml/run_microtests.sh",
+      "why": "Skript pro spouštění ML mikrotestů, ukazuje integraci Pythonu a Go."
+    }
+  ],
+  "quotes": [
+    "R0–R1: polite fetcher, robots, data page and schema extraction",
+    "R0b–R2: Pravdomer snapshot, ZIP download, UNL inventory and SQLite load",
+    "R3–R5, R8, R7 prep: links/counts, steno parser, audio index + AudioPSP sample, corpora, microtest scripts"
+  ],
+  "related": [],
+  "open_questions": [
+    "Jaký byl konkrétní důvod pro volbu architektury 'polite fetcheru' s takto přísnými limity (1 req/s, 3 pokusy) v porovnání s běžnými praktikami pro scrapování veřejných dat?",
+    "Proč bylo rozhodnuto o tak těsné integraci AI asistenta (Claude) do procesu od prvního commitu a jak to ovlivnilo strukturu kódu v `internal/fetch` a `internal/schema`?",
+    "Jaký je technický důvod pro použití formátu UNL (cp1250, escape sekvence) a jaké specifické problémy s kódováním nebo strukturou dat Poslanecké sněmovny tento dekodér řeší?",
+    "Proč bylo zvoleno SQLite jako cílové úložiště pro 'UNL inventory' a 'ZIP download' místo jiných formátů (např. JSON Lines nebo Parquet), které by mohly být vhodnější pro další ML zpracování?",
+    "Jak parser stenozáznamů (`internal/steno`) zpracovává neúplné nebo chybné záznamy z PS a jaké jsou hlavní výzvy při převodu stenografických záznamů na čitelný text pro ML modely?",
+    "Proč bylo rozhodnuto použít externí dataset 'AudioPSP 24.01 (CC0, LINDAT)' pro audio vzorek místo stahování přímo z PSP.cz, a jak to ovlivňuje validitu výsledků ML modelů?",
+    "Jaký je přesný formát a struktura 'handoff' dokumentu (`PSP_RECON_HANDOFF.md`) a jaké klíčové informace musí obsahovat pro úspěšné předání výsledků dalšímu týmu nebo modelu?",
+    "Proč bylo rozhodnuto o vytvoření samostatného 'handoff generatoru' místo generování dokumentace přímo v kódu nebo ručně, a jaké výhody tento automatizovaný přístup přináší?",
+    "Jaké konkrétní výsledky ML mikrotestů (R7a–R7c) byly zahrnuty do finálního 'handoff' dokumentu a jaké metriky byly použity k vyhodnocení úspěšnosti modelů?",
+    "Jaký byl proces 'assembling' finálního dokumentu a jaké byly hlavní výzvy při integraci výsledků z různých zdrojů (data, ML testy, manuální rešerše) do jednoho konzistentního dokumentu?",
+    "Jaký je přesný mechanismus 'record repo commit' a jak je zajištěno, že SHA commitu v dokumentu odpovídá skutečnému stavu kódu v době předání?",
+    "Proč bylo rozhodnuto o explicitním záznamu SHA commitu do dokumentace a jak to pomáhá při pozdější validaci nebo reprodukcii výsledků?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "3c08a83893ac666083498e4bdb050a299362a817702ec7fe9b5cc587514c10e9",
+    "created": "2026-12-11T14:55:18Z",
+    "attempts": 1,
+    "in_tokens": 2107,
+    "out_tokens": 2975,
+    "seconds": 88.07273325
+  }
+}

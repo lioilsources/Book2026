@@ -1,0 +1,121 @@
+{
+  "repo": "Astro",
+  "one_liner": "Offline mobilní aplikace pro výpočet nativního horoskopu a tranzitů s českými výklady, postavená na Flutteru a Dartu.",
+  "kid_liner": "Offline astrologická appka (Flutter iOS/Android): horoskop, tranzity a český výklad",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-19",
+    "last": "2026-11-24",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Dart",
+    "Flutter",
+    "Xcode",
+    "Android SDK",
+    "GitHub Actions",
+    "fastlane"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-19",
+      "sha": "d92630876f",
+      "what": "chore: bootstrap repo with conventions, plan and prototype",
+      "why_interesting": "Založení repozitáře, definice konvencí a prototypu. První commit celého projektu."
+    },
+    {
+      "date": "2026-11-19",
+      "sha": "92f7118943",
+      "what": "feat(core): astro_core engine — time, ephemeris, 9 house systems, aspects, dignities",
+      "why_interesting": "Implementace výpočetního jádra. Klíčová funkčnost pro offline výpočet horoskopu, tranzitů a 9 systémů domů."
+    },
+    {
+      "date": "2026-11-19",
+      "sha": "4ab0cc7657",
+      "what": "feat(content): content schema, validator, generator and 20 pilot texts",
+      "why_interesting": "Založení struktury pro textové výklady. Vytvoření validátoru a generátoru obsahu s prvními pilotními texty."
+    },
+    {
+      "date": "2026-11-19",
+      "sha": "9ff2dbbb9d",
+      "what": "feat(core): transit engine — stays in orb, exact passes, stations, phases, strength, house ingresses, daily tension",
+      "why_interesting": "Rozšíření jádra o engine pro tranzity. Zahrnuje detekci přesných průchodů, stanicí a fází."
+    },
+    {
+      "date": "2026-11-19",
+      "sha": "280f68ed23",
+      "what": "refactor(content): share content model and chart-to-key mapping via astro_core; add glossary",
+      "why_interesting": "Refaktorizace pro sdílení modelu obsahu mezi jádrem a aplikací. Přidání slovníčku."
+    },
+    {
+      "date": "2026-11-19",
+      "sha": "37a7d3ebe2",
+      "what": "feat(app): Flutter app — profiles, chart tabs, wheel, transits views, queries, filter, PDF export",
+      "why_interesting": "Vytvoření hlavní mobilní aplikace. Implementace klíčových obrazovek (profil, graf, tranzity) a exportu do PDF."
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Flutter",
+    "iOS/Android Development",
+    "Astrology Algorithms",
+    "Content Generation/Validation"
+  ],
+  "toolkit_used": [
+    "Python (requirements)",
+    "GeoNames",
+    "VSOP87B",
+    "JPL DE440",
+    "Swiss Ephemeris"
+  ],
+  "toolkit_born": [
+    "Flutter",
+    "Dart",
+    "Xcode",
+    "Android",
+    "GitHub Actions",
+    "fastlane"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Offline výpočet horoskopu a tranzitů"
+  },
+  "snippet_candidates": [
+    {
+      "path": "packages/astro_core/lib/astro_core.dart",
+      "why": "Hlavní rozhraní výpočetního jádra, nejvíce commitů (11)."
+    },
+    {
+      "path": "app/lib/l10n/app_cs.arb",
+      "why": "Soubor s největším počtem commitů (13), klíčový pro lokalizaci do češtiny."
+    },
+    {
+      "path": "tools/content/lib/prompt.dart",
+      "why": "Nástroj pro generování textových výkladů, 12 commitů."
+    }
+  ],
+  "quotes": [
+    "chore: bootstrap repo with conventions, plan and prototype",
+    "feat(core): astro_core engine — time, ephemeris, 9 house systems, aspects, dignities",
+    "feat(content): content schema, validator, generator and 20 pilot texts"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'vlastních 74', ale v seznamu commitů je vidět pouze 27 vybraných z 72 za týden W47 a 2 za W48? Chybí detailní rozbor zbylých commitů?",
+    "Kdo je autorem 'CLAUDE.md' a jaký je jeho přesný účel v kontextu vývoje?",
+    "Jaký je konkrétní důvod pro použití 'Xcode-27 runner' v CI/CD?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "3e15e837a41773e494049185757f9ce68061789211cc6146847207bb4de45b6c",
+    "created": "2026-12-11T14:37:13Z",
+    "attempts": 1,
+    "in_tokens": 3046,
+    "out_tokens": 1443,
+    "seconds": 42.83443025
+  }
+}

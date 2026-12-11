@@ -1,0 +1,109 @@
+{
+  "repo": "DoggioWars",
+  "one_liner": "Samostatná hra pro Luanti: letecké souboje na plovoucích ostrovech s akrobacii a závody.",
+  "kid_liner": "DoggioWars",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-03-18",
+    "last": "2026-11-23",
+    "active_weeks": 12
+  },
+  "stack": [
+    "Lua",
+    "Luanti (Minetest)",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-03-18",
+      "sha": "dfbbfca5ef",
+      "what": "Initial commit: AeroWars Phase 1 — aerial island sandbox",
+      "why_interesting": "Založení repozitáře a začátek vývoje hry (původně pod názvem AeroWars). Implementace základního leteckého sandboxu na ostrovech."
+    },
+    {
+      "date": "2026-03-27",
+      "sha": "b25760b722",
+      "what": "Phase 2: Weapons, damage system, and respawn",
+      "why_interesting": "Rozšíření herních mechanik o bojový systém, poškození a respawn hráče."
+    },
+    {
+      "date": "2026-03-29",
+      "sha": "9fa666926a",
+      "what": "Add roll axis: LMB=left, RMB=right, auto-levels on release",
+      "why_interesting": "Implementace osy náklonu (roll) pro letadlo s automatickým vyrovnáním po uvolnění ovládání."
+    },
+    {
+      "date": "2026-07-15",
+      "sha": "33fb89c49d",
+      "what": "Phase A: Player IS the ship — always-flying first person, no boarding",
+      "why_interesting": "Zásadní změna perspektivy a ovládání: hráč je přímo letadlem, bez možnosti vystupovat. Přechod na první osobu."
+    },
+    {
+      "date": "2026-07-15",
+      "sha": "1704da6692",
+      "what": "Phase B: HUD + trick system with boost meter and style score",
+      "why_interesting": "Přidání uživatelského rozhraní (HUD), systému akrobatických kousků (tricků), ukazatele boostu a skóre za styl."
+    },
+    {
+      "date": "2026-07-15",
+      "sha": "7351bb44d2",
+      "what": "Phase C: Greyhound race — golden rabbit AI, spline routes, carved tunnels",
+      "why_interesting": "Implementace závodní minihry s umělou inteligencí zlatého králíka, spline trasami a vytesanými tunely."
+    }
+  ],
+  "skills": [
+    "Lua",
+    "Game Development",
+    "Luanti/Minetest Modding",
+    "Git"
+  ],
+  "toolkit_used": [
+    "Git",
+    "Lua",
+    "Luanti"
+  ],
+  "toolkit_born": [
+    "GitHub Actions"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Hra je plně hratelná jako samostatný titul pro Luanti (Minetest)."
+  },
+  "snippet_candidates": [
+    {
+      "path": "vehicle.lua",
+      "why": "Soubor s největším počtem commitů (17), pravděpodobně obsahuje jádro ovládání letadla/ponorky."
+    },
+    {
+      "path": "mapgen.lua",
+      "why": "Klíčový soubor pro generování světa s 12 biomy a plovoucími ostrovy."
+    },
+    {
+      "path": "tricks.lua",
+      "why": "Implementace specifické herní mechaniky – akrobatických kousků."
+    }
+  ],
+  "quotes": [
+    "Initial commit: AeroWars Phase 1 — aerial island sandbox",
+    "Phase 2: Weapons, damage system, and respawn",
+    "Add roll axis: LMB=left, RMB=right, auto-levels on release"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl název projektu změněn z 'AeroWars' na 'DoggioWars'?",
+    "Jaké konkrétní 'tricks' (akrobatické kousky) jsou ve hře implementovány?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "071836437722c101dfdf4058da5878522ecae6ba8317ba5f87b275621eaa57af",
+    "created": "2026-12-11T14:42:35Z",
+    "attempts": 1,
+    "in_tokens": 5136,
+    "out_tokens": 1261,
+    "seconds": 38.04580375
+  }
+}

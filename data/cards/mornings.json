@@ -1,0 +1,74 @@
+{
+  "repo": "mornings",
+  "one_liner": "Repozitář obsahující ranní pohledy z let 2015-2016 s technickým přesměrováním pro GitHub Pages.",
+  "kid_liner": "mornings",
+  "category": "web",
+  "status": "prototyp",
+  "period": {
+    "first": "2020-12-30",
+    "last": "2026-04-14",
+    "active_weeks": 2
+  },
+  "stack": [
+    "HTML"
+  ],
+  "beats": [
+    {
+      "date": "2020-12-30",
+      "sha": "160b1601ec",
+      "what": "Vytvoření repozitáře s ranními pohledy z let 2015-2016.",
+      "why_interesting": "První commit, který inicializoval projekt. Z podkladů není jasné, zda šlo o ruční upload nebo automatizovaný import dat z roku 2015-2016. Je zajímavé, že samotné fotky jsou z roku 2015, ale repozitář vznikl až v roce 2020."
+    },
+    {
+      "date": "2026-04-14",
+      "sha": "e6ce29dd1f",
+      "what": "Přidání souboru index.html pro přesměrování na GitHub Pages.",
+      "why_interesting": "Poslední commit v repozitáři, který slouží k technickému zajištění správného fungování webové prezentace na GitHub Pages. Tento commit byl vytvořen s pomocí AI asistenta (Claude v Co-Authored-By)."
+    },
+    {
+      "date": "2020-12-30",
+      "sha": "160b1601ec",
+      "what": "Vytvoření repozitáře s ranními pohledy z let 2015-2016.",
+      "why_interesting": "První commit, který inicializoval projekt. Z podkladů není jasné, zda šlo o ruční upload nebo automatizovaný import dat z roku 2015-2016. Je zajímavé, že samotné fotky jsou z roku 2015, ale repozitář vznikl až v roce 2020."
+    }
+  ],
+  "skills": [
+    "HTML",
+    "Git"
+  ],
+  "toolkit_used": [
+    "Claude"
+  ],
+  "toolkit_born": [],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Repozitář slouží k prezentaci fotek z minulosti na webu."
+  },
+  "snippet_candidates": [
+    {
+      "path": "index.html",
+      "why": "Klíčový soubor pro fungování webu na GitHub Pages."
+    }
+  ],
+  "quotes": [
+    "Add index.html redirect for GitHub Pages"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč vznikl repozitář v roce 2020, když data pocházejí z let 2015-2016?",
+    "Jaký byl důvod pro přidání přesměrování v roce 2026?",
+    "Byly fotky importovány hromadně nebo jednotlivě?"
+  ],
+  "confidence": 0.8,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "c1ee1cd168cc1d8ba4084233363e847377d0d5175298831a222b1ab2e8d2ba3a",
+    "created": "2026-12-11T14:48:20Z",
+    "attempts": 1,
+    "in_tokens": 854,
+    "out_tokens": 925,
+    "seconds": 25.991792
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "repo": "HandWrittenStickers",
+  "one_liner": "Aplikace pro převod ručně psaných poznámek na digitální samolepky pomocí Flutteru a Go CLI.",
+  "kid_liner": "HandWrittenStickers",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-02-07",
+    "last": "2026-11-23",
+    "active_weeks": 12
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Xcode",
+    "Android",
+    "CMake"
+  ],
+  "beats": [
+    {
+      "date": "2026-02-07",
+      "sha": "e0fe9fd606",
+      "what": "Vytvoření repozitáře a počáteční nastavení mobilní aplikace.",
+      "why_interesting": "Založení projektu s ambicí na hybridní architekturu (Flutter + Go)."
+    },
+    {
+      "date": "2026-02-07",
+      "sha": "739b6cbf00",
+      "what": "Oprava matice šablon pro extrakci glyphů.",
+      "why_interesting": "Klíčová funkčnost pro převod ručního písma na digitální prvky."
+    },
+    {
+      "date": "2026-02-08",
+      "sha": "fb8d6d5124",
+      "what": "Přidání ručně psané matice 'Laurinka'.",
+      "why_interesting": "Zavedení originálního, ručně naskenovaného fontu jako základní sady."
+    },
+    {
+      "date": "2026-02-08",
+      "sha": "754554cae6",
+      "what": "Obecné opravy kódu.",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-02-09",
+      "sha": "9e25aad04b",
+      "what": "Oprava sestavení pro Android.",
+      "why_interesting": "null"
+    },
+    {
+      "date": "2026-02-09",
+      "sha": "4cd03ad4d0",
+      "what": "Oprava sestavení pro iOS.",
+      "why_interesting": "null"
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Xcode",
+    "Android",
+    "CMake",
+    "GitHub Actions"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Go",
+    "Xcode",
+    "Android",
+    "CMake"
+  ],
+  "toolkit_born": [
+    "2026-02-07"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "handwritten_stickers/lib/services/image_exporter.dart",
+      "why": "Soubor s nejvyšším počtem commitů (12), kritický pro export samolepek."
+    },
+    {
+      "path": "handwritten_stickers/lib/screens/canvas_editor_screen.dart",
+      "why": "Hlavní editor s 15 commity, úzce spjatý s UX."
+    }
+  ],
+  "quotes": [
+    "initial mobile vibe",
+    "Add font-based glyph sheets with baseline metrics and a sheet selector",
+    "Bundle every Czech-capable script and display font as a glyph sheet"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v popisu uvedeno 'popis: —'?",
+    "Jaký je přesný rozsah '4 dalších releasů' zmíněných v metadatech?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "c6d9c792ed70938099450a976c16b8a611f0e9befd0829c3597cb1a26bb6b1ae",
+    "created": "2026-12-11T14:45:32Z",
+    "attempts": 1,
+    "in_tokens": 9382,
+    "out_tokens": 1078,
+    "seconds": 30.760703125
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "repo": "FineTuneGallery",
+  "one_liner": "Rating platforma a LoRA fine-tune pipeline pro Ol1nLLM Image Studio s podporou kontroly kvality, taxonomie a automatizovaného tréninku.",
+  "kid_liner": "FineTuneGallery",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-07-19",
+    "last": "2026-12-10",
+    "active_weeks": 22
+  },
+  "stack": [
+    "Go",
+    "Svelte",
+    "Vite",
+    "Docker",
+    "SQLite",
+    "Cloudflare"
+  ],
+  "beats": [
+    {
+      "date": "2026-07-19",
+      "sha": "9718026749",
+      "what": "FINETUNE gallery v1 — rating platform + kohya LoRA pipeline for Ol1nLLM (+6887 −0)",
+      "why_interesting": "První commit, založení repozitáře a základní architektura (rating platforma + LoRA pipeline). Vytvoření 6887 řádků kódu najednou naznačuje počáteční generování nebo import kompletního základu."
+    },
+    {
+      "date": "2026-07-19",
+      "sha": "7f2dcf1a8a",
+      "what": "infra: dedicated finetune-nas Cloudflare tunnel in compose + provisioned Access app (+48 −16)",
+      "why_interesting": "Okamžité nasazení infrastruktury pro bezpečný přístup (Cloudflare Tunnel + Access) v rámci prvního týdne. Ukazuje na důraz na security by design od začátku."
+    },
+    {
+      "date": "2026-07-19",
+      "sha": "e3986c205c",
+      "what": "fix: golang:1.26-alpine builder — go mod tidy raised go directive to 1.25 (modernc deps), 1.24 image with GOTOOLCHAIN=local refused it (+1 −1)",
+      "why_interesting": "Rychlá reakce na verzní nesrovnalosti závislostí (Go 1.25 vs 1.24) v rámci build chainu. Typický problém s moderními toolchainy a CGO-free závislostmi."
+    },
+    {
+      "date": "2026-08-26",
+      "sha": "1d19cde044",
+      "what": "feat: styl, síla LoRA a mazání session — co galerie zahazovala (+549 −35)",
+      "why_interesting": "Doplnění chybějících funkcí pro správu stylů a session, které původní implementace neobsahovala. Zvýšení funkčnosti galerie o kritické parametry tréninku."
+    },
+    {
+      "date": "2026-09-03",
+      "sha": "e3ddbe78ce",
+      "what": "fix: detail obrázku padal na 500 — Scan zaostal za SELECTem o tři sloupce (+62 −1)",
+      "why_interesting": "Fix kritické chyby (500 Internal Server Error) způsobené nesouladem mezi SQL dotazem a strukturou dat (Scan). Ukazuje na iterativní vývoj databázové vrstvy."
+    },
+    {
+      "date": "2026-09-07",
+      "sha": "8dde2b5f3f",
+      "what": "feat: eval harness — matice, která umí přiznat, kolik toho neví (+1378 −97)",
+      "why_interesting": "Zavedení pokročilého evaluačního frameworku, který nejen hodnotí, ale i kvantifikuje nejistotu („kolik toho neví“). Velký objem změn naznačuje komplexní novou subsystém."
+    }
+  ],
+  "skills": [
+    "Go",
+    "SvelteKit",
+    "Docker",
+    "SQLite",
+    "Cloudflare Tunnel",
+    "Machine Learning Ops (LoRA training)"
+  ],
+  "toolkit_used": [
+    "Go",
+    "Node.js",
+    "Python",
+    "SvelteKit",
+    "Vite",
+    "Docker",
+    "Docker Compose",
+    "Makefile"
+  ],
+  "toolkit_born": [
+    "2026-07-19"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Repozitář obsahuje Go backend, Svelte frontend a nástroje pro trénink SDXL LoRA modelů."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje kompletní popis architektury, deploy instrukce a strukturu dat."
+    },
+    {
+      "path": "server/gallery.go",
+      "why": "Nejvíce commitů (13), pravděpodobně jádro aplikační logiky galerie."
+    },
+    {
+      "path": "docker-compose.yml",
+      "why": "Definuje orchestraci služeb (NAS, SPARK, Cloudflare)."
+    }
+  ],
+  "quotes": [
+    "FINETUNE gallery v1 — rating platform + kohya LoRA pipeline for Ol1nLLM",
+    "infra: dedicated finetune-nas Cloudflare tunnel in compose + provisioned Access app",
+    "fix: golang:1.26-alpine builder — go mod tidy raised go directive to 1.25 (modernc deps), 1.24 image with GOTOOLCHAIN=local refused it"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl zvolen Go 1.24 jako základní verze, když závislosti vyžadovaly 1.25?",
+    "Jaký je přesný mechanismus deduplikace obrázků na NAS (content-addressed) a jak ovlivňuje výkon ingestu?",
+    "Jaké jsou konkrétní limity Cloudflare Access politik pro tuto aplikaci?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "7a31c854f487a8cc58d12adc7c7dea3c719a7181b689a407c3a3e390b717af75",
+    "created": "2026-12-11T14:44:01Z",
+    "attempts": 1,
+    "in_tokens": 5418,
+    "out_tokens": 1591,
+    "seconds": 48.909398375
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "repo": "Kitchen",
+  "one_liner": "Klidná koordinace kuchyně a placu: hlas na předávce, fronta, ETA pro obsluhu. On-prem, česky.",
+  "kid_liner": "Předávka",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-18",
+    "last": "2026-11-28",
+    "active_weeks": 7
+  },
+  "stack": [
+    "Go",
+    "Flutter",
+    "SQLite",
+    "WebSocket",
+    "Snapcast",
+    "Piper TTS"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-18",
+      "sha": "84461b5ba2",
+      "what": "Vytvoření repozitáře, struktury projektu, dokumentace a základní kostry serveru s displeji. Implementace prvních tří spikeů (TTS, ESC/POS proxy, displeje).",
+      "why_interesting": "Založení projektu a rychlé ověření klíčových technických rizik (latence TTS, parser tiskáren, rozhraní displejů) v rámci prvního týdne vývoje."
+    },
+    {
+      "date": "2026-10-18",
+      "sha": "2dea5a9310",
+      "what": "Implementace simulace provozu s časem a hláškami.",
+      "why_interesting": "Klíčové pro testování logiky fronty a eskalace bez fyzického hardwaru."
+    },
+    {
+      "date": "2026-10-18",
+      "sha": "0329d26435",
+      "what": "Přidání simulátoru pro snímky obrazovky a synchronizace času v Flutter aplikaci.",
+      "why_interesting": "Umožnilo vizualizaci stavu aplikace pro dokumentaci a prezentaci."
+    },
+    {
+      "date": "2026-10-21",
+      "sha": "b0d07a9151",
+      "what": "Implementace 'Dětské restaurace' jako herního módu.",
+      "why_interesting": "Vytvoření jednoduchého, vizuálně atraktivního demo módu pro domácí testování a zábavu, využívající stejnou infrastrukturu."
+    },
+    {
+      "date": "2026-10-21",
+      "sha": "eb8102ba1b",
+      "what": "Nastavení CI/CD pipeline pro vydávání aplikace na Android a macOS.",
+      "why_interesting": "Automatizace procesu buildování a vydávání mobilní aplikace."
+    },
+    {
+      "date": "2026-10-21",
+      "sha": "81b77c41ca",
+      "what": "Změna Bundle ID na com.ol1n.predavka_display.",
+      "why_interesting": "Standardní úprava identifikátoru aplikace pro vydání."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Flutter",
+    "SQLite",
+    "WebSocket",
+    "TTS (Piper/Snapcast)",
+    "CI/CD (GitHub Actions, Fastlane)"
+  ],
+  "toolkit_used": [
+    "GitHub Actions",
+    "Fastlane",
+    "Makefile",
+    "Flutter CLI"
+  ],
+  "toolkit_born": [
+    "make run",
+    "make bon",
+    "make sim"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "make run"
+  },
+  "snippet_candidates": [
+    {
+      "path": "docs/PLAN.md",
+      "why": "Obsahuje detailní plán projektu, architekturu a rozhodnutí."
+    },
+    {
+      "path": "README.md",
+      "why": "Popisuje funkčnost, rychlý start a komponenty."
+    }
+  ],
+  "quotes": [
+    "Předávka: server, displeje a spiky 1–3",
+    "Scénáře provozu se simulovaným časem, čas hlášek z hodin enginu",
+    "Scenario server for screenshots, server time in Flutter clock, floor display on phones"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč bylo v pozdějších fázích (listopad) nutné přidávat podporu pro iOS a řešit přístup k LAN přes cleartext HTTP/WS?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "cdfcc79e4ecda316194f144ee7cecfa47ed210ae1e2a5fe40b67ee641024a45a",
+    "created": "2026-12-11T14:46:39Z",
+    "attempts": 1,
+    "in_tokens": 5070,
+    "out_tokens": 1213,
+    "seconds": 35.627860792
+  }
+}

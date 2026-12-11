@@ -1,0 +1,105 @@
+{
+  "repo": "storyteller-content",
+  "one_liner": "Repozitář pro stahovatelné balíčky pohádek aplikace StoryTeller s manifestem na GitHub Pages.",
+  "kid_liner": "storyteller-content",
+  "category": "obsah",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-04",
+    "last": "2026-12-10",
+    "active_weeks": 11
+  },
+  "stack": [
+    "json",
+    "html"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-04",
+      "sha": "09a93cd28c",
+      "what": "Kostra: manifest pro GitHub Pages (3 souborů)",
+      "why_interesting": "Vytvoření kostry repozitáře a prvního manifestu pro publikování na GitHub Pages."
+    },
+    {
+      "date": "2026-10-05",
+      "sha": "b7cf007adf",
+      "what": "manifest: 2026-10-05 (1 souborů)",
+      "why_interesting": "Aktualizace manifestu v den vydání prvních balíčků."
+    },
+    {
+      "date": "2026-10-05",
+      "sha": "5d0b2cd428",
+      "what": "manifest: 2026-10-05 (1 souborů)",
+      "why_interesting": "Další aktualizace manifestu v den vydání balíčků."
+    },
+    {
+      "date": "2026-10-05",
+      "sha": "bd64306530",
+      "what": "manifest: 2026-10-05 (1 souborů)",
+      "why_interesting": "Další aktualizace manifestu v den vydání balíčků."
+    },
+    {
+      "date": "2026-10-07",
+      "sha": "0ac23117b4",
+      "what": "manifest: 2026-10-07 (1 souborů)",
+      "why_interesting": "Ranná aktualizace manifestu po vydání balíčků."
+    },
+    {
+      "date": "2026-10-11",
+      "sha": "b749c30a7e",
+      "what": "manifest: 2026-10-11 (1 souborů)",
+      "why_interesting": "Aktualizace manifestu."
+    }
+  ],
+  "skills": [
+    "git",
+    "github-pages",
+    "json"
+  ],
+  "toolkit_used": [
+    "git",
+    "github-releases"
+  ],
+  "toolkit_born": [
+    "github-pages",
+    "zip"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Repozitář slouží k publikování obsahu, ne k vývoji logiky aplikace."
+  },
+  "snippet_candidates": [
+    {
+      "path": "docs/manifest.json",
+      "why": "Hlavní soubor katalogu balíčků."
+    },
+    {
+      "path": "README.md",
+      "why": "Popis účelu repozitáře a struktury."
+    }
+  ],
+  "quotes": [
+    "Kostra: manifest pro GitHub Pages",
+    "Add privacy and support pages for App Store",
+    "Pohádkomat: politika soukromí s anonymními statistikami (#2)"
+  ],
+  "related": [
+    "storyteller"
+  ],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'jazyk: —'?",
+    "Kdo jsou autoři commitů s Claude v Co-Authored-By?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "03a0caa83b6d2cb06d03c2cada312d9bfeab0aa99756b344ddc8643ca0de133c",
+    "created": "2026-12-11T14:58:44Z",
+    "attempts": 2,
+    "in_tokens": 3696,
+    "out_tokens": 4063,
+    "seconds": 117.397672583
+  }
+}

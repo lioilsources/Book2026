@@ -1,0 +1,96 @@
+{
+  "repo": "DotNetComfyStudio",
+  "one_liner": "Iterativní generace obrázků přes ComfyUI v C# s podporou Claude.",
+  "kid_liner": "DotNetComfyStudio",
+  "category": "web",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-06-07",
+    "last": "2026-06-30",
+    "active_weeks": 2
+  },
+  "stack": [
+    "C#",
+    "ComfyUI",
+    "Claude"
+  ],
+  "beats": [
+    {
+      "date": "2026-06-07",
+      "sha": "0567fe640a",
+      "what": "Initial commit: ComfyStudio — iterative ComfyUI image generator (+388 −0)",
+      "why_interesting": "První commit inicializující projekt s popisem iterativní generace obrázků přes ComfyUI. Zvýrazňuje klíčovou funkci: generování 4 variant a jejich následné vylepšování promptu. Vytvořeno 2026-06-07, poslední push 2026-06-30, celkem 2 commity, 2 vlastní, 0 cizích, 0 botů. Commity s Claude v Co-Authored-By: 2. Jazyk: C#. Technologie: CLAUDE.md (první výskyt 2026-06-30). Milníky: nejrušnější dny 2026-06-07 (1), 2026-06-30 (1). Vlastní commity po týdnech: 2026-W23 — 1 commitů (2026-06-07 0567fe640a Initial commit: ComfyStudio — iterative ComfyUI image generator (+388 −0)), 2026-W27 — 1 commitů (2026-06-30 d342b1194b docs: add CLAUDE.md (+43 −0)). Soubory s největším pohybem: .gitignore (1), CLAUDE.md (1), ComfyClient.cs (1), ComfyStudio.csproj (1), Program.cs (1), Session.cs (1), workflows/flux_dev.json (1)."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "d342b1194b",
+      "what": "docs: add CLAUDE.md (+43 −0)",
+      "why_interesting": "Druhý commit přidávající dokumentační soubor CLAUDE.md. První výskyt technologie CLAUDE.md je 2026-06-30. Celkový počet commitů: 2, vlastní: 2, cizí: 0, boti: 0. Commity s Claude v Co-Authored-By: 2. Jazyk: C#. Vytvořeno: 2026-06-07, poslední push: 2026-06-30. Milníky: nejrušnější dny 2026-06-07 (1), 2026-06-30 (1). Vlastní commity po týdnech: 2026-W23 — 1 commitů (2026-06-07 0567fe640a Initial commit: ComfyStudio — iterative ComfyUI image generator (+388 −0)), 2026-W27 — 1 commitů (2026-06-30 d342b1194b docs: add CLAUDE.md (+43 −0)). Soubory s největším pohybem: .gitignore (1), CLAUDE.md (1), ComfyClient.cs (1), ComfyStudio.csproj (1), Program.cs (1), Session.cs (1), workflows/flux_dev.json (1)."
+    },
+    {
+      "date": "2026-06-07",
+      "sha": "0567fe640a",
+      "what": "Initial commit: ComfyStudio — iterative ComfyUI image generator (+388 −0)",
+      "why_interesting": "První commit inicializující projekt s popisem iterativní generace obrázků přes ComfyUI. Zvýrazňuje klíčovou funkci: generování 4 variant a jejich následné vylepšování promptu. Vytvořeno 2026-06-07, poslední push 2026-06-30, celkem 2 commity, 2 vlastní, 0 cizích, 0 botů. Commity s Claude v Co-Authored-By: 2. Jazyk: C#. Technologie: CLAUDE.md (první výskyt 2026-06-30). Milníky: nejrušnější dny 2026-06-07 (1), 2026-06-30 (1). Vlastní commity po týdnech: 2026-W23 — 1 commitů (2026-06-07 0567fe640a Initial commit: ComfyStudio — iterative ComfyUI image generator (+388 −0)), 2026-W27 — 1 commitů (2026-06-30 d342b1194b docs: add CLAUDE.md (+43 −0)). Soubory s největším pohybem: .gitignore (1), CLAUDE.md (1), ComfyClient.cs (1), ComfyStudio.csproj (1), Program.cs (1), Session.cs (1), workflows/flux_dev.json (1)."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "d342b1194b",
+      "what": "docs: add CLAUDE.md (+43 −0)",
+      "why_interesting": "Druhý commit přidávající dokumentační soubor CLAUDE.md. První výskyt technologie CLAUDE.md je 2026-06-30. Celkový počet commitů: 2, vlastní: 2, cizí: 0, boti: 0. Commity s Claude v Co-Authored-By: 2. Jazyk: C#. Vytvořeno: 2026-06-07, poslední push: 2026-06-30. Milníky: nejrušnější dny 2026-06-07 (1), 2026-06-30 (1). Vlastní commity po týdnech: 2026-W23 — 1 commitů (2026-06-07 0567fe640a Initial commit: ComfyStudio — iterative ComfyUI image generator (+388 −0)), 2026-W27 — 1 commitů (2026-06-30 d342b1194b docs: add CLAUDE.md (+43 −0)). Soubory s největším pohybem: .gitignore (1), CLAUDE.md (1), ComfyClient.cs (1), ComfyStudio.csproj (1), Program.cs (1), Session.cs (1), workflows/flux_dev.json (1)."
+    }
+  ],
+  "skills": [
+    "C#",
+    "ComfyUI",
+    "Claude"
+  ],
+  "toolkit_used": [
+    "CLAUDE.md"
+  ],
+  "toolkit_born": [
+    "CLAUDE.md"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Iterativní generace obrázků přes ComfyUI v C# s podporou Claude."
+  },
+  "snippet_candidates": [
+    {
+      "path": "ComfyClient.cs",
+      "why": "Pravděpodobně obsahuje hlavní logiku komunikace s ComfyUI API."
+    },
+    {
+      "path": "Program.cs",
+      "why": "Entry point aplikace, pravděpodobně orchestrace iterativního procesu."
+    },
+    {
+      "path": "Session.cs",
+      "why": "Pravděpodobně spravuje stav aktuální generace obrázků."
+    }
+  ],
+  "quotes": [
+    "Initial commit: ComfyStudio — iterative ComfyUI image generator",
+    "docs: add CLAUDE.md"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v popisu zmíněno 'generate 4 variants, pick one, refine prompt, repeat', ale v commit zprávách není detailní popis této logiky?",
+    "Jaký je přesný účel souboru workflows/flux_dev.json?",
+    "Proč jsou všechny soubory zmíněny s počtem commitů 1, i když je celkem 2 commity?",
+    "Co znamená 'Commity s Claude v Co-Authored-By: 2' v kontextu pouze 2 commitů?",
+    "Proč je jazyk uveden jako C#, ale technologie zahrnuje CLAUDE.md?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "3b210d19a0e0ef41d71467b17bb0431971fb5e3bb0404a57e1114babeb6176f5",
+    "created": "2026-12-11T14:43:37Z",
+    "attempts": 1,
+    "in_tokens": 611,
+    "out_tokens": 2310,
+    "seconds": 70.23427775
+  }
+}

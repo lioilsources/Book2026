@@ -1,0 +1,113 @@
+{
+  "repo": "AukrofySimulation",
+  "one_liner": "Simulátor aukcí v Go s LLM-řízenými agenty pro testování formátů před nasazením na živý provoz.",
+  "kid_liner": "AukrofySimulation",
+  "category": "nástroj",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-05-27",
+    "last": "2026-11-17",
+    "active_weeks": 25
+  },
+  "stack": [
+    "Go",
+    "Docker",
+    "Docker Compose",
+    "GitHub Actions",
+    "Makefile",
+    "SQLite",
+    "SSE"
+  ],
+  "beats": [
+    {
+      "date": "2026-05-27",
+      "sha": "956e3e0829",
+      "what": "Vytvoření plánu simulace",
+      "why_interesting": "Založení projektu a definice architektury."
+    },
+    {
+      "date": "2026-05-27",
+      "sha": "b92034fd80",
+      "what": "Přidání plánu od Kimi",
+      "why_interesting": "Rozšíření plánovacích podkladů o alternativní model."
+    },
+    {
+      "date": "2026-05-27",
+      "sha": "4ce8d0fe18",
+      "what": "Recenze plánu",
+      "why_interesting": "Kritická analýza a úprava návrhu před implementací."
+    },
+    {
+      "date": "2026-05-27",
+      "sha": "e7fd0f4a6d",
+      "what": "Implementace aukční simulační platformy (Go)",
+      "why_interesting": "Založení hlavního kódu projektu."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "40b3d29b25",
+      "what": "Dokumentace CLAUDE.md",
+      "why_interesting": "Zavedení standardů vývoje pro AI asistenta."
+    },
+    {
+      "date": "2026-07-22",
+      "sha": "931de9c130",
+      "what": "Oprava startup bugu, persistence přes restart a deployment balíček",
+      "why_interesting": "Klíčová stabilizace jádra a připravenost pro nasazení."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Docker",
+    "GitHub Actions",
+    "LLM Integration",
+    "System Design"
+  ],
+  "toolkit_used": [
+    "2026-05-27",
+    "2026-06-30",
+    "2026-07-22",
+    "2026-08-28",
+    "2026-09-30",
+    "2026-11-17"
+  ],
+  "toolkit_born": [
+    "2026-05-27"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Projekt je funkční prototyp, nikoliv hotový produkt."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje kompletní popis funkcionality, architektury a investor pitch."
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "Obsahuje vývojářské detaily a konvence pro AI asistenta."
+    }
+  ],
+  "quotes": [
+    "plans",
+    "add kimi plan",
+    "review plan"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'vlastních 13', ale v seznamu commitů je vidět pouze 6 unikátních SHA pro vlastní vývoj (zbylé jsou merge)?",
+    "Kde je detailní popis 'modelu emocí' zmíněného v README?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "fc6974e5fa85fbf2b850b4af0a798fdac6d7f5608822dd3b6aff4b9d2a83081b",
+    "created": "2026-12-11T14:37:22Z",
+    "attempts": 1,
+    "in_tokens": 2929,
+    "out_tokens": 1132,
+    "seconds": 34.103507708
+  }
+}

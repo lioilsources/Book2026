@@ -1,0 +1,98 @@
+{
+  "repo": "pico8-hollow-vibe",
+  "one_liner": "Rychlý vývoj PICO-8 plošinovky formou vibe-coding session s dětmi a automatizovaným nasazováním na retro handheldy.",
+  "kid_liner": "Vibe-coding PICO-8 plošinovka inspirovaná Hollow Knight/Dead Cells — postavená s dětmi na 2h session",
+  "category": "hra",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-08-14",
+    "last": "2026-11-17",
+    "active_weeks": 2
+  },
+  "stack": [
+    "lua",
+    "pico-8"
+  ],
+  "beats": [
+    {
+      "date": "2026-08-14",
+      "sha": "0463dc49dc",
+      "what": "Initial scaffold: vibe-coding session plan, handheld sync pipeline",
+      "why_interesting": "Založení repozitáře a nastavení infrastruktury pro specifický workflow (vibe-coding s dětmi a synchronizace na handheldy). Ukazuje unikátní propojení vývoje s fyzickým hardwarem a sociálním aspektem (děti)."
+    },
+    {
+      "date": "2026-08-14",
+      "sha": "ac7e4ab132",
+      "what": "docs: add Session 2 plan (bosses, weapons, music) + backlog",
+      "why_interesting": "Rychlé iterativní plánování obsahu hry (bossi, zbraně, hudba) přímo v dokumentaci, což odpovídá principu 'nápad -\u003e kód -\u003e hraní'. Backlog je řízen zpětnou vazbou od hráčů (dětí)."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "b704feb271",
+      "what": "chore(conventions): add settings, gitignore block, CLAUDE.md, placeholder handheld IPs",
+      "why_interesting": "Doplnění technických konvencí a nástrojů pro AI asistenta (CLAUDE.md) a nastavení IP adres pro handheldy, což naznačuje automatizaci nasazování buildů na cílová zařízení."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "e214f1bc16",
+      "what": "Merge pull request #1 from lioilsources/chore/conventions",
+      "why_interesting": "Sloučení změn konvencí, pravděpodobně zahrnujících i spolupráci s AI (podle metadata 1 commit s Claude v Co-Authored-By). Uzavření fáze nastavení infrastruktury."
+    }
+  ],
+  "skills": [
+    "lua",
+    "pico-8",
+    "game-dev",
+    "collaborative-coding"
+  ],
+  "toolkit_used": [
+    "git",
+    "pico-8",
+    "claude-code"
+  ],
+  "toolkit_born": [
+    "pico-8",
+    "claude-code"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Hra je plně hratelná v rámci PICO-8 emulátoru, buildy jsou cíleny na fyzické handheldy."
+  },
+  "snippet_candidates": [
+    {
+      "path": "ninja.p8",
+      "why": "Hlavní herní soubor (cart), který se živě vyvíjí."
+    },
+    {
+      "path": "scripts/push_to_carts.sh",
+      "why": "Skript pro hromadné nasazování na handheldy, ukazuje unikátní workflow."
+    },
+    {
+      "path": "docs/session-plan.md",
+      "why": "Dokumentace plánů a backlogu řízeného zpětnou vazbou od hráčů."
+    }
+  ],
+  "quotes": [
+    "Initial scaffold: vibe-coding session plan, handheld sync pipeline",
+    "docs: add Session 2 plan (bosses, weapons, music) + backlog",
+    "chore(conventions): add settings, gitignore block, CLAUDE.md, placeholder handheld IPs"
+  ],
+  "related": [],
+  "open_questions": [
+    "Jaké konkrétní mechaniky nebo bossy byly implementovány v rámci 'Session 2' plánovaných v commitu ac7e4ab132?",
+    "Jak probíhá technická integrace mezi AI asistentem (Claude) a fyzickým nasazováním na handheldy (push_to_carts.sh)?",
+    "Byly v průběhu vývoje implementovány plánované funkce jako dash nebo útok, nebo zůstaly pouze v plánech?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "9b60388001fbbd49d2e3c1ec8788e7a25a740102edfdcb848bf97fe812ddbd3a",
+    "created": "2026-12-11T14:53:04Z",
+    "attempts": 1,
+    "in_tokens": 1281,
+    "out_tokens": 1265,
+    "seconds": 36.86449325
+  }
+}

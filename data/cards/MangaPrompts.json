@@ -1,0 +1,122 @@
+{
+  "repo": "MangaPrompts",
+  "one_liner": "Flutter LEGO Prompt Builder for AI Image Generation (xAI/Grok)",
+  "kid_liner": "MangaPrompts",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-02-22",
+    "last": "2026-11-22",
+    "active_weeks": 47
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Python",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-02-22",
+      "sha": "f719b83313",
+      "what": "Initial commit: MangaPrompts Flutter app",
+      "why_interesting": "Založení repozitáře a aplikace. Změna: +9899 −0."
+    },
+    {
+      "date": "2026-04-01",
+      "sha": "20c3d5263f",
+      "what": "Add project documentation: README, CHANGELOG, GALLERY",
+      "why_interesting": "Dokumentace projektu. Změna: +77 −6."
+    },
+    {
+      "date": "2026-06-03",
+      "sha": "af7ba2051e",
+      "what": "WIP prompts are colliding",
+      "why_interesting": "Identifikace problému s kolizemi promptů. Změna: +1399 −288."
+    },
+    {
+      "date": "2026-06-03",
+      "sha": "d34ab06e89",
+      "what": "Redesign prompt builder around orthogonal axes to stop FLUX collisions",
+      "why_interesting": "Architektonická změna pro vyřešení kolizí. Změna: +1002 −578."
+    },
+    {
+      "date": "2026-06-08",
+      "sha": "f15fd44b04",
+      "what": "ponny backend",
+      "why_interesting": "Přidání backendu. Změna: +663 −0."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "580501e173",
+      "what": "docs: add CLAUDE.md",
+      "why_interesting": "Přidání dokumentace pro Claude. Změna: +45 −0."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Dart",
+    "Python",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Dart",
+    "Riverpod",
+    "Freezed",
+    "json_annotation",
+    "image_picker",
+    "shared_preferences",
+    "Python",
+    "Docker",
+    "Docker Compose",
+    "GitHub Actions",
+    "CMake",
+    "Xcode",
+    "Android"
+  ],
+  "toolkit_born": [
+    "Flutter",
+    "Python",
+    "Docker",
+    "GitHub Actions"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Flutter LEGO Prompt Builder for AI Image Generation (xAI/Grok)"
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/ui/screens/home_screen.dart",
+      "why": "Nejvíce commitů (12) v UI kódu."
+    },
+    {
+      "path": "tgbot/app.py",
+      "why": "Nejvíce commitů (14) v backendu Telegram botu."
+    }
+  ],
+  "quotes": [
+    "Initial commit: MangaPrompts Flutter app",
+    "Add project documentation: README, CHANGELOG, GALLERY",
+    "WIP prompts are colliding"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je jazyk uveden jako Python, ale technologie zahrnují Flutter/Dart?",
+    "Co přesně znamená 'ponny backend' v kontextu aplikace?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "638eda7bafaf71ac2781128dcf3b464aad9ddb414db88fe5db915d70bf6bebbb",
+    "created": "2026-12-11T14:47:20Z",
+    "attempts": 1,
+    "in_tokens": 5521,
+    "out_tokens": 1166,
+    "seconds": 33.043730833
+  }
+}

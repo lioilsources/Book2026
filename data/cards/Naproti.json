@@ -1,0 +1,129 @@
+{
+  "repo": "Naproti",
+  "one_liner": "Offline Flutter hry pro dva u jednoho stolu: telefon leží mezi hráči, každý vidí svůj pohled.",
+  "kid_liner": "Položíš telefon na stůl, sednete si naproti sobě a hrajete spolu hry se zvířátky.",
+  "category": "hra",
+  "status": "hratelné",
+  "period": {
+    "first": "2026-11-30",
+    "last": "2026-12-08",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Go",
+    "Android",
+    "Xcode projekt",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-30",
+      "sha": "27cf4fab9c",
+      "what": "Vznikla kostra: stůl pro dvě sedadla, houpačka, Dáma a Galerie.",
+      "why_interesting": "Základ hlavního principu: dva hráči naproti sobě u jednoho zařízení a deska nakloněná k hráči na tahu."
+    },
+    {
+      "date": "2026-12-01",
+      "sha": "2765dcced5",
+      "what": "Přibyla pipeline pro vydávání na TestFlight a Android.",
+      "why_interesting": "Vydávací pipeline vznikla už druhý den projektu."
+    },
+    {
+      "date": "2026-12-01",
+      "sha": "ffba7bf13d",
+      "what": "Přibylo Pexeso se specifikací a vektory a knihovna card_kit s živými obrázky ze skinu.",
+      "why_interesting": "Karty leží na nakloněném stole a jejich obrázky dodává skin."
+    },
+    {
+      "date": "2026-12-04",
+      "sha": "85ff754f4c",
+      "what": "Základ průvodců: pět průvodců, komentáře a férový handicap.",
+      "why_interesting": "Podle plánu mají zvířecí průvodci hru naučit, během partie radit a appka má jít ovládat bez čtení."
+    },
+    {
+      "date": "2026-12-07",
+      "sha": "ee9554099d",
+      "what": "Do appky byl přibalen balíček grafiky pěti průvodců.",
+      "why_interesting": ""
+    },
+    {
+      "date": "2026-12-07",
+      "sha": "bf69c9ecf4",
+      "what": "Začaly se vynucovat limity velikosti balíčků a paměti světů.",
+      "why_interesting": "Deset světů s vlastní grafikou se musí vejít do stanovených rozpočtů."
+    }
+  ],
+  "skills": [
+    "vývoj her ve Flutteru",
+    "návrh stolu a ovládání pro dva hráče",
+    "tvorba nástrojů v Go",
+    "pipeline pro balíčky grafiky",
+    "správa paměťových a velikostních rozpočtů",
+    "automatizace vydávání"
+  ],
+  "toolkit_used": [
+    "Claude",
+    "CLAUDE.md",
+    "plány v Markdownu",
+    "GitHub Actions",
+    "fastlane",
+    "pravidla, PRNG a fyzika převzaté z GTT"
+  ],
+  "toolkit_born": [
+    "tools/naproti (Go nástroj pro generování, validaci, kontrolu a balení grafiky)",
+    "table_kit",
+    "figure_kit",
+    "skin_kit",
+    "card_kit"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": null
+  },
+  "snippet_candidates": [
+    {
+      "path": "packages/table_kit",
+      "why": "Stůl pro dva hráče, tedy ústřední princip projektu."
+    },
+    {
+      "path": "tools/naproti",
+      "why": "Vlastní Go nástroj pro generování, validaci a převzetí kódu z GTT."
+    },
+    {
+      "path": "content/tuning.yaml",
+      "why": "Často upravovaný soubor s laděním (61 commitů)."
+    }
+  ],
+  "quotes": [
+    "M0 Kostra: two-seat table, seesaw, Dama, Gallery",
+    "M5 foundation: five guides, comments, fair-play handicap",
+    "Enforce pack size and world memory budgets (M6-S12)"
+  ],
+  "related": [
+    "lioilsources/GTT",
+    "lioilsources/Naproti-content"
+  ],
+  "open_questions": [
+    "Proč projekt vznikl a pro koho konkrétně?",
+    "Kolik z plánovaných 50 her je ve verzi v0.9.0 skutečně hratelných?",
+    "Dostala se některá verze k testerům přes TestFlight nebo Google Play? Existuje odkaz na hraní nebo video?",
+    "Jak dopadly kontroly na zařízení a schválení u M6-A1, A4 a A5?",
+    "Co se během vývoje nepovedlo nebo muselo předělat? Z vybraných commitů to dostatečně neplyne.",
+    "README popisuje stav M0, commity už M6. Má se README aktualizovat?"
+  ],
+  "confidence": 0.8,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "b39b3464dc523a0df61158f69068b83e4d453a319c69c3f90a112b4da35d264c",
+    "created": "2026-12-11T14:50:05Z",
+    "attempts": 3,
+    "in_tokens": 18976,
+    "out_tokens": 5323,
+    "seconds": 98.961697166,
+    "escalated_to": "sonnet"
+  }
+}

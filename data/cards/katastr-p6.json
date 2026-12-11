@@ -1,0 +1,98 @@
+{
+  "repo": "katastr-p6",
+  "one_liner": "Implementace projektu katastr-p6 v Go a Flutteru s integrací CUZK API a mapovým zobrazením",
+  "kid_liner": "katastr-p6",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-02-14",
+    "last": "2026-02-14",
+    "active_weeks": 1
+  },
+  "stack": [
+    "Go",
+    "Flutter",
+    "Docker",
+    "CMake"
+  ],
+  "beats": [
+    {
+      "date": "2026-02-14",
+      "sha": "e8df75fa4f",
+      "what": "feat: Phase 1 – project infrastructure (Go backend + Flutter app)",
+      "why_interesting": "Iniciální nastavení infrastruktury projektu zahrnující backend v Go a aplikaci ve Flutteru. Změna ovlivnila 27 souborů, což naznačuje komplexní počáteční strukturu repozitáře."
+    },
+    {
+      "date": "2026-02-14",
+      "sha": "619984014f",
+      "what": "docs: add Phase 1 implementation plan",
+      "why_interesting": "Přidání dokumentace s plánem implementace pro první fázi. Změna se týkala pouze 1 souboru."
+    },
+    {
+      "date": "2026-02-14",
+      "sha": "8c7763e472",
+      "what": "feat: Phase 2 – CUZK REST API client, models, handlers, coord transform",
+      "why_interesting": "Implementace klienta pro REST API úřadu (CUZK), včetně modelů dat, handlerů a transformace souřadnic. Změna ovlivnila 17 souborů."
+    },
+    {
+      "date": "2026-02-14",
+      "sha": "3b35b26449",
+      "what": "feat: Phase 3 – map display (WMTS overlay, GPS, tap-to-identify)",
+      "why_interesting": "Realizace zobrazení mapy s podporou WMTS overlay, GPS a funkce identifikace po klepnutí. Jedná se o největší změnu v repozitáři s 129 upravenými soubory."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Flutter",
+    "REST API",
+    "Map Services"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Go",
+    "Xcode",
+    "Android",
+    "CMake"
+  ],
+  "toolkit_born": [
+    "Docker",
+    "Docker Compose",
+    "Makefile"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Projekt zahrnuje backend, mobilní aplikaci a mapové služby."
+  },
+  "snippet_candidates": [
+    {
+      "path": "backend/cmd/server/main.go",
+      "why": "Hlavní vstupní bod backendu v Go."
+    },
+    {
+      "path": "app/lib/services/api_client.dart",
+      "why": "Implementace klienta pro komunikaci s CUZK API ve Flutteru."
+    }
+  ],
+  "quotes": [
+    "feat: Phase 1 – project infrastructure (Go backend + Flutter app)",
+    "docs: add Phase 1 implementation plan",
+    "feat: Phase 2 – CUZK REST API client, models, handlers, coord transform"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč jsou všechny commity provedeny ve stejný den (2026-02-14) a jsou označeny jako autorství s Claude?",
+    "Jaký je kontext technologie Flutter a Xcode, pokud je hlavní jazyk Go?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "77f68e2386b81fa120523afbad7293ba454144d04fa32e909ea082e8f5a26763",
+    "created": "2026-12-11T14:46:05Z",
+    "attempts": 1,
+    "in_tokens": 901,
+    "out_tokens": 1080,
+    "seconds": 33.30451975
+  }
+}

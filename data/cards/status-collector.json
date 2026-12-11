@@ -1,0 +1,109 @@
+{
+  "repo": "status-collector",
+  "one_liner": "Status page pro llm.ol1n.com monitorující dostupnost endpointů a metriky ComfyUI/strojů.",
+  "kid_liner": "status-collector",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-05-20",
+    "last": "2026-11-17",
+    "active_weeks": 20
+  },
+  "stack": [
+    "Go",
+    "SQLite",
+    "GitHub Pages",
+    "node_exporter",
+    "systemd"
+  ],
+  "beats": [
+    {
+      "date": "2026-05-20",
+      "sha": "6003742883",
+      "what": "init: ol1n-status — status page pro llm.ol1n.com",
+      "why_interesting": "Založení repozitáře a první funkční kód."
+    },
+    {
+      "date": "2026-06-30",
+      "sha": "f285d459a6",
+      "what": "docs: add CLAUDE.md",
+      "why_interesting": "Přidání kontextu pro AI asistenty."
+    },
+    {
+      "date": "2026-07-03",
+      "sha": "528559d2b8",
+      "what": "feat(checker): add ComfyUI/Sonarr/Radarr endpoints and per-endpoint headers",
+      "why_interesting": "Rozšíření monitorovaných služeb o specifické API endpointy."
+    },
+    {
+      "date": "2026-08-26",
+      "sha": "708ac7ab7a",
+      "what": "feat: host the page on GitHub Pages, add ComfyUI metrics",
+      "why_interesting": "Změna hostingu frontendu na GitHub Pages a přidání metrik ComfyUI."
+    },
+    {
+      "date": "2026-08-26",
+      "sha": "40d364d7ae",
+      "what": "feat: machine metrics for the NAS and any node_exporter host",
+      "why_interesting": "Implementace sběru metrik pro NAS a vzdálené stroje přes node_exporter."
+    },
+    {
+      "date": "2026-08-26",
+      "sha": "c78498c0d2",
+      "what": "feat(deploy): ship prebuilt binaries so the NAS needs no toolchain",
+      "why_interesting": "Zjednodušení nasazení na NASu pomocí předkompilovaných binárek."
+    }
+  ],
+  "skills": [
+    "go",
+    "systemd",
+    "sqlite",
+    "github-actions",
+    "node-exporter"
+  ],
+  "toolkit_used": [
+    "Go",
+    "SQLite",
+    "GitHub Actions",
+    "Makefile",
+    "node_exporter"
+  ],
+  "toolkit_born": [
+    "2026-05-20"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Go binary, systemd, SQLite, GitHub Pages"
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje architekturu a seznam monitorovaných endpointů."
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "Obsahuje instrukce pro AI asistenty."
+    }
+  ],
+  "quotes": [
+    "init: ol1n-status — status page pro llm.ol1n.com",
+    "docs: add CLAUDE.md",
+    "feat(checker): add ComfyUI/Sonarr/Radarr endpoints and per-endpoint headers"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'poslední push: 2026-12-11', ale v commitech je poslední datum 2026-11-17?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "762be954d8ea1e14a34a8de599cba5c7f52b4ae8e03aa812f45ba89d8417da89",
+    "created": "2026-12-11T14:56:47Z",
+    "attempts": 1,
+    "in_tokens": 3702,
+    "out_tokens": 1101,
+    "seconds": 32.638330375
+  }
+}

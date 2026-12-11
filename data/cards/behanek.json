@@ -1,0 +1,118 @@
+{
+  "repo": "behanek",
+  "one_liner": "Minimalistická běžecká Flutter appka s lokálním záznamem, mapami a pacerem proti vlastní formě, bez serveru.",
+  "kid_liner": "behánek",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-28",
+    "last": "2026-11-30",
+    "active_weeks": 6
+  },
+  "stack": [
+    "flutter",
+    "dart",
+    "drift",
+    "geolocator",
+    "github_actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-28",
+      "sha": "f02e568772",
+      "what": "Vytvoření projektu Běhánek: záznam běhu, historie, detail, pacer, GPX import/export",
+      "why_interesting": "Založení repozitáře a implementace jádrových funkcí (core logic) v jednom commitu."
+    },
+    {
+      "date": "2026-10-28",
+      "sha": "fb6800acbf",
+      "what": "Oprava widget testu: líný přístup k IAP, úklid drift streamů",
+      "why_interesting": "První oprava testů a správy zdrojů (streamy) hned po založení projektu."
+    },
+    {
+      "date": "2026-10-28",
+      "sha": "a67a8ed5d4",
+      "what": "Nastavení distribuce přes GitHub Actions a generátor ikony aplikace",
+      "why_interesting": "Rychlé nastavení CI/CD pipeline pro vydávání aplikací."
+    },
+    {
+      "date": "2026-10-28",
+      "sha": "61dd8478f6",
+      "what": "Výměna ikony aplikace na verzi bota_v4",
+      "why_interesting": "Úprava vizuální identity aplikace."
+    },
+    {
+      "date": "2026-10-28",
+      "sha": "c5936a1c20",
+      "what": "Generování screenshotů pro olin.now z widgetů appky; doplnění atribuce mapy",
+      "why_interesting": "Příprava marketingových materiálů a dodržení licenčních podmínek mapových podkladů."
+    },
+    {
+      "date": "2026-10-29",
+      "sha": "d32a035ba1",
+      "what": "iOS: nastavení ITSAppUsesNonExemptEncryption = false",
+      "why_interesting": "Administrativní úprava pro vydání na App Store (prohlášení o šifrování)."
+    }
+  ],
+  "skills": [
+    "flutter",
+    "dart",
+    "sqlite",
+    "git",
+    "github_actions",
+    "ios_development",
+    "android_development",
+    "localization"
+  ],
+  "toolkit_used": [
+    "flutter",
+    "dart",
+    "geolocator",
+    "mapbox"
+  ],
+  "toolkit_born": [
+    "github_actions",
+    "drift"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Aplikace je plně funkční pro záznam běhu, historii a export GPX. Chybí fyzické testování na zařízení (GPS na pozadí, audio ducking)."
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/core/db.dart",
+      "why": "Obsahuje definici lokální databáze pro běhy a body."
+    },
+    {
+      "path": "lib/pacer/form_model.dart",
+      "why": "Implementuje klíčovou funkci pacera (výpočet formy)."
+    },
+    {
+      "path": "lib/gps/run_tracker.dart",
+      "why": "Řídí živý záznam běhu a auto-pauzu."
+    }
+  ],
+  "quotes": [
+    "Běhánek: záznam běhu, historie, detail, pacer, GPX import/export",
+    "Opravit widget test: líný přístup k IAP, úklid drift streamů",
+    "Distribuce přes GitHub Actions a generátor ikony aplikace"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byla zvolena architektura s lokální SQLite databází (drift) místo jiné technologie?",
+    "Jaké konkrétní algoritmy jsou použity pro výpočet 'formy' v pacera?",
+    "Proč bylo rozhodnuto nepoužívat push notifikace ani sociální funkce?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "eaef0babe35a30418063fbe794e6a51d25178b58cb3e3884256fb68bdb40e958",
+    "created": "2026-12-11T14:38:30Z",
+    "attempts": 1,
+    "in_tokens": 4675,
+    "out_tokens": 1269,
+    "seconds": 34.876324916
+  }
+}

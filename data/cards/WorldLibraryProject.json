@@ -1,0 +1,115 @@
+{
+  "repo": "WorldLibraryProject",
+  "one_liner": "Pipeline pro stahování filozofického datasetu a RAG chatbot",
+  "kid_liner": "WorldLibraryProject",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-04-13",
+    "last": "2026-12-10",
+    "active_weeks": 42
+  },
+  "stack": [
+    "Go",
+    "Python",
+    "Docker Compose",
+    "PostgreSQL",
+    "ChromaDB",
+    "LiteLLM"
+  ],
+  "beats": [
+    {
+      "date": "2026-04-13",
+      "sha": "879d48da89",
+      "what": "Initial commit: download pipeline pro filozofický dataset",
+      "why_interesting": "Založení projektu a definice základní struktury stahovacího pipeline pro multijazyčný korpus."
+    },
+    {
+      "date": "2026-07-27",
+      "sha": "9a89cbb1f2",
+      "what": "Přidat RAG chatbot pipeline (M2 ingest → JODA Chroma → SPARK vLLM)",
+      "why_interesting": "Zásadní architektuurní změna: přidání vrstvy RAG chatbotu s rozložením na tři stroje (M2, JODA, SPARK)."
+    },
+    {
+      "date": "2026-08-02",
+      "sha": "63ce16deb3",
+      "what": "fix(korpus): čínská díla — skutečné texty místo ctext.org HTML",
+      "why_interesting": "Oprava kvality dat: nahrazení HTML extrakce za skutečné texty čínských děl."
+    },
+    {
+      "date": "2026-08-29",
+      "sha": "cbc6d2bcc8",
+      "what": "feat(rag): 2. vlna — Postgres na JODA, registr děl, kapitoly, Perseus",
+      "why_interesting": "Migrace úložiště z ChromaDB na Postgres pro lepší správu metadat a strukturálních dat."
+    },
+    {
+      "date": "2026-08-31",
+      "sha": "59be043216",
+      "what": "fix(rag): obohacení se resumuje prefixem verze, ne sha1() v Postgresu",
+      "why_interesting": "Oprava kritické chyby v logice resumování obohacování dat v databázi."
+    },
+    {
+      "date": "2026-09-12",
+      "sha": "fb869ecb5f",
+      "what": "deploy: Chroma knihovny na SPARKu (fáze A1 přesunu z JODY)",
+      "why_interesting": "Infrastrukturní přesun: migrace ChromaDB z JODY na SPARK pro centralizaci."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Python",
+    "Docker",
+    "PostgreSQL",
+    "RAG",
+    "LLM Ops"
+  ],
+  "toolkit_used": [
+    "Go",
+    "Python",
+    "Docker",
+    "PostgreSQL",
+    "ChromaDB",
+    "LiteLLM",
+    "aria2c"
+  ],
+  "toolkit_born": [
+    "2026-04-13",
+    "2026-07-27"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Projekt kombinuje stahování textů s pokročilým RAG systémem na specifickém hardwaru."
+  },
+  "snippet_candidates": [
+    {
+      "path": "rag/server.py",
+      "why": "Nejvíce commitů (36), jádro RAG logiky."
+    },
+    {
+      "path": "deploy/spark/rag-schedule.sh",
+      "why": "Klíčový orchestrátor nasazení na SPARKu (21 commitů)."
+    }
+  ],
+  "quotes": [
+    "Initial commit: download pipeline pro filozofický dataset",
+    "Přidat RAG chatbot pipeline (M2 ingest → JODA Chroma → SPARK vLLM)",
+    "fix(korpus): čínská díla — skutečné texty místo ctext.org HTML"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl vybrán konkrétní hardware (Mac Mini M2, DGX Spark) pro jednotlivé komponenty?",
+    "Jaké jsou přesné náklady na provoz infrastruktury (JODA, SPARK, NAS)?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "8a788df71f4ee4fe587f79725a403cd31e4beca482a73ccf19d81f12fecff098",
+    "created": "2026-12-11T15:00:55Z",
+    "attempts": 1,
+    "in_tokens": 9571,
+    "out_tokens": 1280,
+    "seconds": 36.949552917
+  }
+}

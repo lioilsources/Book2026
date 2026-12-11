@@ -1,0 +1,96 @@
+{
+  "repo": "Automatka",
+  "one_liner": "Appka pro rodiče: dítě se přihlásí na kroužku, poloha se ověří a zahodí.",
+  "kid_liner": "dítě se přihlásí na kroužku, poloha se ověří a zahodí",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-31",
+    "last": "2026-11-22",
+    "active_weeks": 3
+  },
+  "stack": [
+    "flutter",
+    "supabase",
+    "github_actions",
+    "fastlane"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-31",
+      "sha": "e329696025",
+      "what": "Initial scaffold: plan, schema migration, seed, CI (+2462 −0)",
+      "why_interesting": "Založení repozitáře s kompletní strukturou projektu (plán, migrace, seed, CI). Změna +2462 řádků naznačuje rozsáhlý počáteční setup. Vytvoření souborů: .github/workflows/release-ios.yml, .github/workflows/ci.yml, .github/workflows/release-android.yml, .env.example, .gitignore, Prompts/00-PLAN-init.md, scripts/build-apk.sh, scripts/create-test-users.mjs, scripts/run.sh, supabase/.gitignore, supabase/config.toml, supabase/migrations/20261101000000_init.sql, supabase/seed.sql."
+    },
+    {
+      "date": "2026-11-20",
+      "sha": "2256cbb613",
+      "what": "Flutter 3.50.x: pin CI, Gradle 9.3.1, AGP 9.1.1, Kotlin 2.4.0 (+5 −3)",
+      "why_interesting": "Aktualizace závislostí a pinování verzí pro CI/CD pipeline. Změna verzí Flutteru, Gradle, AGP a Kotlinu. Změna v souborech: .github/workflows/release-ios.yml, .github/workflows/ci.yml, .github/workflows/release-android.yml."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "83df4848f3",
+      "what": "ci(ios): build on the xcode-27 runner (iOS 27 SDK, ITMS-90725) (+1 −1)",
+      "why_interesting": "Úprava CI pro iOS build na novém runneru s iOS 27 SDK, pravděpodobně kvůli požadavkům App Store (ITMS-90725). Změna v souboru: .github/workflows/release-ios.yml."
+    }
+  ],
+  "skills": [
+    "flutter",
+    "supabase",
+    "github_actions",
+    "fastlane"
+  ],
+  "toolkit_used": [
+    "flutter",
+    "supabase",
+    "github_actions",
+    "fastlane"
+  ],
+  "toolkit_born": [
+    "github_actions",
+    "fastlane"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Appka pro rodiče: dítě se přihlásí na kroužku, poloha se ověří a zahodí."
+  },
+  "snippet_candidates": [
+    {
+      "path": ".github/workflows/release-ios.yml",
+      "why": "Soubor s největším počtem commitů (3), obsahuje CI/CD logiku pro iOS."
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "why": "Hlavní CI workflow s 2 commity."
+    },
+    {
+      "path": ".github/workflows/release-android.yml",
+      "why": "CI/CD workflow pro Android s 2 commity."
+    }
+  ],
+  "quotes": [
+    "Initial scaffold: plan, schema migration, seed, CI",
+    "Flutter 3.50.x: pin CI, Gradle 9.3.1, AGP 9.1.1, Kotlin 2.4.0",
+    "ci(ios): build on the xcode-27 runner (iOS 27 SDK, ITMS-90725)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je jazyk uveden jako PLpgSQL, když se jedná o Flutter aplikaci s Supabase backendem?",
+    "Co přesně znamená 'poloha se ověří a zahodí' v kontextu bezpečnosti dítěte?",
+    "Jaký je účel souboru Prompts/00-PLAN-init.md?",
+    "Proč jsou v repozitáři skripty pro Android (build-apk.sh) a iOS (release-ios.yml), ale není zmíněn Android CI workflow v popisu změn?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "8598692649ca774bf5248aa1a948723d2e5ffd8376bdacce38754deb66dc606d",
+    "created": "2026-12-11T14:37:53Z",
+    "attempts": 1,
+    "in_tokens": 833,
+    "out_tokens": 1309,
+    "seconds": 40.130170333
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "repo": "XProfileBooster",
+  "one_liner": "Flutter aplikace pro sledování vztahů na Twitteru/X s podporou více platforem a importem dat.",
+  "kid_liner": "XProfileBooster",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-02-22",
+    "last": "2026-07-03",
+    "active_weeks": 3
+  },
+  "stack": [
+    "Dart",
+    "Flutter",
+    "Riverpod",
+    "Drift",
+    "SQLite",
+    "Dio",
+    "Xcode",
+    "CMake"
+  ],
+  "beats": [
+    {
+      "date": "2026-02-22",
+      "sha": "c416ea20d2",
+      "what": "Initial commit: XBoost Mobile Flutter app",
+      "why_interesting": "Založení projektu, vytvoření struktury pro Flutter aplikaci (145 souborů). První výskyt technologií Flutter, Xcode, Android, CMake a CLAUDE.md."
+    },
+    {
+      "date": "2026-04-01",
+      "sha": "74b543aaea",
+      "what": "Add project documentation: README, CHANGELOG, GALLERY",
+      "why_interesting": "Doplnění dokumentace projektu. Změny v README.md, CHANGELOG.md a GALLERY.md."
+    },
+    {
+      "date": "2026-07-03",
+      "sha": "6331cb6663",
+      "what": "seed",
+      "why_interesting": "Přidání seed dat (7 souborů). Změny v assets/seed.json."
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Flutter",
+    "Riverpod",
+    "Drift",
+    "SQLite",
+    "Dio",
+    "Xcode",
+    "CMake"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Xcode projekt",
+    "Android",
+    "CMake",
+    "CLAUDE.md"
+  ],
+  "toolkit_born": [
+    "Flutter",
+    "Xcode projekt",
+    "Android",
+    "CMake",
+    "CLAUDE.md"
+  ],
+  "fails": [
+    {
+      "date": "2026-02-22",
+      "sha": "c416ea20d2",
+      "what": "Initial commit: XBoost Mobile Flutter app"
+    },
+    {
+      "date": "2026-04-01",
+      "sha": "74b543aaea",
+      "what": "Add project documentation: README, CHANGELOG, GALLERY"
+    },
+    {
+      "date": "2026-07-03",
+      "sha": "6331cb6663",
+      "what": "seed"
+    }
+  ],
+  "playable": {
+    "kind": "web",
+    "hint": "Flutter app that tracks Twitter/X following and follower relationships through timestamped snapshots, supports Twitter list browsing, manages bearer token authentication, and imports data from a companion desktop app."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje popis projektu, seznam funkcí a technologií."
+    },
+    {
+      "path": "pubspec.yaml",
+      "why": "Definuje závislosti projektu (Flutter, Riverpod, Drift, Dio)."
+    }
+  ],
+  "quotes": [
+    "Initial commit: XBoost Mobile Flutter app",
+    "Add project documentation: README, CHANGELOG, GALLERY",
+    "seed"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'popis: —'?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "054568a5d7e7818edeccab28e00a63caed8e49ace506bb37e806a0a6ed98f65f",
+    "created": "2026-12-11T15:00:57Z",
+    "attempts": 1,
+    "in_tokens": 1120,
+    "out_tokens": 1045,
+    "seconds": 30.298903167
+  }
+}

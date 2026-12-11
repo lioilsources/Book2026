@@ -1,0 +1,116 @@
+{
+  "repo": "BiPolarMonitor",
+  "one_liner": "Wellness mood tracking app — Flutter + FastAPI + ML (Whisper, openSMILE, MediaPipe) on DGX Spark + NAS",
+  "kid_liner": "BiPolarMonitor",
+  "category": "web",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-05-07",
+    "last": "2026-11-22",
+    "active_weeks": 12
+  },
+  "stack": [
+    "Flutter",
+    "FastAPI",
+    "Python",
+    "Docker",
+    "ML",
+    "iOS",
+    "Android"
+  ],
+  "beats": [
+    {
+      "date": "2026-05-07",
+      "sha": "96e54fede3",
+      "what": "Initial implementation — Flutter app, FastAPI backend, ML service, NAS deployment",
+      "why_interesting": "Založení repozitáře a počáteční architektura projektu."
+    },
+    {
+      "date": "2026-05-07",
+      "sha": "f293ba8289",
+      "what": "Phase 2 — History, Settings, Onboarding, Speaker verification, FCM, Alembic",
+      "why_interesting": "Rozšíření funkcionality o klíčové uživatelské toky a správu databáze."
+    },
+    {
+      "date": "2026-05-07",
+      "sha": "db5afba9d3",
+      "what": "docs: add phase 2 implementation plan",
+      "why_interesting": "Dokumentace plánovaných změn."
+    },
+    {
+      "date": "2026-05-07",
+      "sha": "71b181410c",
+      "what": "Phase 3 — Haptics, accessibility, cert pinning, OpenFace, iOS background fetch, export",
+      "why_interesting": "Vylepšení UX, přístupnosti a bezpečnosti."
+    },
+    {
+      "date": "2026-05-07",
+      "sha": "ec4120afdd",
+      "what": "docs: add phase 3 implementation plan",
+      "why_interesting": "Dokumentace fáze 3."
+    },
+    {
+      "date": "2026-05-07",
+      "sha": "e521233dc9",
+      "what": "Phase 4 — Dashboard upgrade, FCM deep links, face verification, PDF report, rate limiting",
+      "why_interesting": "Pokročilé funkce dashboardu a bezpečnostní opatření."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "FastAPI",
+    "Python",
+    "Docker",
+    "ML",
+    "iOS",
+    "Android"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "FastAPI",
+    "Python",
+    "Docker",
+    "ML",
+    "iOS",
+    "Android"
+  ],
+  "toolkit_born": [
+    "2026-05-07"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Wellness mood tracking app"
+  },
+  "snippet_candidates": [
+    {
+      "path": "Prompts/BIPOLAR_FLUTTER_PLAN.md",
+      "why": "Detailní specifikace designu a architektury"
+    },
+    {
+      "path": "Prompts/BIPOLAR_MONITOR_PLAN.md",
+      "why": "Kompletní plán aplikace a architektura"
+    }
+  ],
+  "quotes": [
+    "Initial implementation — Flutter app, FastAPI backend, ML service, NAS deployment",
+    "Phase 2 — History, Settings, Onboarding, Speaker verification, FCM, Alembic",
+    "Phase 3 — Haptics, accessibility, cert pinning, OpenFace, iOS background fetch, export"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je uveden jazyk HTML, když se jedná o Flutter/FastAPI aplikaci?",
+    "Kdo je autorem projektu (kromě Ol1n a Claude)?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "7374d935ad64ef488cb9343218c506fd04850a5597eeb6c1ce9569c568a55160",
+    "created": "2026-12-11T14:39:04Z",
+    "attempts": 1,
+    "in_tokens": 5220,
+    "out_tokens": 1127,
+    "seconds": 34.284971583
+  }
+}

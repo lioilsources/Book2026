@@ -1,0 +1,109 @@
+{
+  "repo": "UGCFactory",
+  "one_liner": "Monorepo pro generování 3D UGC itemů do Robloxu s GPU pipeline, NAS backendem a Flutter appkou.",
+  "kid_liner": "Monorepo pro generování 3D UGC itemů do Robloxu s GPU pipeline, NAS backendem a Flutter appkou.",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-08-21",
+    "last": "2026-11-17",
+    "active_weeks": 14
+  },
+  "stack": [
+    "Go",
+    "Flutter",
+    "Docker",
+    "Blender",
+    "ComfyUI"
+  ],
+  "beats": [
+    {
+      "date": "2026-08-21",
+      "sha": "0187a4e7c7",
+      "what": "Go API + headless Blender worker + compose stack",
+      "why_interesting": "Založení backendu a workerů pro pipeline."
+    },
+    {
+      "date": "2026-08-21",
+      "sha": "d2be1610a4",
+      "what": "ugc_studio M1: batch composer, live queue, swipe triage",
+      "why_interesting": "Založení mobilní appky s klíčovým UX prvkem (swipe triage)."
+    },
+    {
+      "date": "2026-08-22",
+      "sha": "73ff296979",
+      "what": "Extract the Spark pipeline into a standalone service",
+      "why_interesting": "Architektonické oddělení GPU pipeline do samostatné služby."
+    },
+    {
+      "date": "2026-08-23",
+      "sha": "a9d1ac1b88",
+      "what": "SF3D as the default mesh backend, and a queue that survives restarts",
+      "why_interesting": "Zavedení rychlého backendu SF3D a resilience fronty."
+    },
+    {
+      "date": "2026-08-23",
+      "sha": "bed485db52",
+      "what": "Remesh at pack time, not at triage approve",
+      "why_interesting": "Kritická optimalizace: drahý TRELLIS remesh se spouští až při balení, ne při schvalování."
+    },
+    {
+      "date": "2026-08-31",
+      "sha": "dd0c6301ae",
+      "what": "Bring the fantasy-character pipeline into the monorepo",
+      "why_interesting": "Rozšíření repozitáře o novou doménu Fantasy Characters."
+    }
+  ],
+  "skills": [
+    "go",
+    "flutter",
+    "docker",
+    "blender",
+    "gpu-computing"
+  ],
+  "toolkit_used": [
+    "2026-08-21"
+  ],
+  "toolkit_born": [
+    "2026-08-21"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Monorepo pro generování 3D UGC itemů do Robloxu s GPU pipeline, NAS backendem a Flutter appkou."
+  },
+  "snippet_candidates": [
+    {
+      "path": "nas/main.go",
+      "why": "Hlavní backend API."
+    },
+    {
+      "path": "app/lib/modules/triage/triage_screen.dart",
+      "why": "Klíčové UI pro triage."
+    },
+    {
+      "path": "spark/internal/ugc/pipeline.go",
+      "why": "Logika GPU pipeline."
+    }
+  ],
+  "quotes": [
+    "ugc-backend: Go API + headless Blender worker + compose stack",
+    "ugc_studio M1: batch composer, live queue, swipe triage over ugc-api",
+    "Extract the Spark pipeline into a standalone service; add deploy Makefile"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl zvolen SF3D jako výchozí backend místo TRELLISu pro většinu kategorií?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "e4b7738df870e6123136d2ddf1c819d83eec7e7023b94cb0635f4469471465e7",
+    "created": "2026-12-11T15:00:18Z",
+    "attempts": 2,
+    "in_tokens": 16913,
+    "out_tokens": 2405,
+    "seconds": 73.225546417
+  }
+}

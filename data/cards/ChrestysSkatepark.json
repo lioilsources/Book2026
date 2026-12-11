@@ -1,0 +1,117 @@
+{
+  "repo": "ChrestysSkatepark",
+  "one_liner": "RattleRamp — U-ramp skate game for the U Chřestýše bar kiosk (Flutter + Flame)",
+  "kid_liner": "ChrestysSkatepark",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-23",
+    "last": "2026-11-23",
+    "active_weeks": 6
+  },
+  "stack": [
+    "Flutter",
+    "Flame",
+    "Babylon.js",
+    "TypeScript",
+    "Node.js",
+    "fastlane",
+    "GitHub Actions"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-23",
+      "sha": "7b60eba571",
+      "what": "RattleRamp M0 + M1: U-ramp feel prototype and trick grammar",
+      "why_interesting": "Založení projektu a implementace základní herní smyčky a gramatiky triků. První commit repozitáře."
+    },
+    {
+      "date": "2026-10-23",
+      "sha": "edfe36d304",
+      "what": "ci: add Distribution release pipeline (Firebase + TestFlight)",
+      "why_interesting": "Rychlé nastavení automatizovaného vydávání (fastlane) již v prvním týdnu vývoje."
+    },
+    {
+      "date": "2026-10-23",
+      "sha": "a591614a1b",
+      "what": "android: align Gradle setup with Kiran (AGP 8.11, kotlin-android plugin)",
+      "why_interesting": "Standardizace Android buildu podle existujícího projektu Kiran."
+    },
+    {
+      "date": "2026-10-23",
+      "sha": "6b39944432",
+      "what": "skater: give every grab and flip its own look",
+      "why_interesting": "Vylepšení vizuální odlišnosti jednotlivých triků skejťáka."
+    },
+    {
+      "date": "2026-10-23",
+      "sha": "47942dc4c1",
+      "what": "trick book: keep the close button tappable on narrow screens",
+      "why_interesting": "Fix uživatelského rozhraní pro lepší dostupnost tlačítek na menších displejích."
+    },
+    {
+      "date": "2026-10-23",
+      "sha": "7f93f4054c",
+      "what": "Switchable art styles (neon, comic, pixel) and a rattlesnake app icon",
+      "why_interesting": "Implementace přepínání uměleckých stylů a vytvoření specifické ikony aplikace."
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Flutter",
+    "Flame",
+    "TypeScript",
+    "Babylon.js",
+    "Node.js"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Flame",
+    "Babylon.js",
+    "TypeScript",
+    "Node.js",
+    "CMake",
+    "Vite"
+  ],
+  "toolkit_born": [
+    "fastlane",
+    "GitHub Actions"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Tablet kiosk skate game for the U Chřestýše bar next to the skate park: a 2D U-ramp where you swipe tricks as 3×3 patterns and time the release to the coping."
+  },
+  "snippet_candidates": [
+    {
+      "path": "Prompts/00-RATTLERAMP_PLAN.md",
+      "why": "Obsahuje detailní design dokumentaci a herní smyčku."
+    },
+    {
+      "path": "rattleramp/CLAUDE.md",
+      "why": "Pracovní poznámky k vývoji Flutter aplikace."
+    }
+  ],
+  "quotes": [
+    "RattleRamp M0 + M1: U-ramp feel prototype and trick grammar",
+    "ci: add Distribution release pipeline (Firebase + TestFlight)",
+    "android: align Gradle setup with Kiran (AGP 8.11, kotlin-android plugin)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byly workflow pro Linux a Windows přidány a následně revertovány ve stejný den?",
+    "Jaký byl důvod pro přechod z CMake na Babylon.js pro web verzi?",
+    "Kdo je 'Opus' zmíněný v plánu jako Claude Code Director?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "992b621c7d763ea8d3a7257efcc0a0b660acd9b7cee0787e8bb8cad04bd64e15",
+    "created": "2026-12-11T14:40:47Z",
+    "attempts": 1,
+    "in_tokens": 3598,
+    "out_tokens": 1258,
+    "seconds": 38.661632667
+  }
+}

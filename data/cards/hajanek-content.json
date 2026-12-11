@@ -1,0 +1,105 @@
+{
+  "repo": "hajanek-content",
+  "one_liner": "Publikovaný katalog Hajánka generovaný z repozitáře Hajanek pro GitHub Pages.",
+  "kid_liner": "Hajánek — published catalog (GitHub Pages)",
+  "category": "web",
+  "status": "prototyp",
+  "period": {
+    "first": "2026-10-20",
+    "last": "2026-11-17",
+    "active_weeks": 5
+  },
+  "stack": [
+    "HTML",
+    "GitHub Pages"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-20",
+      "sha": "1a366f20a0",
+      "what": "Catalog v1: cervena-karkulka, zlatovlaska + 8 ambient loops (13 souborů)",
+      "why_interesting": "První commit repozitáře, inicializace obsahu katalogu v1 včetně ambientních smyček."
+    },
+    {
+      "date": "2026-10-21",
+      "sha": "8481c1ca31",
+      "what": "Catalog v4: 10 tales (8 drafts for testing), 8 sounds + 14 lullabies (23 souborů)",
+      "why_interesting": "Rozsáhlé rozšíření obsahu o 10 pohádek (včetně testovacích draftů) a zvukové stopy."
+    },
+    {
+      "date": "2026-11-07",
+      "sha": "6b5a53700e",
+      "what": "privacy policy for the store listing (Hajánek 1.0.0) (1 souborů)",
+      "why_interesting": "Přidání zásad ochrany osobních údajů potřebných pro publikování v obchodech aplikací."
+    },
+    {
+      "date": "2026-11-08",
+      "sha": "b17a3059df",
+      "what": "catalog v6: 10 Czech tales; catalogs for en de es fr pt-BR it pl sk (i18n/) (97 souborů)",
+      "why_interesting": "Klíčový commit pro mezinárodní lokalizaci (i18n), přidání katalogů pro 8 jazyků."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "c229008e6d",
+      "what": "chore(conventions): settings deny and gitignore block (2 souborů)",
+      "why_interesting": "Technická údržba nastavení konvencí a gitignore."
+    },
+    {
+      "date": "2026-11-17",
+      "sha": "e06dbaafce",
+      "what": "Merge pull request #1 from lioilsources/chore/conventions (0 souborů)",
+      "why_interesting": "Sloučení pull requestu pro údržbu konvencí."
+    }
+  ],
+  "skills": [
+    "git",
+    "github-pages",
+    "i18n",
+    "content-management"
+  ],
+  "toolkit_used": [
+    "git",
+    "GitHub Pages"
+  ],
+  "toolkit_born": [
+    "forge publish"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "GitHub Pages, HTML, generováno z repa Hajanek"
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje popis projektu a instrukce pro generování."
+    },
+    {
+      "path": "catalog.json",
+      "why": "Hlavní datový soubor katalogu, nejvíce commitů."
+    }
+  ],
+  "quotes": [
+    "Catalog v1: cervena-karkulka, zlatovlaska + 8 ambient loops",
+    "Catalog v4: 10 tales (8 drafts for testing), 8 sounds + 14 lullabies",
+    "privacy policy for the store listing (Hajánek 1.0.0)"
+  ],
+  "related": [
+    "Hajanek"
+  ],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'v okně knihy 6 vlastních, 0 cizích', ale v README jsou commity označeny jako 'vlastní' a jeden jako merge PR? Je merge považován za cizí nebo vlastní?",
+    "Kdo je autorem 'Claude v Co-Authored-By' v 4 commitech? Je to AI asistent nebo konkrétní vývojář?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "9aaef022b68fef2774e4b6792d1a33d2d70a0cd8f0c6d545a95ba1fc947e6c26",
+    "created": "2026-12-11T14:45:07Z",
+    "attempts": 1,
+    "in_tokens": 1067,
+    "out_tokens": 1271,
+    "seconds": 37.477301709
+  }
+}

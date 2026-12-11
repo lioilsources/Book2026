@@ -1,0 +1,113 @@
+{
+  "repo": "UGCMarket",
+  "one_liner": "Marketplace pro 3D modely kompatibilní s Roblox Studio, postavený na Go a SvelteKit, s důrazem na automatizaci a AI integraci.",
+  "kid_liner": "UGCMarket",
+  "category": "obsah",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-12",
+    "last": "2026-11-17",
+    "active_weeks": 2
+  },
+  "stack": [
+    "Go",
+    "SvelteKit",
+    "Postgres",
+    "Docker",
+    "Caddy",
+    "Cloudflare Tunnel"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-12",
+      "sha": "b36f92b860",
+      "what": "Iniciace repozitáře, fáze 0 výzkum, fáze 1 MVP, nastavení infrastruktury JODA",
+      "why_interesting": "Založení projektu s jasným cílem ověřit prodej AI-generovaných assetů. Integrace s existujícím shopem a UGC pipeline od začátku."
+    },
+    {
+      "date": "2026-11-16",
+      "sha": "ae7c289dc5",
+      "what": "Aktualizace cloudflared na verzi 2026.11.0 a dokumentace workarundu pro route dns",
+      "why_interesting": "Řešení specifického konfiguračního problému s Cloudflare tunely, který vyžadoval explicitní přepsání výchozí konfigurace."
+    },
+    {
+      "date": "2026-11-16",
+      "sha": "f398ebf5ea",
+      "what": "Záznam produkčního nasazení a ověření funkčnosti objednávky zdarma",
+      "why_interesting": "První validace funkčnosti celého stacku v produkčním prostředí včetně platební brány (free tier)."
+    },
+    {
+      "date": "2026-11-16",
+      "sha": "507249bd77",
+      "what": "Přidání plánů 02 (Návod pro Studio) a 03 (Spike pro Snapchat), výzkum Snapchatu",
+      "why_interesting": "Rozšíření scope o další kanály distribuce (Snapchat) a detailní plánování uživatelského průvodce."
+    },
+    {
+      "date": "2026-11-16",
+      "sha": "436889d009",
+      "what": "Vytvoření kostry stránky /guide, propojení odkazů, rychlý start v README, nástroj pro snímky",
+      "why_interesting": "Zahájení tvorby klíčové uživatelské dokumentace přímo v aplikaci, což je pro B2C marketplace kritické."
+    },
+    {
+      "date": "2026-11-16",
+      "sha": "ea9fbfa2d2",
+      "what": "Přidání ikony obchodu generované na SPARK",
+      "why_interesting": "Automatizace tvorby assetů pro UI pomocí AI (SPARK), konzistentní branding."
+    }
+  ],
+  "skills": [
+    "Go",
+    "SvelteKit",
+    "Docker",
+    "Postgres",
+    "Cloudflare Tunnel",
+    "AI Integration (SPARK, LiteLLM)"
+  ],
+  "toolkit_used": [
+    "git",
+    "docker",
+    "cloudflared"
+  ],
+  "toolkit_born": [
+    "CLAUDE.md",
+    "Makefile",
+    "docs/STUDIO_RUNBOOK.md"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Repozitář obsahuje kompletní MVP pro prodej 3D modelů, včetně backendu, frontendu, dokumentace a nasazení."
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Obsahuje přehled architektury, API a návodu pro nasazení."
+    },
+    {
+      "path": "Prompts/00-ROBLOXMARKET_PLAN.md",
+      "why": "Detailní plán projektu, včetně rozporů s realitou a rozhodnutí architekta."
+    }
+  ],
+  "quotes": [
+    "Ol1n Market: Phase 0 research, Phase 1 MVP, JODA infra alignment",
+    "Bump cloudflared to 2026.11.0, document --config /dev/null for route dns",
+    "Record production deploy and free-order check"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'poslední push: 2026-11-17', ale nejnovější commit v seznamu vlastních commitů je také z 17.11.? Je to chyba v datech, nebo byl push proveden ihned po commitu?",
+    "V podkladech chybí SHA pro commit 'Record production deploy...'. Je možné, že SHA 'f398ebf5ea' patří k jinému popisu a došlo k záměně v datech?",
+    "Jaký je přesný důvod pro použití 'cloudflared tunnel --config /dev/null'? Je to trvalé řešení, nebo jen dočasný workaround?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "aa3b9076064ca93dd628a5869d0643c2228f40374c7fb240124237064fbc9c85",
+    "created": "2026-12-11T14:59:58Z",
+    "attempts": 1,
+    "in_tokens": 4052,
+    "out_tokens": 1443,
+    "seconds": 43.608317125
+  }
+}

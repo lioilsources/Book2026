@@ -1,0 +1,132 @@
+{
+  "repo": "Chess4Princesses",
+  "one_liner": "Mobilní aplikace pro výuku šachů pětiletým dětem pomocí příběhů, miniher a bitevních animací.",
+  "kid_liner": "Chess4Princesses",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-25",
+    "last": "2026-11-28",
+    "active_weeks": 6
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Flame",
+    "Babylon.js",
+    "Cloudflare Workers",
+    "Node.js",
+    "TypeScript"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-25",
+      "sha": "f5b3a91b3a",
+      "what": "Založení repozitáře a první commit obsahující základní scaffold (M0), lekce (M1) a bitvy (B1).",
+      "why_interesting": "Založení projektu a implementace jádra aplikace v jednom dni."
+    },
+    {
+      "date": "2026-10-25",
+      "sha": "49cd434d89",
+      "what": "Přidání předgenerovaných voice-over klipů pro každou mluvenou linii.",
+      "why_interesting": "Implementace klíčové funkcionality pro děti neumící číst."
+    },
+    {
+      "date": "2026-10-25",
+      "sha": "23c49058e1",
+      "what": "Přidání artu pro postavy (Fairies + Witches), arény a ikony mapy.",
+      "why_interesting": "Dokončení vizuální vrstvy pro první sadu armád."
+    },
+    {
+      "date": "2026-10-25",
+      "sha": "aa6cb71acd",
+      "what": "Přidání zvukových efektů, hudby, modulů 4–6 a ikony aplikace.",
+      "why_interesting": "Rozšíření obsahu a dokončení základní hratelnosti."
+    },
+    {
+      "date": "2026-10-25",
+      "sha": "84c7b5cfa7",
+      "what": "Přidání klíčových poz pro bitvy (útok, zásah, vítězství).",
+      "why_interesting": "Dokončení animací pro bojovou mechaniku."
+    },
+    {
+      "date": "2026-11-08",
+      "sha": "1a31a6adcc",
+      "what": "Přesun Apple Team ID a ComfyUI hostitele z sledovaných souborů.",
+      "why_interesting": "Bezpečnostní úprava konfigurace."
+    }
+  ],
+  "skills": [
+    "flutter",
+    "dart",
+    "typescript",
+    "node.js",
+    "babeon.js",
+    "flame",
+    "cloudflare workers",
+    "github actions",
+    "fastlane"
+  ],
+  "toolkit_used": [
+    "flutter",
+    "dart",
+    "flame",
+    "babylon.js",
+    "cloudflare workers",
+    "node.js",
+    "typescript",
+    "fastlane",
+    "github actions"
+  ],
+  "toolkit_born": [
+    "flutter",
+    "dart",
+    "flame",
+    "babylon.js",
+    "cloudflare workers",
+    "node.js",
+    "typescript",
+    "fastlane",
+    "github actions"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "store",
+    "hint": "Aplikace je plně funkční pro cílovou skupinu (děti 4-8 let), podporuje offline režim, hlasové klipy a více jazyků."
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/core/chess/",
+      "why": "Implementace šachových pravidel a logiky."
+    },
+    {
+      "path": "lib/features/battle/",
+      "why": "Implementace bitevního enginu a animací."
+    },
+    {
+      "path": "tool/voice_gen.py",
+      "why": "Generování hlasových klipů pro voice-over."
+    }
+  ],
+  "quotes": [
+    "M0 + M1 (modules 0–3) + B1: board, rules engine, lessons, battles",
+    "Voice-over: pre-generated narrator clips for every spoken line",
+    "M2 art: character sprites, arenas and map icons for Fairies + Witches"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč bylo rozhodnuto nepoužívat licencované značky (Winx, Marvel atd.) a místo toho vytvořit vlastní archetypy?",
+    "Jaký byl konkrétní důvod pro výběr Cloudflare Workers pro relay živých partií?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "b4afc01cb25a91cbee12017fca08871d34745a71504585c4aa4dab5c70c3e639",
+    "created": "2026-12-11T14:41:25Z",
+    "attempts": 2,
+    "in_tokens": 18025,
+    "out_tokens": 2661,
+    "seconds": 81.948104708
+  }
+}

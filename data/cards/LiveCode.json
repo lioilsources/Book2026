@@ -1,0 +1,109 @@
+{
+  "repo": "LiveCode",
+  "one_liner": "Studijní plán a repozitář pro přípravu na Go a TypeScript live coding pohovory.",
+  "kid_liner": "LiveCode",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-08-01",
+    "last": "2026-10-17",
+    "active_weeks": 6
+  },
+  "stack": [
+    "Go",
+    "TypeScript",
+    "Node.js",
+    "NestJS"
+  ],
+  "beats": [
+    {
+      "date": "2026-08-01",
+      "sha": "4c07346c81",
+      "what": "setup: struktura repozitáře + lesson 01 scaffold (recap, examples, exercise)",
+      "why_interesting": "Založení repozitáře a definice struktury pro studijní plán Go concurrency."
+    },
+    {
+      "date": "2026-08-01",
+      "sha": "a8eea542d4",
+      "what": "docs: zobecnění plánu pro veřejné použití",
+      "why_interesting": "Přizpůsobení interního plánu pro širší publikum."
+    },
+    {
+      "date": "2026-08-02",
+      "sha": "ac093c5a85",
+      "what": "progress: kontrolní otázka lekce 1 ověřena (leak vs deadlock, receive vs send na zavřený channel)",
+      "why_interesting": "Ověření základních konceptů gorutin a channelů."
+    },
+    {
+      "date": "2026-08-04",
+      "sha": "822227c311",
+      "what": "lessons 11-13: typový systém — interfaces, type assertion/switch, generika",
+      "why_interesting": "Rozšíření plánu o pokročilejší typové systémy v Go."
+    },
+    {
+      "date": "2026-08-04",
+      "sha": "8165aca6dd",
+      "what": "style: gofmt zarovnání komentářů v examples/02-constraints",
+      "why_interesting": "Úprava formátování kódu pro lepší čitelnost."
+    },
+    {
+      "date": "2026-08-04",
+      "sha": "a4a3358a0e",
+      "what": "lesson 11: drills — 6 mikro-cvičení na psaní polymorfismu z prázdné stránky",
+      "why_interesting": "Praktické procvičení polymorfismu bez předlohy."
+    }
+  ],
+  "skills": [
+    "Go",
+    "TypeScript",
+    "NestJS",
+    "Concurrency",
+    "Interview Preparation"
+  ],
+  "toolkit_used": [
+    "Go",
+    "Node.js",
+    "TypeScript"
+  ],
+  "toolkit_born": [
+    "Go",
+    "Node.js",
+    "TypeScript"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Studijní plán pro Go a TypeScript pohovory"
+  },
+  "snippet_candidates": [
+    {
+      "path": "GO_INTERVIEW_PLAN.md",
+      "why": "Hlavní dokument definující strukturu a obsah studijního plánu."
+    },
+    {
+      "path": "lessons/11-interfaces-polymorphism/LESSON.md",
+      "why": "Konkrétní výukový materiál pro pokročilé typy v Go."
+    }
+  ],
+  "quotes": [
+    "setup: struktura repozitáře + lesson 01 scaffold (recap, examples, exercise)",
+    "docs: zobecnění plánu pro veřejné použití",
+    "progress: kontrolní otázka lekce 1 ověřena (leak vs deadlock, receive vs send na zavřený channel)"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl repozitář vytvořen v srpnu 2026, ale poslední aktivita byla v říjnu 2026? Je projekt ukončen nebo pozastaven?",
+    "Jaký je konkrétní cíl 'Track D' (TS + NestJS)? Je to rozšíření původního Go plánu nebo samostatný projekt?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "c207c8dbf58720e6f06d325545ae027897434758035e36ba6abbf7784b7c279d",
+    "created": "2026-12-11T14:47:13Z",
+    "attempts": 1,
+    "in_tokens": 2591,
+    "out_tokens": 1220,
+    "seconds": 34.1235465
+  }
+}

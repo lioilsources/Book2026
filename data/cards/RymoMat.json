@@ -1,0 +1,112 @@
+{
+  "repo": "RymoMat",
+  "one_liner": "Mobilní editor básní s fonetickým rýmovníkem a doloženými rýmy z české poezie, běžící offline.",
+  "kid_liner": "null",
+  "category": "appka",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-22",
+    "last": "2026-11-28",
+    "active_weeks": 3
+  },
+  "stack": [
+    "Dart",
+    "Flutter",
+    "Go",
+    "SQLite"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-22",
+      "sha": "75afea3be7",
+      "what": "M0: rymo_core engine, Go pipeline and cs rhyme pack (52 souborů)",
+      "why_interesting": "Založení repozitáře a implementace jádra (engine), pipeline nástroje v Go a generování českého rhyme packu. První commit projektu."
+    },
+    {
+      "date": "2026-11-22",
+      "sha": "1dc6d25796",
+      "what": "M1: rymo_editor widgets, Flutter app and notebook storage (110 souborů)",
+      "why_interesting": "Implementace uživatelského rozhraní (Flutter widgety), aplikace a úložiště poznámek. První commit na vydávání (fastlane/release)."
+    },
+    {
+      "date": "2026-11-24",
+      "sha": "6e2ae4852d",
+      "what": "Rhyme open monosyllables loosely and add the i+vowel glide rule (10 souborů)",
+      "why_interesting": "Změna v logice rýmování: uvolnění pravidel pro otevřené monosylaby a přidání pravidla pro glidu i+vokál. Nejrušnější den vývoje (3 commity)."
+    },
+    {
+      "date": "2026-11-24",
+      "sha": "41d5e6cc04",
+      "what": "Add app icon, MIT license and keep the iOS team out of the repo (47 souborů)",
+      "why_interesting": "Přidání ikony aplikace, licence MIT a úprava repozitáře pro izolaci od iOS týmu."
+    },
+    {
+      "date": "2026-11-24",
+      "sha": "83fcaca03e",
+      "what": "Bump Gradle to 9.3.1 and AGP to 9.1.1 for current Flutter (2 souborů)",
+      "why_interesting": "Aktualizace build nástrojů (Gradle a AGP) pro aktuální verzi Flutteru."
+    },
+    {
+      "date": "2026-11-25",
+      "sha": "bf3ff80c11",
+      "what": "ci(ios): build on the xcode-27 runner (iOS 27 SDK, ITMS-90725) (1 souborů)",
+      "why_interesting": "Úprava CI pro iOS build na runneru s iOS 27 SDK, pravděpodobně kvůli řešení chyby ITMS-90725."
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Flutter",
+    "Go",
+    "SQLite",
+    "CI/CD (GitHub Actions)",
+    "iOS/Android Development"
+  ],
+  "toolkit_used": [
+    "GitHub Actions",
+    "fastlane",
+    "Xcode",
+    "Gradle"
+  ],
+  "toolkit_born": [
+    "rymo_core",
+    "rymo_editor",
+    "rymo (Go pipeline)"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "null"
+  },
+  "snippet_candidates": [
+    {
+      "path": "README.md",
+      "why": "Popis projektu a jeho funkcí."
+    },
+    {
+      "path": "Prompts/00-RYMOMAT_PLAN.md",
+      "why": "Detailní plán vývoje a architektury."
+    }
+  ],
+  "quotes": [
+    "M0: rymo_core engine, Go pipeline and cs rhyme pack",
+    "M1: rymo_editor widgets, Flutter app and notebook storage",
+    "Rhyme open monosyllables loosely and add the i+vowel glide rule"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'poslední push: 2026-11-30', ale poslední commit je z 2026-11-28?",
+    "Co přesně znamená 'v okně knihy 8 vlastních, 0 cizích, 0 botů' v kontextu metrik?",
+    "Jaké jsou detaily 'otevřených otázek pro Ol1na' z plánu, které nebyly vyřešeny?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "a3c29675486b8a31ee43342f27557465ad89d95e1bdb4769c033fb2288232d8a",
+    "created": "2026-12-11T14:55:55Z",
+    "attempts": 1,
+    "in_tokens": 3815,
+    "out_tokens": 1348,
+    "seconds": 37.086440833
+  }
+}

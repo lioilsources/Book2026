@@ -1,0 +1,127 @@
+{
+  "repo": "OrbitronTactics",
+  "one_liner": "Strategická 2D/3D hra s vlastními pravidly, multiplayerem přes Supabase a AI.",
+  "kid_liner": "Strategická hra inspirovaná šachy s prvky reálného času a multiplayerem.",
+  "category": "hra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-02-07",
+    "last": "2026-12-09",
+    "active_weeks": 45
+  },
+  "stack": [
+    "Flutter",
+    "Dart",
+    "Supabase",
+    "Riverpod",
+    "Babylon.js",
+    "TypeScript",
+    "Node.js",
+    "Vite"
+  ],
+  "beats": [
+    {
+      "date": "2026-02-07",
+      "sha": "29c9b15c81",
+      "what": "Phase 1: Core game logic, board UI, and local hot-seat mode",
+      "why_interesting": "Založení projektu a implementace základní herní logiky a uživatelského rozhraní pro lokální hru dvou hráčů na jednom zařízení."
+    },
+    {
+      "date": "2026-02-07",
+      "sha": "977693e605",
+      "what": "Phase 3: Supabase multiplayer transport + lobby UI",
+      "why_interesting": "Implementace síťové vrstvy pro reálný multiplayer pomocí Supabase a uživatelského rozhraní pro lobby."
+    },
+    {
+      "date": "2026-02-08",
+      "sha": "e259e35ceb",
+      "what": "Phase 2b: Threat indicators — red badge on endangered pieces",
+      "why_interesting": "Přidání vizuální nápovědy (červený odznak) pro ohrožené figurky, což zlepšuje přehlednost hry."
+    },
+    {
+      "date": "2026-02-12",
+      "sha": "dd0cc36944",
+      "what": "Disconnect handling for multiplayer via Supabase Presence",
+      "why_interesting": "Implementace robustního zpracování odpojení hráčů v reálném čase pomocí mechanismu Supabase Presence."
+    },
+    {
+      "date": "2026-07-02",
+      "sha": "0bcfaa1820",
+      "what": "ci+icon: new launcher icon; com.ol1n.orbitronTactics; golden workflows",
+      "why_interesting": "První commit zaměřený na vydávání (fastlane), změna balíčkového ID a nastavení CI/CD workflow."
+    },
+    {
+      "date": "2026-09-10",
+      "sha": "9471e0d6df",
+      "what": "feat(ai): single player mode against a random AI",
+      "why_interesting": "Zavedení režimu pro jednoho hráče proti umělé inteligenci, což rozšiřuje herní možnosti mimo multiplayer."
+    }
+  ],
+  "skills": [
+    "Dart",
+    "Flutter",
+    "Supabase",
+    "Babylon.js",
+    "TypeScript",
+    "Node.js"
+  ],
+  "toolkit_used": [
+    "Flutter",
+    "Dart",
+    "Supabase",
+    "Riverpod",
+    "Freezed",
+    "shared_preferences",
+    "purchases_flutter",
+    "sentry_flutter",
+    "Babylon.js",
+    "TypeScript",
+    "Node.js",
+    "Vite"
+  ],
+  "toolkit_born": [
+    "2026-02-07",
+    "2026-11-23"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "Hra je plně funkční s podporou iOS, Androidu a webu."
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/features/game/presentation/screens/game_screen.dart",
+      "why": "Soubor s nejvyšším počtem commitů (17), pravděpodobně hlavní herní obrazovka."
+    },
+    {
+      "path": "lib/features/battle/presentation/screens/battle_screen.dart",
+      "why": "Soubor s 15 commity, pravděpodobně obsluhuje 3D arénu bitev."
+    },
+    {
+      "path": "lib/features/game/presentation/providers/game_state_provider.dart",
+      "why": "Správa stavu hry, klíčový soubor pro architekturu Riverpod."
+    }
+  ],
+  "quotes": [
+    "Phase 1: Core game logic, board UI, and local hot-seat mode",
+    "Phase 3: Supabase multiplayer transport + lobby UI",
+    "Phase 2b: Threat indicators — red badge on endangered pieces"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč byl název repozitáře OrbitronTactics změněn na Archion, ale staré názvy přetrvávají v kódu?",
+    "Jaký je konkrétní důvod pro použití Babylon.js na webu v kontextu Flutter aplikace?",
+    "Proč je v metadata uvedeno 125 commitů s Claude v Co-Authored-By, ale v popisu chybí detaily o roli AI asistenta?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "e5217317e3706b6ddfcc72d166d1b04b2b610b0d81842b8fc5d0463f646e916e",
+    "created": "2026-12-11T14:52:05Z",
+    "attempts": 1,
+    "in_tokens": 8275,
+    "out_tokens": 1413,
+    "seconds": 43.164495542
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "repo": "AiStack",
+  "one_liner": "Modular AI inference stack s Go gateway, FastAPI a Docker Compose pro LLM, obrázky a OCR.",
+  "kid_liner": "Modular AI inference stack s Go gateway, FastAPI a Docker Compose pro LLM, obrázky a OCR.",
+  "category": "infra",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-05-19",
+    "last": "2026-12-10",
+    "active_weeks": 26
+  },
+  "stack": [
+    "Go",
+    "Python",
+    "Docker",
+    "Docker Compose",
+    "LiteLLM",
+    "vLLM",
+    "FLUX",
+    "Qwen",
+    "ComfyUI"
+  ],
+  "beats": [
+    {
+      "date": "2026-05-19",
+      "sha": "1fb4bb3aa9",
+      "what": "Initial implementation of ai-stack",
+      "why_interesting": "Založení repozitáře a první funkční kód."
+    },
+    {
+      "date": "2026-06-03",
+      "sha": "0da2ecf22c",
+      "what": "add swarm stack",
+      "why_interesting": "Rozšíření o orchestraci více služeb."
+    },
+    {
+      "date": "2026-06-25",
+      "sha": "062abb200e",
+      "what": "docs: CLAUDE.md + SKILL.md",
+      "why_interesting": "Zavedení projektové dokumentace a konvencí."
+    },
+    {
+      "date": "2026-06-27",
+      "sha": "1cbdf7e2d0",
+      "what": "fix: oprava 5 kritických bugů ImageStudio",
+      "why_interesting": "Zásah do stability image generování."
+    },
+    {
+      "date": "2026-06-28",
+      "sha": "7d77c5c097",
+      "what": "feat(gen-queue): nahradit nim-kontext-proxy Go job queue",
+      "why_interesting": "Architektonická změna na Go queue pro NIM."
+    },
+    {
+      "date": "2026-08-21",
+      "sha": "96228f3f89",
+      "what": "gen-queue: /ugc/generate - the UGC factory inlet",
+      "why_interesting": "Vstupní brána pro generování uživatelského obsahu."
+    }
+  ],
+  "skills": [
+    "docker",
+    "go",
+    "python",
+    "llm",
+    "image-generation"
+  ],
+  "toolkit_used": [
+    "LiteLLM",
+    "vLLM",
+    "ComfyUI",
+    "Cloudflare Tunnel"
+  ],
+  "toolkit_born": [
+    "spark-broker",
+    "gen-queue",
+    "audio-service"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "video",
+    "hint": "Repozitář obsahuje 191 commitů, z toho 144 s Claude v Co-Authored-By."
+  },
+  "snippet_candidates": [
+    {
+      "path": "deploy/docker-compose.yml",
+      "why": "Hlavní konfigurační soubor pro orchestraci služeb."
+    },
+    {
+      "path": "CLAUDE.md",
+      "why": "Dokumentace konvencí a projektu."
+    },
+    {
+      "path": "services/audio/README.md",
+      "why": "Dokumentace audio služeb."
+    }
+  ],
+  "quotes": [
+    "Initial implementation of ai-stack",
+    "add swarm stack",
+    "docs: CLAUDE.md + SKILL.md — projektová dokumentace a konvence nového stacku"
+  ],
+  "related": [
+    "CLAUDE.md",
+    "Makefile",
+    "deploy/docker-compose.yml"
+  ],
+  "open_questions": [
+    "Proč je v metadata uvedeno 'jazyk: Python', když je gateway v Go a mnoho služeb v Go?",
+    "Jaký byl přesný důvod přejmenování ai-stack na AiStack v commitu 446ba63177?"
+  ],
+  "confidence": 0.9,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "18de0c6322e03fe580a9ebc10e5dd47f3dec029e6113e18d41743ca6d647e3c0",
+    "created": "2026-12-11T14:36:30Z",
+    "attempts": 2,
+    "in_tokens": 19091,
+    "out_tokens": 2312,
+    "seconds": 66.655617458
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "repo": "MegaJob",
+  "one_liner": "Koordinační nástroj pro rekonstrukce s důrazem na ověřenou přítomnost řemeslníků a transparentní deník.",
+  "kid_liner": "MegaJob",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-11-28",
+    "last": "2026-12-02",
+    "active_weeks": 3
+  },
+  "stack": [
+    "Go",
+    "Dart",
+    "Flutter",
+    "Node.js",
+    "TypeScript",
+    "PostgreSQL",
+    "Docker",
+    "SvelteKit"
+  ],
+  "beats": [
+    {
+      "date": "2026-11-28",
+      "sha": "d99f8251ab",
+      "what": "Vytvoření kostry repozitáře na základě platformy ol1n_platform_kit.",
+      "why_interesting": "Založení projektu s využitím sdílené platformy, což umožňuje rychlý start s předpřipravenými komponentami (RLS, audit, notifikace)."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "2ecaa22f27",
+      "what": "Implementace přihlašování telefonem pomocí SMS kódu, správa session a endpoint /v1/me.",
+      "why_interesting": "Zavedení bezpečného a uživatelsky přívětivého způsobu autentizace pro řemeslníky a koordinátory bez nutnosti složitých hesel."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "ae5e407efb",
+      "what": "Přidání pracovních prostorů a pozvánek přes SMS.",
+      "why_interesting": "Možnost snadného pozvání členů týmu (řemeslníků) do konkrétních projektů přímo přes SMS, což zrychluje onboarding."
+    },
+    {
+      "date": "2026-11-28",
+      "sha": "ca4ceb9d29",
+      "what": "Implementace sítě řemeslníků, kategorií prací a míst (sites).",
+      "why_interesting": "Základ pro matching algoritmus a organizaci práce podle lokalit a specializací, klíčové pro efektivní plánování šicht."
+    },
+    {
+      "date": "2026-11-29",
+      "sha": "a50b3bd65b",
+      "what": "Přidání zakázek a kontaktů zákazníků.",
+      "why_interesting": "Rozšíření datového modelu o vztah mezi zakázkou a více kontaktními osobami (správce, obyvatel), což odpovídá realitě bytových domů."
+    },
+    {
+      "date": "2026-11-29",
+      "sha": "421266d823",
+      "what": "Implementace osnovy zakázky s možností vložení, přesunu a delegace členů posádky.",
+      "why_interesting": "Flexibilní plánování struktury práce, které umožňuje koordinátorovi dynamicky upravovat postup rekonstrukce."
+    }
+  ],
+  "skills": [
+    "Go",
+    "Dart",
+    "Flutter",
+    "PostgreSQL",
+    "SvelteKit"
+  ],
+  "toolkit_used": [
+    "ol1n_platform_kit"
+  ],
+  "toolkit_born": [
+    "MegaJob"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "web",
+    "hint": "make console"
+  },
+  "snippet_candidates": [
+    {
+      "path": "services/api/cmd/api/main.go",
+      "why": "Hlavní vstupní bod backend API."
+    },
+    {
+      "path": "packages/contracts/dart/lib/api.dart",
+      "why": "Generovaný Dart klient pro komunikaci s API."
+    }
+  ],
+  "quotes": [
+    "1.1: repo skeleton on ol1n_platform_kit",
+    "1.2: phone sign-in with SMS code, sessions and /v1/me",
+    "1.3: workspaces and SMS invitations"
+  ],
+  "related": [],
+  "open_questions": [
+    "Jaký je konkrétní mechanismus 'ověření přítomnosti bez sledování' (jak technicky funguje A1-A4 z plánu)?",
+    "Proč je v metadata uvedeno 'poslední push: 2026-12-10', ale poslední commit je z 2026-12-02?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "72570919568f831512958af2df3ee378a039cde9bb767e1d23ddb8f390d9e8cc",
+    "created": "2026-12-11T14:48:23Z",
+    "attempts": 2,
+    "in_tokens": 14683,
+    "out_tokens": 2318,
+    "seconds": 69.849396417
+  }
+}

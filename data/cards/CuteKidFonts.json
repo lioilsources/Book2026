@@ -1,0 +1,92 @@
+{
+  "repo": "CuteKidFonts",
+  "one_liner": "Sdílený Dart balíček s OFL fonty a bublinovým efektem pro Flutter a Flame.",
+  "kid_liner": "CuteKidFonts",
+  "category": "nástroj",
+  "status": "v provozu",
+  "period": {
+    "first": "2026-10-02",
+    "last": "2026-10-05",
+    "active_weeks": 2
+  },
+  "stack": [
+    "dart",
+    "flutter",
+    "flame"
+  ],
+  "beats": [
+    {
+      "date": "2026-10-02",
+      "sha": "fc1952c9da",
+      "what": "Vytvoření repozitáře a inicializace balíčku CuteKidFonts v0.1.0 pro Flutter a Flame.",
+      "why_interesting": "Založení sdílené dětské typografie s OFL fonty a efektem bublinového textu. Implementace role písma, palet a Flame komponent dle plánu z 2026-10-02. Přidání souborů jako pubspec.yaml, CHANGELOG.md, README.md a zdrojových kódů pro BubbleText a KidKeyLabel. Vytvoření tagu v0.1.0 a v0.1.1 (úprava fallback řetězce fontů). Všechny commity jsou označeny jako ko-autorské s Claude."
+    },
+    {
+      "date": "2026-10-05",
+      "sha": "6ea3670718",
+      "what": "Refaktorizace na Flame-free core, přidání KidTextTheme a logiky 'one face per string'.",
+      "why_interesting": "Oddělení Flame závislostí do samostatného balíčku. Implementace automatického výběru fontu podle skriptu (Latin, Cyrillic, Vietnamese atd.) pomocí `KidFonts.familyFor`. Vytvoření tagu v0.2.0."
+    },
+    {
+      "date": "2026-10-05",
+      "sha": "84c129d6a9",
+      "what": "Oprava KidTextTheme, aby již nepinulo variation wght.",
+      "why_interesting": "Technická úprava umožňující správné fungování variabilních fontů bez pevného nastavení tloušťky. Vytvoření tagu v0.2.1."
+    }
+  ],
+  "skills": [
+    "dart",
+    "flutter",
+    "flame",
+    "typography",
+    "font-engineering"
+  ],
+  "toolkit_used": [
+    "dart",
+    "flutter",
+    "flame"
+  ],
+  "toolkit_born": [
+    "2026-10-02"
+  ],
+  "fails": [],
+  "playable": {
+    "kind": "none",
+    "hint": "Balíček obsahuje OFL fonty (DynaPuff, Baloo 2, Nunito, Grandstander) a implementuje efekt 'bubble' (extruze, obrys, gradient, lesk). Podporuje českou diakritiku a více skriptů."
+  },
+  "snippet_candidates": [
+    {
+      "path": "lib/src/bubble_text.dart",
+      "why": "Implementace hlavního widgetu pro bublinový text."
+    },
+    {
+      "path": "lib/src/roles.dart",
+      "why": "Definice rolí písma (title, body, key...) a výchozích stylů."
+    },
+    {
+      "path": "lib/src/palette.dart",
+      "why": "Definice pastelových palet bez hard-codovaných hex hodnot."
+    }
+  ],
+  "quotes": [
+    "CuteKidFonts v0.1.0: shared kid typography for Flutter + Flame",
+    "v0.1.1: Baloo 2 before Nunito in the fallback chain",
+    "v0.2.0: Flame-free core, KidTextTheme, one face per string"
+  ],
+  "related": [],
+  "open_questions": [
+    "Proč jsou všechny 4 commity označeny jako ko-autorské s Claude?",
+    "Jaký byl konkrétní důvod pro změnu fallback řetězce z Fredoka na Baloo 2 v commitu v0.1.1?"
+  ],
+  "confidence": 0.95,
+  "_meta": {
+    "backend": "litellm",
+    "model": "qwen36",
+    "bundle_sha256": "c206f8e6ea317c6568c99b5f52019359bb175586505601055b62d270123cf9c3",
+    "created": "2026-12-11T14:41:49Z",
+    "attempts": 1,
+    "in_tokens": 3981,
+    "out_tokens": 1154,
+    "seconds": 34.903859167
+  }
+}
