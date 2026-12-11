@@ -1,5 +1,14 @@
 # STATUS.md
 
+## F2 — karty a týdny (rozpracováno 2026-12-11)
+
+- `bookharvest cards|weeks|index|pilot-review`. Backendy: `claude-cli` (Haiku pod předplatným, `ANTHROPIC_API_KEY` se odebírá) a `litellm` (OpenAI API, JSON schéma).
+- Lokální model na **L40S**, ne na SPARKu (rozhodnutí Ol1na 2026-12-11). Fronta qctl je plná, proto se karty přidávají k serveru Qwen3.6 Pohádkomatu (`bin/l40s-cards.sh`, souběh 4).
+- Haiku pilot: 9/10 karet prošlo validátorem. Pilot Qwen3.6 čeká na okno Pohádkomatu po GTT.
+- Do schématu karty přibyl stav „v provozu“ (infra a nástroje).
+- `data/weeks.md` je hotové na Haiku (50/50 týdnů).
+- Brána: Ol1n posoudí `editorial/pilot/F2_PILOT_REVIEW.md` a vybere backend → plný běh → ≥ 95 % karet projde validátorem.
+
 ## F1a — Tier 0 (GitHub) hotovo 2026-12-11, brána splněna
 
 - `bookharvest` umí `repos`, `sync`, `extract`, `global`, `scrub`, `bundle`, `summary` a vše najednou přes `tier0` (`make tier0`). Druhý běh trvá kvůli cache `repo@HEAD` asi 1 s.
@@ -25,7 +34,6 @@
 ## Další
 
 - **F1b** (adaptéry účtů) poběží, až dorazí exporty. Jako první má kanál bota na Discordu, který nepotřebuje balíček.
-- **F2** (karty na lokálním modelu nebo Haiku): pilot A/B na 10 repech. Vstupem jsou hotové `data/raw/<repo>/bundle.md`.
 
 ## F0 — hotovo 2026-12-11
 
