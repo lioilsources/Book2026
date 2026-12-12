@@ -15,7 +15,7 @@
 ## F6 — kapitola L3 (návrh 2026-12-13)
 
 - `book/chapters/03-krabice-z-5-dubna.qmd`, podklady v `editorial/dossiers/L3/`, odpovědi v `editorial/answers/L3.md`. Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
-- Čeká se na potvrzení: co z konce práce smí ven a jestli smí být jmenovaný autor básní.
+- Rozhodnuto (Ol1n, 2026-12-13): AI jako důvod konce práce a odstupné bez částky smějí ven, básník pod pseudonymem. Zaměstnavatel se nejmenuje.
 - Až se přepíše historie repa Kiran, změní se sha commitů od 2026-08-26: spustit znovu `make tier0` a opravit odkazy v osnově.
 
 ## F3 — osnova, styl, rozhovor (osnova schválena 2026-12-12)

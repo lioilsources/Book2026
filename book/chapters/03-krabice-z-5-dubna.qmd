@@ -7,8 +7,9 @@
 
 ## Příběh
 
-Na jaře jsem přišel o práci.
-A pátého dubna jsem si koupil počítač za 120 tisíc korun.
+Přišel jsem o práci. Důvodem byla umělá inteligence.
+Dostal jsem odstupné.
+A pátého dubna jsem si za 120 tisíc korun koupil stroj na umělou inteligenci.
 
 Zní to jako špatný nápad. Možná i byl.
 Přesvědčil mě kamarád, ten, co napsal střílečku v Accessu.
@@ -181,7 +182,8 @@ LiteLLM dává různým modelům jednu společnou zásuvku. Tunnel udělá z dom
 ## Průšvih: básně, které nešly otevřít
 
 Mám kamaráda z páté třídy, který píše básně.
-Pro ty básně je appka PoetryStream. Verše v ní svítí do tmy.
+Podepisuje se Simon Clinae.
+Pro jeho básně je appka PoetryStream. Verše v ní svítí do tmy.
 
 Jenže nejdřív se musí otevřít.
 
