@@ -4,6 +4,7 @@ import (
 	"archive/zip"
 	"os"
 	"path/filepath"
+	"strings"
 	"testing"
 	"time"
 )
@@ -75,6 +76,35 @@ func TestDiscordEvents(t *testing.T) {
 	}
 	e := evs[0]
 	if e.ID != "discord:1512345678901234567" || e.Kind != "post" || e.Text != "Kirian venku, pis na ‹e-mail›" || e.Project == nil || *e.Project != "Kiran" {
+		t.Errorf("event %+v", e)
+	}
+}
+
+func TestClaudeChatEvents(t *testing.T) {
+	dir := t.TempDir()
+	os.MkdirAll(filepath.Join(dir, "inbox", "claude-chat"), 0o755)
+	os.WriteFile(filepath.Join(dir, "private_names.txt"), []byte("tajnyrepo\n"), 0o644)
+	long := strings.Repeat("ž", 600)
+	os.WriteFile(filepath.Join(dir, "inbox", "claude-chat", "conversations.json"), []byte(`[
+		{"uuid":"a","name":"Kirian plan","summary":"SUMMARY","created_at":"2026-05-01T10:00:00.123456Z","chat_messages":[
+			{"sender":"human","text":"`+long+`"},{"sender":"assistant","text":"ANSWER"},{"sender":"human","text":"SECOND"}]},
+		{"uuid":"b","name":"Jine","created_at":"2026-05-02T10:00:00Z","chat_messages":[{"sender":"human","text":"`+long+` TajnyRepo"}]},
+		{"uuid":"c","name":"","created_at":"2026-05-02T10:00:00Z","chat_messages":[]},
+		{"uuid":"d","name":"old","created_at":"2024-05-02T10:00:00Z","chat_messages":[]}]`), 0o644)
+	c := Config{DataDir: dir, Since: time.Date(2025, 12, 24, 0, 0, 0, 0, time.UTC), Until: time.Date(2026, 12, 24, 0, 0, 0, 0, time.UTC)}
+	st := &IngestStats{ByProject: map[string]int{}}
+	evs, err := claudeChatEvents(c, testLinker(t), st)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if evs, err = cleanEvents(c, evs, st); err != nil {
+		t.Fatal(err)
+	}
+	if len(evs) != 1 || st.Private != 1 || st.Empty != 1 || st.OutOfRange != 1 {
+		t.Fatalf("events %d, stats %+v", len(evs), st)
+	}
+	e := evs[0]
+	if e.TS != "2026-05-01T10:00:00Z" || e.Text != strings.Repeat("ž", 500)+"…" || e.Project == nil || *e.Project != "Kiran" {
 		t.Errorf("event %+v", e)
 	}
 }

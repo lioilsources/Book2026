@@ -46,7 +46,8 @@ type IngestStats struct {
 // Ingest converts data/inbox/<source>/ to data/events/<source>.jsonl.
 func Ingest(c Config, source string) error {
 	adapters := map[string]func(Config, *Linker, *IngestStats) ([]Event, error){
-		"discord": discordEvents,
+		"claude-chat": claudeChatEvents,
+		"discord":     discordEvents,
 	}
 	adapter, ok := adapters[source]
 	if !ok {
@@ -314,6 +315,57 @@ func discordEvents(c Config, link *Linker, st *IngestStats) ([]Event, error) {
 				URL: fmt.Sprintf("https://discord.com/channels/%s/%s/%s", ch.Guild.ID, ch.ID, m.ID),
 			})
 		}
+	}
+	return evs, nil
+}
+
+// claudeChatEvents takes the date, name and first own prompt of each conversation.
+// Model answers, summaries and attachments are never read into an event.
+func claudeChatEvents(c Config, link *Linker, st *IngestStats) ([]Event, error) {
+	name := filepath.Join(c.DataDir, "inbox", "claude-chat", "conversations.json")
+	b, err := os.ReadFile(name)
+	if err != nil {
+		return nil, err
+	}
+	var convs []struct {
+		UUID      string `json:"uuid"`
+		Name      string `json:"name"`
+		CreatedAt string `json:"created_at"`
+		Messages  []struct {
+			Sender string `json:"sender"`
+			Text   string `json:"text"`
+		} `json:"chat_messages"`
+	}
+	if err := json.Unmarshal(b, &convs); err != nil {
+		return nil, fmt.Errorf("%s: %w", name, err)
+	}
+	var evs []Event
+	for _, v := range convs {
+		ts, err := parseTime(v.CreatedAt)
+		if err != nil {
+			return nil, fmt.Errorf("%s: %s: %w", name, v.UUID, err)
+		}
+		if !c.InRange(ts) {
+			st.OutOfRange++
+			continue
+		}
+		prompt := ""
+		for _, m := range v.Messages {
+			if m.Sender == "human" {
+				prompt = strings.TrimSpace(m.Text)
+				break
+			}
+		}
+		title := strings.TrimSpace(v.Name)
+		if title == "" && prompt == "" {
+			st.Empty++
+			continue
+		}
+		evs = append(evs, Event{
+			ID: "claude-chat:" + v.UUID, TS: ts.UTC().Format(time.RFC3339), Source: "claude-chat", Kind: "note",
+			Title: title, Text: prompt, Project: link.Link(title + "\n" + prompt), Privacy: "own",
+			URL: "https://claude.ai/chat/" + v.UUID,
+		})
 	}
 	return evs, nil
 }
