@@ -3,7 +3,7 @@
 ## F5 — pilotní kapitola L1 (návrh 2026-12-12)
 
 - `book/chapters/01-ctyri-na-klavesnici.qmd`, podklady v `editorial/dossiers/L1/`. Prošla dvěma zkušebními čtenáři na Haiku a jedním kolem oprav.
-- Chybí pět vstupů od Ol1na (řádky ✎). Pak číst nanečisto: jedno dítě, jeden vývojář, zkušební tisk, čtečka.
+- Odpovědi Ol1na zapracované (`editorial/answers/L1.md`), tón schválil. Brána F5 ještě chybí: jedno dítě, jeden vývojář, zkušební tisk, čtečka.
 - Doodlebugs nemají webový build, blok „Zahraj si“ proto vede na stránku hry (`mode="page"`).
 
 ## F3 — osnova, styl, rozhovor (osnova schválena 2026-12-12)

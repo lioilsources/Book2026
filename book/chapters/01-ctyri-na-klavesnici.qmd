@@ -22,7 +22,8 @@ Letadlo se objevilo moc blízko druhého kraje, hned do něj narazilo a skočilo
 Hra se jmenuje Doodlebugs.
 Dva letci, jedna obloha, jeden zásah a jdeš k zemi.
 
-**✎ Doplní Ol1n:** S kým jsi o těch Vánocích hrál a kde? Proč zrovna tahle stará hra?
+Kdo byl ten druhý letec? Taky já.
+O těch Vánocích jsem hrál sám se sebou.
 
 ### Hra, která pět let čekala
 
@@ -37,6 +38,7 @@ Chtěl jsem, aby spolu hráli dva lidé přes síť.
 Do deníku projektu jsem si tehdy psal i to, čemu nerozumím.
 Je tam třeba: „it is confusing to me why“. Česky: mate mě, proč.
 V prosinci 2023 zápisky končí a hra usnula na dva roky.
+Pět let jsem ji sám nedokázal rozchodit.
 <!-- fact: doodlebugs-revival@103757b54b 2026-01-04 -->
 
 Pak je v deníku 15. prosinec 2025 a jeden krátký řádek:
@@ -77,6 +79,9 @@ Někdy je nejlepší oprava škrtnout.
 Zato přibylo něco, co dělá letadlo letadlem.
 Když stoupá, zpomaluje. Když padá, zrychluje.
 A když vyletí až do vesmíru, zhasne mu motor.
+
+Čím mě agent překvapil nejvíc?
+Rozchodil to.
 <!-- fact: doodlebugs-revival@4b3728092d 2025-12-26 -->
 
 ::: {.hood}
@@ -134,8 +139,6 @@ Letíš rychle? Hraje rychle a vysoko.
 Vypadne ti motor? Melodie se zpomalí a spadne hluboko dolů.
 Nemusíš se dívat na ukazatel. Rychlost slyšíš.
 <!-- fact: doodlebugs-revival@2c8ea9df8e 2026-01-01 -->
-
-**✎ Doplní Ol1n:** Čím tě agent poprvé překvapil? Jak vypadal ten Silvestr?
 
 ::: {.hood}
 Převod rychlosti na hudbu je jedna lineární interpolace (`EngineAudio.cs`, zkráceno):
@@ -202,13 +205,14 @@ V únoru přišla na řadu písmenka.
 Vytiskneš papír s mřížkou a do každého okénka napíšeš jedno písmeno.
 Počítač okénka rozstříhá a bílou barvu zprůhlední.
 Pak z nich skládá slova. Tvým písmem, i když zrovna nepíšeš.
+
+První písmo, které jsem do projektu uložil, patří Laurince.
+Je to moje dcera a chodí do třetí třídy.
 <!-- fact: HandWrittenStickers@e0fe9fd606 2026-02-07 -->
 
 Všimni si, co mají obě věci společného.
 Agent nedělal kartičky ani písmenka.
 Pomohl mi postavit stroj, který je dělá.
-
-**✎ Doplní Ol1n:** Čí písmo bylo v samolepkách první a smí být v knize jménem?
 
 ::: {.unlock skill="Řekni, co chceš, a hned to zkus" tool="Claude Code a soubor CLAUDE.md"}
 CLAUDE.md je dopis pro agenta: co je to za hru, jak se spouští a na co si dát pozor. Agent si ho přečte pokaždé, když začíná.
@@ -250,8 +254,9 @@ Napiš zadání své hry jednou větou. Musí v ní být, kdo hraje, co dělá a
 
 ## Co bylo dál
 
+A co jsem hrál já, když jsem zrovna nic nestavěl? Zeldu.
+Nic jsem při tom nezkoumal. Byl to odpočinek, skoro terapie.
+
 Do poloviny února vzniklo šest nových projektů.
 Sedmnáctého února 2026 skončil rok Hada.
 Začal rok Ohnivého koně.
-
-**✎ Doplní Ol1n:** Co jsi v té době hrál a co sis z toho vzal do vlastní hry?

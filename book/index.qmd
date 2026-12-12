@@ -1,4 +1,4 @@
 # Úvod {.unnumbered}
 
 Pracovní verze knihy *Rok ohnivého koně*. Hotový je první návrh první kapitoly.
-Místa označená ✎ čekají na Ol1novo vyprávění. Poslední kapitola je jen technická zkouška bloků.
+Poslední kapitola je jen technická zkouška bloků.
