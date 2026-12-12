@@ -164,6 +164,11 @@ Každý má třicet obrázků, čtyři pozadí a deset zvuků.
 Nakreslila a nahrála je umělá inteligence, podle jednoho receptu pořád dokola.
 <!-- fact: Kiran@4675c670 2026-03-16 -->
 
+Zadarmo to nebylo.
+Za obrázky jsem zaplatil 25 dolarů, za zvuky 6 dolarů na měsíc.
+To není moc. Jenže já nechtěl dvanáct kabátů.
+Chtěl jsem jich přes sto. A platit za každý další se mi nechtělo.
+
 Kabáty dostaly jména po slavných starých hrách.
 Zapamatuj si to. V páté kapitole se to vrátí.
 <!-- fact: Kiran@2c69f5518d 2026-08-20 -->
@@ -231,5 +236,6 @@ V tabulce podporovaných počítačů měly Mac i Windows zatím napsáno „Par
 <!-- fact: Kiran@5fd39ed2 2026-04-01 -->
 
 Všechno chytré se přitom dělo někde daleko, na cizích počítačích.
+A za každý další obrázek by se platilo.
 To se mělo o pár dní později změnit.
 Pátého dubna jsem si koupil vlastní.

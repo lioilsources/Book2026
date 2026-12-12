@@ -53,6 +53,7 @@ F3, **schváleno Ol1nem 2026-12-12.** Opraveno podle sond: 26. 12. se hrálo na 
 
 ### L3 Krabice z 5. dubna
 - **Teze:** Vlastní stroj nedá chytřejší odpovědi, dá svobodu zkoušet. A taky práci správce.
+- **Motiv z L2:** první skiny stály 25 $ (xAI) a zvuky 6 $ měsíčně (ElevenLabs); Ol1n chtěl přes 100 skinů a neplatit. Jestli to byl důvod koupě, zeptat se.
 - **Opora v datech:** 5. 4. koupě (Ol1n), 7. 4. vzniká Ol1nLLM. Dny kolem koupě dokládá i chat; použít jen se souhlasem Ol1na.
 - **Doprovod:** MirrorBooth, PoetryStream, BiPolarMonitor, ComfyUI-Custom-SPARK.
 - **Odemčeno:** pustit model doma · LiteLLM, NIM, Cloudflare Tunnel · první plán v Markdownu (7. 5.).
