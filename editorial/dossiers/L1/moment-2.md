@@ -35,6 +35,6 @@ Výňatek z `Assets/Doodlebugs/Scripts/EngineAudio.cs` (řádky 74–88 diffu):
 ## Co commit neukazuje
 - Jak se počítá `speed` a `engineOff` v `PlayerController`; jsou tam jen accessory.
 - Tempo a obsah WAV souborů `engine_host.wav` a `engine_client.wav`. Jsou binární, mají shodně 707 186 B; délka ani BPM v diffu nejsou. Tvrzení 120 BPM je jen v plánu. <!-- fact: doodlebugs-revival@2c8ea9df8e 2026-01-01 -->
-- Hlasitost a to, zda rychlost v praxi dosahuje jen 2–20. Kód hodnoty mimo tento rozsah neošetřuje.
+- Hlasitost a to, zda rychlost v praxi dosahuje jen 2–20. Mimo tento rozsah pitch zůstane na krajní hodnotě, `Mathf.Lerp` omezuje `t` na 0–1.
 - Obsah `PlaneHolder.prefab` (117 řádků, v dumpu nevidět) a zda jsou komponenty správně zapojené.
 - Jakýkoli poslech nebo test výsledku.

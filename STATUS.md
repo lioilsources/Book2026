@@ -1,11 +1,16 @@
 # STATUS.md
 
-## F3 — osnova, styl, rozhovor (rozpracováno 2026-12-12)
+## F5 — pilotní kapitola L1 (návrh 2026-12-12)
+
+- `book/chapters/01-ctyri-na-klavesnici.qmd`, podklady v `editorial/dossiers/L1/`. Prošla dvěma zkušebními čtenáři na Haiku a jedním kolem oprav.
+- Chybí pět vstupů od Ol1na (řádky ✎). Pak číst nanečisto: jedno dítě, jeden vývojář, zkušební tisk, čtečka.
+- Doodlebugs nemají webový build, blok „Zahraj si“ proto vede na stránku hry (`mode="page"`).
+
+## F3 — osnova, styl, rozhovor (osnova schválena 2026-12-12)
 
 - Hotový návrh: `editorial/OUTLINE.md` (8 levelů, 36 momentů s ověřeným sha), `STYLE.md`, `INTERVIEW.md`, `ATLAS_GROUPS.md` (všech 116 rep).
 - **Oprava premisy:** Spark koupen 2026-04-05, ne na Vánoce. L1 je Claude Code + Doodlebugs, Spark přichází v L3.
-- **Brána:** Ol1n schválí OUTLINE a odpoví na INTERVIEW. Odpovědi do veřejného repa až po jeho souhlasu.
-- Další krok: F4, sondy pro L1 (pilotní kapitola).
+- **Zbývá:** odpovědi na INTERVIEW. Do veřejného repa smějí (souhlas Ol1na 2026-12-12). Popisy v `harvest/aliases.yaml` zůstávají (rozhodnutí Ol1na).
 
 ## F1b — adaptéry účtů (rozpracováno 2026-12-12)
 

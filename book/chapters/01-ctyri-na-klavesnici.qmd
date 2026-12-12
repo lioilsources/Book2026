@@ -1,6 +1,6 @@
 # Čtyři na jedné klávesnici {#sec-l1}
 
-> Level 1 · prolog · ještě rok Hada
+> Level 1 · co bylo předtím, než začal rok Ohnivého koně
 
 ::: {.diary data="01-ctyri-na-klavesnici" from="2025-12-24" to="2026-02-16" commits="116"}
 :::
@@ -8,7 +8,7 @@
 ## Příběh
 
 Je druhý svátek vánoční, 14:48.
-Ukládám hru, ve které letí dvě malá letadla.
+Mám hotovou hru, ve které letí dvě malá letadla.
 Když jedno doletí k pravému kraji, zmizí a vynoří se vlevo.
 <!-- fact: doodlebugs-revival@4b3728092d 2025-12-26 -->
 
@@ -66,8 +66,8 @@ Agent uměl najít chyby.
 Neuměl ale vědět, na čem záleží *mně*.
 To musí říct člověk.
 
-Na seznamu byli i ptáci.
-Pták byl ve hře od léta 2023, kdy jsem se na něm učil.
+Agentův seznam zmiňoval i ptáky.
+Prvního jsem do hry dal v létě 2023, když jsem zkoušel hraní po síti.
 Teď mohl jednoho ptáka ovládat každý hráč najednou.
 Dalo se to opravit.
 Ptáci ale ze hry zmizeli úplně.
@@ -92,7 +92,7 @@ Agentův seznam je uložený v repozitáři i s nabídkou, ze které se vybíral
   the correct solution!)
 ```
 
-Správné řešení tedy podle agenta v kódu už bylo, jen zakomentované.
+Správné řešení tedy podle agenta v kódu už bylo, jen zakomentované. Souhrn z další práce uvádí opravu: zasažené letadlo hostitele místo návratu do hry zmizelo.
 
 Skok přes okraj obrazovky pak spravilo tohle (`PlayerController.cs`, zalomeno). `NetworkTransform` normálně pohyb mezi dvěma polohami vyhlazuje, a tak vyhladil i teleport. Metoda `Teleport()` vyhlazení přeskočí, ale smí ji volat jen vlastník objektu:
 
@@ -120,12 +120,12 @@ Další den jsem zkusil dotykové ovládání pro telefon.
 Na Silvestra už šlo letadlo řídit nakláněním.
 <!-- fact: doodlebugs-revival@aceef5318b 2025-12-31 -->
 
-Každou hotovou změnu ukládám jako [commit]{.term}.
-To je takový zápis v deníku hry, i s datem a hodinou.
+Když něco dodělám, zapíšu to do deníku hry.
+Takovému zápisu se říká [commit]{.term} a má u sebe datum a hodinu.
 Na Silvestra jich mám devět.
 Další má čas 1. ledna, 1:34 ráno.
-Stojí v něm: „Android build + biger plane“.
-Hra běžela i na druhém druhu telefonů a letadlo bylo větší.
+Stojí v něm: „Android build + biger plane“, i s překlepem.
+Hra už šla sestavit i pro telefony s Androidem a letadlo bylo větší.
 <!-- fact: doodlebugs-revival@6ba47e6376 2026-01-01 -->
 
 Na Nový rok dostal motor zvuk.
@@ -161,8 +161,8 @@ Zajímavé je, co se cestou ztratilo. Plán počítal se třemi pásmy: pomalu 1
 
 ### Čtyři
 
-Devátého ledna přibyla poznámka: „Happy mobile app for vibe“.
-Happy je aplikace, přes kterou jsem s agentem mluvil z telefonu.
+Devátého ledna jsem začal s agentem mluvit z telefonu.
+Aplikace na to se jmenuje Happy. Nemusel jsem u toho sedět u počítače.
 Ten den hra dostala ovladače ke konzoli a nový ukazatel skóre.
 <!-- fact: doodlebugs-revival@a9ec545eeb 2026-01-09 -->
 
@@ -179,7 +179,7 @@ Teď si mohli sednout čtyři k jednomu počítači:
 
 Osm rukou na jedné klávesnici.
 Žádné nastavování, žádné hledání druhého počítače.
-Stačí se vejít.
+Jen se k ní všichni musíte vejít.
 <!-- fact: doodlebugs-revival@947e8d0d57 2026-01-10 -->
 
 ::: {.play slug="doodlebugs-revival" mode="page" shot="play/doodlebugs-revival.jpg"}
@@ -226,8 +226,8 @@ Podívej se na hodiny:
 
 - **22:59** Mrak schovat, přesunout, ukázat.
 - **23:02** Totéž, jen déle počkat.
-- **23:06** „different approach“, tedy jinak: ať se schová každý hráč sám.
-- **23:12** „use the same teleport patern as for plane“. Udělat to stejně jako u letadla.
+- **23:06** „different approach“, tedy jinak: ať mrak schová každé zařízení samo.
+- **23:12** „use the same teleport patern as for plane“. Skočit stejně, jako skáče letadlo.
 
 <!-- fact: doodlebugs-revival@2b86b9f4be 2026-01-03 -->
 <!-- fact: doodlebugs-revival@137b90c26e 2026-01-03 -->
@@ -235,9 +235,9 @@ Podívej se na hodiny:
 <!-- fact: doodlebugs-revival@38ea220440 2026-01-03 -->
 
 Stejně jako u letadla!
-Vždyť přesně tohle jsme vyřešili o druhém svátku vánočním.
-Letadlo, mrak, pořád stejný skok přes kraj.
-Řešení leželo osm dní ve vedlejším souboru.
+Vždyť skoro tohle jsme řešili o druhém svátku vánočním.
+Letadlo nebo mrak, pořád je to skok přes kraj.
+Návod ležel osm dní hned vedle, v programu pro letadlo.
 Tři pokusy ho minuly. Čtvrtý víc řádků smazal, než přidal.
 Jestli to mraky spravilo úplně, deník neříká. Další oprava ten večer ale nepřišla.
 
@@ -245,7 +245,7 @@ Poučení je na lísteček: **než začneš vymýšlet, podívej se, jestli už 
 Platí to pro lidi i pro agenty.
 
 ::: {.mission stars="1"}
-Napiš zadání své hry jednou větou. Musí v ní být, kdo hraje, co dělá a jak se vyhrává. Třeba: *Dva letci se honí po obloze a vyhraje ten, kdo první třikrát trefí druhého.* Větu si schovej, v posledním levelu se k ní vrátíme.
+Napiš zadání své hry jednou větou. Musí v ní být, kdo hraje, co dělá a jak se vyhrává. Třeba: *Dvě kočky sbírají klubíčka a vyhraje ta, která jich má první deset.* Větu si schovej, v posledním levelu se k ní vrátíme.
 :::
 
 ## Co bylo dál
