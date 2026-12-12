@@ -5,3 +5,4 @@ id,kind,ref,target,chapter,note
 00-video-spike,video,SPIKE000000,https://www.youtube.com/@lioilsocial,00,spike placeholder
 01-play-doodlebugs,play,doodlebugs-revival,https://olin.now/doodlebugs.html,01,game page; switch to a web build if F7 makes one
 02-play-kirian,play,kiran,https://olin.now/kirian.html,02,game page; switch to a web build if F7 makes one
+03-play-mirrorbooth,play,mirrorbooth,https://olin.now/mirrorbooth.html,03,app page

@@ -12,6 +12,12 @@
 - Autor původní hry je v knize jen „kamarád“, beze jména, dokud sám nedá souhlas. Souhlas s předělávkou a uvedením u hry na Steamu podle repa Kiran existuje, na knihu se musí zeptat zvlášť.
 - Screenshoty Kirianu z olin.now nepoužívat bez kontroly: na jednom je vidět adresa v domácí síti.
 
+## F6 — kapitola L3 (návrh 2026-12-13)
+
+- `book/chapters/03-krabice-z-5-dubna.qmd`, podklady v `editorial/dossiers/L3/`, odpovědi v `editorial/answers/L3.md`. Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
+- Čeká se na potvrzení: co z konce práce smí ven a jestli smí být jmenovaný autor básní.
+- Až se přepíše historie repa Kiran, změní se sha commitů od 2026-08-26: spustit znovu `make tier0` a opravit odkazy v osnově.
+
 ## F3 — osnova, styl, rozhovor (osnova schválena 2026-12-12)
 
 - Hotový návrh: `editorial/OUTLINE.md` (8 levelů, 36 momentů s ověřeným sha), `STYLE.md`, `INTERVIEW.md`, `ATLAS_GROUPS.md` (všech 116 rep).

@@ -1,0 +1,220 @@
+# Krabice z 5. dubna {#sec-l3}
+
+> Level 3 · vlastní stroj
+
+::: {.diary data="03-krabice" from="2026-04-05" to="2026-05-31" commits="191"}
+:::
+
+## Příběh
+
+Na jaře jsem přišel o práci.
+A pátého dubna jsem si koupil počítač za 120 tisíc korun.
+
+Zní to jako špatný nápad. Možná i byl.
+Přesvědčil mě kamarád, ten, co napsal střílečku v Accessu.
+Jinou možnost jsem neviděl.
+Ceny navíc rostly a já nechtěl čekat, až ten stroj zdraží znovu.
+
+Jmenuje se DGX Spark. Je to malá krabice.
+Není na hry ani na filmy.
+Umí jednu věc: nechat u tebe doma přemýšlet umělou inteligenci.
+
+Zapojil jsem ho.
+A nic.
+Nemá totiž žádnou diodu, žádné světýlko, které by řeklo „žiju“.
+Sto dvacet tisíc stálo na stole a já nevěděl, jestli to běží.
+
+### Vlastní okénko
+
+Běželo to.
+Jenže s krabicí bez obrazovky si moc nepopovídáš.
+Potřebuje okénko, kterým se do ní mluví.
+
+Sedmého dubna, dva dny po koupi, jsem uložil první verzi appky Ol1nLLM.
+Napíšeš zprávu a odpověď naskakuje kousek po kousku.
+Uměla víc rozhovorů vedle sebe a tlačítko, které odpověď zastaví.
+<!-- fact: Ol1nLLM@e02c2daea3 2026-04-07 -->
+
+Vybrat sis v ní nemohl nic. Byl v ní jeden jediný model.
+[Model]{.term} je to, co v umělé inteligenci odpovídá. Něco jako mozek, který si stáhneš.
+
+Tu samou noc, v 1:04, jsem řešil, proč appka na Androidu ukazuje jen černou obrazovku.
+Ráno blikající čárka, která na černém displeji nebyla vidět.
+A v poledne záhada: server odpovídal „404“, tedy „nic takového tu není“.
+Jenže který server? Po cestě byly tři.
+Appka proto začala do chyby psát, kdo ji poslal.
+<!-- fact: Ol1nLLM@03d543f 2026-04-08 -->
+<!-- fact: Ol1nLLM@e67e1f5 2026-04-08 -->
+<!-- fact: Ol1nLLM@484ba00 2026-04-08 -->
+
+::: {.hood}
+Cesta z telefonu domů vedla přes tunel od Cloudflare, pak přes Caddy a nakonec do Ollamy. Prázdná odpověď 404 neřekne, která z těch tří vrstev ji vrátila. Hlavička `server` ano. Uživatel pak vidí třeba „HTTP 404 [server: Caddy]“ a ví, kde hledat.
+
+Samotný dotaz je v první verzi krátký:
+
+```dart
+request.body = jsonEncode({
+  'model': _model,
+  'messages': messages
+      .map((m) => m.toOllamaJson())
+      .toList(),
+  'stream': true,
+});
+```
+
+`stream: true` je to naskakování po kouscích. Hesla k tunelu v kódu nejsou, dodávají se až při sestavení. Pozor, v hotové appce ale stejně někde leží. Pro vlastní telefon to stačí, do obchodu by to nešlo.
+:::
+
+### Součástka, která chybí
+
+Vlastní stroj má jeden háček.
+Když něco nefunguje, není komu zavolat. Správce jsi ty.
+
+V dubnu měl Spark dělat z obrázků trojrozměrné modely.
+Program na to existuje, jmenuje se Trellis2.
+Jenže programy se skládají z hotových kousků, které napsal někdo jiný.
+Trellis2 jeden takový kousek nenašel a hned skončil.
+<!-- fact: ComfyUI-Custom-SPARK@525f265a62 2026-04-19 -->
+
+Oprava byla jako vaření, když doma chybí smetana.
+Vezmeš mléko a upravíš recept.
+Program dostal obyčejnější součástku, která po ruce byla.
+Na všech místech, kde hledal tu starou, se mu muselo říct: tady máš jinou.
+<!-- fact: ComfyUI-Custom-SPARK@525f265a62 2026-04-19 -->
+
+I náhrada něco stojí.
+Jako když neseš celý nákup najednou místo na třikrát: potřebuješ větší tašku.
+Program teď potřebuje víc paměti.
+<!-- fact: ComfyUI-Custom-SPARK@90fb34eb25 2026-04-19 -->
+
+::: {.hood}
+V nabídce se změnilo pořadí a výchozí volba (zkráceno):
+
+```python
+# před
+["flash_attn","xformers","sdpa"]
+{"default": "flash_attn"}
+# po
+["sdpa","flash_attn","xformers"]
+{"default": "sdpa"}
+```
+
+`sdpa` je výpočet pozornosti, který je přímo v PyTorchi. Zbytek opravy byl delší: vlastní větev pro pozornost po oknech a náhradní funkce tam, kde je knihovny `cumesh` a `o_voxel` neměly. Jedna z nich ignoruje `tile_size`, odtud ta větší paměť.
+:::
+
+### Zrcadlo, které zlobí
+
+Na konci dubna vznikl MirrorBooth.
+Je to appka, která ti v kameře složí obličej ze dvou stejných polovin.
+Dva dny nato už uměla filtry: neon, vodové barvy, starou televizi.
+<!-- fact: MirrorBooth@9ddaf93 2026-04-25 -->
+<!-- fact: MirrorBooth@8e4dd58 2026-04-27 -->
+
+::: {.play slug="mirrorbooth" mode="page" shot="play/mirrorbooth.png"}
+Obraz z MirrorBoothu přes jeden z filtrů. Vypadáš pak jako někdo úplně jiný.
+:::
+
+Každý filtr je shader, ten malý kouzelník z minulé kapitoly.
+A mě napadlo: co kdyby si je agenti psali sami?
+
+Tak vznikla malá dílna, kde má každý svou práci.
+První popíše, jak má filtr vypadat.
+Druhý najde podobné filtry, aby bylo z čeho se učit.
+Třetí filtr napíše.
+Čtvrtý ho zkontroluje, a když najde chybu, pošle ho zpátky.
+Pátý dává známky.
+<!-- fact: MirrorBooth@d0458bbe56 2026-04-28 -->
+
+Na jeden filtr mají nejvýš tři pokusy.
+Jinak by se ti dva mohli hádat až do Vánoc.
+<!-- fact: MirrorBooth@d0458bbe56 2026-04-28 -->
+
+::: {.hood}
+Celé rozhodování o návratu (`pipeline/graph.py`, zkráceno):
+
+```python
+def _should_retry(state):
+    if (state["validation_errors"]
+        and state["retry_count"]
+            < settings.max_retries):
+        return "retry"
+    return "done"
+```
+
+Všimni si, co znamená `done`: hotovo, ne v pořádku. Když dojdou pokusy, filtr se uloží i s chybami a program jen vypíše varování. Kontrola syntaxe navíc běží jen tehdy, když je v počítači `glslangValidator`. Když chybí, nikdo nic neřekne.
+:::
+
+### Recepční
+
+V květnu už Spark neuměl jen jednu věc.
+Jeden model psal, druhý kreslil, třetí četl text z fotek, dokonce i rukopis.
+Každý bydlel za jinými dveřmi.
+
+Tak devatenáctého května přibyl malý program, který dělá recepční jako v hotelu.
+Přijdeš vždycky na jedno místo a řekneš, co chceš.
+Recepční tě pošle ke správným dveřím.
+Vývojáři tomu říkají [gateway]{.term}, česky brána.
+<!-- fact: AiStack@1fb4bb3aa9 2026-05-19 -->
+
+::: {.hood}
+Brána je malý program v Go bez cizích knihoven. Rozhoduje podle začátku adresy:
+
+```go
+mux.Handle("/v1/images/", imageProxy)
+mux.Handle("/v1/ocr", ocrProxy)
+mux.Handle("/v1/", llmProxy)
+```
+
+Za `llmProxy` stál LiteLLM a za ním dva modely: `gpt-oss-120b` a `Gemma 4 31B`. Obrázky dělal FLUX.1-dev, úpravy Qwen-Image-Edit. Jen ty dva obrazové modely si podle poznámky v nastavení řekly asi o 78 GB paměti. Spark jí má 128. Všechno najednou se do něj nevejde a z toho bude v šesté kapitole pořádný problém.
+
+První verze brány neměla žádné přihlašování ani test.
+:::
+
+A taky jsem hrál. Nebo spíš hledal.
+Chtěl jsem najít hru, kde je souboj s ovladačem v ruce co nejrychlejší.
+Zkoušel jsem Monster Hunter, Saints Row a další.
+
+::: {.unlock skill="Pusť si umělou inteligenci doma" tool="LiteLLM a Cloudflare Tunnel"}
+LiteLLM dává různým modelům jednu společnou zásuvku. Tunnel udělá z domova cestu ven, takže se k nim dostaneš i z telefonu. Drahou krabici na to mít nemusíš: malý model zvládne i lepší domácí počítač, jen bude hloupější a pomalejší.
+:::
+
+## Průšvih: básně, které nešly otevřít
+
+Mám kamaráda z páté třídy, který píše básně.
+Pro ty básně je appka PoetryStream. Verše v ní svítí do tmy.
+
+Jenže nejdřív se musí otevřít.
+
+- **16. dubna, 10:30** Na některých telefonech je jen bílá obrazovka.
+- **16. dubna, 11:56** Appka padá, protože nemůže najít seznam básní.
+- **21. dubna, 22:36** Appka padá hned po startu.
+
+<!-- fact: PoetryStream@80e53d2 2026-04-16 -->
+<!-- fact: PoetryStream@3d4bce0 2026-04-16 -->
+<!-- fact: PoetryStream@23ca60cf9a 2026-04-21 -->
+
+Za ten poslední pád nemohl nikdo od nás.
+I tahle appka se skládá z hotových kousků a jeden z nich vyšel v nové verzi.
+Ten nový hledal něco, co v appce nebylo.
+Oprava: vrátit se ke staršímu a napsat si, že nový zatím nechceme.
+<!-- fact: PoetryStream@23ca60cf9a 2026-04-21 -->
+
+A když už se appka otevřela, nešla poslat do obchodu s appkami.
+Obchody chtějí každou appku podepsanou, aby bylo jasné, od koho je.
+Sedmého května jsem s tím podpisem bojoval od 11:41 do 17:19.
+Třináct oprav za jeden den a ani jedna se netýkala básní.
+<!-- fact: PoetryStream@5ae77d7 2026-05-07 -->
+<!-- fact: PoetryStream@3c609b8 2026-05-07 -->
+
+Poučení na lísteček: **když to včera fungovalo a dnes ne, podívej se, co se změnilo bez tebe.**
+
+::: {.mission stars="2"}
+Polož stejnou otázku dvěma různým umělým inteligencím. Vyber takovou, na kterou znáš odpověď. Která z nich měla pravdu? A která zněla jistěji? Nemusí to být ta samá.
+:::
+
+## Co bylo dál
+
+Krabice běžela, brána pouštěla dovnitř a za obrázky se nikomu neplatilo.
+Zbývalo to nejlepší.
+Pamatuješ na sto kabátů pro Kirian, za které se mi nechtělo platit?
+Teď je měl kdo kreslit.
