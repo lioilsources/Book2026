@@ -7,7 +7,7 @@
 
 ## Příběh
 
-Pod stromečkem stála krabice. Ukázkový odstavec dětského pruhu má krátké věty.
+Na obrazovce letěla dvě letadla. Ukázkový odstavec dětského pruhu má krátké věty.
 Termín jako [agent]{.term} by při prvním výskytu odkazoval do slovníčku.
 
 ::: {.play slug="doodlebugs"}

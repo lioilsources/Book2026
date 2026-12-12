@@ -5,7 +5,7 @@
 
 ## 0. Co stavíme
 
-Kniha-deník o prvním roce s NVIDIA DGX Spark a Claude Code: Vánoce 2025 (Doodlebugs) → Vánoce 2026.
+Kniha-deník o roce s Claude Code: Vánoce 2025 (Doodlebugs) → Vánoce 2026. NVIDIA DGX Spark přibyl 5. 4. 2026 (opraveno 2026-12-12: nebyl to vánoční dárek).
 
 - Jeden zdroj textu → tři výstupy: tištěné PDF, EPUB pro e-ink, interaktivní web na olin.now/kniha.
 - Dvě publika: vývojáři a děti (se zvědavým dospělým po boku).
@@ -90,6 +90,8 @@ Postup:
 - **Skilly a toolkit = průřezová vrstva.** Každý level něco „odemkne" (skill + nástroj); souhrnně je to v části Dílna a ve stromu dovedností.
 
 ### 4.2 Osnova (hypotéza — Opus ji v F3 potvrdí nebo přeskládá podle dat)
+
+> Část B nahrazuje od 2026-12-12 `editorial/OUTLINE.md`. Levely níže vycházely z mylného předpokladu, že Spark byl pod stromečkem.
 
 **Část A — Start**
 - A1 Co je vibe coding (a co není). Otevřít scénou, ne definicí.
@@ -335,7 +337,7 @@ Atlas, „Rok v číslech", proužky deníku a QR se generují deterministicky (
 | F3 | Osnova, styl, rozhovor | Opus, vyšší effort | Ol1n schválil OUTLINE; odpovědi nahrané a přepsané |
 | F4 | Sondy, matice hratelnosti, výběr obrázků | subagenti Haiku/Sonnet | Úplná složka podkladů pro pilotní kapitolu, pak pro ostatní |
 | F4b | Astro: zmrazené výklady, kontrola proti efemeridě, slepý test (§4.6, §6.8) | Go + Ol1n a hodnotitelé | `ephemeris_check.md` a vyhodnocení slepého testu existují před psaním C7 |
-| F5 | **Pilotní kapitola** (L1 Vánoce 2025) ve všech třech formátech | Opus | Přečetlo ji jedno dítě a jeden vývojář; zkušební tisk a kontrola na čtečce; STYLE.md upraven |
+| F5 | **Pilotní kapitola** (L1 podle `editorial/OUTLINE.md`) ve všech třech formátech | Opus | Přečetlo ji jedno dítě a jeden vývojář; zkušební tisk a kontrola na čtečce; STYLE.md upraven |
 | F6 | Zbylé kapitoly + generovaný Atlas | Opus, 1 kapitola na session | `factcheck` zelený u každé kapitoly |
 | F7 | Webové interakce, hostování her, redirecty, QR | Sonnet/Opus | Všechny odkazy z `links.csv` fungují, QR otestované z papíru |
 | F8 | Výroba: `epubcheck`, tiskový nátisk, kontrola soukromí a souhlasů, nasazení | Opus + Ol1n | Vydáno |

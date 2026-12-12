@@ -1,6 +1,6 @@
 # Rok ohnivého koně
 
-Kniha-deník o prvním roce s NVIDIA DGX Spark a Claude Code, od Vánoc 2025 do Vánoc 2026. Je pro vývojáře i pro děti. Z jednoho zdroje vzniká tištěné PDF, EPUB pro čtečky a web na olin.now/kniha.
+Kniha-deník o roce s Claude Code, od Vánoc 2025 do Vánoc 2026. V dubnu 2026 k němu přibyl NVIDIA DGX Spark. Je pro vývojáře i pro děti. Z jednoho zdroje vzniká tištěné PDF, EPUB pro čtečky a web na olin.now/kniha.
 
 Plán je v [`Prompts/00-KNIHA_PLAN.md`](Prompts/00-KNIHA_PLAN.md) a stav v [`STATUS.md`](STATUS.md).
 

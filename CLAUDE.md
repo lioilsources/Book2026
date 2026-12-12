@@ -3,7 +3,7 @@
 <!-- Max 80 řádků. VEŘEJNÉ repo: žádné LAN IP, domovské cesty, ID, e-maily ani jména soukromých rep. -->
 
 ## Účel
-Kniha-deník o prvním roce se Sparkem a Claude Code (Vánoce 2025 → 2026-12-24). Jeden zdroj (Quarto) → tisk PDF (Typst), EPUB, web olin.now/kniha. Plán: `Prompts/00-KNIHA_PLAN.md` (repo „Kniha" z plánu = tohle repo).
+Kniha-deník o roce s Claude Code (Vánoce 2025 → 2026-12-24); Spark koupen 2026-04-05, ne na Vánoce. Jeden zdroj (Quarto) → tisk PDF (Typst), EPUB, web olin.now/kniha. Plán: `Prompts/00-KNIHA_PLAN.md` (repo „Kniha" z plánu = tohle repo).
 
 ## Start session
 Každá fáze = nová session. Přečti z plánu jen §2, §8 a svou fázi v §7, pak `STATUS.md`. Na konci fáze aktualizuj `STATUS.md` a `BUDGET.md`.

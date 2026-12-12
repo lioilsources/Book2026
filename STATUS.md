@@ -1,12 +1,19 @@
 # STATUS.md
 
+## F3 — osnova, styl, rozhovor (rozpracováno 2026-12-12)
+
+- Hotový návrh: `editorial/OUTLINE.md` (8 levelů, 36 momentů s ověřeným sha), `STYLE.md`, `INTERVIEW.md`, `ATLAS_GROUPS.md` (všech 116 rep).
+- **Oprava premisy:** Spark koupen 2026-04-05, ne na Vánoce. L1 je Claude Code + Doodlebugs, Spark přichází v L3.
+- **Brána:** Ol1n schválí OUTLINE a odpoví na INTERVIEW. Odpovědi do veřejného repa až po jeho souhlasu.
+- Další krok: F4, sondy pro L1 (pilotní kapitola).
+
 ## F1b — adaptéry účtů (rozpracováno 2026-12-12)
 
 - `bookharvest ingest -source <zdroj>` → `data/events/<zdroj>.jsonl` (mimo git, obsahuje text zpráv), počty v `run/ingest-<zdroj>.json`.
-- **Discord hotovo** z balíčku účtu: 268 událostí ze serveru Ol1n.dev, 36 přiřazených k repu. Balíček má jen vlastní zprávy; soukromé a cizí servery se jen počítají. Zprávy bota chybí (chtějí `DISCORD_BOT_TOKEN`).
+- **Discord hotovo** z balíčku účtu: 268 událostí ze serveru Ol1n.dev, 36 přiřazených k repu. Balíček má jen vlastní zprávy; soukromé a cizí servery se jen počítají. Zprávy botů se do knihy neberou (rozhodnutí 2026-12-12).
 - **Claude chat hotovo** z exportu 2026-12-12: 252 konverzací (27. 3. – 11. 12. 2026), 36 přiřazených k repu, 2 vynechané kvůli soukromým repům. Bere se jen datum, název a první prompt. Nepřiřazené můžou být osobní: do knihy a bundlů nesmí bez kontroly. Konverzace před 27. 3. v exportu nejsou.
 - **YouTube:** díly 1–4 z 18 staženy (Takeout platí do 2026-12-18). CSV nemá názvy videí. `bin/move-takeout.sh` přesouvá díly z Downloads.
-- **Telegram:** čeká na export z Telegram Desktop. Bez něj není splněná brána F1b.
+- **Telegram:** odložen rozhodnutím Ol1na 2026-12-12 (nic velkého tam není), F3 na něj nečeká. Doplní se později.
 
 ## F2 — karty a týdny hotovo 2026-12-11, brána splněna
 
