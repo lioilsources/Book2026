@@ -14,7 +14,7 @@ Třídy soukromí: **public** veřejné, **own** vlastní neveřejné, **3p** t�
 
 | # | Zdroj (`source`) | Role v knize | Export | Soukromí | Priorita | Stav |
 |---|---|---|---|---|---|---|
-| 1 | `discord` — server Ol1n.dev | Provozní deník: deploye, vydání, changelogy | Kanály bota: API tokenem bota z jeho nasazení (bez čekání na balíček). Osobní zprávy: balíček dat účtu | kanály bota own; ostatní 3p | P1 | Balíček vyžádán 2026-12-11 (až 30 dní). Kanály bota: čeká na adaptér F1b |
+| 1 | `discord` — server Ol1n.dev | Provozní deník: deploye, vydání, changelogy | Kanály bota: API tokenem bota z jeho nasazení (bez čekání na balíček). Osobní zprávy: balíček dat účtu | kanály bota own; ostatní 3p | P1 | Balíček zpracován 2026-12-12 (`ingest -source discord`). Kanály bota: chybí token |
 | 2 | `telegram` — PromoClown, vlastní kanály | Deník průšvihů: co selhalo, kdy se zasahovalo ručně | Telegram Desktop → Nastavení → Pokročilé → Exportovat data z Telegramu, formát JSON; jen vlastní kanály a chaty s boty | own; cizí chaty ven | P1 | **Udělat (Ol1n)** |
 | 3 | `youtube` — @OlíVořechovský | Delší dema | Google Takeout (jen YouTube) + `yt-dlp --flat-playlist --dump-json` na veřejný kanál | public | P2 | Takeout vyžádán 2026-12-11, odkaz přijde e-mailem |
 | 4 | `tiktok` — @lioilsocial | Jak to vypadalo navenek; snímky + QR | Aplikace → Nastavení → Účet → Stáhnout data, JSON; originály videí z PromoHubu | public | P2 | Vyžádáno 2026-12-11, hotovo na kartě „Stáhnout data“ |
@@ -26,7 +26,7 @@ Třídy soukromí: **public** veřejné, **own** vlastní neveřejné, **3p** t�
 | 10 | `nintendo` | Rodokmen inspirace | Historie nákupů z webu účtu; hodiny z profilu konzole. Export neexistuje → ručně `data/inbox/nintendo/games.csv` (hra, datum koupě, hodiny) | own | P5 | **Udělat (Ol1n)**, smí počkat |
 | 11 | `claude-code` — transkripty | Jak se mluví s agentem | Lokální `~/.claude/projects/**/*.jsonl`; jen zprávy uživatele | own | P2 | Na MacBooku 504 souborů, nejstarší 2026-10. Starší chybí, viz níže |
 | 12 | `mail` — štítek obchody/účtenky | Data byrokracie a nákladů | Ruční export jednoho štítku (Takeout → Gmail jen se štítkem, nebo .eml) | own | P4 | **Udělat (Ol1n)** |
-| 13 | `claude-chat` — aplikace Claude | Zrod nápadů: první prompt o projektu | claude.ai → Settings → Privacy → Export data (zip s `conversations.json`); bereme jen Ol1novy zprávy | own | P2 | **Udělat (Ol1n)**: vyžádat export. Pozor: export paměti (#14) není export konverzací |
+| 13 | `claude-chat` — aplikace Claude | Zrod nápadů: první prompt o projektu | claude.ai → Settings → Privacy → Export data (zip s `conversations.json`); bereme jen Ol1novy zprávy | own | P2 | Nový export vyžádán 2026-12-12; odkazy jsou jednorázové, stahuje Ol1n. Pozor: export paměti (#14) není export konverzací |
 | 14 | `claude-memory` | Rejstřík projektů, aliasy | Hotovo: `data/inbox/claude-memory/` (export + `aliases.yaml`) | own; soubory o lidech a kariéře ne | P1 | ✅ uloženo 2026-12-11 |
 | 15 | `grafana` — telemetrie Sparku | Pohled stroje: GPU, pády, migrace | Prometheus `query_range` → CSV, nebo CSV z panelu | own | P4 | Čeká na adaptér; zjistit retenci |
 | 16 | `photo` — fotky z mobilu | Fyzický svět | Ruční výběr ~50 fotek do `data/inbox/photo/` | own; lidé se souhlasem | P5 | **Udělat (Ol1n)**, před F4 |

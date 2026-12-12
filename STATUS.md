@@ -1,5 +1,13 @@
 # STATUS.md
 
+## F1b — adaptéry účtů (rozpracováno 2026-12-12)
+
+- `bookharvest ingest -source <zdroj>` → `data/events/<zdroj>.jsonl` (mimo git, obsahuje text zpráv), počty v `run/ingest-<zdroj>.json`.
+- **Discord hotovo** z balíčku účtu: 268 událostí ze serveru Ol1n.dev, 36 přiřazených k repu. Balíček má jen vlastní zprávy; soukromé a cizí servery se jen počítají. Zprávy bota chybí (chtějí `DISCORD_BOT_TOKEN`).
+- **Claude chat:** nový export vyžádán 2026-12-12. Odkazy v manifestu jsou **jednorázové**: otevírá je jen Ol1n, agent ne.
+- **YouTube:** díly 1–4 z 18 staženy (Takeout platí do 2026-12-18). CSV nemá názvy videí. `bin/move-takeout.sh` přesouvá díly z Downloads.
+- **Telegram:** čeká na export z Telegram Desktop. Bez něj není splněná brána F1b.
+
 ## F2 — karty a týdny hotovo 2026-12-11, brána splněna
 
 - `bookharvest cards|weeks|index|pilot-review`. Backendy: `claude-cli` (Haiku pod předplatným, `ANTHROPIC_API_KEY` se odebírá) a `litellm` (OpenAI API, JSON schéma).

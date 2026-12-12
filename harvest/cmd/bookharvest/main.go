@@ -57,7 +57,7 @@ func main() {
 		err = runQR(os.Args[2:])
 	case "diary":
 		err = runDiary(os.Args[2:])
-	case "repos", "sync", "extract", "global", "scrub", "bundle", "summary", "tier0", "cards", "weeks", "index":
+	case "repos", "sync", "extract", "global", "scrub", "bundle", "summary", "tier0", "cards", "weeks", "index", "ingest":
 		err = runTier0(os.Args[1], os.Args[2:])
 	case "pilot-review":
 		err = runPilotReview(os.Args[2:])
@@ -155,6 +155,7 @@ func runTier0(cmd string, args []string) error {
 	until := fs.String("until", "2026-12-24", "window end, inclusive (D2)")
 	workers := fs.Int("workers", 6, "parallel repos")
 	force := fs.Bool("force", false, "ignore the repo@HEAD cache")
+	source := fs.String("source", "", "ingest: account source (discord)")
 	only := fs.String("only", "", "extract: just this repo; cards: comma-separated repos")
 	backend := fs.String("backend", "litellm", "cards: litellm | claude-cli")
 	model := fs.String("model", "", "cards: model (default openclaw-default for litellm, haiku for claude-cli)")
@@ -202,7 +203,8 @@ func runTier0(cmd string, args []string) error {
 			}
 			return harvest.Weeks(ctx, c, be)
 		},
-		"index": func() error { return harvest.Index(c, *outDir) },
+		"index":  func() error { return harvest.Index(c, *outDir) },
+		"ingest": func() error { return harvest.Ingest(c, *source) },
 		"cards": func() error {
 			be, err := newBackend(*backend, *model)
 			if err != nil {

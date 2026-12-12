@@ -23,6 +23,8 @@ run/
 data/raw/
 data/inbox/
 data/media/
+# Account events hold message text; the repo is public
+data/events/
 data/private_names.txt
 # Quarto build outputs
 book/_book/
