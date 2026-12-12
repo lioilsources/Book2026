@@ -1,0 +1,211 @@
+# Starý kód, nový kůň {#sec-l2}
+
+> Level 2 · začíná rok Ohnivého koně
+
+::: {.diary data="02-stary-kod" from="2026-02-17" to="2026-04-04" commits="86"}
+:::
+
+## Příběh
+
+Pondělí 2. března, ráno.
+Ukládám do nového projektu starou databázi.
+
+Databáze je program na tabulky.
+Lidé v ní mívají seznamy knih, zákazníků nebo šroubků.
+V téhle je vesmír.
+Letí v něm loď, střílí a proti ní se řítí nepřátelé.
+Někdo napsal celou střílečku dovnitř programu Microsoft Access.
+Je to jako postavit horskou dráhu ve spíži.
+<!-- fact: Kiran@3c695454 2026-03-02 -->
+<!-- fact: Kiran@d52b81a42f 2026-03-03 -->
+
+Hra se jmenuje TyrianVB a má asi sedm tisíc řádků.
+Inspiroval ji Tyrian, slavná střílečka ze starých počítačů.
+<!-- fact: Kiran@5fd39ed2 2026-04-01 -->
+
+**✎ Doplní Ol1n:** Kdo tu hru v Accessu napsal, kdy a proč zrovna tam? Co pro tebe Tyrian znamená?
+
+### Dva agenti, jeden úkol
+
+Jenže hra byla stará a nový Access jí nerozuměl.
+Bylo potřeba opravit místa, kde se program baví s Windows.
+Dal jsem ten úkol dvěma agentům.
+Jeden byl Claude, druhý Codex.
+Oba dělali totéž, každý zvlášť.
+<!-- fact: Kiran@872193e8 2026-03-03 -->
+
+Pak vzniklo porovnání, kde je vedle sebe, co který udělal.
+Claude v něm vyšel líp.
+Ale ne ve všem: tři věci vyřešil lépe Codex.
+Ani jeden nebyl bez chyby.
+<!-- fact: Kiran@872193e8 2026-03-03 -->
+
+Cestou se našla i stará chyba, která s novým Accessem neměla nic společného.
+Hra měla zbraň jménem Blaster.
+Kdo si ji chtěl pořídit, nedostal nic.
+V programu bylo na jednom místě napsané jméno jiné zbraně.
+Jedno slovo. Čekalo tam, až si ho někdo všimne.
+<!-- fact: Kiran@b0b8b883 2026-03-02 -->
+
+::: {.hood}
+Celá oprava Blasteru (`Vessel.cls`). Ve VBA vrací funkce to, co se přiřadí do jejího jména:
+
+```vb
+' před
+Public Function CreateBlaster(...) As Device
+    Set CreateStarGun = SetupDevice( _
+        "Blaster", s, 0.3)
+End Function
+
+' po
+    Set CreateBlaster = SetupDevice( _
+        "Blaster", s, 0.3)
+```
+
+Převod na 64 bitů byl hlavně o ukazatelích: co bylo `Long`, muselo být `LongPtr`. Zrádné jsou případy, kdy se změnit nemá. Porovnání (`claude-vs-codex-comparison/codex-diff.md`) vytýká Codexu sedm bodů, třeba chybějící `ByVal` u `BitBlt`. Claudovi tři, třeba písmo předávané jako `Long`, kterému se může uříznout půlka adresy.
+
+Ber to s rezervou. V souboru není napsáno, kdo porovnání psal. Kdyby posudek psal jeden ze soutěžících, bylo by dobré to vědět.
+:::
+
+### Deset týdnů
+
+V úterý 3. března v 8:57 ukládám zprávu: „game is working on Office 365 64bit“. Hra běží.
+<!-- fact: Kiran@872193e8 2026-03-03 -->
+
+Hra v Accessu se ale do kapsy nevejde.
+Chtěl jsem ji v telefonu.
+K tomu je potřeba napsat ji celou znovu, v jiném jazyce.
+Agent na to připravil plán s devíti kroky.
+Na konci plánu stojí odhad: asi deset týdnů.
+<!-- fact: Kiran@d52b81a42f 2026-03-03 -->
+
+Ten samý den v 18:55 je první verze uložená.
+Ne za deset týdnů. Za deset hodin.
+<!-- fact: Kiran@d52b81a42f 2026-03-03 -->
+
+Teď by se hodilo napsat „a bylo hotovo“.
+Nebylo.
+
+::: {.hood}
+Plán leží v `Prompts/01-PLAN-mobile-tyrian-port.md`. Nejužitečnější je v něm převod času. Stará hra počítala po snímcích, čtyřicetkrát za vteřinu. Telefon jich kreslí šedesát, takže by všechno letělo o polovinu rychleji:
+
+```dart
+// Puvodne: position -= speed
+//   (kazdych 25ms)
+// Nove: position -= speed * dt * 40
+//   (dt v sekundach)
+```
+
+První verze měla přes čtyři tisíce řádků Dartu. Test byl jediný a kontroloval, že se na obrazovce objeví nápis COMMAND CENTER.
+
+A ještě k tomu odhadu. Devět kroků má u sebe dohromady jedenáct týdnů, pod nimi je napsáno „~10 tydnu“. Odhad času od agenta neber vážně ani jedním směrem: nesedí ani sám se sebou.
+:::
+
+### Skoro stejné nestačí
+
+První verze běžela.
+Jenže se nechovala jako ta stará hra.
+
+Začalo opravování a šlo dlouho do noci:
+
+- **21:30** Obrázkům se opravuje průhlednost.
+- **23:15** Nepřátelé mají létat ve vlnách.
+- **1:23** Loď má mít víc životů, zbraně jinou cenu a jinou sílu.
+- **5:16** Dalších devatenáct oprav najednou.
+
+<!-- fact: Kiran@77448ec7 2026-03-03 -->
+<!-- fact: Kiran@1d27c088 2026-03-03 -->
+<!-- fact: Kiran@af8d381f 2026-03-04 -->
+<!-- fact: Kiran@7e40c0e7 2026-03-04 -->
+
+Jedna z těch devatenácti: za sestřeleného nepřítele dávala hra desetkrát méně peněz, než měla.
+Program kvůli tomu nespadne a žádná červená hláška nevyskočí.
+Jen si pořád nemůžeš nic koupit a hra tě přestane bavit.
+
+Tohle je důležité.
+Agent umí přeložit starou hru do nového jazyka.
+Nepozná ale, že je s ní nuda.
+Na to musí někdo hrát.
+<!-- fact: Kiran@7e40c0e7 2026-03-04 -->
+
+A někdy to trvá.
+Až 29. března, skoro o čtyři týdny později, se lodě zmenšily na správnou velikost.
+Do té doby byly skoro třikrát větší, než mají být.
+<!-- fact: Kiran@1eefcda98d 2026-03-29 -->
+
+**✎ Doplní Ol1n:** Podle čeho jsi poznal, že se nová verze hraje špatně? A proč se hra jmenuje Kirian, když složka s ní je Kiran?
+
+### Dvanáct kabátů
+
+V polovině března dostala hra kabáty.
+Říká se jim [skiny]{.term}: hra zůstane stejná, jen jinak vypadá a zní.
+Bylo jich rovnou dvanáct.
+Každý má třicet obrázků, čtyři pozadí a deset zvuků.
+Nakreslila a nahrála je umělá inteligence, podle jednoho receptu pořád dokola.
+<!-- fact: Kiran@4675c670 2026-03-16 -->
+
+Kabáty dostaly jména po slavných starých hrách.
+Zapamatuj si to. V levelu 5 se to vrátí.
+<!-- fact: Kiran@2c69f5518d 2026-08-20 -->
+
+::: {.play slug="kiran" mode="page" shot="play/kiran.png"}
+Nepřátelé z Kirianu v základním kabátu, jak vypadají dnes.
+:::
+
+### Prst, který počká
+
+Mezitím vznikala úplně jiná hra, SwypeKids.
+Dítě v ní přejíždí prstem po klávesnici a skládá slova.
+
+První verze psala písmenko, jakmile se ho prst dotkl.
+Jenže cestou od M k A přejedeš i přes spoustu jiných.
+Oprava byla malinká: prst musí na písmenku chvilku zůstat.
+Jen desetinu vteřiny.
+Ty si toho skoro nevšimneš. Počítač ano.
+<!-- fact: SwypeKids@f7664c9f35 2026-03-15 -->
+
+**✎ Doplní Ol1n:** Pro koho SwypeKids vznikl a kdo ho první zkoušel?
+
+A v Doodlebugs z minulého levelu šlo od března rozstřílet krajinu.
+Je složená z čtverečků a každá střela jeden vyrazí.
+<!-- fact: doodlebugs-revival@db67eb474c 2026-03-13 -->
+
+::: {.unlock skill="Přestěhuj starou věc do nového světa" tool="Flutter a Flame"}
+Flutter je stavebnice na aplikace: napíšeš ji jednou a běží na různých telefonech i počítačích. Flame k ní přidává to, co potřebují hry.
+:::
+
+## Průšvih: „performance sucks“
+
+Osmnáctého března ukládám zprávu, která se do učebnic nedává:
+
+> shaders fixes but performance sucks
+
+[Shader]{.term} je malý program, který kouzlí s obrazem: záři, jiskry, starou televizi.
+Opravil jsem je. Česky zbytek zprávy zní asi takhle: ale seká se to příšerně.
+<!-- fact: Kiran@4b71f68b 2026-03-18 -->
+
+O šest dní později se opravoval pád hry na Windows. Mohl za něj kousek programu, který se baví s ovladačem.
+Sáhl si pro něco, co už bylo uklizené.
+Představ si, že si jdeš do skříně pro svetr, jenže skříň mezitím odvezli.
+<!-- fact: Kiran@12b28744e0 2026-03-24 -->
+
+Oprava? Věc, kterou ještě potřebuješ, neuklízej.
+A když už se opravovalo, přibyla i pojistka pro zvuk.
+Když se pětkrát za sebou nepovede zvuk přehrát, hra to přestane zkoušet a hraje se dál potichu.
+<!-- fact: Kiran@12b28744e0 2026-03-24 -->
+
+Poučení na lísteček: **když se něco pokazí, ať se nepokazí všechno.**
+
+::: {.mission stars="2"}
+Najdi hru, která je starší než ty. Zahraj si ji a napiš tři věci, které ji dělají zábavnou. Potom napiš jednu, kterou bys změnil. Obrázky se nepočítají.
+:::
+
+## Co bylo dál
+
+Začátkem dubna uměla hra z databáze běžet na iPhonu i na Androidu.
+V tabulce podporovaných počítačů měly Mac i Windows zatím napsáno „Partial“, tedy zčásti.
+<!-- fact: Kiran@5fd39ed2 2026-04-01 -->
+
+Všechno chytré se přitom dělo někde daleko, na cizích počítačích.
+To se mělo o pár dní později změnit.
+Pátého dubna jsem si koupil vlastní.

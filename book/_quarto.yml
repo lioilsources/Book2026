@@ -12,6 +12,7 @@ book:
   chapters:
     - index.qmd
     - chapters/01-ctyri-na-klavesnici.qmd
+    - chapters/02-stary-kod-novy-kun.qmd
     - chapters/00-spike.qmd
 
 filters:

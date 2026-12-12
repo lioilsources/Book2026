@@ -6,6 +6,11 @@
 - Odpovědi Ol1na zapracované (`editorial/answers/L1.md`), tón schválil. Brána F5 ještě chybí: jedno dítě, jeden vývojář, zkušební tisk, čtečka.
 - Doodlebugs nemají webový build, blok „Zahraj si“ proto vede na stránku hry (`mode="page"`).
 
+## F6 — kapitola L2 (návrh 2026-12-12)
+
+- `book/chapters/02-stary-kod-novy-kun.qmd`, podklady v `editorial/dossiers/L2/`. Chybí odpovědi Ol1na (3 řádky ✎), pak dva zkušební čtenáři.
+- Screenshoty Kirianu z olin.now nepoužívat bez kontroly: na jednom je vidět adresa v domácí síti.
+
 ## F3 — osnova, styl, rozhovor (osnova schválena 2026-12-12)
 
 - Hotový návrh: `editorial/OUTLINE.md` (8 levelů, 36 momentů s ověřeným sha), `STYLE.md`, `INTERVIEW.md`, `ATLAS_GROUPS.md` (všech 116 rep).
