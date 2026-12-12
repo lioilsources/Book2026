@@ -1,4 +1,5 @@
 -- ol1n-blocks: custom book blocks (KNIHA_PLAN §4.3, §5.2) rendered per format.
+--   ::: {.play slug="…" mode="page"} web: link to the game page, for games without a web build
 --   ::: {.play slug="…"}            web: button that loads the game; print: screenshot + QR; e-ink: screenshot + link
 --   ::: {.video id="…" frames="a,b"} web: embedded player; print: frame strip + QR; e-ink: frame strip + link
 --   ::: {.hood}                     developer lane ("Pod kapotou"), snake icon, solid frame
@@ -142,7 +143,11 @@ function handlers.play(div)
   local shot = div.attributes.shot or ("play/" .. slug .. ".svg")
   local f = fmt()
   local blocks = pandoc.List({})
-  if f == "web" then
+  if f == "web" and div.attributes.mode == "page" then
+    -- No web build yet: link to the game's page instead of pretending it runs here.
+    if row then blocks:insert(pandoc.Para({ pandoc.Link("Otevřít stránku hry", row.target) })) end
+    blocks:insert(pandoc.Para({ img(asset(shot), { { "width", "60%" } }, "Snímek hry " .. slug) }))
+  elseif f == "web" then
     local target = row and row.target or "#"
     blocks:insert(pandoc.RawBlock("html",
       '<div class="ol1n-play-stage" data-src="' .. target .. '">' ..
@@ -249,6 +254,22 @@ function handlers.diary(div)
   return frame("diary", blocks)
 end
 
+-- Pandoc's Typst writer turns the Czech closing quote “ into ", which Typst then sets as
+-- an opening „. Write it as an explicit escape instead.
+local function czech_quotes(el)
+  if fmt() ~= "print" or not el.text:find("“", 1, true) then return nil end
+  local out, pos = pandoc.List({}), 1
+  while true do
+    local a, b = el.text:find("“", pos, true)
+    if not a then break end
+    if a > pos then out:insert(pandoc.Str(el.text:sub(pos, a - 1))) end
+    out:insert(pandoc.RawInline("typst", "\\u{201C}"))
+    pos = b + 1
+  end
+  if pos <= #el.text then out:insert(pandoc.Str(el.text:sub(pos))) end
+  return out
+end
+
 return {
   {
     Div = function(div)
@@ -258,4 +279,5 @@ return {
       end
     end,
   },
+  { Str = czech_quotes },
 }

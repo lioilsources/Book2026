@@ -1,23 +1,23 @@
 # Osnova — Rok ohnivého koně
 
-Návrh F3, 2026-12-12. **Čeká na schválení Ol1nem.** Podtitul (návrh): *deník vibe kodéra*.
+F3, **schváleno Ol1nem 2026-12-12.** Opraveno podle sond: 26. 12. se hrálo na dvou počítačích po síti, jedna klávesnice přišla 10. 1. Podtitul (návrh): *deník vibe kodéra*.
 
 **Teze knihy:** Za rok se z jednoho člověka s jednou hrou stala dílna, která vydává appky. Nezměnilo se, kolik toho umí napsat, ale co musí rozhodnout sám.
 
-**Oblouk:** Začíná hrou Doodlebugs pro dva hráče u jedné klávesnice (26. 12. 2025). Končí tím, že tatáž hra vyjde na App Store (3. 12. 2026). Spark není dárek pod stromečkem: přichází až 5. dubna, ve třetím levelu, když už je jasné, na co je potřeba.
+**Oblouk:** Začíná hrou Doodlebugs pro dva hráče na dvou počítačích (26. 12. 2025). Končí tím, že tatáž hra vyjde na App Store (3. 12. 2026). Spark není dárek pod stromečkem: přichází až 5. dubna, ve třetím levelu, když už je jasné, na co je potřeba.
 
 Čísla jsou z `data/` (vlastní commity, stav 2026-12-11). Před F8 se přepočítají. „Ověřit“ znamená, že to data neříkají a čeká se na rozhovor nebo sondu. Hratelnost v prohlížeči potvrdí až F4.
 
 ## Část A — Start
 
-- **A1 Co je vibe coding.** Scéna: 26. prosince, hra pro dva na jedné klávesnici. Teprve potom vysvětlení.
+- **A1 Co je vibe coding.** Scéna: 26. prosince, hra pro dva na dvou počítačích. Teprve potom vysvětlení.
 - **A2 Co umět, než začneš.** Dvě verze, pro dítě a pro vývojáře. Co dala praxe a co jde bez ní.
 
 ## Část B — Cesta
 
 | Level | Období | Commitů | Nových rep | Vlajkové |
 |---|---|---|---|---|
-| L1 Dva hráči, jedna klávesnice | 2025-12-24 → 2026-02-16 | 116 | 6 | doodlebugs-revival, DuolingoCards |
+| L1 Čtyři na jedné klávesnici | 2025-12-24 → 2026-02-16 | 116 | 6 | doodlebugs-revival, DuolingoCards |
 | L2 Starý kód, nový kůň | 2026-02-17 → 04-04 | 86 | 8 | Kiran |
 | L3 Krabice z 5. dubna | 2026-04-05 → 05-31 | 191 | 15 | Ol1nLLM, AiStack |
 | L4 Továrna na obrázky | 2026-06-01 → 07-26 | 545 | 10 | Kiran (skiny), DuolingoCards |
@@ -26,13 +26,14 @@ Návrh F3, 2026-12-12. **Čeká na schválení Ol1nem.** Podtitul (návrh): *den
 | L7 První verze za den | 2026-10-25 → 11-20 | 1 700 | 28 | Chess4Princesses, Kaceny |
 | L8 Město a návrat domů | 2026-11-21 → 12-24 | 2 989 | 17 | GTT, doodlebugs-revival |
 
-### L1 Dva hráči, jedna klávesnice
+### L1 Čtyři na jedné klávesnici
 - **Teze:** Nejdřív hra, kterou chce někdo hrát hned; technika se učí cestou. Prolog: ještě rok Hada.
 - **Doprovod:** OrbitronTactics, HandWrittenStickers, katastr-p6.
 - **Odemčeno:** zadat úkol agentovi a výsledek hned spustit · CLAUDE.md.
 - **Momenty:**
   - `doodlebugs-revival@4b3728092d` (2025-12-26) Co přesně agent dostal za úkol a co odevzdal?
   - `doodlebugs-revival@2c8ea9df8e` (2026-01-01) Jak se rychlost motoru sladila s technem?
+  - `doodlebugs-revival@947e8d0d57` (2026-01-10) Jak se čtyři hráči vešli na jednu klávesnici?
   - `DuolingoCards@b6feb049a0` (2026-01-25) Jak vypadal první generátor karet s překlady a obrázky?
   - `HandWrittenStickers@fb8d6d5124` (2026-02-08) Jak se ručně psané písmo dostalo do appky?
 - **Zahraj si:** Doodlebugs. **Průšvih:** hráči a mraky, které jsou na druhém zařízení vidět jinak (`doodlebugs-revival@737ecbe7aa`).

@@ -1,6 +1,6 @@
 # Rozhovor
 
-Odpovídej hlasem nebo textem, klidně po jedné kapitole a v libovolném pořadí. Stačí pár vět. „Nevím“ a „to tam nedávej“ jsou platné odpovědi. Odpovědi se ukládají do `editorial/answers/` až po tvém souhlasu: repo je veřejné.
+Odpovídej hlasem nebo textem, klidně po jedné kapitole a v libovolném pořadí. Stačí pár vět. „Nevím“ a „to tam nedávej“ jsou platné odpovědi. Odpovědi se ukládají do `editorial/answers/` ve veřejném repu (souhlas Ol1na 2026-12-12).
 
 ## Obecné
 
@@ -15,7 +15,7 @@ Odpovídej hlasem nebo textem, klidně po jedné kapitole a v libovolném pořad
 9. Koho v knize jmenovat a kdo s tím souhlasil?
 10. Co má kniha zamlčet?
 
-## L1 Dva hráči, jedna klávesnice
+## L1 Čtyři na jedné klávesnici
 1. S kým jsi o Vánocích hrál Doodlebugs a kde?
 2. Proč zrovna tahle stará hra?
 3. Co ti agent udělal poprvé tak, že tě to překvapilo?

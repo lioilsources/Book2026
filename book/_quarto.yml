@@ -6,11 +6,12 @@ lang: cs
 
 book:
   title: "Rok ohnivého koně"
-  subtitle: "pracovní podtitul (navrhne F3)"
+  subtitle: "deník vibe kodéra"
   author: "Ol1n"
   date: "2026-12-11"
   chapters:
     - index.qmd
+    - chapters/01-ctyri-na-klavesnici.qmd
     - chapters/00-spike.qmd
 
 filters:

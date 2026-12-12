@@ -3,3 +3,4 @@
 id,kind,ref,target,chapter,note
 00-play-doodlebugs,play,doodlebugs,https://olin.now/play/doodlebugs/,00,spike placeholder
 00-video-spike,video,SPIKE000000,https://www.youtube.com/@lioilsocial,00,spike placeholder
+01-play-doodlebugs,play,doodlebugs-revival,https://olin.now/doodlebugs.html,01,game page; switch to a web build if F7 makes one

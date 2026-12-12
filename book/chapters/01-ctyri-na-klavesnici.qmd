@@ -1,0 +1,257 @@
+# Čtyři na jedné klávesnici {#sec-l1}
+
+> Level 1 · prolog · ještě rok Hada
+
+::: {.diary data="01-ctyri-na-klavesnici" from="2025-12-24" to="2026-02-16" commits="116"}
+:::
+
+## Příběh
+
+Je druhý svátek vánoční, 14:48.
+Ukládám hru, ve které letí dvě malá letadla.
+Když jedno doletí k pravému kraji, zmizí a vynoří se vlevo.
+<!-- fact: doodlebugs-revival@4b3728092d 2025-12-26 -->
+
+Předtím to vypadalo jinak.
+Letadlo se u kraje neschovalo.
+Bylo vidět, jak se celou obrazovkou žene na druhou stranu, jako na gumě.
+Někdy bylo ještě hůř.
+Letadlo se objevilo moc blízko druhého kraje, hned do něj narazilo a skočilo zpátky. A zase. A zase.
+<!-- fact: doodlebugs-revival@4b3728092d 2025-12-26 -->
+
+Hra se jmenuje Doodlebugs.
+Dva letci, jedna obloha, jeden zásah a jdeš k zemi.
+
+**✎ Doplní Ol1n:** S kým jsi o těch Vánocích hrál a kde? Proč zrovna tahle stará hra?
+
+### Hra, která pět let čekala
+
+Nezačal jsem ji o Vánocích.
+První verzi jsem uložil už 2. listopadu 2020.
+Letadlo létalo, střílelo a vybuchovalo.
+Po týdnu jsem toho nechal.
+<!-- fact: doodlebugs-revival@c1cd6f7 2020-11-02 -->
+
+V létě 2023 jsem se vrátil.
+Chtěl jsem, aby spolu hráli dva lidé přes síť.
+Do deníku projektu jsem si tehdy psal i to, čemu nerozumím.
+Je tam třeba: „it is confusing to me why“. Česky: mate mě, proč.
+V prosinci 2023 zápisky končí a hra usnula na dva roky.
+<!-- fact: doodlebugs-revival@103757b54b 2026-01-04 -->
+
+Pak je v deníku 15. prosinec 2025 a jeden krátký řádek:
+
+> add Claude Code terminal companion
+
+Přibral jsem si parťáka do terminálu.
+Terminál je okno, kam se počítači píšou příkazy.
+A ten parťák je [agent]{.term}: program, kterému řekneš, co chceš, a on to zkusí udělat.
+Sám si čte soubory, sám je mění a pak ti ukáže, co udělal.
+<!-- fact: doodlebugs-revival@4b3728092d 2025-12-26 -->
+
+### Které problémy chceš opravit první?
+
+Agent hru nejdřív prohlédl.
+Nezačal nic opravovat.
+Napsal seznam: „I found several significant problems!“ Našel prý několik vážných problémů.
+Bylo jich sedm. A na konci stála otázka:
+
+> Which problems do you want to fix first?
+
+Které problémy chceš opravit první?
+<!-- fact: doodlebugs-revival@4b3728092d 2025-12-26 -->
+
+Tahle otázka je důležitější než celý seznam.
+Agent uměl najít chyby.
+Neuměl ale vědět, na čem záleží *mně*.
+To musí říct člověk.
+
+Na seznamu byli i ptáci.
+Pták byl ve hře od léta 2023, kdy jsem se na něm učil.
+Teď mohl jednoho ptáka ovládat každý hráč najednou.
+Dalo se to opravit.
+Ptáci ale ze hry zmizeli úplně.
+Někdy je nejlepší oprava škrtnout.
+<!-- fact: doodlebugs-revival@82e8c71 2023-07-16 -->
+
+Zato přibylo něco, co dělá letadlo letadlem.
+Když stoupá, zpomaluje. Když padá, zrychluje.
+A když vyletí až do vesmíru, zhasne mu motor.
+<!-- fact: doodlebugs-revival@4b3728092d 2025-12-26 -->
+
+::: {.hood}
+Agentův seznam je uložený v repozitáři i s nabídkou, ze které se vybíralo. První bod zní takhle (`Prompts/Claude/01-CLAUDE-plan.md`, zkráceno):
+
+```text
+1. Bullet de-sync - main problem!
+- Bullet.cs:35 - Uses Destroy(gameObject)
+  instead of networked despawn
+- Shooting.cs:46-47 - Bullets are created
+  locally without network spawn
+  (line 47 is commented out, but has
+  the correct solution!)
+```
+
+Správné řešení tedy podle agenta v kódu už bylo, jen zakomentované.
+
+Skok přes okraj obrazovky pak spravilo tohle (`PlayerController.cs`, zalomeno). `NetworkTransform` normálně pohyb mezi dvěma polohami vyhlazuje, a tak vyhladil i teleport. Metoda `Teleport()` vyhlazení přeskočí, ale smí ji volat jen vlastník objektu:
+
+```csharp
+[ClientRpc]
+void WrapToPositionClientRpc(float targetX)
+{
+    // Only owner can teleport
+    if (!IsOwner) return;
+    Vector3 newPos = new Vector3(
+        targetX, transform.position.y, 0f);
+    networkTransform.Teleport(newPos,
+        transform.rotation,
+        transform.localScale);
+}
+```
+
+Podmínka `if (!IsOwner) return;` není ozdoba. Ve zprávě commitu zůstala i chyba, která ji vynutila: „Teleporting on non-authoritative side is not allowed!“
+:::
+
+### Silvestr s telefonem v ruce
+
+Dvě letadla na počítači fungovala.
+Další den jsem zkusil dotykové ovládání pro telefon.
+Na Silvestra už šlo letadlo řídit nakláněním.
+<!-- fact: doodlebugs-revival@aceef5318b 2025-12-31 -->
+
+Každou hotovou změnu ukládám jako [commit]{.term}.
+To je takový zápis v deníku hry, i s datem a hodinou.
+Na Silvestra jich mám devět.
+Další má čas 1. ledna, 1:34 ráno.
+Stojí v něm: „Android build + biger plane“.
+Hra běžela i na druhém druhu telefonů a letadlo bylo větší.
+<!-- fact: doodlebugs-revival@6ba47e6376 2026-01-01 -->
+
+Na Nový rok dostal motor zvuk.
+Není to ale bručení, je to krátká melodie pořád dokola.
+Letíš rychle? Hraje rychle a vysoko.
+Vypadne ti motor? Melodie se zpomalí a spadne hluboko dolů.
+Nemusíš se dívat na ukazatel. Rychlost slyšíš.
+<!-- fact: doodlebugs-revival@2c8ea9df8e 2026-01-01 -->
+
+**✎ Doplní Ol1n:** Čím tě agent poprvé překvapil? Jak vypadal ten Silvestr?
+
+::: {.hood}
+Převod rychlosti na hudbu je jedna lineární interpolace (`EngineAudio.cs`, zkráceno):
+
+```csharp
+if (engineOff)
+{
+    _targetPitch = engineOffPitch;   // 0.5
+}
+else
+{
+    float speedPercent = (speed - 2f) / 18f;
+    _targetPitch = Mathf.Lerp(minPitch,
+        maxPitch, speedPercent); // 0.83–1.33
+}
+_currentPitch = Mathf.SmoothDamp(
+    _currentPitch, _targetPitch,
+    ref _pitchVelocity, pitchSmoothTime);
+```
+
+Zajímavé je, co se cestou ztratilo. Plán počítal se třemi pásmy: pomalu 100 úderů za minutu, normálně 120, rychle 160. Kód žádná pásma nemá, přechod je plynulý. Plán a výsledek se rozešly a nikde není napsáno proč. Na takové místo se vyplatí při čtení agentovy práce dívat.
+:::
+
+### Čtyři
+
+Devátého ledna přibyla poznámka: „Happy mobile app for vibe“.
+Happy je aplikace, přes kterou jsem s agentem mluvil z telefonu.
+Ten den hra dostala ovladače ke konzoli a nový ukazatel skóre.
+<!-- fact: doodlebugs-revival@a9ec545eeb 2026-01-09 -->
+
+A 10. ledna přišlo to, podle čeho se jmenuje tahle kapitola.
+Do té doby měl každý hráč vlastní okno s hrou a okna se domlouvala po síti.
+Teď si mohli sednout čtyři k jednomu počítači:
+
+| Hráč | Zatáčí | Plyn | Střílí |
+|---|---|---|---|
+| 1 | A, D | W, S | mezerník |
+| 2 | J, L | I, K | H |
+| 3 | ←, → | ↑, ↓ | pravý Ctrl |
+| 4 | O, P | [, ] | \\ |
+
+Osm rukou na jedné klávesnici.
+Žádné nastavování, žádné hledání druhého počítače.
+Stačí se vejít.
+<!-- fact: doodlebugs-revival@947e8d0d57 2026-01-10 -->
+
+::: {.play slug="doodlebugs-revival" mode="page" shot="play/doodlebugs-revival.jpg"}
+Takhle hra vypadá dnes, skoro rok po těch Vánocích.
+:::
+
+### Kartičky a písmenka
+
+V lednu jsem začal druhou věc: kartičky na učení slovíček.
+Na každé je obrázek, slovo a hlas, který ho přečte.
+Kreslit a namlouvat je ručně by trvalo dlouho.
+Napsal jsem proto s agentem malou továrnu.
+Dovnitř jde seznam slov, ven jdou obrázky a nahrávky.
+První várka měla deset japonských kartiček.
+Ještě to odpoledne přibyl balíček s padesáti zvířaty.
+<!-- fact: DuolingoCards@b6feb049a0 2026-01-25 -->
+<!-- fact: DuolingoCards@e6aa7113c3 2026-01-25 -->
+
+V únoru přišla na řadu písmenka.
+Vytiskneš papír s mřížkou a do každého okénka napíšeš jedno písmeno.
+Počítač okénka rozstříhá a bílou barvu zprůhlední.
+Pak z nich skládá slova. Tvým písmem, i když zrovna nepíšeš.
+<!-- fact: HandWrittenStickers@e0fe9fd606 2026-02-07 -->
+
+Všimni si, co mají obě věci společného.
+Agent nedělal kartičky ani písmenka.
+Pomohl mi postavit stroj, který je dělá.
+
+**✎ Doplní Ol1n:** Čí písmo bylo v samolepkách první a smí být v knize jménem?
+
+::: {.unlock skill="Řekni, co chceš, a hned to zkus" tool="Claude Code a soubor CLAUDE.md"}
+CLAUDE.md je dopis pro agenta: co je to za hru, jak se spouští a na co si dát pozor. Agent si ho přečte pokaždé, když začíná.
+:::
+
+## Průšvih: mraky, které nechtěly zmizet
+
+Sobota 3. ledna, skoro jedenáct večer.
+Mraky se poprvé hýbou samy.
+Doplují k pravému kraji a mají se objevit vlevo.
+Jenže na druhém zařízení je při tom skoku vidět, co vidět být nemá.
+<!-- fact: doodlebugs-revival@bd044c15df 2026-01-03 -->
+
+Podívej se na hodiny:
+
+- **22:59** Mrak schovat, přesunout, ukázat.
+- **23:02** Totéž, jen déle počkat.
+- **23:06** „different approach“, tedy jinak: ať se schová každý hráč sám.
+- **23:12** „use the same teleport patern as for plane“. Udělat to stejně jako u letadla.
+
+<!-- fact: doodlebugs-revival@2b86b9f4be 2026-01-03 -->
+<!-- fact: doodlebugs-revival@137b90c26e 2026-01-03 -->
+<!-- fact: doodlebugs-revival@737ecbe7aa 2026-01-03 -->
+<!-- fact: doodlebugs-revival@38ea220440 2026-01-03 -->
+
+Stejně jako u letadla!
+Vždyť přesně tohle jsme vyřešili o druhém svátku vánočním.
+Letadlo, mrak, pořád stejný skok přes kraj.
+Řešení leželo osm dní ve vedlejším souboru.
+Tři pokusy ho minuly. Čtvrtý víc řádků smazal, než přidal.
+Jestli to mraky spravilo úplně, deník neříká. Další oprava ten večer ale nepřišla.
+
+Poučení je na lísteček: **než začneš vymýšlet, podívej se, jestli už to nemáš.**
+Platí to pro lidi i pro agenty.
+
+::: {.mission stars="1"}
+Napiš zadání své hry jednou větou. Musí v ní být, kdo hraje, co dělá a jak se vyhrává. Třeba: *Dva letci se honí po obloze a vyhraje ten, kdo první třikrát trefí druhého.* Větu si schovej, v posledním levelu se k ní vrátíme.
+:::
+
+## Co bylo dál
+
+Do poloviny února vzniklo šest nových projektů.
+Sedmnáctého února 2026 skončil rok Hada.
+Začal rok Ohnivého koně.
+
+**✎ Doplní Ol1n:** Co jsi v té době hrál a co sis z toho vzal do vlastní hry?
