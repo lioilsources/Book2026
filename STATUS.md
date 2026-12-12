@@ -8,7 +8,8 @@
 
 ## F6 — kapitola L2 (návrh 2026-12-12)
 
-- `book/chapters/02-stary-kod-novy-kun.qmd`, podklady v `editorial/dossiers/L2/`. Chybí odpovědi Ol1na (3 řádky ✎), pak dva zkušební čtenáři.
+- `book/chapters/02-stary-kod-novy-kun.qmd`, podklady v `editorial/dossiers/L2/`. Odpovědi zapracované (`editorial/answers/L2.md`).
+- Autor původní hry je v knize jen „kamarád“, beze jména, dokud sám nedá souhlas. Souhlas s předělávkou a uvedením u hry na Steamu podle repa Kiran existuje, na knihu se musí zeptat zvlášť.
 - Screenshoty Kirianu z olin.now nepoužívat bez kontroly: na jednom je vidět adresa v domácí síti.
 
 ## F3 — osnova, styl, rozhovor (osnova schválena 2026-12-12)

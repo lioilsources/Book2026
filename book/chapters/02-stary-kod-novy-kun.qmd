@@ -8,13 +8,13 @@
 ## Příběh
 
 Pondělí 2. března, ráno.
-Ukládám do nového projektu starou databázi.
+Ukládám do nového projektu databázi.
 
 Databáze je program na tabulky.
 Lidé v ní mívají seznamy knih, zákazníků nebo šroubků.
 V téhle je vesmír.
 Letí v něm loď, střílí a proti ní se řítí nepřátelé.
-Někdo napsal celou střílečku dovnitř programu Microsoft Access.
+Můj kamarád napsal celou střílečku dovnitř programu Microsoft Access.
 Je to jako postavit horskou dráhu ve spíži.
 <!-- fact: Kiran@3c695454 2026-03-02 -->
 <!-- fact: Kiran@d52b81a42f 2026-03-03 -->
@@ -23,13 +23,16 @@ Hra se jmenuje TyrianVB a má asi sedm tisíc řádků.
 Inspiroval ji Tyrian, slavná střílečka ze starých počítačů.
 <!-- fact: Kiran@5fd39ed2 2026-04-01 -->
 
-**✎ Doplní Ol1n:** Kdo tu hru v Accessu napsal, kdy a proč zrovna tam? Co pro tebe Tyrian znamená?
+Musím se k něčemu přiznat.
+Tyrian jsem nikdy nehrál.
+Hodně jsem hrál jinou střílečku, R-Type.
+Pouštěl jsem se tedy do předělávky hry, kterou jsem neznal. To se mi vymstí.
 
 ### Dva agenti, jeden úkol
 
-Jenže hra byla stará a nový Access jí nerozuměl.
+Hru napsal nedávno, ale ve starých nástrojích. Nový Access jí nerozuměl.
 Bylo potřeba opravit místa, kde se program baví s Windows.
-Dal jsem ten úkol dvěma agentům.
+Dal jsem ten úkol dvěma agentům, tedy dvěma programům, které umějí programovat.
 Jeden byl Claude, druhý Codex.
 Oba dělali totéž, každý zvlášť.
 <!-- fact: Kiran@872193e8 2026-03-03 -->
@@ -87,7 +90,7 @@ Teď by se hodilo napsat „a bylo hotovo“.
 Nebylo.
 
 ::: {.hood}
-Plán leží v `Prompts/01-PLAN-mobile-tyrian-port.md`. Nejužitečnější je v něm převod času. Stará hra počítala po snímcích, čtyřicetkrát za vteřinu. Telefon jich kreslí šedesát, takže by všechno letělo o polovinu rychleji:
+Plán leží v `Prompts/01-PLAN-mobile-tyrian-port.md`. Nejužitečnější je v něm převod času. Původní hra počítala po snímcích, čtyřicetkrát za vteřinu. Telefon jich kreslí šedesát, takže by všechno letělo o polovinu rychleji:
 
 ```dart
 // Puvodne: position -= speed
@@ -98,13 +101,13 @@ Plán leží v `Prompts/01-PLAN-mobile-tyrian-port.md`. Nejužitečnější je v
 
 První verze měla přes čtyři tisíce řádků Dartu. Test byl jediný a kontroloval, že se na obrazovce objeví nápis COMMAND CENTER.
 
-A ještě k tomu odhadu. Devět kroků má u sebe dohromady jedenáct týdnů, pod nimi je napsáno „~10 tydnu“. Odhad času od agenta neber vážně ani jedním směrem: nesedí ani sám se sebou.
+A ještě k tomu odhadu. Devět kroků má u sebe dohromady jedenáct týdnů, pod nimi je napsáno „~10 tydnu“. Odhadům času od agenta nevěř: tenhle nesedí ani sám se sebou.
 :::
 
 ### Skoro stejné nestačí
 
 První verze běžela.
-Jenže se nechovala jako ta stará hra.
+Jenže se nechovala jako ta původní.
 
 Začalo opravování a šlo dlouho do noci:
 
@@ -123,17 +126,34 @@ Program kvůli tomu nespadne a žádná červená hláška nevyskočí.
 Jen si pořád nemůžeš nic koupit a hra tě přestane bavit.
 
 Tohle je důležité.
-Agent umí přeložit starou hru do nového jazyka.
+Agent umí přeložit hru do nového jazyka.
 Nepozná ale, že je s ní nuda.
 Na to musí někdo hrát.
 <!-- fact: Kiran@7e40c0e7 2026-03-04 -->
 
-A někdy to trvá.
-Až 29. března, skoro o čtyři týdny později, se lodě zmenšily na správnou velikost.
-Do té doby byly skoro třikrát větší, než mají být.
+Tím někým jsem byl já. A nedalo se to hrát.
+Asteroidy byly přerostlé a ničily mě hned na začátku.
+Mezi souboji se otevíral ComCenter. Je to obchod, kde si za vydělané peníze vylepšuješ loď.
+Já ale nechápal, k čemu je.
+Původní hra byla na šířku, telefon držíš na výšku.
+Něco se tam nevešlo a já nevěděl co.
+<!-- fact: Kiran@5fd39ed2 2026-04-01 -->
+
+Jak chceš opravit hru, které nerozumíš?
+Jedině tak, že ji hraješ. Pořád dokola, i když tě štve.
+Vývojáři tomu říkají [dogfooding]{.term}: jíst to, co sám vaříš.
+
+Část záhady se vyřešila až 29. března, skoro o čtyři týdny později.
+Lodě, střely i překážky byly skoro třikrát větší, než mají být.
+Stačilo jedno číslo a všechno se zmenšilo.
 <!-- fact: Kiran@1eefcda98d 2026-03-29 -->
 
-**✎ Doplní Ol1n:** Podle čeho jsi poznal, že se nová verze hraje špatně? A proč se hra jmenuje Kirian, když složka s ní je Kiran?
+### Jak se to vlastně jmenuje
+
+Tyrian se hra jmenovat nemohla. To jméno patří té původní.
+Složka s programem dostala jméno Kiran, podle Kiry ze seriálu Death Note.
+Hra sama se jmenuje Kirian.
+Je to malá poklona kamarádovi, který napsal tu v Accessu.
 
 ### Dvanáct kabátů
 
@@ -145,7 +165,7 @@ Nakreslila a nahrála je umělá inteligence, podle jednoho receptu pořád doko
 <!-- fact: Kiran@4675c670 2026-03-16 -->
 
 Kabáty dostaly jména po slavných starých hrách.
-Zapamatuj si to. V levelu 5 se to vrátí.
+Zapamatuj si to. V páté kapitole se to vrátí.
 <!-- fact: Kiran@2c69f5518d 2026-08-20 -->
 
 ::: {.play slug="kiran" mode="page" shot="play/kiran.png"}
@@ -164,7 +184,11 @@ Jen desetinu vteřiny.
 Ty si toho skoro nevšimneš. Počítač ano.
 <!-- fact: SwypeKids@f7664c9f35 2026-03-15 -->
 
-**✎ Doplní Ol1n:** Pro koho SwypeKids vznikl a kdo ho první zkoušel?
+Ten nápad začal jinak.
+Kamarád chtěl, aby se děti učily psát všemi deseti.
+Jenže já miluju mobil a píšu na něm tahem prstu.
+Tak z toho vznikla hra na psaní jedním prstem.
+A to ypsilon v názvu? To je spíš chyba než záměr.
 
 A v Doodlebugs z minulého levelu šlo od března rozstřílet krajinu.
 Je složená z čtverečků a každá střela jeden vyrazí.
@@ -176,7 +200,7 @@ Flutter je stavebnice na aplikace: napíšeš ji jednou a běží na různých t
 
 ## Průšvih: „performance sucks“
 
-Osmnáctého března ukládám zprávu, která se do učebnic nedává:
+Osmnáctého března stojí v deníku hry věta, jakou v učebnici nenajdeš:
 
 > shaders fixes but performance sucks
 
@@ -184,12 +208,12 @@ Osmnáctého března ukládám zprávu, která se do učebnic nedává:
 Opravil jsem je. Česky zbytek zprávy zní asi takhle: ale seká se to příšerně.
 <!-- fact: Kiran@4b71f68b 2026-03-18 -->
 
-O šest dní později se opravoval pád hry na Windows. Mohl za něj kousek programu, který se baví s ovladačem.
+O šest dní později se opravoval pád hry na Windows. Mohl za něj kousek programu, který čte gamepad, tedy herní ovladač.
 Sáhl si pro něco, co už bylo uklizené.
 Představ si, že si jdeš do skříně pro svetr, jenže skříň mezitím odvezli.
 <!-- fact: Kiran@12b28744e0 2026-03-24 -->
 
-Oprava? Věc, kterou ještě potřebuješ, neuklízej.
+Oprava byla prostá: neuklízet věci, které ještě někdo potřebuje.
 A když už se opravovalo, přibyla i pojistka pro zvuk.
 Když se pětkrát za sebou nepovede zvuk přehrát, hra to přestane zkoušet a hraje se dál potichu.
 <!-- fact: Kiran@12b28744e0 2026-03-24 -->

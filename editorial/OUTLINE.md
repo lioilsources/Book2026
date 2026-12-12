@@ -40,7 +40,7 @@ F3, **schváleno Ol1nem 2026-12-12.** Opraveno podle sond: 26. 12. se hrálo na 
 - **Mise ★:** Napiš zadání své hry jednou větou.
 
 ### L2 Starý kód, nový kůň
-- **Teze:** Agent umí vzít dvacet let starou hru a přeložit ji do dneška. Poznat, že se hraje špatně, musí člověk. 17. února začíná rok Ohnivého koně.
+- **Teze:** Agent umí vzít hru ze starých nástrojů a přeložit ji do dneška. Poznat, že se hraje špatně, musí člověk. 17. února začíná rok Ohnivého koně.
 - **Doprovod:** DoggioWars, SwypeKids, PoetryStream.
 - **Odemčeno:** přenos starého kódu do nového jazyka · Flutter a Flame.
 - **Momenty:**
