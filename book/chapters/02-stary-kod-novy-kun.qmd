@@ -65,7 +65,7 @@ End Function
         "Blaster", s, 0.3)
 ```
 
-Převod na 64 bitů byl hlavně o ukazatelích: co bylo `Long`, muselo být `LongPtr`. Zrádné jsou případy, kdy se změnit nemá. Porovnání (`claude-vs-codex-comparison/codex-diff.md`) vytýká Codexu sedm bodů, třeba chybějící `ByVal` u `BitBlt`. Claudovi tři, třeba písmo předávané jako `Long`, kterému se může uříznout půlka adresy.
+Převod na 64 bitů byl hlavně o ukazatelích: co bylo `Long`, muselo být `LongPtr`. Zrádné jsou případy, kdy se změnit nemá, třeba stav grafiky z GDI+: ten je pořád 32bitový. Porovnání (`claude-vs-codex-comparison/codex-diff.md`) vytýká Codexu sedm bodů, třeba chybějící `ByVal` u `BitBlt`. Claudovi tři, třeba písmo předávané jako `Long`, kterému se může uříznout půlka adresy.
 
 Ber to s rezervou. V souboru není napsáno, kdo porovnání psal. Kdyby posudek psal jeden ze soutěžících, bylo by dobré to vědět.
 :::
@@ -182,7 +182,7 @@ Nepřátelé z Kirianu v základním kabátu, jak vypadají dnes.
 Mezitím vznikala úplně jiná hra, SwypeKids.
 Dítě v ní přejíždí prstem po klávesnici a skládá slova.
 
-První verze psala písmenko, jakmile se ho prst dotkl.
+První verze psala každé písmenko, přes které prst přejel.
 Jenže cestou od M k A přejedeš i přes spoustu jiných.
 Oprava byla malinká: prst musí na písmenku chvilku zůstat.
 Jen desetinu vteřiny.
@@ -200,7 +200,7 @@ Je složená z čtverečků a každá střela jeden vyrazí.
 <!-- fact: doodlebugs-revival@db67eb474c 2026-03-13 -->
 
 ::: {.unlock skill="Přestěhuj starou věc do nového světa" tool="Flutter a Flame"}
-Flutter je stavebnice na aplikace: napíšeš ji jednou a běží na různých telefonech i počítačích. Flame k ní přidává to, co potřebují hry.
+Flutter je stavebnice na aplikace: píšeš jeden program pro různé telefony i počítače. Drobnosti na každém z nich stejně doladíš zvlášť. Flame k ní přidává to, co potřebují hry.
 :::
 
 ## Průšvih: „performance sucks“
@@ -231,11 +231,12 @@ Najdi hru, která je starší než ty. Zahraj si ji a napiš tři věci, které 
 
 ## Co bylo dál
 
-Začátkem dubna uměla hra z databáze běžet na iPhonu i na Androidu.
-V tabulce podporovaných počítačů měly Mac i Windows zatím napsáno „Partial“, tedy zčásti.
+Začátkem dubna měla hra tabulku, kde všude běží.
+U iPhonu a Androidu stálo „Supported“, tedy ano.
+U Macu a Windows „Partial“, tedy zčásti.
 <!-- fact: Kiran@5fd39ed2 2026-04-01 -->
 
 Všechno chytré se přitom dělo někde daleko, na cizích počítačích.
 A za každý další obrázek by se platilo.
 To se mělo o pár dní později změnit.
-Pátého dubna jsem si koupil vlastní.
+Pátého dubna jsem si koupil vlastní stroj na umělou inteligenci.
