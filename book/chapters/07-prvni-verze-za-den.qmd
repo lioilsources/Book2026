@@ -85,7 +85,7 @@ if (sprites.length == DuckPainter.frames) {
 
 Kirian, hra z druhé kapitoly, měl jít na Steam.
 Dvanáctého listopadu vznikl seznam, co do vydání zbývá.
-<!-- fact: Kiran@68ccda885c 2026-11-12 -->
+<!-- fact: Kiran@af3d49c1bf 2026-11-12 -->
 
 Programování na tom seznamu byla menšina.
 Šest rozdělaných kousků práce, které se musí spojit ve správném pořadí.
@@ -93,11 +93,11 @@ Vyzkoušet celou hru jen s gamepadem.
 Vyzkoušet ji na čistých Windows, na SteamOS a na Linuxu. To musím já, na skutečném železe.
 Datum vydání, cena a trailer.
 A Steam ukazuje hru jako „už brzy“ dva týdny od chvíle, kdy schválí její stránku.
-<!-- fact: Kiran@68ccda885c 2026-11-12 -->
+<!-- fact: Kiran@af3d49c1bf 2026-11-12 -->
 
 Rozhodnuto bylo: na Steamu bude Kirian placená hra se všemi 24 kabáty.
 Žádné nákupy uvnitř hry.
-<!-- fact: Kiran@68ccda885c 2026-11-12 -->
+<!-- fact: Kiran@af3d49c1bf 2026-11-12 -->
 
 Mezi „funguje“ a „dá se koupit“ leží hlavně zkoušení a rozhodnutí.
 Tu práci za mě nikdo neudělá.
@@ -153,7 +153,7 @@ Telefon si s ním neporadil, a tak ho zmenšil a dal na bílé.
 
 Chyba byla všude stejná.
 Ten den se opravila v šesti repech.
-<!-- fact: Kiran@3a93c67889 2026-11-20 -->
+<!-- fact: Kiran@9781a22a27 2026-11-20 -->
 <!-- fact: Restyler@9128e545fa 2026-11-20 -->
 <!-- fact: doodlebugs-revival@b9e104ede6 2026-11-20 -->
 <!-- fact: BioDefenseRogue@eb81f69e15 2026-11-20 -->

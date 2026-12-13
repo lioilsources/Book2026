@@ -32,7 +32,7 @@
 ## F6 — kapitola L7 (návrh 2026-12-13)
 
 - `book/chapters/07-prvni-verze-za-den.qmd`, podklady v `editorial/dossiers/L7/` (4 sondy), proužek `book/diary/07-za-den.csv` (1322; osnova uvádí 1700 i se sweepy), snímek `book/assets/play/kaceny.png`. Průšvih: adaptivní ikony Androidu, 20. 11. v šesti repech. Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
-- Kiran@68ccda885c je po 2026-08-26: po přepisu historie Kiranu změnit sha.
+- Historie Kiranu přepsána 2026-12-13 (sekce Provenance v community-posts.md). Změnily se dva citované commity: 68ccda885c → af3d49c1bf, 3a93c67889 → 9781a22a27; opraveno. Lokální klon ~/Dev/GitHub/Kiran stojí na staré historii, srovnává ho Ol1n.
 - Otevřené: Ol1nův názor na otázku z osnovy „je víc appek lepší?“ (v kapitole zatím jen jako otázka v misi).
 
 ## F6 — kapitola L6 (návrh 2026-12-13)

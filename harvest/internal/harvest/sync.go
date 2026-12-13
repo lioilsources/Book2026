@@ -112,7 +112,12 @@ func Sync(ctx context.Context, c Config) error {
 func syncOne(ctx context.Context, c Config, r Repo, localDir string) (Clone, error) {
 	if localDir != "" {
 		if _, err := git(ctx, localDir, "fetch", "origin", "--tags", "--quiet"); err != nil {
-			return Clone{}, err
+			// A rewritten remote moves tags; never clobber the owner's local tags,
+			// fetch branches only (tags feed metadata, not commits).
+			if _, err2 := git(ctx, localDir, "fetch", "origin", "--no-tags", "--quiet"); err2 != nil {
+				return Clone{}, err
+			}
+			slog.Warn("sync: tags not updated in local clone", "repo", r.Name, "err", err)
 		}
 		ref := "refs/remotes/origin/" + r.DefaultBranch
 		if _, err := git(ctx, localDir, "rev-parse", "--verify", "--quiet", ref); err != nil {

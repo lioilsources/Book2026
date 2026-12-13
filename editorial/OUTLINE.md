@@ -109,7 +109,7 @@ F3, **schváleno Ol1nem 2026-12-12.** Opraveno podle sond: 26. 12. se hrálo na 
 - **Momenty:**
   - `Chess4Princesses@f5b3a91b3a` (2026-10-25) Co bylo v plánu, že se první den stihlo tolik?
   - `Kaceny@ff27f863aa` (2026-10-30) Jak vzniklo 112 skinů za jeden den?
-  - `Kiran@68ccda885c` (2026-11-12) Co chybělo do vydání na Steamu?
+  - `Kiran@af3d49c1bf` (2026-11-12) Co chybělo do vydání na Steamu?
   - `agenttune@bb7fcb9d7e` (2026-11-16) Jak se z rozhovorů s agentem stala učebnice pro jiného?
 - **Zahraj si:** Kačeny nebo Princess Chess. **Průšvih:** výchozí ikony a texty, které se opravovaly hromadně v řadě rep.
 - **Mise ★★:** Vyber ze svých nápadů jeden a dva škrtni. Napiš proč.
