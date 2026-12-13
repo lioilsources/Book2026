@@ -1,0 +1,191 @@
+# Kdo hlídá stroj {#sec-l6}
+
+> Level 6 · víc pomocníků potřebuje pravidla, ne víc hlídání
+
+::: {.diary data="06-hlidac" from="2026-09-07" to="2026-10-24" commits="1347"}
+:::
+
+## Příběh
+
+Na podzim už jsem nepracoval s jedním Claudem.
+Pracovalo jich několik najednou, každý na jiném projektu.
+A všichni chtěli Spark.
+
+Každý potřeboval jiný model.
+Spark je jeden stroj s jednou pamětí.
+Když chtějí všichni naráz, nevejdou se.
+
+Kód už nebyl úzké místo.
+Úzké místo bylo, kdo je na řadě a kdo se dívá.
+
+### Robot, který nesmí nic poslat
+
+Jedenáctého září vznikl PromoClown.
+Je to robot, který vymýšlí krátké příspěvky o mých appkách na sociální sítě.
+<!-- fact: PromoClown@3a8ea1b47e 2026-09-11 -->
+
+Vymýšlet smí. Poslat nesmí.
+Každý příspěvek mi přijde do telefonu a já ho musím schválit.
+Přesně ten text, který vidím.
+Když ho robot mezitím změní, moje schválení neplatí.
+<!-- fact: PromoClown@3a8ea1b47e 2026-09-11 -->
+
+Robot má i pravidla, která ani nemusím hlídat.
+Nejvýš jeden příspěvek na jednu síť za den.
+Žádný stejný text dvakrát za měsíc.
+A nic v noci, jen od devíti ráno do osmi večer.
+<!-- fact: PromoClown@3a8ea1b47e 2026-09-11 -->
+
+::: {.hood}
+Robot a člověk mají dva různé klíče (tokeny). S robotím klíčem jde jen psát návrhy; schválit, upravit nebo zamítnout jde jen s tím druhým. Robot dostane odpověď 403. Server navíc odmítne nastartovat, když jsou oba klíče stejné nebo krátké (zkráceno):
+
+```go
+// the whole approval model rests on the agent
+// never holding the admin one
+if c.agentToken == c.adminToken {
+    bad("tokens must differ")
+}
+```
+
+Každá úprava zvýší číslo verze a tlačítko nese verzi, kterou člověk viděl. „ok 12“ schválí jen ji.
+:::
+
+### Pohádky na glóbu
+
+Pětadvacátého září dostala appka s pohádkami novou úvodní obrazovku.
+Otočnou planetu.
+Roztočíš ji prstem, nebo zmáčkneš „Roztočit“ a zastaví se, kde chce.
+<!-- fact: storyteller@2837657f56 2026-09-25 -->
+
+Zelené jsou země, odkud už máme pohádky.
+Nejvíc z Německa: 785 kousků příběhů ze 65 pohádek.
+Šedé země zatím čekají, na ty ťuknout nejde.
+Vybereš zemi a pohádka se poskládá z jejích postav a nápadů.
+<!-- fact: storyteller@2837657f56 2026-09-25 -->
+
+::: {.play slug="storyteller" mode="page" shot="play/storyteller.png"}
+Roztoč planetu a vyber si zemi. Pohádku pak skládáš z postav, úkolů a konců, které odtamtud pocházejí.
+:::
+
+Glóbus našel i chybu.
+Země se měla promítnout do všech voleb. U postav fungovala.
+U úkolu, problému a konce tiše nedělala nic.
+Přišel na to test, ne člověk.
+<!-- fact: storyteller@2837657f56 2026-09-25 -->
+
+### Noc, kdy Spark zamrzl
+
+Pětadvacátého září večer se Spark zasekl.
+Dvě hodiny se točil v kruhu: zastavoval malé programy, ale paměť se neuvolnila.
+Pak ztichl úplně.
+Probral se až další den dopoledne, když jsem ho vypnul a zapnul.
+<!-- fact: AiStack@0bb4d58951 2026-09-26 -->
+
+Proč? Spustil jsem další velký model, zatímco jiný ještě kreslil.
+Paměť došla.
+A počítač neviděl, kdo ji sežral.
+<!-- fact: AiStack@0bb4d58951 2026-09-26 -->
+
+Oprava má dvě části.
+První je vrátný: nový model pustí dovnitř, jen když zbyde dost místa.
+Druhá je hlídač: když paměť dochází, zastaví jeden program dřív, než zamrzne celý stroj.
+Ví předem, který program jde první.
+A několik programů je chráněných zvlášť, třeba ten, přes který se ke Sparku připojím.
+<!-- fact: AiStack@0bb4d58951 2026-09-26 -->
+
+::: {.hood}
+Na Sparku (GB10) sdílí procesor a grafika jednu paměť. Alokace CUDA ale nejsou vidět v RSS ani v `memory.current` cgroupy: běžící flux-schnell měl na GPU 17 GiB, v cgroupě 1,7 GiB. Kernelový OOM killer proto zabíjel nevinné malé procesy a nic neuvolnil.
+
+`mem-admit` pustí start, jen když `MemAvailable ≥ util × total + 12 GiB`. `spark-oom-guard` sleduje `MemAvailable` a PSI; pod 2 GiB pošle SIGKILL prvnímu kontejneru ze seznamu přes Docker API, se záložním `cgroup.kill`. ssh, docker a síť chrání zvlášť `OOMScoreAdjust=-1000`. Zátěžový test ochrany zatím chybí.
+:::
+
+Poučení na lísteček: **když nemůže běžet všechno, rozhodni předem, co spadne první.**
+
+### Fronta
+
+Vrátný a hlídač chrání Spark, když už je pozdě.
+Lepší je, aby se programy nepraly vůbec.
+Třiadvacátého října proto vznikla fronta, spark-broker.
+<!-- fact: AiStack@ceb83634de 2026-10-23 -->
+
+Každý Claude, který chce Spark, se zařadí.
+Řekne, co potřebuje, na jak dlouho a jak je to důležité.
+Fronta pak sama rozhodne, kdo je na řadě. Jako fronta na tobogán, jen s pravidly navíc.
+Nejdřív podle důležitosti.
+Při shodě vyhraje ten, kvůli komu se nemusí vyměnit modely v paměti. Výměna trvá až deset minut.
+Pak rozhoduje termín, a nakonec kdo přišel dřív.
+<!-- fact: AiStack@ceb83634de 2026-10-23 -->
+
+Nejvyšší důležitost má jen jedno: když něco chci já.
+Claude to ale nemůže jen tak tvrdit.
+Musí připsat moje přesná slova.
+A když si chce projekt dát vyšší důležitost, než smí, fronta se mě zeptá na Telegramu.
+<!-- fact: AiStack@ceb83634de 2026-10-23 -->
+
+Stejné pravidlo platí i pro Clauda, který psal tuhle knihu.
+Spark sám nezapne ani nevypne.
+Smí se jen zařadit do fronty.
+
+::: {.hood}
+Pořadí ve frontě: priorita, potom úloha bez přepnutí profilu, potom deadline, potom čas zařazení. Smyčka běží každých 15 s a po každé události. Úloha „za uživatele“ má prioritu 100, nedá se odsunout a musí nést `user_quote`. Strop projektu je výchozí 20 (zkráceno):
+
+```go
+if want > limit {
+    j.Priority = limit
+    j.PendingPriority = want
+    b.note("%s chce prioritu %d, strop %d",
+        j.Title, want, limit)
+    return
+}
+```
+
+Od 87 °C na GPU fronta nic nového nespustí.
+:::
+
+::: {.unlock skill="Řiď víc pomocníků frontou a pravidly" tool="spark-broker, boti na Telegramu, schvalování člověkem"}
+Místo abys hlídal každého pomocníka, napíšeš pravidla, kdo smí co a kdy. Fronta rozhoduje o pořadí, robot na Telegramu se ptá, a poslední slovo má člověk.
+:::
+
+## Průšvih: pohádky, které nejsou pohádky
+
+Appka s pohádkami má v každém kraji světa deset pohádek zdarma.
+Vybírá je program podle toho, jestli mají postavy, úkoly a konce.
+<!-- fact: storyteller@179b2dcb0c 2026-10-11 -->
+
+Jenže staré knížky pohádek mají i předmluvu.
+A kapitolu o tom, kdo je sepsal.
+I v nich se objevují postavy a motivy jako v pohádkách.
+Program je vzal jako pohádky.
+<!-- fact: storyteller@179b2dcb0c 2026-10-11 -->
+
+Jedenáctého října jsem to opravil.
+Každý text teď dostane nálepku, co je zač. Tu mu přidělí jazykový model, pomocník stejného druhu jako Claude.
+Kdo není pohádka, jde na konec fronty.
+Mezi pohádkami zdarma takových bylo osmnáct, v deseti krajích světa.
+Třeba úvod ke knize bajek o zvířatech od starého Řeka Ezopa a jeho životopis.
+<!-- fact: storyteller@6df6975cb3 2026-10-11 -->
+
+::: {.hood}
+Validátor kontroloval motivy, karty, postavy a texty, ale ne druh textu. Oprava přidala kontrolu `kind` nad klasifikací v `tale_kind.jsonl`:
+
+```diff
+-STATIC_CHECKS = frozenset({"motifs",
+-    "cards", "characters", "texts"})
++STATIC_CHECKS = frozenset({"kind", "motifs",
++    "cards", "characters", "texts"})
+```
+
+K tomu test, že se předmluva do výběru nedostane. Vadný text jde na konec fronty a jeho místo zabere další v pořadí.
+:::
+
+Poučení na lísteček: **když kontroluješ, jestli má něco správné kousky, zkontroluj i to, jestli je to vůbec ta věc.**
+
+::: {.mission stars="3"}
+Vymysli tři pravidla pro robota, který ti pomáhá s úkoly. Jedno, co smí sám. Jedno, co smí jen s tvým souhlasem. A jedno, co nesmí nikdy. Pak zkus najít způsob, jak by robot mohl tvoje pravidla obejít, a jedno pravidlo oprav.
+:::
+
+## Co bylo dál
+
+Fronta stála a pomocníci se střídali.
+O pořadí rozhodovala pravidla, ne já.
+Další level je o rychlosti: první verze za jeden den.

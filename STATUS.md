@@ -23,6 +23,11 @@
 - `book/chapters/04-tovarna-na-obrazky.qmd`, podklady v `editorial/dossiers/L4/`, odpovědi v `editorial/answers/L4.md`. Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
 - Ilustrace `book/assets/play/kirian-promeny.png`: dva nepřátelé ze čtyř commitů repa Kiran (2. 6., 7. 6., 9. 6., 14. 6.).
 
+## F6 — kapitola L6 (návrh 2026-12-13)
+
+- `book/chapters/06-kdo-hlida-stroj.qmd`, podklady v `editorial/dossiers/L6/` (5 sond), proužek `book/diary/06-hlidac.csv` (1347), snímek glóbusu `book/assets/play/storyteller.png`. Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
+- Veřejné repo PromoClown má v docs a výchozí konfiguraci LAN IP (8 výskytů na main); čeká na rozhodnutí Ol1na.
+
 ## F6 — kapitola L5 (návrh 2026-12-13)
 
 - `book/chapters/05-boss-jmenem-obchod.qmd`, podklady v `editorial/dossiers/L5/` (5 sond), proužek `book/diary/05-obchod.csv` (847). Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
