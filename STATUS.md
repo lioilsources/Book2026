@@ -23,6 +23,12 @@
 - `book/chapters/04-tovarna-na-obrazky.qmd`, podklady v `editorial/dossiers/L4/`, odpovědi v `editorial/answers/L4.md`. Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
 - Ilustrace `book/assets/play/kirian-promeny.png`: dva nepřátelé ze čtyř commitů repa Kiran (2. 6., 7. 6., 9. 6., 14. 6.).
 
+## F6 — kapitola L8 (návrh 2026-12-13)
+
+- `book/chapters/08-mesto-a-navrat-domu.qmd`, podklady v `editorial/dossiers/L8/` (4 sondy), proužek `book/diary/08-mesto.csv` (2789, data jen do 2026-12-11: před vydáním znovu `make tier0`). Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
+- Chybí blok „Zahraj si“ (GTT a BabylonWars v prohlížeči): headless snímek zachytí jen načítání, potřeba snímek od Ol1na. Průšvih z osnovy „ověřit v rozhovoru“ zatím nahrazuje neměřitelná brána BabylonWars.
+- Neověřeno: Doodlebugs na App Store 3. 12. (osnova); v kapitole proto není.
+
 ## F6 — kapitola L7 (návrh 2026-12-13)
 
 - `book/chapters/07-prvni-verze-za-den.qmd`, podklady v `editorial/dossiers/L7/` (4 sondy), proužek `book/diary/07-za-den.csv` (1322; osnova uvádí 1700 i se sweepy), snímek `book/assets/play/kaceny.png`. Průšvih: adaptivní ikony Androidu, 20. 11. v šesti repech. Prošla dvěma zkušebními čtenáři a jedním kolem oprav.

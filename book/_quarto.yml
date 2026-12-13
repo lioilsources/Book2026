@@ -18,6 +18,7 @@ book:
     - chapters/05-boss-jmenem-obchod.qmd
     - chapters/06-kdo-hlida-stroj.qmd
     - chapters/07-prvni-verze-za-den.qmd
+    - chapters/08-mesto-a-navrat-domu.qmd
     - chapters/00-spike.qmd
 
 filters:

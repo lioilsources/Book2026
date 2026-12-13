@@ -1,0 +1,149 @@
+# Město a návrat domů {#sec-l8}
+
+> Level 8 · jedna specifikace, dva světy, jeden stůl
+
+::: {.diary data="08-mesto" from="2026-11-21" to="2026-12-24" commits="2789"}
+:::
+
+## Příběh
+
+Na konci listopadu přišel level s nejvíc commity v celém roce.
+Hra, ve které jezdíš po skutečných městech.
+Jmenuje se GTT a od jednadvacátého listopadu do jedenáctého prosince v ní přibylo 1 888 mých commitů.
+Jen třiadvacátého listopadu 426.
+
+Na tom nepracoval jeden Claude.
+Pracovalo jich několik zároveň, každý na svém kousku města.
+A aby se nepraly, dostaly pravidla.
+
+### Napřed letadlo v prohlížeči
+
+Den předtím, dvacátého listopadu, vzniklo BabylonWars.
+Letecká hra, ve které letadlo létá do všech stran, dělá loopingy a obzor se naklání.
+Ostrovy pod ním se staví ze stejného receptu jako v původní verzi hry.
+Test hlídá, že vyjdou úplně stejně.
+<!-- fact: BabylonWars@c874c56c35 2026-11-20 -->
+
+Hraje se bez instalace.
+Otevřeš stránku a letíš.
+Na mém notebooku to běželo na šedesát snímků za vteřinu, víc ta obrazovka neumí.
+<!-- fact: BabylonWars@c874c56c35 2026-11-20 -->
+
+### Jedno město, dvě hry
+
+Jednadvacátého listopadu dostal GTT druhý plán.
+Hra bude mít dvě verze.
+Jednu pro telefon z obchodu, napsanou ve Flutteru.
+A druhou do prohlížeče, bez instalace, stejně jako letadlo.
+<!-- fact: GTT@5561725261 2026-11-21 -->
+
+Dvě verze znamenají dvakrát tolik chyb.
+Pokud se nedohodnou na pravidlech.
+Plán proto říká: dvakrát se dělá jen to, co vidíš.
+Pravidla, čísla, texty a testy existují jen jednou, pro obě verze společně.
+<!-- fact: GTT@5561725261 2026-11-21 -->
+
+A každý Claude má v repu svůj plot: kousek, kam smí sahat jen on.
+Jeden smí sahat jen na verzi pro telefon.
+Druhý jen na verzi pro prohlížeč.
+Třetí na společná pravidla.
+Kdo přeleze plot, jeho změnu kontrola vrátí.
+<!-- fact: GTT@5561725261 2026-11-21 -->
+
+### Jak poznáš, že hrají stejně
+
+Dvaadvacátého listopadu v 1:39 v noci byla hotová minihra Taxi.
+V obou verzích.
+<!-- fact: GTT@2d8770e189 2026-11-22 -->
+
+Jak se pozná, že se chovají stejně?
+Jedna verze odehraje pět připravených situací a zapíše, jak dopadly.
+Druhá je musí přehrát a dojít ke stejnému konci, krok po kroku.
+Těm zápisům se říká [testovací vektory]{.term}.
+<!-- fact: GTT@5561725261 2026-11-21 -->
+
+Pro každou minihru je řádek v tabulce.
+Hotovo v telefonu? Hotovo v prohlížeči? Prošly testy?
+Té tabulce se říká paritní matice. Když svítí zeleně, obě verze prošly stejnými zkouškami.
+Té noci zezelenalo všech dvacet sedm řádků prvního milníku.
+<!-- fact: GTT@2d8770e189 2026-11-22 -->
+
+Na Taxi přesto zůstal štítek „čeká na Ol1na“.
+Chyběla zkouška na skutečném telefonu.
+<!-- fact: GTT@2d8770e189 2026-11-22 -->
+
+::: {.hood}
+Každý modul s chováním má `specs/<modul>.md` s číslem verze; kód bez specifikace se nepíše. Pravidla miniher mají v Dartu i TypeScriptu stejný tvar: `init`, `legalActions`, `apply`, `aiAction`, `result`. Vedoucí klient nahraje zlaté vektory, po kontrole se zmrazí a druhý je přehrává. Fyzika a provoz mají toleranci ±5 %.
+
+Řádek `parity.yaml` po commitu:
+
+```yaml
+lead: web
+flutter: done
+web: done
+checks: {flutter: pass, web: pass}
+```
+
+Konstanty se generují z `tuning.yaml` a CI hlídá, že jsou aktuální. Pojistka: když se jeden klient opozdí o víc než milník, zmrazí se. „Zelená“ znamená zelené vektory a testy v repu, ne telefon.
+:::
+
+::: {.unlock skill="Postav dva klienty podle jedné specifikace" tool="testovací vektory, paritní matice, roj agentů"}
+Napřed se napíše, jak se má věc chovat. Pak ji postaví dva různí stavitelé a společné zkoušky ověří, že dopadla stejně. Roj agentů je několik Claudů najednou, každý se svým kouskem a svým plotem.
+:::
+
+### Hra pro dva u jednoho stolu
+
+Třicátého listopadu vznikl plán na úplně jinou hru.
+Naproti.
+Telefon leží na stole a dva hráči sedí proti sobě.
+Každý má svůj kraj obrazovky, ten horní je otočený vzhůru nohama.
+<!-- fact: Naproti@7860e82d87 2026-11-30 -->
+
+Ve hrách na tahy se stůl nakloní k tomu, kdo je na řadě.
+Jako houpačka.
+A co nemá druhý vidět, se dá ukázat jen pod prstem, jako když nakoukneš do karet.
+<!-- fact: Naproti@7860e82d87 2026-11-30 -->
+
+Plán počítá s padesáti hrami.
+Dvacet jedna si přinese z GTT, dvacet devět bude nových.
+Bez internetu, bez reklam, bez placení uvnitř.
+První milník je hotový, až dva lidé dohrají partii dámy naproti sobě.
+<!-- fact: Naproti@7860e82d87 2026-11-30 -->
+
+## Průšvih: brána, která nešla změřit
+
+Plán BabylonWars měl jasnou bránu. To je zkouška, kterou hra musí projít, než se pokračuje.
+Na telefonu aspoň padesát snímků za vteřinu.
+Na počítači aspoň sto dvacet.
+Když telefon nezvládne ani třicet, hra se přepíše v jiném nástroji.
+<!-- fact: BabylonWars@c874c56c35 2026-11-20 -->
+
+Jenže moje obrazovka víc než šedesát snímků neukáže.
+Sto dvacet se na ní změřit nedá.
+A řádek pro telefon zůstal v tabulce prázdný.
+Brána tak neprošla, ani nespadla. Prostě se nezměřila.
+<!-- fact: BabylonWars@c874c56c35 2026-11-20 -->
+
+::: {.hood}
+Měřeno jen na MacBooku M2 v Chromu s 60Hz displejem: 60 FPS (strop vsync), 60–115 draw callů, zhruba 600 tisíc trojúhelníků. Při vsync je 60 FPS strop, ne výkon; skutečnou rezervu ukáže až čas snímku (ms) nebo displej 120 Hz. Plán při méně než 30 FPS na telefonu říká přejít na Godot.
+:::
+
+Poučení na lísteček: **měř tam, kde se bude hrát, a tím, co ukáže víc než strop.**
+
+## Návrat domů
+
+Doodlebugs, hra z prvního levelu, mezitím nestála.
+Pátého prosince do ní přibyl záznam pilota: hodnosti, medaile a statistiky.
+<!-- fact: doodlebugs-revival@f6c36dd505 2026-12-05 -->
+
+A jedenáctého prosince začal sběr dat pro tuhle knihu.
+Program projde moje projekty na GitHubu a spočítá, co se za rok stalo.
+<!-- fact: Book2026@61cbcc4f8e 2026-12-11 -->
+
+Rok začal u jedné klávesnice, u které se mačkali čtyři.
+Končí plánem na hru pro jeden telefon, nad kterým budou sedět dva proti sobě.
+Mezi tím stroj na stole, fronta, hlídač, sto dvanáct kačen a jedno celé město.
+
+::: {.mission stars="3"}
+Vrať se ke své větě z prvního levelu: kdo hraje, co dělá a jak se vyhrává. Napiš k ní plán na jednu stránku. Stačí pět bodů. Co vznikne první? Jak poznáš, že je to hotové? A co uděláš, když se to nepovede? Pak plán dej někomu přečíst a zeptej se, jestli by podle něj hru postavil.
+:::
