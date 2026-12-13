@@ -1,6 +1,6 @@
 # Osnova — Rok ohnivého koně
 
-F3, **schváleno Ol1nem 2026-12-12.** Opraveno podle sond: 26. 12. se hrálo na dvou počítačích po síti, jedna klávesnice přišla 10. 1. Podtitul (návrh): *deník vibe kodéra*.
+F3, **schváleno Ol1nem 2026-12-12.** Opraveno podle sond: 26. 12. se hrálo na dvou počítačích po síti, jedna klávesnice přišla 10. 1. Podtitul: *Nekonečný vibe* (Ol1n 2026-12-13, podle obálky).
 
 **Teze knihy:** Za rok se z jednoho člověka s jednou hrou stala dílna, která vydává appky. Nezměnilo se, kolik toho umí napsat, ale co musí rozhodnout sám.
 

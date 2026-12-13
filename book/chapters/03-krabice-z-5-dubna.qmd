@@ -145,6 +145,9 @@ def _should_retry(state):
 Všimni si, co znamená `done`: hotovo, ne v pořádku. Když dojdou pokusy, filtr se uloží i s chybami a program jen vypíše varování. Kontrola syntaxe navíc běží jen tehdy, když je v počítači `glslangValidator`. Když chybí, nikdo nic neřekne.
 :::
 
+Předplatné Clauda jsem zvedal po schodech.
+Nejdřív Pro, pak Max, pak Ultra.
+
 ### Recepční
 
 V květnu už Spark neuměl jen jednu věc.
