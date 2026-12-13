@@ -23,6 +23,13 @@
 - `book/chapters/04-tovarna-na-obrazky.qmd`, podklady v `editorial/dossiers/L4/`, odpovědi v `editorial/answers/L4.md`. Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
 - Ilustrace `book/assets/play/kirian-promeny.png`: dva nepřátelé ze čtyř commitů repa Kiran (2. 6., 7. 6., 9. 6., 14. 6.).
 
+## F6 — kapitola L5 (návrh 2026-12-13)
+
+- `book/chapters/05-boss-jmenem-obchod.qmd`, podklady v `editorial/dossiers/L5/` (5 sond), proužek `book/diary/05-obchod.csv` (847). Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
+- Chybí blok „Zahraj si“: pico8-hollow-vibe nemá veřejný odkaz. Data schválení MirrorBoothu a Kirianu z osnovy (30. 7., 15. 8.) v commitech nejsou, v kapitole proto nejsou.
+- Otevřené: proběhlo sezení s dětmi (jen plán z 14. 8.)? Co Ol1n v létě hrál?
+- Obálky: `bin/cover-popart.py <běh> <seed> <out.jpg>`, vstup je běh portrétů z Ol1nLLM labu (mimo git), výstup 176 × 246 mm se spadávkou.
+
 ## F3 — osnova, styl, rozhovor (osnova schválena 2026-12-12)
 
 - Hotový návrh: `editorial/OUTLINE.md` (8 levelů, 36 momentů s ověřeným sha), `STYLE.md`, `INTERVIEW.md`, `ATLAS_GROUPS.md` (všech 116 rep).

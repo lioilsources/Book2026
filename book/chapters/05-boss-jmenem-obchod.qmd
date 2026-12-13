@@ -1,0 +1,182 @@
+# Boss jménem obchod {#sec-l5}
+
+> Level 5 · hotová appka je teprve půlka práce
+
+::: {.diary data="05-obchod" from="2026-07-27" to="2026-09-06" commits="847"}
+:::
+
+## Příběh
+
+Hra je hotová, když se dá hrát?
+Ne tak docela.
+
+Na iPhone se ale appka dostane jen přes velký obchod od Applu.
+A u jeho dveří stojí hlídač.
+Jmenuje se [App Review]{.term} a je to člověk, který každou appku vyzkouší.
+Má dlouhý seznam pravidel. Každé má své číslo, jako paragraf v zákoně.
+Když appka některé poruší, vrátí ji i s tím číslem.
+
+Hlídač je boss tohohle levelu.
+Nemá žádné životy. Má jen pravidla.
+
+### Tlačítko, které nikdo neviděl
+
+S jeho pravidly jsem se potkal už v květnu, u básní PoetryStream.
+Pamatuješ? Jsou v ní básně mého kamaráda Simona Clinae z třetího levelu.
+
+Básně se dají koupit.
+A kdo si je koupí, musí je dostat i do nového telefonu.
+Na to je tlačítko „Obnovit nákupy“.
+
+Moje tlačítko tam bylo.
+Malé slovo OBNOVIT nahoře v rohu, skoro průhledné.
+Podle pravidla 3.1.1 to nestačí. Obnovení musí být samostatné a vidět.
+
+Oprava z osmadvacátého května je jednoduchá.
+Velké tlačítko přes celou šířku, dole pod seznamem, s rámečkem.
+Žádné schovávání.
+<!-- fact: PoetryStream@e8c4be39a9 2026-05-28 -->
+
+::: {.hood}
+Původní tlačítko mělo písmo 12 bodů a průhlednost 0.3. Nové:
+
+```dart
+// distinct, as App Store guideline 3.1.1 requires
+GestureDetector(
+  onTap: state.isRestoring
+      ? null
+      : () => ref
+          .read(purchaseProvider.notifier)
+          .restorePurchases(),
+  child: Container(
+    width: double.infinity,
+    padding: const EdgeInsets.symmetric(
+        vertical: 14),
+    // border, fill, 'Obnovit nákupy'
+  ),
+),
+```
+
+Během obnovování tlačítko ukáže kolečko a nedá se zmáčknout podruhé.
+:::
+
+Poučení na lísteček: **když hlídač něco hledá, musí to najít hned.**
+
+### Kabáty na prodej
+
+Ve druhé kapitole jsem chtěl sto kabátů a nechtěl za ně platit.
+V srpnu přišla druhá strana: kabáty se daly koupit.
+
+Pátého srpna dostal Kirian obchod s kabáty.
+Tři zůstaly zdarma: Kiran, Galaga a Geometry Wars.
+Zbylých jedenáct se dá koupit, každý zvlášť.
+Zamčený kabát má na kartě zámek a cenu.
+Ťukneš na něj a rovnou ho kupuješ.
+<!-- fact: Kiran@6f1e671f0c 2026-08-05 -->
+
+Kdo už hru měl a vybral si v ní kabát, dostal všechny placené zadarmo.
+Na počítači jsou odemčené všechny.
+<!-- fact: Kiran@6f1e671f0c 2026-08-05 -->
+
+::: {.hood}
+Kirian jde ovládat dotykem, klávesnicí i gamepadem. Všechny tři cesty končí v jedné funkci, a ta z „vyber“ udělá „kup“:
+
+```dart
+Future<void> _selectAndPlay(String id) async {
+  if (_loading) return;
+  final store = SkinStoreService.instance;
+  if (!store.isUnlocked(id)) {
+    store.buy(id); // locked: buy, don't play
+    return;
+  }
+  // ...
+```
+
+Se StoreKitem a Play Billingem mluví jen `SkinStoreService`. Koupené kabáty si pamatuje v telefonu, takže výběr funguje i bez internetu. Celá změna: 12 souborů, +557 a −39 řádků. Kabáty jsou nákup „navždy“ (non-consumable); v testovací konfiguraci StoreKitu stojí každý 0,99. Skutečnou cenu nastavuje každý obchod zvlášť.
+:::
+
+### Film z vlastního stroje
+
+Spark se v létě učil ještě jednu věc: video.
+
+Prvního srpna jsem změřil, jak rychle.
+Tři různé postupy, dvě velikosti obrazu, dvě délky. Dvanáct pokusů, všechny prošly.
+Krátký klip na pět vteřin v menším obrazu trval necelých pět minut.
+Ve větším obrazu kolem třinácti.
+<!-- fact: video-stack@24dd6e5317 2026-08-01 -->
+
+::: {.hood}
+Čas od zadání po hotový klip, včetně načtení modelů z disku (30–60 s pokaždé znovu). 81 snímků:
+
+| postup | 832×480 | 1280×704 |
+|---|---|---|
+| draft 5B, 30 kroků | 336 s | 711 s |
+| final 14B Lightning, 4 kroky | 285 s | 780 s |
+| obrázek → video, 14B | 290 s | 806 s |
+
+Paměť ve špičce 83,6–90,8 GB ze 121 GB a jazykový model přitom zůstal načtený. Slabina: každá buňka má jen jeden běh. A „rychlejší“ velký model neplatí všude: ve větším obrazu vyhrál malý.
+:::
+
+Malý stroj na stole točí film. Pomalu, ale točí.
+
+### Plán: programování s dětmi
+
+Čtrnáctého srpna vznikl plán na jiný druh programování.
+Dvě hodiny, retro herní konzolky v rukou dětí a dospělý u klávesnice s Claudem.
+Děti nepíšou kód. Hrají, zkoušejí a říkají, co by hra měla umět.
+Jejich nápady se stanou zadáním.
+<!-- fact: pico8-hollow-vibe@0463dc49dc 2026-08-14 -->
+
+Plán má pět kroků: pohyb, skok od zdi, boj, pasti a nálada.
+Po každém kroku jde nová verze hry rovnou do všech konzolek najednou.
+Na druhé sezení čekají bossové, zbraně a hudba.
+<!-- fact: pico8-hollow-vibe@ac7e4ab 2026-08-14 -->
+
+::: {.unlock skill="Vydej appku do obchodu" tool="fastlane a TestFlight"}
+[TestFlight]{.term} je předsíň obchodu: appku si v ní vyzkouší vybraní testeři, než ji uvidí všichni. Fastlane je sada nástrojů, která appku sestaví, podepíše a nahraje sám, aby se to nemuselo klikat pokaždé ručně.
+:::
+
+## Průšvih: hlídač vrátil Kirian
+
+V srpnu se Kirian vrátil z obchodu. Zamítnutý.
+Oprava vznikla dvacátého srpna a řeší tři věci.
+
+První: jméno.
+V obchodě se hra jmenovala Kirian.
+Na telefonu pod ikonkou ale stálo „Tyrian Mobile“. Pravidlo 2.3.8.
+Zbytek starého jména. Složka s hrou se od prvních dní jmenuje podle Tyrianu z druhé kapitoly.
+
+Druhá: kabáty.
+Pamatuješ, že dostaly jména po slavných starých hrách? Slíbil jsem, že se to vrátí.
+Tady to je.
+Ve hře stálo „Space Invaders (1978)“ a „R-Type (1987)“.
+Ta jména patří někomu jinému. Pravidlo 5.2.1.
+Z kabátu Space Invaders se stal Monochrome Invader.
+Z R-Type Biomech Cruiser, z Asteroids Vector Wireframe.
+<!-- fact: Kiran@2c69f5518d 2026-08-20 -->
+
+Třetí věc se týkala jen Macu.
+Hra na počítači se uměla připojit ke kamarádovi.
+Ale sama hru pro kamaráda založit nesměla.
+Při vývoji to fungovalo, v hotové verzi ne.
+<!-- fact: Kiran@2c69f5518d 2026-08-20 -->
+
+::: {.hood}
+Apple pouští appku na Macu do „pískoviště“ a seznam výjimek z něj leží v souboru entitlements. Klíč `com.apple.security.network.server` byl jen v `DebugProfile.entitlements`, ne v `Release.entitlements`. Proto hostování fungovalo při vývoji a ne v obchodě.
+
+Product ID kabátů zůstala stará (`skins/space_invaders`). App Store product ID se nedá přejmenovat ani použít znovu, takže se mění jen jméno, které vidí hráč.
+:::
+
+Jedna věc zůstala na potom: hlídač chce ke každému kabátu na prodej obrázek, jak vypadá. Ten se nahrává zvlášť, mimo kód.
+
+Poučení na lísteček: **hotové je to, až to projde cizíma očima.**
+
+::: {.mission stars="2"}
+Napiš popis své hry do obchodu. Nejvýš 30 slov. Musí z něj být jasné, co ve hře děláš, a nesmí v něm být jméno žádné jiné hry. Dej ho přečíst někomu, kdo hru nezná, a zeptej se ho, o čem je.
+:::
+
+## Co bylo dál
+
+Cesta do obchodu byla prošlapaná.
+Spark mezitím kreslil, psal, točil a hlídal.
+Jenže kdo hlídá Spark, když v noci spím?

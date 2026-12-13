@@ -15,6 +15,7 @@ book:
     - chapters/02-stary-kod-novy-kun.qmd
     - chapters/03-krabice-z-5-dubna.qmd
     - chapters/04-tovarna-na-obrazky.qmd
+    - chapters/05-boss-jmenem-obchod.qmd
     - chapters/00-spike.qmd
 
 filters:
