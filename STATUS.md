@@ -23,6 +23,12 @@
 - `book/chapters/04-tovarna-na-obrazky.qmd`, podklady v `editorial/dossiers/L4/`, odpovědi v `editorial/answers/L4.md`. Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
 - Ilustrace `book/assets/play/kirian-promeny.png`: dva nepřátelé ze čtyř commitů repa Kiran (2. 6., 7. 6., 9. 6., 14. 6.).
 
+## F6 — kapitola L7 (návrh 2026-12-13)
+
+- `book/chapters/07-prvni-verze-za-den.qmd`, podklady v `editorial/dossiers/L7/` (4 sondy), proužek `book/diary/07-za-den.csv` (1322; osnova uvádí 1700 i se sweepy), snímek `book/assets/play/kaceny.png`. Průšvih: adaptivní ikony Androidu, 20. 11. v šesti repech. Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
+- Kiran@68ccda885c je po 2026-08-26: po přepisu historie Kiranu změnit sha.
+- Otevřené: Ol1nův názor na otázku z osnovy „je víc appek lepší?“ (v kapitole zatím jen jako otázka v misi).
+
 ## F6 — kapitola L6 (návrh 2026-12-13)
 
 - `book/chapters/06-kdo-hlida-stroj.qmd`, podklady v `editorial/dossiers/L6/` (5 sond), proužek `book/diary/06-hlidac.csv` (1347), snímek glóbusu `book/assets/play/storyteller.png`. Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
