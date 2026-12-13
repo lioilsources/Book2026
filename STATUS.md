@@ -18,6 +18,11 @@
 - Rozhodnuto (Ol1n, 2026-12-13): AI jako důvod konce práce a odstupné bez částky smějí ven, básník pod pseudonymem. Zaměstnavatel se nejmenuje.
 - Až se přepíše historie repa Kiran, změní se sha commitů od 2026-08-26: spustit znovu `make tier0` a opravit odkazy v osnově.
 
+## F6 — kapitola L4 (návrh 2026-12-13)
+
+- `book/chapters/04-tovarna-na-obrazky.qmd`, podklady v `editorial/dossiers/L4/`, odpovědi v `editorial/answers/L4.md`. Prošla dvěma zkušebními čtenáři a jedním kolem oprav.
+- Ilustrace `book/assets/play/kirian-promeny.png`: dva nepřátelé ze čtyř commitů repa Kiran (2. 6., 7. 6., 9. 6., 14. 6.).
+
 ## F3 — osnova, styl, rozhovor (osnova schválena 2026-12-12)
 
 - Hotový návrh: `editorial/OUTLINE.md` (8 levelů, 36 momentů s ověřeným sha), `STYLE.md`, `INTERVIEW.md`, `ATLAS_GROUPS.md` (všech 116 rep).

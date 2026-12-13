@@ -1,7 +1,7 @@
 # L4, moment 1: skiny z placeného Grok API na vlastní Flux
 
 **Co se stalo.** Commit `31a42bcbe8` (2026-06-03) nese zprávu „replace skins by Grok -> self hosted diffusers Flux“. <!-- fact: Kiran@31a42bcbe8 2026-06-03 -->
-Ve statistice jsou jen soubory dvou skinů (`asteroids`, `blazing_lazers`): 74 PNG včetně dvou `atlas.png` a 2 `atlas.json`. <!-- fact: Kiran@31a42bcbe8 2026-06-03 -->
+Oprava po kontrole v gitu: commit mění 520 souborů ve 13 skinech, po 40 na skin. Dump byl oříznutý a ukazoval jen dva. <!-- fact: Kiran@31a42bcbe8 2026-06-03 -->
 Obrázky se přegenerovaly, velikosti PNG se výrazně změnily, například `asteroids/backgrounds/layer_0.png` z 351 424 na 130 802 B. <!-- fact: Kiran@31a42bcbe8 2026-06-03 -->
 Atlas se přepočítal: sprite `falconxt` má místo 67×54 rozměr 63×67 a pozice ostatních sprite se posunuly. <!-- fact: Kiran@31a42bcbe8 2026-06-03 -->
 

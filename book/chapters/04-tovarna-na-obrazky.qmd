@@ -1,0 +1,195 @@
+# Továrna na obrázky {#sec-l4}
+
+> Level 4 · jeden obrázek je hračka, stovky jsou práce
+
+::: {.diary data="04-tovarna" from="2026-06-01" to="2026-07-26" commits="499"}
+:::
+
+## Příběh
+
+Chtěl jsem sto kabátů pro Kirian.
+Měl jsem doma stroj, který je nakreslí, a nikdo za ně nechtěl peníze.
+Co by se mohlo pokazit?
+
+Třetího června jsem vyměnil všech třináct kabátů, které se za základním schovávaly.
+Pryč s obrázky z placené služby, sem s obrázky od Fluxu.
+Flux je model, který kreslí podle [zadání]{.term}. To je text, kterým mu řekneš, co chceš vidět.
+A běžel u mě doma.
+<!-- fact: Kiran@31a42bcbe8 2026-06-03 -->
+
+O čtyři dny později se skoro všechno kreslilo znovu, po vylepšení.
+Dvanáct kabátů, 384 obrázků a počítač hlásil nula chyb.
+On ale za chybu považuje jen to, když obrázek nevznikne.
+<!-- fact: Kiran@4b96a311 2026-06-07 -->
+
+### Model, který chtěl kreslit poníky
+
+Zkusil jsem ještě jiný model, Pony.
+Je oblíbený a kreslí ve stylu anime.
+Devátého června ráno měla hra všechny kabáty nové, 416 obrázků.
+<!-- fact: Kiran@75542576 2026-06-09 -->
+
+Jenže Pony se netrefoval.
+Řekneš mu: vesmírná loď shora.
+On nakreslí barevnou kaši.
+
+Každý model se totiž učil na jiných obrázcích a na jiných slovech.
+Fluxu stačí napsat větu.
+Pony chce hesla oddělená čárkou, jako když píšeš štítky.
+A když mu nerozumíš, nakreslí to, co zná nejlíp: postavičky.
+Do zadání proto přibyl i seznam zákazů. Žádný člověk. Žádná holka. Žádný poník.
+<!-- fact: Kiran@9e2172e7 2026-06-08 -->
+
+::: {.play slug="kirian-promeny" mode="page" shot="play/kirian-promeny.png"}
+Dva nepřátelé z Kirianu a jejich čtyři podoby. Zleva: placená služba, Flux, Pony a verze ze 14. června. Uhodneš, která se nepovedla?
+:::
+
+Teď přijde přiznání.
+Ty obrázky jsem kontroloval jen já.
+Viděl jsem, že nefungují.
+A stejně jsem je do hry dal.
+
+Za tři dny přibyla v deníku hry zpráva: „flux skins needs polish“.
+Česky: kabáty od Fluxu je potřeba vyleštit.
+<!-- fact: Kiran@68f7d956c6 2026-06-12 -->
+
+::: {.hood}
+Zadání pro Pony po přepsání vypadá úplně jinak než věta pro Flux. Začíná štítky kvality (`score_9` a další), pak `source_anime` a teprve potom předmět. Záporné zadání obsahuje mimo jiné:
+
+```text
+1girl, human, anthro, pony, furry,
+photo, 3d render, watermark
+```
+
+Zpráva u změny říká, proč výstupy vycházely špatně: model ignoruje prózu psanou pro Flux a bez `source_` se vrací ke svým anime postavám. Samotné nové zadání ale nestačilo: třetí sloupec na ilustraci vznikl až po něm.
+
+Ponaučení: zadání se mezi modely nepřenáší. Když měníš model, začínáš s laděním znovu.
+:::
+
+### Učitel, který známkuje obrázky
+
+Dívat se na stovky obrázků a říkat „tenhle ne“ je otrava.
+Napadlo mě dát to za úkol dalšímu modelu.
+
+Vznikla smyčka:
+
+1. První model nakreslí obrázek.
+2. Druhý se na něj podívá a dá mu známku od nuly do deseti.
+3. Osmička a víc? Hotovo.
+4. Míň? Třetí model přepíše zadání podle výtek a kreslí se znovu.
+
+<!-- fact: Kiran@f9d424309b 2026-06-14 -->
+
+Takhle to jde dokola nejvýš čtyřikrát.
+Poprvé jsem to zkusil na obrázcích hmyzu do jiné appky, na kartičky se slovíčky.
+Druhý den tu smyčku měl i Kirian.
+<!-- fact: DuolingoCards@754cdc5 2026-06-13 -->
+<!-- fact: Kiran@f9d424309b 2026-06-14 -->
+
+Učitel hlídá jednoduché věci.
+Je na obrázku jen jedna loď? Dívám se na ni shora? Nejsou tam písmenka?
+Jestli je ta loď krásná, to nepozná. Ani jestli se s ní dobře hraje.
+
+::: {.hood}
+Konec smyčky (`pipeline/internal/prompttune/tune.go`, zkráceno):
+
+```go
+if out.Passed || i == maxIters {
+    out.Transcript = append(
+        out.Transcript, rec)
+    break
+}
+next, ex, rerr :=
+    bld.Refine(ctx, cur, t, verdict)
+```
+
+Je v tom past. Když dojdou pokusy, uloží se poslední vyzkoušené zadání, ne to s nejlepší známkou. Druhý pokus mohl mít sedmičku a čtvrtý trojku, a zůstane trojka.
+
+Druhá past: každý pokus má náhodný seed, tedy jiné losování. Nepoznáš tak, jestli obrázek zlepšilo nové zadání, nebo štěstí.
+:::
+
+### Proč jich není sto
+
+Kabát není jedna loď.
+Je to loď, pozadí, nepřátelé, bossové, střely, výbuchy, ikonky a obchod.
+Kolem třiceti obrázků na jeden kabát, a všechny musí patřit k sobě.
+
+Stroj je nakreslí.
+Ale někdo je musí vyzkoušet ve hře.
+Sto kabátů znamená stokrát hrát tu samou hru a dívat se, co je špatně.
+
+Na konci července jich bylo čtrnáct i se základním. V prosinci jich je dvacet čtyři.
+Sto je moc práce.
+<!-- fact: Kiran@857aedb6 2026-07-26 -->
+
+Kreslení přestalo být drahé. Drahé je dívat se.
+
+A který kabát je nejhorší? To neřeším.
+Ukáže se, až budu hrát.
+
+### Vlastní obchůdek
+
+Z appek už byla malá hromádka a neměly kde bydlet.
+Dát hru do velkého obchodu trvá dlouho. Někdo ji tam musí schválit.
+
+Devětadvacátého června proto vznikl olin.now.
+Malý web s šesti appkami: tři hry, básně, slovíčka a zrcadlo.
+U každé mělo být tlačítko na stažení.
+Kde ještě nebylo co stahovat, stálo tam „Buildy brzy k dispozici“. Build je hotová appka, připravená ke stažení.
+<!-- fact: ol1n.now@b6812cc91d 2026-06-29 -->
+
+Jednu věc obchůdek nevyřešil: iPhone.
+Na ten si appku z cizího webu jen tak nestáhneš.
+Cesta vede přes velký obchod. A o tom je příští kapitola.
+
+V létě jsem hrál Monster Hunter a Bayonettu.
+
+::: {.unlock skill="Vyráběj obrázky v sérii a kontroluj je" tool="ComfyUI, Flux a LoRA"}
+ComfyUI je stavebnice, ve které z kostiček poskládáš postup na obrázek. Flux je model, který kreslí. [LoRA]{.term} je malý doplněk, který model naučí jeden styl navíc.
+:::
+
+## Průšvih: dva šéfové
+
+V červenci přišla na řadu zase Doodlebugs, ta hra s letadly z první kapitoly.
+Dva hráči, dvě zařízení, jedna Wi-Fi.
+Jedno z nich musí být šéf: to, ke kterému se ostatní připojí.
+Oba zapnou hru ve stejnou chvíli a čekají na toho druhého.
+
+Každá hra chvíli hledá, jestli už někdo nehraje.
+Nikoho nenajde, a tak si řekne: dobře, šéf budu já.
+Jenže to samé si řekne i ta druhá.
+Dva šéfové sedí každý ve své prázdné místnosti a čekají.
+<!-- fact: doodlebugs-revival@3b1b72365b 2026-07-06 -->
+
+Oprava stojí hlavně na dvou věcech.
+Každá hra teď čeká trochu jinak dlouho, takže se nevzdají zároveň.
+A když se přesto potkají dva šéfové, jeden ustoupí a jde za druhým.
+Který? Každá hra si při startu vylosuje dlouhé číslo. Kdo má vyšší, ustoupí.
+<!-- fact: doodlebugs-revival@3b1b72365b 2026-07-06 -->
+
+::: {.hood}
+Vývojáři tomu říkají split brain. Pravidlo pro ústup je porovnání dvou textů:
+
+```csharp
+if (string.CompareOrdinal(
+      _discovery.LocalInstanceId,
+      data.instanceId) <= 0)
+{
+    return; // We win the tie-break
+}
+```
+
+Obě strany počítají totéž ze stejných dat, takže dojdou ke stejnému výsledku a nemusí se domlouvat. Platí to ovšem jen tehdy, když se navzájem slyší. „Číslo“ je ve skutečnosti náhodný identifikátor, text porovnávaný znak po znaku. Důležitá je ještě podmínka před tím: komu už se někdo připojil, ten neustupuje.
+:::
+
+Poučení na lísteček: **když dva dělají totéž ve stejnou chvíli, potřebují pravidlo, kdo ustoupí.**
+
+::: {.mission stars="1"}
+Vymysli postavu a popiš ji kamarádovi tak, aby ji nakreslil bez jediné otázky. Nesmíš ukazovat ani říct „jako“. Pak obrázek porovnej s tím, co jsi měl v hlavě. Co jsi zapomněl říct?
+:::
+
+## Co bylo dál
+
+Hry měly kabáty a obchůdek měl dveře.
+Kdo měl iPhone, stál pořád venku.
+Zbývalo projít velkým obchodem. A u jeho dveří stojí hlídač, který každou appku zkontroluje.
