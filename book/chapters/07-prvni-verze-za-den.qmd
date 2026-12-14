@@ -167,6 +167,10 @@ Opakování je síla. Chyba se ale opakuje taky.
 
 Poučení na lísteček: **co kopíruješ do všech projektů, kontroluj nejpečlivěji.**
 
+Je víc appek lepší?
+Vždycky jsem chtěl mít na telefonu svoji appku.
+Teď se mi ikonky nevejdou na jednu obrazovku.
+
 ::: {.mission stars="2"}
 Napiš si tři nápady na hru nebo appku. Jeden si vyber a dva škrtni. Ke každému škrtnutému napiš jednou větou, proč teď ne. Je víc nápadů vždycky lepší?
 :::

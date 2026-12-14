@@ -99,3 +99,8 @@
 ## F0 — hotovo 2026-12-11
 
 Kostra repa, Quarto spike (HTML, PDF 170 × 240 mm, EPUB bez chyb), `ACCOUNTS.md`. D1–D12 platí podle výchozích hodnot, D2 je potvrzená (uzávěrka 2026-12-24). Repo je od 2026-12-11 veřejné.
+
+## Odpovědi 2026-12-14
+- Zapracováno: L3 (1. 4. bez práce), L5 (sezení s dětmi se nekonalo), L7 (odpověď na „je víc appek lepší?“), L8 (Doodlebugs v App Storu 3. 12., hry srpen–prosinec). Zdroj: `editorial/answers/L5-L8.md`.
+- Otevřené: data schválení MirrorBooth a Kirianu; snímky GTT/BabylonWars; druhý běh selfie (zatím 12-09).
+- Kiran: lokální klon má pojistku v `pre-push` proti staré historii; pracovní klony přepisu smazány.

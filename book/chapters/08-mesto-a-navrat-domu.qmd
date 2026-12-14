@@ -135,6 +135,7 @@ Poučení na lísteček: **měř tam, kde se bude hrát, a tím, co ukáže víc
 Doodlebugs, hra z prvního levelu, mezitím nestála.
 Pátého prosince do ní přibyl záznam pilota: hodnosti, medaile a statistiky.
 <!-- fact: doodlebugs-revival@f6c36dd505 2026-12-05 -->
+Už od třetího prosince je v App Storu.
 
 A jedenáctého prosince začal sběr dat pro tuhle knihu.
 Program projde moje projekty na GitHubu a spočítá, co se za rok stalo.
@@ -143,6 +144,8 @@ Program projde moje projekty na GitHubu a spočítá, co se za rok stalo.
 Rok začal u jedné klávesnice, u které se mačkali čtyři.
 Končí plánem na hru pro jeden telefon, nad kterým budou sedět dva proti sobě.
 Mezi tím stroj na stole, fronta, hlídač, sto dvanáct kačen a jedno celé město.
+
+A co jsem hrál od srpna do prosince? Kingdom Come, Monster Hunter, Saints Row 4 a první Hades.
 
 ::: {.mission stars="3"}
 Vrať se ke své větě z prvního levelu: kdo hraje, co dělá a jak se vyhrává. Napiš k ní plán na jednu stránku. Stačí pět bodů. Co vznikne první? Jak poznáš, že je to hotové? A co uděláš, když se to nepovede? Pak plán dej někomu přečíst a zeptej se, jestli by podle něj hru postavil.

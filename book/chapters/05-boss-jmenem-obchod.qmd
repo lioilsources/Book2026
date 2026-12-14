@@ -132,6 +132,9 @@ Po každém kroku jde nová verze hry rovnou do všech konzolek najednou.
 Na druhé sezení čekají bossové, zbraně a hudba.
 <!-- fact: pico8-hollow-vibe@ac7e4ab 2026-08-14 -->
 
+Sezení se nakonec nekonalo.
+Děti, pro které bylo, se zrovna přestaly kamarádit.
+
 ::: {.unlock skill="Vydej appku do obchodu" tool="fastlane a TestFlight"}
 [TestFlight]{.term} je předsíň obchodu: appku si v ní vyzkouší vybraní testeři, než ji uvidí všichni. Fastlane je sada nástrojů, která appku sestaví, podepíše a nahraje sám, aby se to nemuselo klikat pokaždé ručně.
 :::
