@@ -34,4 +34,5 @@ book/**/*_files/
 book/assets/qr/
 book/assets/diary/
 book/index.typ
+book/chapters/90-atlas.qmd
 book/site_libs/

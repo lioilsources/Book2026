@@ -104,3 +104,10 @@ Kostra repa, Quarto spike (HTML, PDF 170 × 240 mm, EPUB bez chyb), `ACCOUNTS.md
 - Zapracováno: L3 (1. 4. bez práce), L5 (sezení s dětmi se nekonalo), L7 (odpověď na „je víc appek lepší?“), L8 (Doodlebugs v App Storu 3. 12., hry srpen–prosinec). Zdroj: `editorial/answers/L5-L8.md`.
 - Otevřené: data schválení MirrorBooth a Kirianu; snímky GTT/BabylonWars; druhý běh selfie (zatím 12-09).
 - Kiran: lokální klon má pojistku v `pre-push` proti staré historii; pracovní klony přepisu smazány.
+
+## F6 — Atlas projektů (2026-12-15)
+- `bookharvest atlas`: karta na každé ze 116 rep (111 karet, 5 obsahových balíčků je u hlavního projektu). Věty v `editorial/atlas.csv`: 52 z olin.now (`apps/*/meta.md`), 64 přepsaných z karet Tier 1. Období a počty commitů z `timeline.csv`, levely z fact markerů kapitol.
+- 52 QR `A-<slug>` v `play/links.csv` na `olin.now/<slug>.html`; všechny stránky odpověděly 200.
+- Otevřené: v tisku má Atlas v záhlaví „Kapitola 8.“ (šablona bere číslo poslední číslované kapitoly). Přesměrování `olin.now/k/<id>` zatím neexistuje (F7). Zařazení BestBet mezi Hry a technologie BabylonWars (Lua, Swift) zkontrolovat.
+- PromoClown: LAN IP odstraněna, PR #31 mergnutý 2026-12-15.
+- Chybí přílohy: Rok v číslech, slovníček, stránka pro rodiče, jak vznikla kniha, Pravěk.

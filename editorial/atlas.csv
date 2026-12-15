@@ -1,0 +1,117 @@
+repo,name,group,line,stack,slug
+agenttune,agenttune,Stroj a modely,"Smyčka, ve které se lokální model učí lépe programovat: zkouška, data, trénink a znovu zkouška.",Go,
+AiController,AiController,Stroj a modely,"Přepínač, který na Sparku pouští různé modely podle toho, co je zrovna potřeba.",Go,
+AiStack,AiStack,Stroj a modely,"Společný vchod k modelům na Sparku: text, obrázky i čtení textu z obrázků.",Go · Python,
+AiSwarmBattle,AiSwarmBattle,Stroj a modely,"Hejno AI agentů, které spolu soutěží v psaní grafických efektů.",Go · Python,
+Alchymio,ChemoMat,Hry,"Hra o chemii pro děti: skutečné pokusy, Lexikon kouzel a vlastní fabrika",Flutter · Flame,chemomat
+AlienMatch,AlienMatch,"Text, tvář a hlas","Seznamka beze slov, kde jsi mimozemšťan a páruješ se podle nálady",Flutter · Go,alienmatch
+ApifySandbox,ApifySandbox,Data a pokusy,Pískoviště na sbírání veřejných dat z webu.,Go,
+Astro,Astro,"Text, tvář a hlas","Horoskop, tranzity a český výklad — počítá se v telefonu, bez internetu",Flutter · Python,astro
+AudioScanner,AudioScanner,Hudba a zvuk,Akustická mapa místnosti z mikrofonu telefonu,Flutter,audioscanner
+AukrofySimulation,AukrofySimulation,Data a pokusy,"Simulátor aukcí, ve kterém přihazují AI agenti místo lidí.",Go,
+Automatka,Automatka,Pro děti a rodiče,Dítě na kroužku zmáčkne „Jsem tu“ a rodič to ví. Bez sledování polohy,,automatka
+Avatar,Avatar,"Text, tvář a hlas","Studio, které z fotky obličeje udělá avatara. Jen se souhlasem toho, kdo je na fotce.",Flutter · Go,
+BabylonWars,BabylonWars,Hry,"Letecká hra v prohlížeči: voxelové ostrovy, loopingy a let do všech stran.",Lua · TypeScript · Babylon.js · Swift,
+been-here,Been Here,Appky na každý den,"Fotky z místa, kde právě stojíš",Flutter,beenhere
+behanek,Běhánek,Appky na každý den,"Běžecká appka, která ti do sluchátek řekne, jak jsi na tom proti své formě. Bez účtu a bez reklam",Flutter,behanek
+BestBet,BestBet,Hry,"Hokejový model, který ukáže férovou pravděpodobnost zápasu vedle kurzu",Go,bestbet
+BioDefenseRogue,ImmunoRun,Hry,"Roguelite, ve kterém hraješ za imunitní systém",Flutter · Flame,immunorun
+BiPolarMonitor,BiPolarMonitor,"Text, tvář a hlas","Deník nálady, který pomáhá sledovat, jak se člověku daří.",Flutter · Python,
+Book2026,Book2026,Weby,"Tahle kniha. Program, který prošel celý rok commitů, a text, který z nich vznikl.",Go · Lua · Quarto,
+callcenter-synth,callcenter-synth,Data a pokusy,"Generátor vymyšlených hovorů na zákaznickou linku, na kterých se dá učit.",Python,
+CeskyDabing,CeskyDabing,Video a 3D,Dabing dětských seriálů z angličtiny do češtiny na vlastním počítači.,Go · Python,
+chatbridge,chatbridge,Vydávání a propagace,"Most, po kterém diváci streamu píšou přímo do hry Luanti.",Go · Lua,
+Chess4Princesses,Šachové království,Hry,"Šachy pro pětileté — pohádkové lekce, hlas, který všechno přečte, bitvy čtrnácti armád a slavné partie mistrů",Flutter · Flame · TypeScript · Babylon.js,chess4princesses
+ChrestysSkatepark,RattleRamp,Hry,"U-rampa na tablet v baru U Chřestýše — triky se kreslí prstem do mřížky 3×3, rozhoduje pustit ve správnou chvíli",Flutter · Flame · TypeScript · Babylon.js,rattleramp
+Cloudify,Cloudify,Data a pokusy,Pokus s archivem souborů a sdílenými odkazy.,Flutter · Go,
+ComfyUI-Custom-SPARK,ComfyUI-Custom-SPARK,Stroj a modely,"Vlastní úpravy ComfyUI, aby kreslení obrázků běželo na Sparku.",Python,
+Commander,Commander,Appky na každý den,"Dva modré panely a všechno tahem — správce souborů pro ty, kdo se v souborech ztrácejí",Rust,commander
+CuteKidFonts,CuteKidFonts,Pro děti a rodiče,Hravá písmenka a bublinkový efekt pro dětské appky.,Flutter · Flame,
+DeepFakes,Pravdoměr,Appky na každý den,"Naměří „teplotu“ článku — emoce a manipulativní techniky, každou doloženou citací",Flutter · Go,pravdomer
+Distribution,Distribution,Vydávání a propagace,"Společný recept, jak appky sestavit, podepsat a poslat do obchodů.",,
+DJfy,DJfy,Hudba a zvuk,"DJ deck s chytrým playlistem a párty režimem, kde hudbu vybírají hosté z mobilu",Flutter · Go,djfy
+DoggioWars,DoggioWars,Hry,Voxel dogfight na vzdušných ostrovech (samostatná hra pro Luanti),Lua,doggiowars
+doodlebugs-revival,DoodlebugsRevival,Hry,Arkádové souboje dvouplošníků pro partu v jedné místnosti — přes WiFi nebo na jednom počítači,Unity,doodlebugs
+DotNetComfyStudio,DotNetComfyStudio,Stroj a modely,"Studio na obrázky, kde se zadání ladí krok po kroku spolu s Claudem.",,
+DuolingoCards,Lexify,Pro děti a rodiče,"Obrázkové kartičky na slovíčka v 17 jazycích, funguje offline",Flutter · Go,lexify
+EduRAG,EduRAG,Pro děti a rodiče,"Pomocník pro učení na prvním stupni, který odpovídá z učebnic česky i anglicky.",Go · Python,
+factory-gate,factory-gate,Vydávání a propagace,"Vrátnice softwarové továrny: pustí dál jen práci, u které je důkaz, že funguje.",Go,
+FineTuneGallery,FineTuneGallery,Stroj a modely,"Galerie, kde se hodnotí obrázky, a z nejlepších se model učí kreslit líp.",Go · Python · SvelteKit · Node.js,
+FotballSimulator,Fotball Simulator,Hry,"Volej jedním tahem prstu — kde nárt potká míč, s jakou falší a v kterou milisekundu",Godot · Flutter,fotballsimulator
+genealogy-matriky,genealogy-matriky,Data a pokusy,"Nástroje na čtení starých matrik: stáhnout sken, přečíst písmo, sestavit rodokmen.",Go · Python · TypeScript · Node.js,
+go-twitter-follower,go-twitter-follower,Vydávání a propagace,"Program na počítač, který ukáže, kdo tě na síti X sleduje.",Go,
+GTT,Metropole,Hry,"Volné ježdění po skutečných velkoměstech na výšku — Praha, New York, Tokio a Moskva — a mezi tím 36 miniher z feedu v telefonu",Flutter · Flame · Go · TypeScript,metropole
+Hajanek,Hajánek,Pro děti a rodiče,"Usínací pohádky pro děti — klidný hlas, šum moře a ukolébavka, bez reklam a bez účtu",Flutter · Go,hajanek
+hajanek-content,hajanek-content,Obsahové balíčky (jen odkaz u hlavního projektu),Katalog pohádek pro Hajánka.,,
+HandWrittenStickers,HandWrittenStickers,"Text, tvář a hlas",Nálepky z vlastního rukopisu,Flutter · Go,handwrittenstickers
+heliograf-demo,heliograf-demo,Weby,"Ukázka, jak přestěhovat web o pozorování Slunce na GitHub Pages.",,
+Kaceny,Kačeny,Hry,"90 vteřin, 8 nábojů a hodně kačen. Arkádová střílečka na výšku se stovkou skinů",Flutter · Flame · TypeScript · Babylon.js,kaceny
+katastr-p6,katastr-p6,Data a pokusy,Mapa pozemků z veřejného katastru v telefonu.,Flutter · Go,
+Kindlify,Kindlify,"Text, tvář a hlas","Nelineární čtečka starověkých textů — 92 děl, české souhrny a originál",Flutter,kindlify
+Kiran,Kirian,Hry,Vertikální arkádová střílečka s roguelike smyčkou,Flutter · Flame · Go · Python,kirian
+Kitchen,Kitchen,Appky na každý den,Klidná domluva mezi kuchyní a obsluhou: kdo co vaří a kdy to bude.,Flutter · Go,
+Kittens,Kittens,Hry,Rychlá karetní hra s koťaty a bombou,Flutter,kittens
+Kosmomat,Kosmomat,Appky na každý den,"Začátek appky o vesmíru a nástroje, které ověřují její data.",Flutter · Go,
+LeapDoctor,LeapDoctor,Data a pokusy,"Pomocník, se kterým se umělá inteligence může bezpečněji starat o počítač s Linuxem.",Go,
+linka,linka,Data a pokusy,"Řídicí panel pro boty, kteří odpovídají podle připravených scénářů.",Go · TypeScript · Node.js,
+LiveCode,LiveCode,Data a pokusy,"Plán, jak se připravit na pohovor, kde se programuje naživo.",Go · TypeScript · Node.js,
+MangaPrompts,TsumikiMangaBot,"Text, tvář a hlas","Telegram bot na mangu z bloků, restyle fotky, nový účes a animaci fotky",Flutter · Python,mangaprompts
+MatchMatching,MatchMatching,Data a pokusy,"Hřiště na zkoušení, jak se dva telefony najdou a spojí.",Flutter,
+MegaJob,MegaJob,Data a pokusy,"Rekonstrukce bez obvolávání — řemeslníci, harmonogram a dozor na dálku na jednom místě",Flutter · Go · TypeScript · Node.js,megajob
+MemeShorts,MemeShorts,Video a 3D,Z meme šablon vertikální shorty s vlastními postavami,Go,memeshorts
+MirrorBooth,MirrorBooth,"Text, tvář a hlas","Zrcadlo, které ze selfie kamery udělá dokonale souměrný obličej.",Flutter · Python · Node.js,mirrorbooth
+mornings,mornings,Weby,Ranní pohledy z let 2015 a 2016.,,
+MountainsSimulator,MountainsSimulator,Video a 3D,Létání nad skutečnými horami v Robloxu.,Go · Lua,
+Mutants,Mutants,Hry,Kooperativní karetní hra pro děti — poskládej mutanta,Flutter,mutants
+Naproti,Naproti,Hry,"Hry pro dva na jednom telefonu nebo tabletu, který leží na stole mezi hráči",Flutter · Go,naproti
+Naproti-content,Naproti-content,Obsahové balíčky (jen odkaz u hlavního projektu),"Obrázky, zvuky a balíčky pro hru Naproti.",,
+ol1n.now,ol1n.now,Vydávání a propagace,Malý obchod se všemi appkami z téhle knihy.,,
+ol1n_liveops,ol1n_liveops,Vydávání a propagace,"Sdílené dílky pro appky: kdy se zeptat na hodnocení, kdy poslat upozornění.",,
+ol1n_platform_kit,ol1n_platform_kit,Vydávání a propagace,"Sdílené dílky pro větší služby: účty, záznamy, upozornění a soubory.",Go,
+ol1n_store_kit,ol1n_store_kit,Vydávání a propagace,Krabička hotových dílků pro nákupy v appkách.,Flutter,
+Ol1nDevBot,Ol1nDevBot,Vydávání a propagace,"Bot, který na serveru hlásí nové verze, čísla a milníky.",Go,
+Ol1nLLM,Ol1nLLM,Stroj a modely,"AI chat s rolemi, Knihovník a Právník, studio na obrázky, video, pohádky, hudbu a hlas",Flutter · Go · Python · SvelteKit,ol1nllm
+ol1nplay,Elfton Player,Hudba a zvuk,"Bit-perfect přehrávač pro USB DAC — soubor, RAM, ASIO a nic mezi tím",Flutter · Go,elftonplayer
+Ol1nSuperApp,Ol1nSuperApp,Data a pokusy,"Pokus o jednu appku, která spojí víc služeb najednou.",Flutter · Go,
+Ol1nTelemetry,Ol1nTelemetry,Vydávání a propagace,"Anonymní počítání, které části appek se používají. Bez jmen a bez sledování.",Flutter,
+opencode-swarm,opencode-swarm,Stroj a modely,"Parta AI programátorů, kteří běží na vlastních modelech.",Flutter · Go · Python · TypeScript,
+OrbitronTactics,Archion,Hry,"Strategická šachová varianta, kde braní rozhoduje souboj lodí v aréně",Flutter · TypeScript · Babylon.js · Supabase,orbitrontactics
+Papanek,Papánek,Appky na každý den,"Kuchařka pro začátečníky — řekne ti, co uvaříš z toho, co máš doma",Flutter · Go,papanek
+PartyCockpit,PartyCockpit,Hudba a zvuk,"Party show na velké plátno — hosté posílají z telefonu fotky, vzkazy a tance, ty řídíš, co se ukáže",Go · TypeScript · SvelteKit · Node.js,partycockpit
+Pass,Pass,Appky na každý den,"Jeden nákup, který odemkne prémiové funkce ve všech appkách.",Flutter · Go,
+pi-alpha-demo,pi-alpha-demo,Weby,"Ukázka, jak přestěhovat web na GitHub Pages a udělat z něj mobilní appku.",,
+pico8-hollow-vibe,pico8-hollow-vibe,Hry,"Plán plošinovky pro retro konzolku PICO-8, kterou měly vymýšlet děti.",,
+PMTracker,PMTracker,Appky na každý den,"Docházka na zakázky, která ověří místo — a polohu neuloží",Flutter · Supabase,pmtracker
+PoetryStream,StreamPoetry,"Text, tvář a hlas",Meditativní stream české poezie,Flutter,poetrystream
+Poletuska,Poletuska,Hry,"Klidná hra o včelce, která sbírá pyl ve čtyřech ročních obdobích.",,
+Poster,Poster,Vydávání a propagace,Generátor barevných plakátů pro appky.,,
+ProcreationWeb,ProcreationWeb,Weby,Web s portfoliem.,Astro · Node.js,
+PromoClown,PromoClown,Vydávání a propagace,"Robot, který navrhuje příspěvky o appkách. Vyjde jen to, co schválí člověk.",Go,
+PromoHub,PromoHub,Vydávání a propagace,"Hlídač účtů na sociálních sítích, který sdílí příspěvky až po schválení.",Go,
+PspData,PspData,Data a pokusy,Průzkum otevřených dat Poslanecké sněmovny.,Go,
+puff,Puff,Hry,"Neonová fyzikální hra — podrž, táhni, pusť",Flutter · Flame · TypeScript · Babylon.js,puff
+Restyler,Restyler,"Text, tvář a hlas","Selfie, nové vousy, brýle nebo účes a pak celá fotobuňka tebe v různých stylech",Flutter,restyler
+Ring,Ring,Hry,"Hra pro víc lidí u jednoho telefonu s kroužkem, který se odráží.",Flutter · Supabase,
+Rozhledna,Rozhledna,Stroj a modely,"Obrazovky všech počítačů v síti na jedné zdi, s myší a klávesnicí",Flutter · Rust,rozhledna
+RymoMat,RymoMat,"Text, tvář a hlas","Editor básní, který při psaní nabízí rýmy — i ty, které už použili čeští básníci",Flutter · Go,rymomat
+rymomat-packs,rymomat-packs,Obsahové balíčky (jen odkaz u hlavního projektu),Balíčky rýmů z české poezie pro RymoMat.,,
+Sample16,SMPL16,Hudba a zvuk,"Šestnáct padů v telefonu — nahraj zvuk mikrofonem, polož ho na pad a hraj",Flutter,smpl16
+Shopify,SlopMarket,Data a pokusy,"Motivy z vlastního AI ateliéru k potisku: trička, hrnky, plakáty, plátna i fototapety",Python · TypeScript · SvelteKit · Node.js,slopmarket
+sneberg.cz,sneberg.cz,Weby,"Web jednoho fotografa, který se stará sám o sebe s pomocí Clauda.",TypeScript · Astro · Node.js,
+status-collector,status-collector,Stroj a modely,"Stránka, která hlídá, jestli modely na Sparku odpovídají.",Go,
+StoreMetrics,StoreMetrics,Vydávání a propagace,Sběr čísel z obchodů s appkami: kolik stažení a kolik hodnocení.,Go,
+storyteller,Pohádkomat,Pro děti a rodiče,"Pohádka na dobrou noc, kterou vyprávíš ty — 2 795 pohádek z 98 zemí, appka jen napovídá",Flutter · Go · Python,storyteller
+storyteller-content,storyteller-content,Obsahové balíčky (jen odkaz u hlavního projektu),Balíčky pohádek ke stažení pro Storyteller.,,
+SwypeKids,SwypeKids,Pro děti a rodiče,Děti 5–9 let se učí číst přejížděním prstem po obrázcích,Flutter,swypekids
+terrareality,TerraReality,Data a pokusy,"Pronájem bytu od hledání na mapě po zaplacený nájem — pro majitele, nájemníky i provozovatele",Flutter · Go · Python · TypeScript,terrareality
+ThePill,The Pill,Appky na každý den,"Pilulka na klid v rodině — ukáže ti, jak to říct jinak, než zprávu odešleš",Flutter · Go,thepill
+tmobile-sandbox,tmobile-sandbox,Stroj a modely,Pískoviště na pronajaté grafické kartě L40S s ukázkami modelů.,Go · Python,
+TradingBot,TradingBot,Data a pokusy,"Pokus předpovědět ceny podle zpráv. Neobchoduje, jen počítá.",Go · Python,
+Translator,Tlumočník,Appky na každý den,Telefon na stole mezi dvěma lidmi — každý mluví svým jazykem a appka to druhému nahlas přeloží,Flutter · Go · Python,tlumocnik
+UGCFactory,UGC Factory,Video a 3D,Továrna na Roblox doplňky — z promptu do 3D modelu bez ruční modelace,Flutter · Go,ugcfactory
+UGCMarket,Ol1n Market,Video a 3D,"Obchod s 3D doplňky pro avatary — modely kompatibilní s Roblox Studiem, část zdarma",Go · TypeScript · SvelteKit · Node.js,ugcmarket
+video-stack,video-stack,Video a 3D,"Výroba videa na Sparku: postupy, modely a měření.",,
+Webtoon,Toonfork,"Text, tvář a hlas","Komiksy na výšku i bez internetu — příběhy zdarma, gamebooky, kde volíš ty, a panely, které ožívají",Flutter · Go · Python,webtoon
+webtoon-content,webtoon-content,Obsahové balíčky (jen odkaz u hlavního projektu),"Komiksy, obálky a balíčky pro čtečku Webtoon.",,
+WorldLibraryProject,WorldLibraryProject,Data a pokusy,"Knihovna filozofických textů a chatbot, který z nich odpovídá.",Go · Python,
+XProfileBooster,XProfileBooster,Vydávání a propagace,"Appka, která ukáže, kdo koho na síti X sleduje.",Flutter,

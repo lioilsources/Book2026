@@ -20,6 +20,7 @@ scrub: harvest
 assets: harvest
 	$(BH) qr
 	$(BH) diary
+	$(BH) atlas
 
 html: assets
 	cd book && ../$(QUARTO) render --to html

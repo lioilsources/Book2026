@@ -15,6 +15,7 @@ import (
 	"strings"
 	"time"
 
+	"github.com/lioilsources/Book2026/harvest/internal/atlas"
 	"github.com/lioilsources/Book2026/harvest/internal/diary"
 	"github.com/lioilsources/Book2026/harvest/internal/harvest"
 	"github.com/lioilsources/Book2026/harvest/internal/qrgen"
@@ -41,8 +42,9 @@ Tier 1:
 Build-time:
   qr     render book/assets/qr/<id>.svg for every row of play/links.csv
   diary  render book/assets/diary/<name>.svg from book/diary/<name>.csv
+  atlas  render book/chapters/90-atlas.qmd from editorial/atlas.csv (+ timeline, groups, links)
 
-Planned: ingest link atlas stats factcheck astro
+Planned: link stats factcheck astro
 `
 
 func main() {
@@ -57,6 +59,8 @@ func main() {
 		err = runQR(os.Args[2:])
 	case "diary":
 		err = runDiary(os.Args[2:])
+	case "atlas":
+		err = runAtlas(os.Args[2:])
 	case "repos", "sync", "extract", "global", "scrub", "bundle", "summary", "tier0", "cards", "weeks", "index", "ingest":
 		err = runTier0(os.Args[1], os.Args[2:])
 	case "pilot-review":
@@ -114,6 +118,25 @@ func runDiary(args []string) error {
 		}
 		slog.Info("diary", "name", name, "days", len(days), "total", diary.Total(days))
 	}
+	return nil
+}
+
+func runAtlas(args []string) error {
+	fs := flag.NewFlagSet("atlas", flag.ExitOnError)
+	out := fs.String("out", "book/chapters/90-atlas.qmd", "output chapter")
+	fs.Parse(args)
+	a, err := atlas.Load(atlas.DefaultPaths())
+	if err != nil {
+		return err
+	}
+	md, err := atlas.Render(a)
+	if err != nil {
+		return err
+	}
+	if err := os.WriteFile(*out, []byte(md), 0o644); err != nil {
+		return err
+	}
+	slog.Info("atlas", "projects", len(a.Projects), "out", *out)
 	return nil
 }
 

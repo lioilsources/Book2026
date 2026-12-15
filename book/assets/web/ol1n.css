@@ -13,3 +13,8 @@
 .ol1n-diary-strip svg { max-width: 100%; height: auto; }
 .ol1n-diary-strip rect:hover { stroke: #000; stroke-width: 1.2; }
 .ol1n-done { display: block; margin: .4rem 0; }
+
+/* Atlas cards (bookharvest atlas) */
+.ol1n-atlas { margin: 0.6em 0 0.9em; padding-left: 0.6em; border-left: 2px solid #999; }
+.ol1n-atlas p { margin: 0.15em 0; }
+.atlas-meta { font-size: 0.85em; color: #555; }
