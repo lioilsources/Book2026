@@ -3,7 +3,7 @@
 Každé repo z `data/repos.json` je právě v jedné skupině. Kontrola: `bookharvest` Atlas v F6.
 
 ## Hry
-Alchymio, BabylonWars, BestBet, BioDefenseRogue, Chess4Princesses, ChrestysSkatepark, DoggioWars, FotballSimulator, GTT, Kaceny, Kiran, Kittens, Mutants, Naproti, OrbitronTactics, Poletuska, Ring, doodlebugs-revival, pico8-hollow-vibe, puff
+Alchymio, BabylonWars, BioDefenseRogue, Chess4Princesses, ChrestysSkatepark, DoggioWars, FotballSimulator, GTT, Kaceny, Kiran, Kittens, Mutants, Naproti, OrbitronTactics, Poletuska, Ring, doodlebugs-revival, pico8-hollow-vibe, puff
 
 ## Pro děti a rodiče
 Automatka, CuteKidFonts, DuolingoCards, EduRAG, Hajanek, SwypeKids, storyteller
@@ -27,7 +27,7 @@ CeskyDabing, MemeShorts, MountainsSimulator, UGCFactory, UGCMarket, video-stack
 Distribution, Ol1nDevBot, Ol1nTelemetry, Poster, PromoClown, PromoHub, StoreMetrics, XProfileBooster, chatbridge, factory-gate, go-twitter-follower, ol1n.now, ol1n_liveops, ol1n_platform_kit, ol1n_store_kit
 
 ## Data a pokusy
-ApifySandbox, AukrofySimulation, Cloudify, LeapDoctor, LiveCode, MatchMatching, MegaJob, Ol1nSuperApp, PspData, Shopify, TradingBot, WorldLibraryProject, callcenter-synth, genealogy-matriky, katastr-p6, linka, terrareality
+ApifySandbox, AukrofySimulation, BestBet, Cloudify, LeapDoctor, LiveCode, MatchMatching, MegaJob, Ol1nSuperApp, PspData, Shopify, TradingBot, WorldLibraryProject, callcenter-synth, genealogy-matriky, katastr-p6, linka, terrareality
 
 ## Weby
 Book2026, ProcreationWeb, heliograf-demo, mornings, pi-alpha-demo, sneberg.cz

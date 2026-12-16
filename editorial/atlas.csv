@@ -14,7 +14,7 @@ Avatar,Avatar,"Text, tvář a hlas","Studio, které z fotky obličeje udělá av
 BabylonWars,BabylonWars,Hry,"Letecká hra v prohlížeči: voxelové ostrovy, loopingy a let do všech stran.",Lua · TypeScript · Babylon.js · Swift,
 been-here,Been Here,Appky na každý den,"Fotky z místa, kde právě stojíš",Flutter,beenhere
 behanek,Běhánek,Appky na každý den,"Běžecká appka, která ti do sluchátek řekne, jak jsi na tom proti své formě. Bez účtu a bez reklam",Flutter,behanek
-BestBet,BestBet,Hry,"Hokejový model, který ukáže férovou pravděpodobnost zápasu vedle kurzu",Go,bestbet
+BestBet,BestBet,Data a pokusy,"Hokejový model, který ukáže férovou pravděpodobnost zápasu vedle kurzu",Go,bestbet
 BioDefenseRogue,ImmunoRun,Hry,"Roguelite, ve kterém hraješ za imunitní systém",Flutter · Flame,immunorun
 BiPolarMonitor,BiPolarMonitor,"Text, tvář a hlas","Deník nálady, který pomáhá sledovat, jak se člověku daří.",Flutter · Python,
 Book2026,Book2026,Weby,"Tahle kniha. Program, který prošel celý rok commitů, a text, který z nich vznikl.",Go · Lua · Quarto,

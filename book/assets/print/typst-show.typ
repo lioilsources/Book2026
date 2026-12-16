@@ -78,3 +78,39 @@ $if(margin-geometry)$
   clearance: $margin-geometry.clearance$,
 )
 $endif$
+
+// Book2026: running header override. orange-book prints the last numbered
+// chapter ("Kapitola 8.") on unnumbered chapters such as the Atlas and the
+// appendices; same layout, but unnumbered headings show only their title.
+#set page(header: context {
+  set text(size: 11pt)
+  let page-number = counter(page).at(here()).first()
+  let h1s = query(heading.where(level: 1))
+  if h1s.any(it => it.location().page() == page-number) or state("part-change", false).at(here()) {
+    return
+  }
+  let before1 = query(selector(heading.where(level: 1)).before(here()))
+  if before1 == () { return }
+  let ch = before1.last()
+  let nums = counter(heading).at(here())
+  if calc.odd(page-number) {
+    let before2 = query(selector(heading.where(level: 2)).before(here()))
+    if before2 == () { return }
+    let sec = before2.last()
+    if sec.location().page() < ch.location().page() { return }
+    let label = if ch.numbering == none or sec.numbering == none { sec.body } else if nums.len() > 1 {
+      numbering("1.1", ..nums.slice(0, 2)) + " " + sec.body
+    } else { sec.body }
+    box(width: 100%, inset: (bottom: 5pt), stroke: (bottom: 0.5pt))[#label #h(1fr) #page-number]
+  } else {
+    if ch.numbering != none and nums.first() == 0 { return }
+    let label = if ch.numbering == none { ch.body } else {
+      ch.supplement + " " + str(nums.first()) + ". " + ch.body
+    }
+    box(width: 100%, inset: (bottom: 5pt), stroke: (bottom: 0.5pt))[
+      #set par(justify: false)
+      #grid(columns: (auto, 1fr), align: (left + horizon, right + horizon), column-gutter: 0.3em,
+        [#page-number], text(weight: "bold")[#label])
+    ]
+  }
+})
