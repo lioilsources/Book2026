@@ -25,6 +25,7 @@ Quarto a epubcheck leží lokálně v `.tools/` (gitignored, tarball z GitHub re
 - `book/diary/*.csv` — vstup proužků deníku (date,count)
 - `play/links.csv` — cíle všech QR (`olin.now/k/<id>`)
 - `editorial/atlas.csv` — věta a appka ke každému repu; `bookharvest atlas` z ní při buildu generuje `book/chapters/90-atlas.qmd` (necommituje se). Nová repa: `bin/atlas-seed.py <klon ol1n.now>` + skupina v `ATLAS_GROUPS.md`.
+- `data/stats.json` — souhrny pro „Rok v číslech“: `bookharvest stats -collect` (z `raw/`, po tier0), build pak `bookharvest stats` → `89-rok-v-cislech.qmd`.
 - `data/` — výstupy sběru; `raw/`, `inbox/`, `media/`, `private_names.txt` jsou mimo git. Commitují se jen odvozené soubory: `repos.json`, `timeline.csv`, `weeks/`, `first_seen.md`, `sweeps.json`, `d4_review.md`
 - `harvest/detectors.yaml`, `harvest/gitleaks.toml` — detektory technologií, výjimky scrubu
 - `editorial/` — osnova, styl, rozhovor, sondy

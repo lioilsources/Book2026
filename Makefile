@@ -21,6 +21,7 @@ assets: harvest
 	$(BH) qr
 	$(BH) diary
 	$(BH) atlas
+	$(BH) stats
 
 html: assets
 	cd book && ../$(QUARTO) render --to html

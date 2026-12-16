@@ -19,6 +19,7 @@ import (
 	"github.com/lioilsources/Book2026/harvest/internal/diary"
 	"github.com/lioilsources/Book2026/harvest/internal/harvest"
 	"github.com/lioilsources/Book2026/harvest/internal/qrgen"
+	"github.com/lioilsources/Book2026/harvest/internal/stats"
 )
 
 const usage = `bookharvest <command> [flags]
@@ -43,8 +44,9 @@ Build-time:
   qr     render book/assets/qr/<id>.svg for every row of play/links.csv
   diary  render book/assets/diary/<name>.svg from book/diary/<name>.csv
   atlas  render book/chapters/90-atlas.qmd from editorial/atlas.csv (+ timeline, groups, links)
+  stats  render book/chapters/89-rok-v-cislech.qmd from data/stats.json (-collect: rebuild it from data/raw)
 
-Planned: link stats factcheck astro
+Planned: link factcheck astro
 `
 
 func main() {
@@ -61,6 +63,8 @@ func main() {
 		err = runDiary(os.Args[2:])
 	case "atlas":
 		err = runAtlas(os.Args[2:])
+	case "stats":
+		err = runStats(os.Args[2:])
 	case "repos", "sync", "extract", "global", "scrub", "bundle", "summary", "tier0", "cards", "weeks", "index", "ingest":
 		err = runTier0(os.Args[1], os.Args[2:])
 	case "pilot-review":
@@ -137,6 +141,55 @@ func runAtlas(args []string) error {
 		return err
 	}
 	slog.Info("atlas", "projects", len(a.Projects), "out", *out)
+	return nil
+}
+
+// runStats renders "Rok v číslech" from data/stats.json; -collect first rebuilds
+// that file (and book/diary/rok.csv) from the local raw commit logs.
+func runStats(args []string) error {
+	fs := flag.NewFlagSet("stats", flag.ExitOnError)
+	collect := fs.Bool("collect", false, "rebuild data/stats.json from data/raw (needs tier0 data)")
+	since := fs.String("since", "2025-12-24", "first day (D2)")
+	until := fs.String("until", "2026-12-24", "last day (D2)")
+	in := fs.String("in", "data/stats.json", "aggregates")
+	out := fs.String("out", "book/chapters/89-rok-v-cislech.qmd", "output chapter")
+	charts := fs.String("charts", "book/assets/stats", "output dir for bar charts")
+	fs.Parse(args)
+	if *collect {
+		s, err := time.Parse("2006-01-02", *since)
+		if err != nil {
+			return fmt.Errorf("-since: %w", err)
+		}
+		u, err := time.Parse("2006-01-02", *until)
+		if err != nil {
+			return fmt.Errorf("-until: %w", err)
+		}
+		st, err := stats.Collect(stats.DefaultPaths(), s, u)
+		if err != nil {
+			return err
+		}
+		if err := st.Write(*in, "book/diary/rok.csv"); err != nil {
+			return err
+		}
+		slog.Info("stats collect", "commits", st.Commits, "repos", st.Repos, "data_until", st.DataUntil, "out", *in)
+	}
+	st, err := stats.Load(*in)
+	if err != nil {
+		return fmt.Errorf("stats: %w (run bookharvest stats -collect)", err)
+	}
+	md, cs := stats.Render(st)
+	if err := os.MkdirAll(*charts, 0o755); err != nil {
+		return err
+	}
+	for _, c := range cs {
+		if err := os.WriteFile(filepath.Join(*charts, c.Name), []byte(c.SVG), 0o644); err != nil {
+			return err
+		}
+	}
+	if err := os.WriteFile(*out, []byte(md), 0o644); err != nil {
+		return err
+	}
+	slog.Info("stats", "out", *out, "charts", len(cs))
 	return nil
 }
 

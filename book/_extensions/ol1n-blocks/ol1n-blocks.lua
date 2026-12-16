@@ -275,7 +275,9 @@ function handlers.diary(div)
       quarto.log.warning("ol1n-blocks: missing " .. svg_rel .. " (run bookharvest diary)")
     end
   else
-    blocks:insert(pandoc.Para({ img(asset(svg_rel), { { "height", "18mm" } }, "Proužek aktivity") }))
+    -- full="true": a whole-year strip is wider than the text block at 18 mm height.
+    local size = div.attributes.full and { "width", "100%" } or { "height", "18mm" }
+    blocks:insert(pandoc.Para({ img(asset(svg_rel), { size }, "Proužek aktivity") }))
   end
   blocks:extend(div.content)
   return frame("diary", blocks)
