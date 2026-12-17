@@ -1,5 +1,12 @@
 # STATUS.md
 
+## Lokalizace L0 — infrastruktura (2026-12-17)
+
+- Plán `Prompts/10-LOKALIZACE_PLAN.md`: en, de, pt-BR, ja, es, fr, pl, uk, vi.
+- Hotovo: jazykové profily Quarta (generuje `bookharvest i18n profile`), popisky bloků v 10 jazycích (Lua), Atlas a Rok v číslech s `-lang` z katalogů (`cs`, `en`), termbase 29 pojmů v 10 jazycích, `i18n check` (bloky, nadpisy, fakta, kód, odkazy, zastaralost), `i18n translate` (kapitoly, katalog, Atlas) přes `claude-cli` nebo `litellm`.
+- Brána L0 splněna: `make lang L=en` sestaví prázdnou anglickou knihu (HTML, PDF, EPUB bez chyb) vedle české.
+- Otevřené: překladový model (rozhodne Ol1n), písmo CJK pro japonský tisk, katalogy 8 jazyků (vzniknou `i18n translate -what catalog`), zmrazení češtiny před plným překladem.
+
 ## F5 — pilotní kapitola L1 (návrh 2026-12-12)
 
 - `book/chapters/01-ctyri-na-klavesnici.qmd`, podklady v `editorial/dossiers/L1/`. Prošla dvěma zkušebními čtenáři na Haiku a jedním kolem oprav.

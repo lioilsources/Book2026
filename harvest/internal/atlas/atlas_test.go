@@ -5,6 +5,8 @@ import (
 	"path/filepath"
 	"strings"
 	"testing"
+
+	"github.com/lioilsources/Book2026/harvest/internal/locale"
 )
 
 func write(t *testing.T, dir, name, body string) string {
@@ -40,7 +42,7 @@ func TestRender(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	out, err := Render(a)
+	out, err := Render(a, cs(t))
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -66,7 +68,7 @@ func TestMissingLink(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if _, err := Render(a); err == nil || !strings.Contains(err.Error(), "atlas-kaceny") {
+	if _, err := Render(a, cs(t)); err == nil || !strings.Contains(err.Error(), "atlas-kaceny") {
 		t.Fatalf("want missing link error, got %v", err)
 	}
 }
@@ -87,13 +89,38 @@ func TestPeriodAndCommits(t *testing.T) {
 		{"", ""}:                     "",
 	}
 	for in, want := range cases {
-		if got := Period(in[0], in[1]); got != want {
+		if got := cs(t).Period(in[0], in[1]); got != want {
 			t.Errorf("Period%v = %q want %q", in, got, want)
 		}
 	}
 	for n, want := range map[int]string{1: "1 commit", 3: "3 commity", 5: "5 commitů", 0: "0 commitů"} {
-		if got := Commits(n); got != want {
+		if got := cs(t).N("commits", n); got != want {
 			t.Errorf("Commits(%d) = %q want %q", n, got, want)
 		}
+	}
+}
+
+func cs(t *testing.T) *locale.Locale {
+	t.Helper()
+	l, err := locale.Load("cs")
+	if err != nil {
+		t.Fatal(err)
+	}
+	return l
+}
+
+func TestLocalize(t *testing.T) {
+	dir := t.TempDir()
+	a := &Atlas{Groups: []Group{{Title: "Hry", Repos: []string{"A"}}}, Projects: map[string]*Project{"A": {Repo: "A", Name: "A", Line: "Česky"}}}
+	if err := Localize(a, dir); err == nil {
+		t.Fatal("missing files must fail")
+	}
+	os.WriteFile(filepath.Join(dir, "atlas.csv"), []byte("repo,line\nA,In English\n"), 0o644)
+	os.WriteFile(filepath.Join(dir, "groups.csv"), []byte("cs,title\nHry,Games\n"), 0o644)
+	if err := Localize(a, dir); err != nil {
+		t.Fatal(err)
+	}
+	if a.Groups[0].Title != "Games" || a.Projects["A"].Line != "In English" {
+		t.Fatalf("not localized: %+v %+v", a.Groups[0], a.Projects["A"])
 	}
 }

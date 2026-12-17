@@ -1,0 +1,127 @@
+{
+ "plural": "cs",
+ "thousands": " ",
+ "months": [
+  "leden",
+  "únor",
+  "březen",
+  "duben",
+  "květen",
+  "červen",
+  "červenec",
+  "srpen",
+  "září",
+  "říjen",
+  "listopad",
+  "prosinec"
+ ],
+ "months_gen": [
+  "ledna",
+  "února",
+  "března",
+  "dubna",
+  "května",
+  "června",
+  "července",
+  "srpna",
+  "září",
+  "října",
+  "listopadu",
+  "prosince"
+ ],
+ "months_short": [
+  "led",
+  "úno",
+  "bře",
+  "dub",
+  "kvě",
+  "čvn",
+  "čvc",
+  "srp",
+  "zář",
+  "říj",
+  "lis",
+  "pro"
+ ],
+ "weekdays": [
+  "Po",
+  "Út",
+  "St",
+  "Čt",
+  "Pá",
+  "So",
+  "Ne"
+ ],
+ "forms": {
+  "commits": [
+   "{n} commit",
+   "{n} commity",
+   "{n} commitů"
+  ],
+  "days": [
+   "{n} den",
+   "{n} dny",
+   "{n} dní"
+  ],
+  "active_days": [
+   "{n} den",
+   "{n} dny",
+   "{n} dní"
+  ],
+  "projects": [
+   "{n} projekt",
+   "{n} projekty",
+   "{n} projektů"
+  ],
+  "models": [
+   "{n} model",
+   "{n} různé modely",
+   "{n} různých modelů"
+  ]
+ },
+ "msg": {
+  "date": "{day}. {month_gen} {year}",
+  "date_no_year": "{day}. {month_gen}",
+  "range": "od {from} do {to}",
+  "period_month": "{month} {year}",
+  "period_year": "{m1}–{m2} {year}",
+  "period_cross": "{m1} {y1} – {m2} {y2}",
+  "atlas_title": "Atlas projektů",
+  "atlas_intro": "Všech {n} projektů roku na jednom místě.\nU každého je jedna věta, z čeho je postavený, kdy na něm vznikaly commity a kolik jich bylo.\nKdyž se o projektu píše v některém levelu, najdeš tu jeho číslo.\nKde je appka nebo hra k vyzkoušení, je u ní kód QR.",
+  "atlas_level": "level {list}",
+  "atlas_repo": "repo `{repo}`",
+  "atlas_packs": "obsah v {list}",
+  "stats_title": "Rok v číslech",
+  "stats_intro": "Čísla v téhle kapitole nikdo nepsal ručně.\nSpočítal je program `bookharvest` z historie projektů.\nPočítají se jen moje commity, od {from} do {to}.\nHromadná úprava mnoha projektů najednou se počítá jako jedna událost.",
+  "stats_diary": "Každý čtvereček je jeden den.\nČím tmavší, tím víc commitů.",
+  "stats_glance": "Rok jedním pohledem",
+  "stats_commits": "**{commits}** za rok.",
+  "stats_projects": "**{projects}** s aspoň jedním commitem, z toho {new} nových.",
+  "stats_days": "**{days}** s aspoň jedním commitem z {total}.",
+  "stats_streak": "Nejdelší série: **{days}** v kuse, {range}.",
+  "stats_break": "Nejdelší pauza: **{days}**, {range}.",
+  "stats_busiest": "Nejrušnější den: **{date}**, {commits} v {repos} projektech.",
+  "stats_first": "První commit roku: {date}, projekt `{repo}`.",
+  "stats_sweeps": "Hromadné úpravy: **{n}×**, dohromady {commits}.",
+  "stats_lines": "Přidaných řádků {added}, smazaných {deleted}. Patří k nim i vygenerované soubory.",
+  "stats_word": "Nejčastější první slovo commitu: *{word}* ({n}×).",
+  "stats_months": "Po měsících",
+  "stats_months_alt": "Commity po měsících",
+  "stats_months_max": "Nejvíc commitů má {month} {year}: {n}.",
+  "stats_when": "Kdy se pracovalo",
+  "stats_hours_lead": "Commity podle hodiny dne:",
+  "stats_hours_alt": "Commity podle hodiny dne",
+  "stats_night": "Mezi půlnocí a šestou ráno vzniklo {commits}, to je {pct} % všech.",
+  "stats_week_lead": "A podle dne v týdnu:",
+  "stats_week_alt": "Commity podle dne v týdnu",
+  "stats_weekend": "O víkendu vzniklo {pct} % commitů.",
+  "stats_claude": "Spoluautor Claude",
+  "stats_claude_how": "Když commit napíše Claude, podepíše se do něj jako spoluautor.",
+  "stats_claude_share": "Takový podpis má **{commits}**, to je {pct} % všech.",
+  "stats_claude_models": "Během roku se v podpisech vystřídalo {models}.",
+  "stats_family_head": "| Rodina modelů | Podpisů |",
+  "stats_top": "Nejvíc commitů",
+  "stats_top_head": "| Projekt | Commitů |",
+  "stats_top_foot": "Všechny projekty najdeš v Atlasu na konci knihy."
+ }
+}

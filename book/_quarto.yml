@@ -2,6 +2,9 @@ project:
   type: book
   output-dir: _book
 
+profile:
+  default: cs
+
 lang: cs
 
 book:
@@ -9,22 +12,6 @@ book:
   subtitle: "Nekonečný vibe"
   author: "Ol1n"
   date: "2026-12-11"
-  chapters:
-    - index.qmd
-    - chapters/01-ctyri-na-klavesnici.qmd
-    - chapters/02-stary-kod-novy-kun.qmd
-    - chapters/03-krabice-z-5-dubna.qmd
-    - chapters/04-tovarna-na-obrazky.qmd
-    - chapters/05-boss-jmenem-obchod.qmd
-    - chapters/06-kdo-hlida-stroj.qmd
-    - chapters/07-prvni-verze-za-den.qmd
-    - chapters/08-mesto-a-navrat-domu.qmd
-    - chapters/89-rok-v-cislech.qmd
-    - chapters/90-atlas.qmd
-    - chapters/91-slovnicek.qmd
-    - chapters/92-pro-rodice.qmd
-    - chapters/93-jak-vznikla.qmd
-    - chapters/00-spike.qmd
 
 filters:
   - ol1n-blocks

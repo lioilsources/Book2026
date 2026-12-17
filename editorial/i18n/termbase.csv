@@ -1,0 +1,30 @@
+cs,en,de,pt-BR,ja,es,fr,pl,uk,vi
+agent,agent,Agent,agente,エージェント,agente,agent,agent,агент,tác tử
+jazykový model,language model,Sprachmodell,modelo de linguagem,言語モデル,modelo de lenguaje,modèle de langage,model językowy,мовна модель,mô hình ngôn ngữ
+commit,commit,Commit,commit,コミット,commit,commit,commit,коміт,commit
+repozitář,repository,Repository,repositório,リポジトリ,repositorio,dépôt,repozytorium,репозиторій,kho mã
+větev,branch,Branch,branch,ブランチ,rama,branche,gałąź,гілка,nhánh
+pull request,pull request,Pull Request,pull request,プルリクエスト,pull request,pull request,pull request,пул-реквест,pull request
+prompt,prompt,Prompt,prompt,プロンプト,prompt,prompt,prompt,промпт,prompt
+plán,plan,Plan,plano,計画,plan,plan,plan,план,kế hoạch
+kontext,context,Kontext,contexto,コンテキスト,contexto,contexte,kontekst,контекст,ngữ cảnh
+token,token,Token,token,トークン,token,jeton,token,токен,token
+build,build,Build,build,ビルド,build,build,build,збірка,bản build
+hromadná úprava,bulk change,Sammeländerung,mudança em massa,一括変更,cambio masivo,modification groupée,zmiana masowa,масова зміна,thay đổi hàng loạt
+mise,mission,Mission,missão,ミッション,misión,mission,misja,місія,nhiệm vụ
+level,level,Level,nível,レベル,nivel,niveau,poziom,рівень,cấp độ
+boss,boss,Boss,chefão,ボス,jefe,boss,boss,бос,trùm
+dovednost,skill,Fähigkeit,habilidade,スキル,habilidad,compétence,umiejętność,навичка,kỹ năng
+slovníček,glossary,Glossar,glossário,用語集,glosario,glossaire,słowniczek,словничок,bảng thuật ngữ
+deník,diary,Tagebuch,diário,日記,diario,journal,dziennik,щоденник,nhật ký
+Atlas projektů,Project Atlas,Projektatlas,Atlas de projetos,プロジェクト・アトラス,Atlas de proyectos,Atlas des projets,Atlas projektów,Атлас проєктів,Tập bản đồ dự án
+ohnivý kůň,fire horse,Feuerpferd,cavalo de fogo,丙午（火の馬）,caballo de fuego,cheval de feu,ognisty koń,вогняний кінь,Bính Ngọ (ngựa lửa)
+vibe,vibe,Vibe,vibe,バイブ,vibe,vibe,vibe,вайб,vibe
+hra,game,Spiel,jogo,ゲーム,juego,jeu,gra,гра,trò chơi
+appka,app,App,app,アプリ,app,appli,apka,застосунок,ứng dụng
+obchod s aplikacemi,app store,App-Store,loja de apps,アプリストア,tienda de aplicaciones,magasin d'applications,sklep z aplikacjami,магазин застосунків,cửa hàng ứng dụng
+grafická karta,graphics card,Grafikkarte,placa de vídeo,グラフィックカード,tarjeta gráfica,carte graphique,karta graficzna,відеокарта,card đồ họa
+kamarád,friend,Freund,amigo,友だち,amigo,ami,kolega,друг,bạn
+Pod kapotou,Under the hood,Unter der Haube,Por dentro,ボンネットの中,Bajo el capó,Sous le capot,Pod maską,Під капотом,Bên trong
+Zahraj si,Play it,Spiel es,Jogue,あそんでみよう,Juega,Joue,Zagraj,Зіграй,Chơi thử
+Mise pro tebe,Your mission,Deine Mission,Sua missão,きみのミッション,Tu misión,Ta mission,Twoja misja,Твоя місія,Nhiệm vụ của bạn

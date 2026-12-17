@@ -10,6 +10,57 @@
 -- Every printed link goes through olin.now/k/<id> from play/links.csv (§5.6).
 
 local SHORT = "https://olin.now/k/"
+
+-- UI labels per book language (meta `lang`, set by the Quarto profile). Keys missing in a
+-- language fall back to Czech, the source edition. Prompts/10-LOKALIZACE_PLAN.md.
+local UI = {
+  cs = { hood = "Pod kapotou", mission = "Mise pro tebe", unlock = "Odemčeno", play = "Zahraj si", video = "Podívej se", diary = "Deník",
+    skill = "Dovednost:", tool = "Nástroj:", try = "Vyzkoušej:", play_link = "Zahraj si:", video_link = "Video:",
+    open_page = "Otevřít stránku hry", run = "▶ Spustit v prohlížeči", shot = "Snímek hry", frame = "Snímek z videa",
+    strip = "Proužek aktivity", commits = "commitů", done = "splněno" },
+  en = { hood = "Under the hood", mission = "Your mission", unlock = "Unlocked", play = "Play it", video = "Watch", diary = "Diary",
+    skill = "Skill:", tool = "Tool:", try = "Try it:", play_link = "Play:", video_link = "Video:",
+    open_page = "Open the game page", run = "▶ Run in the browser", shot = "Screenshot of", frame = "Video frame",
+    strip = "Activity strip", commits = "commits", done = "done" },
+  de = { hood = "Unter der Haube", mission = "Deine Mission", unlock = "Freigeschaltet", play = "Spiel es", video = "Schau mal", diary = "Tagebuch",
+    skill = "Fähigkeit:", tool = "Werkzeug:", try = "Ausprobieren:", play_link = "Spielen:", video_link = "Video:",
+    open_page = "Spielseite öffnen", run = "▶ Im Browser starten", shot = "Screenshot von", frame = "Standbild aus dem Video",
+    strip = "Aktivitätsstreifen", commits = "Commits", done = "erledigt" },
+  ["pt-BR"] = { hood = "Por dentro", mission = "Sua missão", unlock = "Desbloqueado", play = "Jogue", video = "Assista", diary = "Diário",
+    skill = "Habilidade:", tool = "Ferramenta:", try = "Experimente:", play_link = "Jogue:", video_link = "Vídeo:",
+    open_page = "Abrir a página do jogo", run = "▶ Rodar no navegador", shot = "Captura de", frame = "Quadro do vídeo",
+    strip = "Faixa de atividade", commits = "commits", done = "feito" },
+  ja = { hood = "ボンネットの中", mission = "きみのミッション", unlock = "アンロック", play = "あそんでみよう", video = "見てみよう", diary = "日記",
+    skill = "スキル：", tool = "ツール：", try = "ためしてみよう：", play_link = "あそぶ：", video_link = "動画：",
+    open_page = "ゲームのページを開く", run = "▶ ブラウザで起動", shot = "スクリーンショット：", frame = "動画のひとコマ",
+    strip = "活動のしま模様", commits = "コミット", done = "できた" },
+  es = { hood = "Bajo el capó", mission = "Tu misión", unlock = "Desbloqueado", play = "Juega", video = "Mira", diary = "Diario",
+    skill = "Habilidad:", tool = "Herramienta:", try = "Pruébalo:", play_link = "Juega:", video_link = "Vídeo:",
+    open_page = "Abrir la página del juego", run = "▶ Ejecutar en el navegador", shot = "Captura de", frame = "Fotograma del vídeo",
+    strip = "Franja de actividad", commits = "commits", done = "hecho" },
+  fr = { hood = "Sous le capot", mission = "Ta mission", unlock = "Débloqué", play = "Joue", video = "Regarde", diary = "Journal",
+    skill = "Compétence :", tool = "Outil :", try = "Essaie :", play_link = "Joue :", video_link = "Vidéo :",
+    open_page = "Ouvrir la page du jeu", run = "▶ Lancer dans le navigateur", shot = "Capture de", frame = "Image de la vidéo",
+    strip = "Bande d'activité", commits = "commits", done = "fait" },
+  pl = { hood = "Pod maską", mission = "Twoja misja", unlock = "Odblokowane", play = "Zagraj", video = "Zobacz", diary = "Dziennik",
+    skill = "Umiejętność:", tool = "Narzędzie:", try = "Wypróbuj:", play_link = "Zagraj:", video_link = "Wideo:",
+    open_page = "Otwórz stronę gry", run = "▶ Uruchom w przeglądarce", shot = "Zrzut ekranu", frame = "Kadr z wideo",
+    strip = "Pasek aktywności", commits = "commitów", done = "zrobione" },
+  uk = { hood = "Під капотом", mission = "Твоя місія", unlock = "Відкрито", play = "Зіграй", video = "Подивись", diary = "Щоденник",
+    skill = "Навичка:", tool = "Інструмент:", try = "Спробуй:", play_link = "Зіграй:", video_link = "Відео:",
+    open_page = "Відкрити сторінку гри", run = "▶ Запустити в браузері", shot = "Знімок гри", frame = "Кадр із відео",
+    strip = "Смужка активності", commits = "комітів", done = "виконано" },
+  vi = { hood = "Bên trong", mission = "Nhiệm vụ của bạn", unlock = "Đã mở khóa", play = "Chơi thử", video = "Xem", diary = "Nhật ký",
+    skill = "Kỹ năng:", tool = "Công cụ:", try = "Thử ngay:", play_link = "Chơi:", video_link = "Video:",
+    open_page = "Mở trang trò chơi", run = "▶ Chạy trong trình duyệt", shot = "Ảnh chụp", frame = "Khung hình từ video",
+    strip = "Dải hoạt động", commits = "commit", done = "xong" },
+}
+local book_lang = "cs"
+
+local function t(key)
+  local l = UI[book_lang] or UI.cs
+  return l[key] or UI.cs[key]
+end
 local links -- ref -> row, loaded lazily
 
 local function fmt()
@@ -94,17 +145,17 @@ local function short_link_para(label, row)
 end
 
 local STYLE = {
-  hood = { title = "Pod kapotou", icon = "icons/snake.svg", stroke = "1.4pt + rgb(\"#333\")", css = "ol1n-hood" },
-  mission = { title = "Mise pro tebe", icon = "icons/ananas.svg", stroke = "(paint: rgb(\"#333\"), thickness: 1.4pt, dash: \"dashed\")", css = "ol1n-mission" },
-  unlock = { title = "Odemčeno", icon = "icons/badge.svg", stroke = "(paint: rgb(\"#333\"), thickness: 1pt, dash: \"dotted\")", css = "ol1n-unlock" },
-  play = { title = "Zahraj si", icon = "icons/play.svg", stroke = "0.6pt + rgb(\"#888\")", css = "ol1n-play" },
-  video = { title = "Podívej se", icon = "icons/video.svg", stroke = "0.6pt + rgb(\"#888\")", css = "ol1n-video" },
-  diary = { title = "Deník", icon = "icons/diary.svg", stroke = "none", css = "ol1n-diary" },
+  hood = { icon = "icons/snake.svg", stroke = "1.4pt + rgb(\"#333\")", css = "ol1n-hood" },
+  mission = { icon = "icons/ananas.svg", stroke = "(paint: rgb(\"#333\"), thickness: 1.4pt, dash: \"dashed\")", css = "ol1n-mission" },
+  unlock = { icon = "icons/badge.svg", stroke = "(paint: rgb(\"#333\"), thickness: 1pt, dash: \"dotted\")", css = "ol1n-unlock" },
+  play = { icon = "icons/play.svg", stroke = "0.6pt + rgb(\"#888\")", css = "ol1n-play" },
+  video = { icon = "icons/video.svg", stroke = "0.6pt + rgb(\"#888\")", css = "ol1n-video" },
+  diary = { icon = "icons/diary.svg", stroke = "none", css = "ol1n-diary" },
 }
 
 local function header(kind, extra)
   local s = STYLE[kind]
-  local inl = { img(asset(s.icon), { { "height", "5mm" } }, ""), pandoc.Space(), pandoc.Strong(s.title) }
+  local inl = { img(asset(s.icon), { { "height", "5mm" } }, ""), pandoc.Space(), pandoc.Strong(t(kind)) }
   if extra then
     inl[#inl + 1] = pandoc.Space()
     inl[#inl + 1] = pandoc.Str(extra)
@@ -145,17 +196,17 @@ function handlers.play(div)
   local blocks = pandoc.List({})
   if f == "web" and div.attributes.mode == "page" then
     -- No web build yet: link to the game's page instead of pretending it runs here.
-    if row then blocks:insert(pandoc.Para({ pandoc.Link("Otevřít stránku hry", row.target) })) end
-    blocks:insert(pandoc.Para({ img(asset(shot), { { "width", "60%" } }, "Snímek hry " .. slug) }))
+    if row then blocks:insert(pandoc.Para({ pandoc.Link(t("open_page"), row.target) })) end
+    blocks:insert(pandoc.Para({ img(asset(shot), { { "width", "60%" } }, t("shot") .. " " .. slug) }))
   elseif f == "web" then
     local target = row and row.target or "#"
     blocks:insert(pandoc.RawBlock("html",
       '<div class="ol1n-play-stage" data-src="' .. target .. '">' ..
-      '<button class="ol1n-play-btn" type="button" onclick="ol1nPlay(this)">▶ Spustit v prohlížeči</button></div>'))
-    blocks:insert(pandoc.Para({ img(asset(shot), { { "width", "60%" } }, "Snímek hry " .. slug) }))
+      '<button class="ol1n-play-btn" type="button" onclick="ol1nPlay(this)">' .. t("run") .. '</button></div>'))
+    blocks:insert(pandoc.Para({ img(asset(shot), { { "width", "60%" } }, t("shot") .. " " .. slug) }))
   else
-    blocks:insert(pandoc.Para({ img(asset(shot), { { "width", "60%" } }, "Snímek hry " .. slug) }))
-    if row then blocks:insert(f == "print" and qr_para(row) or short_link_para("Zahraj si:", row)) end
+    blocks:insert(pandoc.Para({ img(asset(shot), { { "width", "60%" } }, t("shot") .. " " .. slug) }))
+    if row then blocks:insert(f == "print" and qr_para(row) or short_link_para(t("play_link"), row)) end
   end
   blocks:extend(div.content)
   return frame("play", blocks)
@@ -175,11 +226,11 @@ function handlers.video(div)
   else
     local strip = pandoc.List({})
     for fr in (div.attributes.frames or ""):gmatch("[^,%s]+") do
-      strip:insert(img(asset(fr), { { "width", "30%" } }, "Snímek z videa"))
+      strip:insert(img(asset(fr), { { "width", "30%" } }, t("frame")))
       strip:insert(pandoc.Space())
     end
     blocks:insert(pandoc.Para(strip))
-    if row then blocks:insert(f == "print" and qr_para(row) or short_link_para("Video:", row)) end
+    if row then blocks:insert(f == "print" and qr_para(row) or short_link_para(t("video_link"), row)) end
   end
   blocks:extend(div.content)
   return frame("video", blocks)
@@ -199,7 +250,7 @@ function handlers.hood(div)
   if f == "web" then
     local out = pandoc.List({ pandoc.RawBlock("html",
       '<details class="ol1n-box ol1n-hood"><summary><img src="' .. asset(STYLE.hood.icon) ..
-      '" alt="" class="ol1n-icon"> <strong>Pod kapotou</strong></summary>') })
+      '" alt="" class="ol1n-icon"> <strong>' .. t("hood") .. '</strong></summary>') })
     out:extend(div.content)
     out:insert(pandoc.RawBlock("html", "</details>"))
     return out
@@ -210,9 +261,9 @@ end
 function handlers.unlock(div)
   local skill, tool = div.attributes.skill, div.attributes.tool
   local inl = pandoc.List({})
-  if skill then inl:extend({ pandoc.Str("Dovednost:"), pandoc.Space(), pandoc.Strong(skill) }) end
+  if skill then inl:extend({ pandoc.Str(t("skill")), pandoc.Space(), pandoc.Strong(skill) }) end
   if skill and tool then inl:extend({ pandoc.Str(" · ") }) end
-  if tool then inl:extend({ pandoc.Str("Nástroj:"), pandoc.Space(), pandoc.Code(tool) }) end
+  if tool then inl:extend({ pandoc.Str(t("tool")), pandoc.Space(), pandoc.Code(tool) }) end
   local blocks = pandoc.List({ pandoc.Para(inl) })
   blocks:extend(div.content)
   return frame("unlock", blocks)
@@ -223,7 +274,7 @@ function handlers.mission(div)
   local blocks = pandoc.List({})
   if fmt() == "web" then
     blocks:insert(pandoc.RawBlock("html",
-      '<label class="ol1n-done"><input type="checkbox" onchange="ol1nMission(this)"> splněno</label>'))
+      '<label class="ol1n-done"><input type="checkbox" onchange="ol1nMission(this)"> ' .. t("done") .. '</label>'))
   end
   blocks:extend(div.content)
   return frame("mission", blocks, s)
@@ -236,7 +287,7 @@ function handlers.atlas(div)
   local ref = div.attributes.ref
   local row = ref and link_for("play", ref) or nil
   if fmt() ~= "print" then
-    if row then blocks:insert(short_link_para("Vyzkoušej:", row)) end
+    if row then blocks:insert(short_link_para(t("try"), row)) end
     return pandoc.Div(blocks, pandoc.Attr("", { "ol1n-atlas" }))
   end
   if not row then
@@ -263,7 +314,7 @@ function handlers.diary(div)
   local meta = pandoc.List({})
   if div.attributes.from then meta:insert(pandoc.Str(div.attributes.from .. " → " .. (div.attributes.to or ""))) end
   if div.attributes.commits then
-    meta:extend({ pandoc.Str(" · "), pandoc.Str(div.attributes.commits .. " commitů") })
+    meta:extend({ pandoc.Str(" · "), pandoc.Str(div.attributes.commits .. " " .. t("commits")) })
   end
   if #meta > 0 then blocks:insert(pandoc.Para(meta)) end
   if fmt() == "web" then
@@ -277,7 +328,7 @@ function handlers.diary(div)
   else
     -- full="true": a whole-year strip is wider than the text block at 18 mm height.
     local size = div.attributes.full and { "width", "100%" } or { "height", "18mm" }
-    blocks:insert(pandoc.Para({ img(asset(svg_rel), { size }, "Proužek aktivity") }))
+    blocks:insert(pandoc.Para({ img(asset(svg_rel), { size }, t("strip")) }))
   end
   blocks:extend(div.content)
   return frame("diary", blocks)
@@ -300,6 +351,9 @@ local function czech_quotes(el)
 end
 
 return {
+  { Meta = function(m)
+      if m.lang then book_lang = pandoc.utils.stringify(m.lang) end
+    end },
   {
     Div = function(div)
       for _, cls in ipairs(div.classes) do

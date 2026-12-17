@@ -18,6 +18,8 @@ import (
 	"github.com/lioilsources/Book2026/harvest/internal/atlas"
 	"github.com/lioilsources/Book2026/harvest/internal/diary"
 	"github.com/lioilsources/Book2026/harvest/internal/harvest"
+	"github.com/lioilsources/Book2026/harvest/internal/i18n"
+	"github.com/lioilsources/Book2026/harvest/internal/locale"
 	"github.com/lioilsources/Book2026/harvest/internal/qrgen"
 	"github.com/lioilsources/Book2026/harvest/internal/stats"
 )
@@ -44,6 +46,7 @@ Build-time:
   qr     render book/assets/qr/<id>.svg for every row of play/links.csv
   diary  render book/assets/diary/<name>.svg from book/diary/<name>.csv
   atlas  render book/chapters/90-atlas.qmd from editorial/atlas.csv (+ timeline, groups, links)
+  i18n   translated editions: i18n profile|check|status|translate -lang <code> (Prompts/10-LOKALIZACE_PLAN.md)
   stats  render book/chapters/89-rok-v-cislech.qmd from data/stats.json (-collect: rebuild it from data/raw)
 
 Planned: link factcheck astro
@@ -65,6 +68,8 @@ func main() {
 		err = runAtlas(os.Args[2:])
 	case "stats":
 		err = runStats(os.Args[2:])
+	case "i18n":
+		err = runI18n(os.Args[2:])
 	case "repos", "sync", "extract", "global", "scrub", "bundle", "summary", "tier0", "cards", "weeks", "index", "ingest":
 		err = runTier0(os.Args[1], os.Args[2:])
 	case "pilot-review":
@@ -127,21 +132,43 @@ func runDiary(args []string) error {
 
 func runAtlas(args []string) error {
 	fs := flag.NewFlagSet("atlas", flag.ExitOnError)
-	out := fs.String("out", "book/chapters/90-atlas.qmd", "output chapter")
+	lang := fs.String("lang", "cs", "edition: cs or a catalog in internal/locale (translations in editorial/i18n/<lang>)")
+	out := fs.String("out", "", "output chapter (default book/chapters/90-atlas.qmd, other editions book/chapters-<lang>/90-atlas.qmd)")
 	fs.Parse(args)
+	l, err := locale.Load(*lang)
+	if err != nil {
+		return err
+	}
 	a, err := atlas.Load(atlas.DefaultPaths())
 	if err != nil {
 		return err
 	}
-	md, err := atlas.Render(a)
+	if *lang != "cs" {
+		if err := atlas.Localize(a, filepath.Join("editorial/i18n", *lang)); err != nil {
+			return err
+		}
+	}
+	md, err := atlas.Render(a, l)
 	if err != nil {
 		return err
 	}
-	if err := os.WriteFile(*out, []byte(md), 0o644); err != nil {
+	path := editionPath(*out, *lang, "90-atlas.qmd")
+	if err := os.WriteFile(path, []byte(md), 0o644); err != nil {
 		return err
 	}
-	slog.Info("atlas", "projects", len(a.Projects), "out", *out)
+	slog.Info("atlas", "lang", *lang, "projects", len(a.Projects), "out", path)
 	return nil
+}
+
+// editionPath is where a generated chapter of an edition goes.
+func editionPath(out, lang, name string) string {
+	if out != "" {
+		return out
+	}
+	if lang == "cs" {
+		return filepath.Join("book/chapters", name)
+	}
+	return filepath.Join("book", i18n.Dir(lang), name)
 }
 
 // runStats renders "Rok v číslech" from data/stats.json; -collect first rebuilds
@@ -152,7 +179,8 @@ func runStats(args []string) error {
 	since := fs.String("since", "2025-12-24", "first day (D2)")
 	until := fs.String("until", "2026-12-24", "last day (D2)")
 	in := fs.String("in", "data/stats.json", "aggregates")
-	out := fs.String("out", "book/chapters/89-rok-v-cislech.qmd", "output chapter")
+	lang := fs.String("lang", "cs", "edition: cs or a catalog in internal/locale")
+	out := fs.String("out", "", "output chapter (default book/chapters/89-rok-v-cislech.qmd, other editions book/chapters-<lang>/…)")
 	charts := fs.String("charts", "book/assets/stats", "output dir for bar charts")
 	fs.Parse(args)
 	if *collect {
@@ -177,7 +205,11 @@ func runStats(args []string) error {
 	if err != nil {
 		return fmt.Errorf("stats: %w (run bookharvest stats -collect)", err)
 	}
-	md, cs := stats.Render(st)
+	l, err := locale.Load(*lang)
+	if err != nil {
+		return err
+	}
+	md, cs := stats.Render(st, l)
 	if err := os.MkdirAll(*charts, 0o755); err != nil {
 		return err
 	}
@@ -186,12 +218,184 @@ func runStats(args []string) error {
 			return err
 		}
 	}
-	if err := os.WriteFile(*out, []byte(md), 0o644); err != nil {
+	path := editionPath(*out, *lang, "89-rok-v-cislech.qmd")
+	if err := os.WriteFile(path, []byte(md), 0o644); err != nil {
 		return err
 	}
-	slog.Info("stats", "out", *out, "charts", len(cs))
+	slog.Info("stats", "lang", *lang, "out", path, "charts", len(cs))
 	return nil
 }
+
+// runI18n manages the translated editions.
+//
+//	i18n profile   -lang en   write book/_quarto-en.yml from the chapters translated so far
+//	i18n check     -lang en   compare every translation with its Czech source (structure, facts, code, links, staleness)
+//	i18n status               one line per language: translated, stale, missing
+//	i18n translate -lang en -what chapters|catalog|atlas [-only 01-ctyri-na-klavesnici.qmd] [-backend claude-cli -model sonnet]
+func runI18n(args []string) error {
+	if len(args) == 0 {
+		return fmt.Errorf("i18n: want profile, check, status or translate")
+	}
+	sub := args[0]
+	fs := flag.NewFlagSet("i18n "+sub, flag.ExitOnError)
+	lang := fs.String("lang", "", "edition code from editorial/i18n/langs.csv")
+	what := fs.String("what", "chapters", "translate: chapters | catalog | atlas")
+	only := fs.String("only", "", "translate: just this chapter file name")
+	backend := fs.String("backend", "claude-cli", "translate: litellm | claude-cli")
+	model := fs.String("model", "sonnet", "translate: model")
+	retries := fs.Int("retries", 1, "translate: extra attempts after a failed check")
+	force := fs.Bool("force", false, "translate: redo chapters that are already current")
+	fs.Parse(args[1:])
+	langs, err := i18n.Langs("editorial/i18n/langs.csv")
+	if err != nil {
+		return err
+	}
+	pick := func() ([]i18n.Lang, error) {
+		if *lang == "" {
+			return langs, nil
+		}
+		l, err := i18n.Find(langs, *lang)
+		return []i18n.Lang{l}, err
+	}
+	src, err := i18n.SourceChapters("book")
+	if err != nil {
+		return err
+	}
+	switch sub {
+	case "profile":
+		ls, err := pick()
+		if err != nil {
+			return err
+		}
+		for _, l := range ls {
+			yml, missing, err := i18n.Profile("book", l)
+			if err != nil {
+				return err
+			}
+			if err := os.WriteFile(filepath.Join("book", "_quarto-"+l.Code+".yml"), []byte(yml), 0o644); err != nil {
+				return err
+			}
+			slog.Info("i18n profile", "lang", l.Code, "chapters", len(src)-len(missing), "missing", len(missing))
+		}
+		return nil
+	case "check", "status":
+		ls, err := pick()
+		if err != nil {
+			return err
+		}
+		bad := 0
+		for _, l := range ls {
+			ok, stale, missing, broken := 0, 0, 0, 0
+			for _, c := range src {
+				if generated(filepath.Base(c)) {
+					continue
+				}
+				tr := filepath.Join("book", i18n.Dir(l.Code), filepath.Base(c))
+				if _, err := os.Stat(tr); err != nil {
+					missing++
+					continue
+				}
+				ps, err := i18n.CheckFile(filepath.Join("book", c), tr)
+				if err != nil {
+					return err
+				}
+				switch {
+				case len(ps) == 0:
+					ok++
+				case len(ps) == 1 && ps[0].What == "stale":
+					stale++
+				default:
+					broken++
+				}
+				if sub == "check" {
+					for _, p := range ps {
+						fmt.Printf("%s: %s\n", tr, p)
+					}
+				}
+				bad += len(ps)
+			}
+			fmt.Printf("%-6s ok %2d  stale %2d  broken %2d  missing %2d\n", l.Code, ok, stale, broken, missing)
+		}
+		if sub == "check" && bad > 0 {
+			return fmt.Errorf("i18n check: %d problems", bad)
+		}
+		return nil
+	case "translate":
+		if *lang == "" {
+			return fmt.Errorf("i18n translate: -lang is required")
+		}
+		l, err := i18n.Find(langs, *lang)
+		if err != nil {
+			return err
+		}
+		be, err := newBackend(*backend, *model)
+		if err != nil {
+			return err
+		}
+		ctx := context.Background()
+		switch *what {
+		case "catalog":
+			j, err := i18n.Catalog(ctx, be, l.Code, *retries)
+			if err != nil {
+				return err
+			}
+			path := filepath.Join("harvest/internal/locale/catalogs", l.Code+".json")
+			slog.Info("i18n catalog", "lang", l.Code, "out", path)
+			return os.WriteFile(path, append(j, '\n'), 0o644)
+		case "atlas":
+			a, err := atlas.Load(atlas.DefaultPaths())
+			if err != nil {
+				return err
+			}
+			lines := map[string]string{}
+			var groups []string
+			for _, g := range a.Groups {
+				if g.Packs {
+					continue
+				}
+				groups = append(groups, g.Title)
+				for _, r := range g.Repos {
+					lines[r] = a.Projects[r].Line
+				}
+			}
+			return i18n.Atlas(ctx, be, l.Code, lines, groups, *retries)
+		case "chapters":
+			tb, err := i18n.LoadTermbase("editorial/i18n/termbase.csv")
+			if err != nil {
+				return err
+			}
+			var failed []string
+			for _, c := range src {
+				base := filepath.Base(c)
+				if *only != "" && base != *only {
+					continue
+				}
+				if generated(base) {
+					continue
+				}
+				out := filepath.Join("book", i18n.Dir(l.Code), base)
+				if !*force {
+					if ps, err := i18n.CheckFile(filepath.Join("book", c), out); err == nil && len(ps) == 0 {
+						continue
+					}
+				}
+				if err := i18n.Chapter(ctx, be, filepath.Join("book", c), out, l.Code, tb, *retries); err != nil {
+					slog.Error("i18n translate", "err", err)
+					failed = append(failed, base)
+				}
+			}
+			if len(failed) > 0 {
+				return fmt.Errorf("i18n translate %s: %d chapters failed: %s", l.Code, len(failed), strings.Join(failed, ", "))
+			}
+			return nil
+		}
+		return fmt.Errorf("i18n translate: unknown -what %q", *what)
+	}
+	return fmt.Errorf("i18n: unknown subcommand %q", sub)
+}
+
+// generated chapters are rendered per language by stats/atlas -lang, never translated.
+func generated(base string) bool { return base == "89-rok-v-cislech.qmd" || base == "90-atlas.qmd" }
 
 // loadDotEnv sets variables from .env that are not already in the environment.
 func loadDotEnv(p string) {

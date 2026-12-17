@@ -6,6 +6,8 @@ import (
 	"strings"
 	"testing"
 	"time"
+
+	"github.com/lioilsources/Book2026/harvest/internal/locale"
 )
 
 func write(t *testing.T, path, body string) {
@@ -54,28 +56,17 @@ func TestCollect(t *testing.T) {
 	if s.Streak.Days != 2 || s.Streak.From != "2026-01-02" || s.Break.Days != 9 || s.Break.From != "2025-12-24" {
 		t.Fatalf("runs: %+v %+v", s.Streak, s.Break)
 	}
-	md, charts := Render(s)
-	for _, want := range []string{"3 commity", "{.diary data=\"rok\"", "../assets/stats/months.svg", "| `A` | 2 |"} {
+	cs, err := locale.Load("cs")
+	if err != nil {
+		t.Fatal(err)
+	}
+	md, charts := Render(s, cs)
+	for _, want := range []string{"3 commity", "od 2. ledna do 3. ledna 2026", "{.diary data=\"rok\"", "../assets/stats/months.svg", "| `A` | 2 |"} {
 		if !strings.Contains(md, want) {
 			t.Errorf("render lacks %q", want)
 		}
 	}
 	if len(charts) != 3 {
 		t.Errorf("charts: %d", len(charts))
-	}
-}
-
-func TestWords(t *testing.T) {
-	if got := Thousands(7186); got != "7 186" {
-		t.Errorf("Thousands: %q", got)
-	}
-	if got := Commits(12345); got != "12 345 commitů" {
-		t.Errorf("Commits: %q", got)
-	}
-	if got := Range("2026-03-01", "2026-03-20"); got != "od 1. března do 20. března 2026" {
-		t.Errorf("Range: %q", got)
-	}
-	if got := Date("2025-12-24"); got != "24. prosince 2025" {
-		t.Errorf("Date: %q", got)
 	}
 }

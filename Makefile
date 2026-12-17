@@ -2,7 +2,7 @@
 QUARTO ?= $(shell test -x .tools/quarto/bin/quarto && echo .tools/quarto/bin/quarto || echo quarto)
 BH := run/bookharvest
 
-.PHONY: harvest test assets html pdf epub book clean check tier0 scrub
+.PHONY: harvest test assets html pdf epub book clean check tier0 scrub lang langs
 
 harvest:
 	cd harvest && CGO_ENABLED=0 go build -o ../$(BH) ./cmd/bookharvest
@@ -43,3 +43,22 @@ EPUBCHECK ?= $(shell ls .tools/epubcheck-*/epubcheck.jar 2>/dev/null | head -1)
 # F0 gate: all three formats build and the EPUB validates.
 check: test book
 	java -jar $(EPUBCHECK) "book/_book/Rok-ohnivého-koně.epub"
+
+# Translated editions (Prompts/10-LOKALIZACE_PLAN.md): make lang L=en, all: make langs.
+# Generated parts appear once their inputs exist: the locale catalog for stats,
+# editorial/i18n/<L>/atlas.csv for the Atlas. Output: book/_book-<L>/ (the Czech render cleans book/_book/).
+LANGS := en de pt-BR ja es fr pl uk vi
+
+lang: assets
+	@test -n "$(L)" || { echo "usage: make lang L=en"; exit 1; }
+	mkdir -p book/chapters-$(L)
+	@if [ -f harvest/internal/locale/catalogs/$(L).json ]; then $(BH) stats -lang $(L); else echo "stats: no $(L) catalog, skipped"; rm -f book/chapters-$(L)/89-rok-v-cislech.qmd; fi
+	@if [ -f editorial/i18n/$(L)/atlas.csv ]; then $(BH) atlas -lang $(L); else echo "atlas: no editorial/i18n/$(L)/atlas.csv, skipped"; rm -f book/chapters-$(L)/90-atlas.qmd; fi
+	$(BH) i18n check -lang $(L)
+	$(BH) i18n profile -lang $(L)
+	$(BH) scrub
+	cd book && ../$(QUARTO) render --profile $(L)
+	java -jar $(EPUBCHECK) book/_book-$(L)/*.epub
+
+langs:
+	@for l in $(LANGS); do $(MAKE) lang L=$$l || exit 1; done

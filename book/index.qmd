@@ -1,4 +1,62 @@
+<!-- One index for every edition: Quarto books need it at the root. Profiles: _quarto-<lang>.yml -->
+
+::: {.content-visible when-profile="cs"}
 # Úvod {.unnumbered}
 
 Pracovní verze knihy *Rok ohnivého koně*. Hotové jsou návrhy prvních dvou kapitol.
 Poslední kapitola je jen technická zkouška bloků.
+:::
+
+::: {.content-visible when-profile="en"}
+# Introduction {.unnumbered}
+
+Working draft of the English edition of *Year of the Fire Horse*. Chapters appear as they are translated.
+:::
+
+::: {.content-visible when-profile="de"}
+# Einleitung {.unnumbered}
+
+Arbeitsfassung der deutschen Ausgabe von *Das Jahr des Feuerpferdes*. Kapitel kommen hinzu, sobald sie übersetzt sind.
+:::
+
+::: {.content-visible when-profile="pt-BR"}
+# Introdução {.unnumbered}
+
+Versão de trabalho da edição brasileira de *O Ano do Cavalo de Fogo*. Os capítulos aparecem conforme são traduzidos.
+:::
+
+::: {.content-visible when-profile="ja"}
+# はじめに {.unnumbered}
+
+『丙午の一年』日本語版の作業中の原稿です。翻訳が終わった章から追加されます。
+:::
+
+::: {.content-visible when-profile="es"}
+# Introducción {.unnumbered}
+
+Versión de trabajo de la edición en español de *El año del caballo de fuego*. Los capítulos aparecen a medida que se traducen.
+:::
+
+::: {.content-visible when-profile="fr"}
+# Introduction {.unnumbered}
+
+Version de travail de l'édition française de *L'année du cheval de feu*. Les chapitres apparaissent au fil de la traduction.
+:::
+
+::: {.content-visible when-profile="pl"}
+# Wstęp {.unnumbered}
+
+Robocza wersja polskiego wydania *Roku Ognistego Konia*. Rozdziały pojawiają się w miarę tłumaczenia.
+:::
+
+::: {.content-visible when-profile="uk"}
+# Вступ {.unnumbered}
+
+Робоча версія українського видання «Рік Вогняного Коня». Розділи з’являються в міру перекладу.
+:::
+
+::: {.content-visible when-profile="vi"}
+# Lời mở đầu {.unnumbered}
+
+Bản nháp của ấn bản tiếng Việt *Năm Bính Ngọ*. Các chương sẽ xuất hiện khi được dịch xong.
+:::

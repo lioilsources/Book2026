@@ -28,6 +28,7 @@ data/events/
 data/private_names.txt
 # Quarto build outputs
 book/_book/
+book/_book-*/
 book/.quarto/
 book/**/*_files/
 # Generated at build by bookharvest (qr, diary) and Quarto (keep-typ)
@@ -38,3 +39,9 @@ book/chapters/90-atlas.qmd
 book/chapters/89-rok-v-cislech.qmd
 book/assets/stats/
 book/site_libs/
+# Translated editions: generated profiles and per-language generated chapters
+book/_quarto-*.yml
+!book/_quarto-cs.yml
+book/chapters-*/89-rok-v-cislech.qmd
+book/chapters-*/90-atlas.qmd
+book/chapters-*/*.rejected.qmd

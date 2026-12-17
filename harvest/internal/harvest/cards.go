@@ -177,9 +177,11 @@ func (l *LiteLLM) Complete(ctx context.Context, rq Request) (string, int, int, e
 			{"role": "system", "content": rq.System},
 			{"role": "user", "content": rq.User},
 		},
-		"response_format": map[string]any{"type": "json_schema", "json_schema": map[string]any{"name": rq.SchemaName, "schema": rq.Schema, "strict": true}},
 		// Qwen3: thinking would go to reasoning_content; keep content pure JSON (Webtoon PLAN-local-llm).
 		"chat_template_kwargs": map[string]any{"enable_thinking": false},
+	}
+	if rq.Schema != nil { // plain-text requests (translations) send no schema
+		body["response_format"] = map[string]any{"type": "json_schema", "json_schema": map[string]any{"name": rq.SchemaName, "schema": rq.Schema, "strict": true}}
 	}
 	b, _ := json.Marshal(body)
 	req, err := http.NewRequestWithContext(ctx, "POST", strings.TrimRight(l.BaseURL, "/")+"/chat/completions", bytes.NewReader(b))

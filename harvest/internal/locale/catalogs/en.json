@@ -1,0 +1,122 @@
+{
+ "plural": "one_other",
+ "thousands": ",",
+ "months": [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December"
+ ],
+ "months_gen": [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December"
+ ],
+ "months_short": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec"
+ ],
+ "weekdays": [
+  "Mon",
+  "Tue",
+  "Wed",
+  "Thu",
+  "Fri",
+  "Sat",
+  "Sun"
+ ],
+ "forms": {
+  "commits": [
+   "{n} commit",
+   "{n} commits"
+  ],
+  "days": [
+   "{n} day",
+   "{n} days"
+  ],
+  "active_days": [
+   "{n} day",
+   "{n} days"
+  ],
+  "projects": [
+   "{n} project",
+   "{n} projects"
+  ],
+  "models": [
+   "{n} model",
+   "{n} different models"
+  ]
+ },
+ "msg": {
+  "date": "{month} {day}, {year}",
+  "date_no_year": "{month} {day}",
+  "range": "from {from} to {to}",
+  "period_month": "{month} {year}",
+  "period_year": "{m1}–{m2} {year}",
+  "period_cross": "{m1} {y1} – {m2} {y2}",
+  "atlas_title": "Project Atlas",
+  "atlas_intro": "All {n} projects of the year in one place.\nEach one gets a sentence, what it is built with, when its commits happened and how many there were.\nIf a level of the book talks about a project, you will find the level number here.\nWhere there is an app or a game to try, it has a QR code.",
+  "atlas_level": "level {list}",
+  "atlas_repo": "repo `{repo}`",
+  "atlas_packs": "content in {list}",
+  "stats_title": "The Year in Numbers",
+  "stats_intro": "Nobody typed the numbers in this chapter.\nThe `bookharvest` program counted them from the history of the projects.\nOnly my own commits count, from {from} to {to}.\nOne change made to many projects at once counts as a single event.",
+  "stats_diary": "Each square is one day.\nThe darker it is, the more commits.",
+  "stats_glance": "The year at a glance",
+  "stats_commits": "**{commits}** in one year.",
+  "stats_projects": "**{projects}** with at least one commit, {new} of them new.",
+  "stats_days": "**{days}** with at least one commit, out of {total}.",
+  "stats_streak": "Longest streak: **{days}** in a row, {range}.",
+  "stats_break": "Longest break: **{days}**, {range}.",
+  "stats_busiest": "Busiest day: **{date}**, {commits} in {repos} projects.",
+  "stats_first": "First commit of the year: {date}, project `{repo}`.",
+  "stats_sweeps": "Bulk changes: **{n}×**, {commits} in total.",
+  "stats_lines": "Lines added: {added}, deleted: {deleted}. Generated files count too.",
+  "stats_word": "Most common first word of a commit: *{word}* ({n}×).",
+  "stats_months": "Month by month",
+  "stats_months_alt": "Commits per month",
+  "stats_months_max": "The busiest month was {month} {year}: {n}.",
+  "stats_when": "When the work happened",
+  "stats_hours_lead": "Commits by hour of the day:",
+  "stats_hours_alt": "Commits by hour of the day",
+  "stats_night": "Between midnight and six in the morning there were {commits}, that is {pct}% of all of them.",
+  "stats_week_lead": "And by day of the week:",
+  "stats_week_alt": "Commits by day of the week",
+  "stats_weekend": "{pct}% of the commits happened on weekends.",
+  "stats_claude": "Claude as co-author",
+  "stats_claude_how": "When Claude writes a commit, it signs it as a co-author.",
+  "stats_claude_share": "**{commits}** carry that signature, {pct}% of all of them.",
+  "stats_claude_models": "Over the year, {models} took turns in the signatures.",
+  "stats_family_head": "| Model family | Signatures |",
+  "stats_top": "Most commits",
+  "stats_top_head": "| Project | Commits |",
+  "stats_top_foot": "You will find every project in the Atlas at the end of the book."
+ }
+}
