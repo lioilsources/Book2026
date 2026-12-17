@@ -1,0 +1,82 @@
+# Slovníček {#sec-slovnicek .unnumbered}
+
+Slova, která se v knize opakují.
+Každé je vysvětlené jednou větou, aby mu rozuměl i devítiletý čtenář.
+
+Agent
+: Program s jazykovým modelem uvnitř. Sám čte soubory, spouští příkazy a píše kód, dokud úkol nedodělá.
+
+API
+: Domluvený způsob, jak si dva programy povídají. Jeden se ptá, druhý odpovídá.
+
+App Store a Google Play
+: Obchody s aplikacemi pro iPhone a pro Android. Než tam appka vyjde, někdo ji zkontroluje.
+
+Build
+: Hotový balíček programu, který jde spustit nebo nahrát do obchodu.
+
+CI
+: Stroj, který po každé změně sám sestaví a otestuje program. Člověk se jen podívá, jestli svítí zeleně.
+
+Claude a Claude Code
+: Claude je jazykový model firmy Anthropic. Claude Code je agent, ve kterém s ním pracuju v terminálu.
+
+CLAUDE.md
+: Soubor s pravidly projektu. Agent si ho přečte na začátku každé práce.
+
+Commit
+: Uložená změna v projektu se zprávou, co se změnilo. Z commitů se dá přečíst celá historie.
+
+ComfyUI
+: Program, ve kterém se z krabiček a drátků skládá výroba obrázků a videa pomocí AI.
+
+Flutter, Unity a Godot
+: Nástroje na stavbu aplikací a her. Z jednoho kódu vznikne verze pro telefon, počítač i web.
+
+GPU
+: Grafická karta. Umí najednou tisíce malých výpočtů, a proto na ní běží modely.
+
+Hromadná úprava
+: Stejná změna udělaná v mnoha projektech během jedné hodiny. Ve statistikách se počítá jako jedna událost.
+
+Jazykový model
+: Program naučený na obrovském množství textu. Umí odpovídat, psát a programovat.
+
+Kontext
+: Všechno, co má model zrovna před sebou: zadání, soubory a dosavadní rozhovor. Když je ho moc, model ztrácí přehled.
+
+LoRA
+: Malá přídavná vrstva, kterou se model doučí něco nového, třeba určitý styl obrázků.
+
+Plán
+: Popis práce sepsaný předem: co se udělá, v jakém pořadí a jak se pozná, že je hotovo.
+
+Prompt
+: Zadání, které člověk napíše modelu.
+
+Pull request
+: Návrh změny, který si někdo přečte, než ji přijme do hlavní verze projektu.
+
+QR kód
+: Čtvereček, který po vyfocení telefonem otevře webovou stránku. V knize vede na hry a appky.
+
+Repozitář
+: Složka projektu i s celou historií změn. Atlas na konci knihy jich ukazuje přes sto.
+
+Server
+: Počítač, který běží pořád a odpovídá ostatním programům přes síť.
+
+Spark
+: Malý počítač s velkou grafickou kartou. Běží na něm jazykové a obrazové modely.
+
+Steam
+: Obchod s počítačovými hrami.
+
+TestFlight
+: Služba Applu, přes kterou se nová appka dostane k testerům dřív než do App Storu.
+
+Token
+: Kousek textu, se kterým model počítá, zhruba slabika nebo krátké slovo. Podle tokenů se platí.
+
+Větev
+: Odbočka projektu, kde se zkouší změna, aniž by se rozbila hlavní verze.

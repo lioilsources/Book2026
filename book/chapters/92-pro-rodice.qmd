@@ -1,0 +1,33 @@
+# Pro rodiče {#sec-pro-rodice .unnumbered}
+
+Tahle stránka je pro dospělé, kteří knihu kupují dítěti nebo s ním nad ní sedí.
+
+## Účty {.unnumbered}
+
+Většina nástrojů z knihy chce účet dospělého.
+Jazykové modely jako Claude jsou podle podmínek služby pro lidi od 18 let.
+GitHub dovoluje vlastní účet od 13 let.
+Vývojářský účet v App Storu a na Google Play zakládá dospělý, protože je to smlouva a platí se za něj.
+
+Dítě proto pracuje na účtu rodiče a vedle něj.
+
+## Náklady {.unnumbered}
+
+Hry a appky z knihy se otevírají přes QR kód.
+
+Za co jsem během roku platil já:
+
+- předplatné Claude, postupně Pro, Max a Ultra;
+- vývojářské účty pro App Store a Google Play;
+- 5. dubna 2026 počítač Spark za 120 000 Kč.
+
+## Soukromí {.unnumbered}
+
+Co dítě napíše modelu, odchází na server firmy, která model provozuje.
+Do zadání proto nepatří celé jméno, adresa, škola ani fotky obličeje.
+
+Co jsem dodržoval v knize:
+
+- děti v ní nemají jméno;
+- soukromé projekty v knize nejsou vůbec, ani počtem;
+- zprávy jiných lidí jsem jen počítal, nikde je necituji bez souhlasu.

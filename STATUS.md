@@ -112,4 +112,5 @@ Kostra repa, Quarto spike (HTML, PDF 170 × 240 mm, EPUB bez chyb), `ACCOUNTS.md
 - PromoClown: LAN IP odstraněna, PR #31 mergnutý 2026-12-15.
 - Rok v číslech hotový (generovaný, `bookharvest stats`, před Atlasem; data do 13. 12., před vydáním `stats -collect` po tier0). Záhlaví nečíslovaných kapitol opraveno, BestBet v Datech a pokusech.
 - Distribuce doplněna do plánu (§5.7, fáze F8b): Apple Books v ČR prodává, Google Play Books bez JS, KDP češtinu nepodporuje.
-- Chybí přílohy: slovníček, stránka pro rodiče, jak vznikla kniha, Pravěk.
+- Slovníček (26 hesel) a stránka Pro rodiče hotové v návrhu; u rodičů čekají ceny předplatného a účtů na Ol1na.
+- Chybí přílohy: jak vznikla kniha, Pravěk.

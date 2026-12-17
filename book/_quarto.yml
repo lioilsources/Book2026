@@ -21,6 +21,8 @@ book:
     - chapters/08-mesto-a-navrat-domu.qmd
     - chapters/89-rok-v-cislech.qmd
     - chapters/90-atlas.qmd
+    - chapters/91-slovnicek.qmd
+    - chapters/92-pro-rodice.qmd
     - chapters/00-spike.qmd
 
 filters:
