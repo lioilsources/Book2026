@@ -113,4 +113,5 @@ Kostra repa, Quarto spike (HTML, PDF 170 × 240 mm, EPUB bez chyb), `ACCOUNTS.md
 - Rok v číslech hotový (generovaný, `bookharvest stats`, před Atlasem; data do 13. 12., před vydáním `stats -collect` po tier0). Záhlaví nečíslovaných kapitol opraveno, BestBet v Datech a pokusech.
 - Distribuce doplněna do plánu (§5.7, fáze F8b): Apple Books v ČR prodává, Google Play Books bez JS, KDP češtinu nepodporuje.
 - Slovníček (26 hesel) a stránka Pro rodiče hotové v návrhu; u rodičů čekají ceny předplatného a účtů na Ol1na.
-- Chybí přílohy: jak vznikla kniha, Pravěk.
+- „Jak vznikla tahle kniha“ hotová v návrhu (93-jak-vznikla.qmd).
+- Chybí příloha Pravěk (2017–2020, potřebuje podklady od Ol1na).

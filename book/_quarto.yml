@@ -23,6 +23,7 @@ book:
     - chapters/90-atlas.qmd
     - chapters/91-slovnicek.qmd
     - chapters/92-pro-rodice.qmd
+    - chapters/93-jak-vznikla.qmd
     - chapters/00-spike.qmd
 
 filters:

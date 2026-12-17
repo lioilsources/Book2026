@@ -1,0 +1,47 @@
+# Jak vznikla tahle kniha {#sec-jak-vznikla .unnumbered}
+
+Tahle kniha je poslední projekt roku.
+Vznikla stejně jako hry v ní: z plánu, s agentem a s kontrolou, jestli to opravdu funguje.
+
+## Plán {.unnumbered}
+
+Repozitář `Book2026` začal 11. prosince 2026 plánem v jednom souboru.
+Plán rozdělil práci do fází F0 až F9.
+Každá fáze měla bránu: co musí platit, než začne další.
+
+## Sběr {.unnumbered}
+
+První nepsal žádný model, ale program `bookharvest` v Go.
+Prošel historii všech veřejných projektů roku a uložil data a čísla.
+Soukromá repa vynechal úplně a jména, e-maily a adresy nahradil zástupným textem už při sběru.
+
+Z dat pak levnější modely napsaly karty projektů a shrnutí týdnů.
+Karty běžely na lokálním modelu, týdny na Claude Haiku.
+
+## Osnova a rozhovor {.unnumbered}
+
+Z karet a týdnů vznikla osnova osmi levelů.
+Ke každému levelu jsem dostal otázky a moje odpovědi jsou jediný zdroj pocitů a důvodů v knize.
+Co v nich nebylo, v knize není.
+
+## Psaní {.unnumbered}
+
+Ke každé kapitole nejdřív prošly malé sondy konkrétní commity a sepsaly, co v nich je.
+Pak Claude Opus napsal kapitolu, jednu za session.
+Každé číslo v textu má skrytou značku s commitem, ze kterého pochází, a program ji porovná s daty.
+Kapitolu si pak přečetli dva zkušební čtenáři na Claude Haiku: jeden v roli devítiletého dítěte, druhý v roli zkušeného vývojáře.
+Jejich připomínky a moje odpovědi přišly do druhé verze.
+
+## Co generuje stroj {.unnumbered}
+
+Atlas, Rok v číslech, proužky deníku a QR kódy nikdo nepíše.
+Generuje je `bookharvest` při každém sestavení knihy.
+
+## Sestavení {.unnumbered}
+
+Kniha má jeden zdroj v Quartu.
+Z něj vzniká tisk přes Typst, EPUB pro čtečky a web.
+Před každým sestavením kontrola projde texty i data a hledá soukromé údaje.
+EPUB navíc musí projít kontrolou `epubcheck`.
+
+Celá výroba je veřejná na GitHubu v repozitáři `Book2026`.
