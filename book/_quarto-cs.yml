@@ -1,7 +1,9 @@
 # Czech source edition (default profile). Other languages: _quarto-<lang>.yml, Prompts/10-LOKALIZACE_PLAN.md
+intro-title: "Úvod"
 book:
   chapters:
-    - index.qmd
+    - href: index.qmd
+      text: "Úvod"
     - chapters/01-ctyri-na-klavesnici.qmd
     - chapters/02-stary-kod-novy-kun.qmd
     - chapters/03-krabice-z-5-dubna.qmd

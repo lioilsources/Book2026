@@ -1,10 +1,10 @@
-code,lang,title,subtitle,language_file
-en,en,Year of the Fire Horse,Endless Vibe,
-de,de,Das Jahr des Feuerpferdes,Endloser Vibe,
-pt-BR,pt-BR,O Ano do Cavalo de Fogo,Vibe sem fim,
-ja,ja,丙午の一年,終わらないバイブ,
-es,es,El año del caballo de fuego,Vibe sin fin,
-fr,fr,L'année du cheval de feu,Vibe sans fin,
-pl,pl,Rok Ognistego Konia,Nieskończony vibe,
-uk,uk,Рік Вогняного Коня,Нескінченний вайб,assets/i18n/_language-uk.yml
-vi,vi,Năm Bính Ngọ,Vibe bất tận,assets/i18n/_language-vi.yml
+code,lang,title,subtitle,language_file,font,intro
+en,en,Year of the Fire Horse,Endless Vibe,,,Introduction
+de,de,Das Jahr des Feuerpferdes,Endloser Vibe,,,Einleitung
+pt-BR,pt-BR,O Ano do Cavalo de Fogo,Vibe sem fim,,,Introdução
+ja,ja,丙午の一年,終わらないバイブ,,Noto Serif JP,はじめに
+es,es,El año del caballo de fuego,Vibe sin fin,,,Introducción
+fr,fr,L'année du cheval de feu,Vibe sans fin,,,Introduction
+pl,pl,Rok Ognistego Konia,Nieskończony vibe,,,Wstęp
+uk,uk,Рік Вогняного Коня,Нескінченний вайб,assets/i18n/_language-uk.yml,,Вступ
+vi,vi,Năm Bính Ngọ,Vibe bất tận,assets/i18n/_language-vi.yml,,Lời mở đầu

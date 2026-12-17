@@ -2,7 +2,7 @@
 QUARTO ?= $(shell test -x .tools/quarto/bin/quarto && echo .tools/quarto/bin/quarto || echo quarto)
 BH := run/bookharvest
 
-.PHONY: harvest test assets html pdf epub book clean check tier0 scrub lang langs
+.PHONY: harvest test assets html pdf epub book clean check tier0 scrub lang langs fonts
 
 harvest:
 	cd harvest && CGO_ENABLED=0 go build -o ../$(BH) ./cmd/bookharvest
@@ -49,7 +49,7 @@ check: test book
 # editorial/i18n/<L>/atlas.csv for the Atlas. Output: book/_book-<L>/ (the Czech render cleans book/_book/).
 LANGS := en de pt-BR ja es fr pl uk vi
 
-lang: assets
+lang: assets fonts
 	@test -n "$(L)" || { echo "usage: make lang L=en"; exit 1; }
 	mkdir -p book/chapters-$(L)
 	@if [ -f harvest/internal/locale/catalogs/$(L).json ]; then $(BH) stats -lang $(L); else echo "stats: no $(L) catalog, skipped"; rm -f book/chapters-$(L)/89-rok-v-cislech.qmd; fi
@@ -62,3 +62,10 @@ lang: assets
 
 langs:
 	@for l in $(LANGS); do $(MAKE) lang L=$$l || exit 1; done
+
+# Print fonts the Japanese edition needs (Noto Serif JP, SIL OFL) into .tools/fonts.
+NOTO_JP := https://github.com/notofonts/noto-cjk/raw/main/Serif/SubsetOTF/JP
+fonts:
+	mkdir -p .tools/fonts
+	for w in Regular Bold; do test -f .tools/fonts/NotoSerifJP-$$w.otf || curl -fsSL -o .tools/fonts/NotoSerifJP-$$w.otf $(NOTO_JP)/NotoSerifJP-$$w.otf; done
+	test -f .tools/fonts/LICENSE-OFL.txt || curl -fsSL -o .tools/fonts/LICENSE-OFL.txt https://raw.githubusercontent.com/notofonts/noto-cjk/main/Serif/LICENSE

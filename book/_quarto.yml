@@ -25,6 +25,7 @@ format:
   typst:
     keep-typ: true
     mainfont: "Libertinus Serif"
+    font-paths: ../.tools/fonts
     include-in-header: assets/print/header.typ
     template-partials:
       - assets/print/typst-show.typ
