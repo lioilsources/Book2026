@@ -5,7 +5,8 @@
 - Plán `Prompts/10-LOKALIZACE_PLAN.md`: en, de, pt-BR, ja, es, fr, pl, uk, vi.
 - Hotovo: jazykové profily Quarta (generuje `bookharvest i18n profile`), popisky bloků v 10 jazycích (Lua), Atlas a Rok v číslech s `-lang` z katalogů (`cs`, `en`), termbase 29 pojmů v 10 jazycích, `i18n check` (bloky, nadpisy, fakta, kód, odkazy, zastaralost), `i18n translate` (kapitoly, katalog, Atlas) přes `claude-cli` nebo `litellm`.
 - Brána L0 splněna: `make lang L=en` sestaví prázdnou anglickou knihu (HTML, PDF, EPUB bez chyb) vedle české.
-- Otevřené: překladový model (rozhodne Ol1n), písmo CJK pro japonský tisk, katalogy 8 jazyků (vzniknou `i18n translate -what catalog`), zmrazení češtiny před plným překladem.
+- Rozhodnuto 2026-12-17: překládá Qwen na L40S (`bin/l40s-translate.sh`), písmo Noto Serif JP (`make fonts`), anglický pilot hned, názvy podle langs.csv.
+- Otevřené: GPU okno na L40S pro Qwen (fronta plná), katalogy 8 jazyků (vzniknou `i18n translate -what catalog`), zmrazení češtiny před plným překladem.
 
 ## F5 — pilotní kapitola L1 (návrh 2026-12-12)
 

@@ -102,7 +102,7 @@ func Chapter(ctx context.Context, be harvest.Backend, srcPath, outPath, code str
 		user += "Termbase:\n" + terms + "\n\n"
 	}
 	user += "Source chapter:\n\n" + string(src)
-	rq := harvest.Request{System: fmt.Sprintf(chapterPrompt, name), User: user, MaxTokens: 32000}
+	rq := harvest.Request{System: fmt.Sprintf(chapterPrompt, name), User: user, MaxTokens: 16000}
 	var out string
 	var problems []Problem
 	for attempt := 0; attempt <= retries; attempt++ {

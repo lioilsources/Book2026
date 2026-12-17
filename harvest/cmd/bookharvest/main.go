@@ -231,7 +231,7 @@ func runStats(args []string) error {
 //	i18n profile   -lang en   write book/_quarto-en.yml from the chapters translated so far
 //	i18n check     -lang en   compare every translation with its Czech source (structure, facts, code, links, staleness)
 //	i18n status               one line per language: translated, stale, missing
-//	i18n translate -lang en -what chapters|catalog|atlas [-only 01-ctyri-na-klavesnici.qmd] [-backend claude-cli -model sonnet]
+//	i18n translate -lang en -what chapters|catalog|atlas [-only 01-ctyri-na-klavesnici.qmd] [-backend litellm -model qwen36]
 func runI18n(args []string) error {
 	if len(args) == 0 {
 		return fmt.Errorf("i18n: want profile, check, status or translate")
@@ -241,8 +241,8 @@ func runI18n(args []string) error {
 	lang := fs.String("lang", "", "edition code from editorial/i18n/langs.csv")
 	what := fs.String("what", "chapters", "translate: chapters | catalog | atlas")
 	only := fs.String("only", "", "translate: just this chapter file name")
-	backend := fs.String("backend", "claude-cli", "translate: litellm | claude-cli")
-	model := fs.String("model", "sonnet", "translate: model")
+	backend := fs.String("backend", "litellm", "translate: litellm (L40S Qwen, Ol1n 2026-12-17) | claude-cli")
+	model := fs.String("model", "qwen36", "translate: model")
 	retries := fs.Int("retries", 1, "translate: extra attempts after a failed check")
 	force := fs.Bool("force", false, "translate: redo chapters that are already current")
 	fs.Parse(args[1:])
