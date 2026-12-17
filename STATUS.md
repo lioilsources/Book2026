@@ -111,4 +111,5 @@ Kostra repa, Quarto spike (HTML, PDF 170 × 240 mm, EPUB bez chyb), `ACCOUNTS.md
 - Otevřené: přesměrování `olin.now/k/<id>` zatím neexistuje (F7). Technologie BabylonWars (Lua, Swift) zkontrolovat.
 - PromoClown: LAN IP odstraněna, PR #31 mergnutý 2026-12-15.
 - Rok v číslech hotový (generovaný, `bookharvest stats`, před Atlasem; data do 13. 12., před vydáním `stats -collect` po tier0). Záhlaví nečíslovaných kapitol opraveno, BestBet v Datech a pokusech.
+- Distribuce doplněna do plánu (§5.7, fáze F8b): Apple Books v ČR prodává, Google Play Books bez JS, KDP češtinu nepodporuje.
 - Chybí přílohy: slovníček, stránka pro rodiče, jak vznikla kniha, Pravěk.

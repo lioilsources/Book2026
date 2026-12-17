@@ -202,6 +202,18 @@ EPUB 3, přeformátovatelný. Interaktivita se rovná odkazům — skutečná in
 ### 5.6 QR a odkazy
 Do tisku nikdy přímé adresy obchodů ani GitHubu. Každý QR míří na `olin.now/k/<id>`, cíl určuje tabulka `play/links.csv`. QR se generují při buildu. Id nese číslo kapitoly, takže jde měřit, odkud čtenáři přicházejí.
 
+### 5.7 Distribuce (doplněno 2026-12-17, ověřeno na stránkách obchodů)
+Interaktivita knihy jsou QR a odkazy na web, ne JavaScript v EPUBu. Proto stačí jeden přeformátovatelný EPUB 3 pro všechny obchody.
+
+- **ISBN:** zdarma od Národní knihovny ČR; zvlášť pro tisk, EPUB a PDF. Tištěné vydání odevzdává povinné výtisky.
+- **Apple Books:** v Česku prodává knihy („Book purchases“ na stránce dostupnosti Apple Media Services). Jako jediný obchod podporuje JavaScript v EPUB 3; vlastní interaktivní vydání jen pokud se později vyplatí. Účet: Apple Books for Authors přes App Store Connect (přihlašuje Ol1n).
+- **Google Play Books:** EPUB i PDF přes Partner Center; JavaScript nepodporuje. Odkazy a QR fungují.
+- **Kindle / KDP:** čeština není v seznamu podporovaných jazyků ani pro e-knihy, ani pro tisk. Česká verze přes KDP nejde; možnost až u případného anglického vydání.
+- **Česká e-knihkupectví:** Palmknihy (distribuce i do dalších obchodů), Kosmas, eReading, Martinus.
+- **Kobo:** Kobo Writing Life.
+- **Vlastní prodej:** olin.now/kniha, EPUB a PDF bez prostředníka; web zůstává zdarma jako živá kniha.
+- **Tisk:** česká tiskárna, tisk na objednávku nebo malý náklad, formát 170 × 240 mm (D8).
+
 ## 6. Pipeline sběru
 
 ### 6.1 Zásady
@@ -341,6 +353,7 @@ Atlas, „Rok v číslech", proužky deníku a QR se generují deterministicky (
 | F6 | Zbylé kapitoly + generovaný Atlas | Opus, 1 kapitola na session | `factcheck` zelený u každé kapitoly |
 | F7 | Webové interakce, hostování her, redirecty, QR | Sonnet/Opus | Všechny odkazy z `links.csv` fungují, QR otestované z papíru |
 | F8 | Výroba: `epubcheck`, tiskový nátisk, kontrola soukromí a souhlasů, nasazení | Opus + Ol1n | Vydáno |
+| F8b | Distribuce podle §5.7: ISBN, metadata a obálka pro obchody, nahrání do Apple Books, Google Play Books, Palmknih a Koba, prodej na olin.now, tiskárna | Opus + Ol1n (účty, smlouvy, ceny) | Kniha je ke koupi aspoň na olin.now, v Apple Books a Google Play Books |
 | F9 | Živá kniha: měsíční přírůstkový sběr, aktualizace webu | lokální model | — |
 
 Opus nedělá: nečte surová data v hlavní session · nepíše kapitoly před bránou F5 · nemění cizí repa napřímo (web přes PR).
