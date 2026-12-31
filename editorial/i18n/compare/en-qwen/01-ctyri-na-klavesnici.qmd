@@ -1,0 +1,311 @@
+<!-- i18n: source=book/chapters/01-ctyri-na-klavesnici.qmd sha=21a396818760 -->
+# Four on One Keyboard {#sec-l1}
+
+> Level 1 · what happened before the year of the Fire Horse began
+
+::: {.diary data="01-ctyri-na-klavesnici" from="2025-12-24" to="2026-02-16" commits="116"}
+:::
+
+## Story
+
+It is the second day of Christmas, 14:48.
+I have finished a game with two small planes.
+When one reaches the right edge, it vanishes.
+It reappears on the left side.
+<!-- fact: doodlebugs-revival@4b3728092d 2025-12-26 -->
+
+Before, it looked different.
+The plane did not hide at the edge.
+It was visible.
+It rushed across the whole screen like on a rubber band.
+Sometimes it was even worse.
+The plane appeared too close to the other edge.
+It crashed into it immediately and jumped back.
+Again. And again.
+<!-- fact: doodlebugs-revival@4b3728092d 2025-12-26 -->
+
+The game is called Doodlebugs.
+Two pilots, one sky, one hit and you are down.
+
+Who was the other pilot? It was me too.
+I played against myself during those Christmas holidays.
+
+### A game that waited five years
+
+I did not start it at Christmas.
+I saved the first version on November 2, 2020.
+The plane flew, shot and exploded.
+After a week, I stopped.
+<!-- fact: doodlebugs-revival@c1cd6f7 2020-11-02 -->
+
+In summer 2023, I returned.
+I wanted two people to play together over the network.
+I wrote in the project diary about things I did not understand.
+For example: "it is confusing to me why".
+In Czech: it confuses me why.
+In December 2023, the notes ended.
+The game slept for two years.
+I could not get it running for five years.
+<!-- fact: doodlebugs-revival@103757b54b 2026-01-04 -->
+
+Then there is December 15, 2025 in the diary.
+And one short line:
+
+> add Claude Code terminal companion
+
+I added a partner to the terminal.
+The terminal is a window where you type commands for the computer.
+That partner is an [agent]{.term}: a program.
+You tell it what you want, and it tries to do it.
+It reads files by itself.
+It changes them by itself.
+Then it shows you what it did.
+<!-- fact: doodlebugs-revival@4b3728092d 2025-12-26 -->
+
+### Which problems do you want to fix first?
+
+The agent inspected the game first.
+It did not start fixing anything.
+It wrote a list: "I found several significant problems!"
+It found seven problems.
+And at the end stood a question:
+
+> Which problems do you want to fix first?
+
+Which problems do you want to fix first?
+<!-- fact: doodlebugs-revival@4b3728092d 2025-12-26 -->
+
+This question is more important than the whole list.
+The agent could find bugs.
+But it could not know what matters to *me*.
+A person must say that.
+
+The agent's list also mentioned birds.
+I added the first bird in summer 2023.
+I was testing network play then.
+Now each player could control one bird at the same time.
+That could be fixed.
+But the birds disappeared from the game completely.
+Sometimes the best fix is to cross them out.
+<!-- fact: doodlebugs-revival@82e8c71 2023-07-16 -->
+
+Instead, something appeared that makes a plane a plane.
+When it climbs, it slows down.
+When it falls, it speeds up.
+And when it flies into space, its engine turns off.
+
+What surprised me most?
+It got it running.
+<!-- fact: doodlebugs-revival@4b3728092d 2025-12-26 -->
+
+::: {.hood}
+The agent's list is saved in the repository along with the menu it chose from.
+The first point looks like this (`Prompts/Claude/01-CLAUDE-plan.md`, shortened):
+
+```text
+1. Bullet de-sync - main problem!
+- Bullet.cs:35 - Uses Destroy(gameObject)
+  instead of networked despawn
+- Shooting.cs:46-47 - Bullets are created
+  locally without network spawn
+  (line 47 is commented out, but has
+  the correct solution!)
+```
+
+So the correct solution was already in the code, just commented out.
+The summary of further work mentions a fix:
+the hit host plane disappeared instead of returning to the game.
+
+The jump over the screen edge was fixed by this (`PlayerController.cs`, line-broken).
+`NetworkTransform` usually smooths movement between two positions.
+So it smoothed the teleport too.
+The `Teleport()` method skips smoothing.
+But only the object owner can call it:
+
+```csharp
+[ClientRpc]
+void WrapToPositionClientRpc(float targetX)
+{
+    // Only owner can teleport
+    if (!IsOwner) return;
+    Vector3 newPos = new Vector3(
+        targetX, transform.position.y, 0f);
+    networkTransform.Teleport(newPos,
+        transform.rotation,
+        transform.localScale);
+}
+```
+
+The condition `if (!IsOwner) return;` is not decoration.
+The commit message kept the error that forced it:
+"Teleporting on non-authoritative side is not allowed!"
+:::
+
+### New Year's Eve with a phone in hand
+
+Two planes on the computer worked.
+The next day I tried touch controls for a phone.
+On New Year's Eve, the plane could be controlled by tilting.
+<!-- fact: doodlebugs-revival@aceef5318b 2025-12-31 -->
+
+When I finish something, I write it in the game diary.
+Such a record is called a [commit]{.term}.
+It has a date and time.
+On New Year's Eve I have nine.
+The next one has the time January 1, 1:34 am.
+It says: "Android build + biger plane", with a typo.
+The game could now be built for Android phones.
+And the plane was bigger.
+<!-- fact: doodlebugs-revival@6ba47e6376 2026-01-01 -->
+
+On New Year's Day, the engine got a sound.
+It is not a rumble.
+It is a short melody on repeat.
+You fly fast? It plays fast and high.
+The engine fails? The melody slows down and drops deep.
+You do not need to look at the gauge.
+You hear the speed.
+<!-- fact: doodlebugs-revival@2c8ea9df8e 2026-01-01 -->
+
+::: {.hood}
+Converting speed to music is one linear interpolation (`EngineAudio.cs`, shortened):
+
+```csharp
+if (engineOff)
+{
+    _targetPitch = engineOffPitch;   // 0.5
+}
+else
+{
+    float speedPercent = (speed - 2f) / 18f;
+    _targetPitch = Mathf.Lerp(minPitch,
+        maxPitch, speedPercent); // 0.83–1.33
+}
+_currentPitch = Mathf.SmoothDamp(
+    _currentPitch, _targetPitch,
+    ref _pitchVelocity, pitchSmoothTime);
+```
+
+Interesting is what was lost on the way.
+The plan counted on three bands: slow 100 beats per minute, normal 120, fast 160.
+The code has no bands.
+The transition is smooth.
+The plan and the result diverged.
+Nowhere is it written why.
+It is worth looking closely at such places when reading the agent's work.
+:::
+
+### Four
+
+On January 9, I started talking to the agent from the phone.
+The app for this is called Happy.
+I did not have to sit at the computer.
+That day the game got console drivers and a new score gauge.
+<!-- fact: doodlebugs-revival@a9ec545eeb 2026-01-09 -->
+
+And on January 10 came what this chapter is named after.
+Until then, each player had their own game window.
+The windows talked to each other over the network.
+Now four could sit at one computer:
+
+| Player | Steer | Throttle | Shoot |
+|---|---|---|---|
+| 1 | A, D | W, S | spacebar |
+| 2 | J, L | I, K | H |
+| 3 | ←, → | ↑, ↓ | right Ctrl |
+| 4 | O, P | [, ] | \\ |
+
+Eight hands on one keyboard.
+No setup, no searching for a second computer.
+You just have to fit around it.
+<!-- fact: doodlebugs-revival@947e8d0d57 2026-01-10 -->
+
+::: {.play slug="doodlebugs-revival" mode="page" shot="play/doodlebugs-revival.jpg"}
+This is how the game looks today, almost a year after those Christmas holidays.
+:::
+
+### Cards and letters
+
+In January, I started a second thing: cards for learning words.
+Each has a picture, a word and a voice reading it.
+Drawing and recording them by hand would take long.
+So I wrote a small factory with the agent.
+A list of words goes in.
+Pictures and recordings come out.
+The first batch had ten Japanese cards.
+That afternoon, a pack with fifty animals was added.
+<!-- fact: DuolingoCards@b6feb049a0 2026-01-25 -->
+<!-- fact: DuolingoCards@e6aa7113c3 2026-01-25 -->
+
+In February, letters came up.
+You print paper with a grid.
+You write one letter in each box.
+The computer cuts the boxes apart.
+It makes the white color transparent.
+Then it forms words from them.
+In your handwriting, even when you are not writing.
+
+The first handwriting I saved in the project belongs to Laurinka.
+She is my daughter.
+She is in the third grade.
+<!-- fact: HandWrittenStickers@e0fe9fd606 2026-02-07 -->
+
+Notice what both things have in common.
+The agent did not make cards or letters.
+It helped me build a machine that makes them.
+
+::: {.unlock skill="Say what you want, and it tries it right away" tool="Claude Code and the CLAUDE.md file"}
+CLAUDE.md is a letter to the agent: what kind of game it is, how to start it and what to watch out for.
+The agent reads it every time it starts.
+:::
+
+## The mess: clouds that did not want to disappear
+
+Saturday, January 3, almost eleven at night.
+The clouds move by themselves for the first time.
+They drift to the right edge.
+They are supposed to appear on the left.
+But on the other device, the jump shows what should not be seen.
+<!-- fact: doodlebugs-revival@bd044c15df 2026-01-03 -->
+
+Look at the clock:
+
+- **22:59** Hide cloud, move it, show it.
+- **23:02** Same, just wait longer.
+- **23:06** "different approach", so differently: let each device hide the cloud itself.
+- **23:12** "use the same teleport patern as for plane". Jump the same way the plane jumps.
+
+<!-- fact: doodlebugs-revival@2b86b9f4be 2026-01-03 -->
+<!-- fact: doodlebugs-revival@137b90c26e 2026-01-03 -->
+<!-- fact: doodlebugs-revival@737ecbe7aa 2026-01-03 -->
+<!-- fact: doodlebugs-revival@38ea220440 2026-01-03 -->
+
+Just like with the plane!
+We almost solved this on the second day of Christmas.
+Plane or cloud, it is always a jump over the edge.
+The instruction lay eight days right next to it, in the program for the plane.
+Three attempts missed it.
+The fourth deleted more lines than it added.
+The diary does not say if the clouds are fully fixed.
+But no further fix came that evening.
+
+The lesson is on a slip of paper: **before you start inventing, look if you already have it.**
+It applies to people and to agents.
+
+::: {.mission stars="1"}
+Write the goal of your game in one sentence.
+It must include who plays, what they do and how to win.
+For example: *Two cats collect yarn balls and the one with ten first wins.*
+Save the sentence.
+We will return to it in the last level.
+:::
+
+## What happened next
+
+And what did I play when I was not building anything? Zelda.
+I did not experiment with it.
+It was a rest, almost therapy.
+
+Six new projects were created by mid-February.
+On February 17, 2026, the year of the Snake ended.
+The year of the Fire Horse began.

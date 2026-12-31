@@ -102,7 +102,7 @@ func Chapter(ctx context.Context, be harvest.Backend, srcPath, outPath, code str
 		user += "Termbase:\n" + terms + "\n\n"
 	}
 	user += "Source chapter:\n\n" + string(src)
-	rq := harvest.Request{System: fmt.Sprintf(chapterPrompt, name), User: user, MaxTokens: 16000}
+	rq := harvest.Request{System: fmt.Sprintf(chapterPrompt, name), User: user, MaxTokens: 9000}
 	var out string
 	var problems []Problem
 	for attempt := 0; attempt <= retries; attempt++ {
@@ -204,7 +204,7 @@ func Atlas(ctx context.Context, be harvest.Backend, code string, lines map[strin
 	}
 	b, _ := json.MarshalIndent(in, "", " ")
 	user := "Translate every \"Line\" and fill every group \"Title\" (translate \"CS\"). Keep \"Repo\" and \"CS\" unchanged.\n\n" + string(b)
-	rq := harvest.Request{System: fmt.Sprintf(jsonPrompt, LangNames[code]), User: user, MaxTokens: 16000}
+	rq := harvest.Request{System: fmt.Sprintf(jsonPrompt, LangNames[code]), User: user, MaxTokens: 9000}
 	for attempt := 0; attempt <= retries; attempt++ {
 		text, _, _, err := be.Complete(ctx, rq)
 		if err != nil {
