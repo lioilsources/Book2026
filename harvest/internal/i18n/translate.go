@@ -167,18 +167,25 @@ target language's order.`
 	user := hint + "\n\nCzech catalog:\n" + string(cs)
 	rq := harvest.Request{System: fmt.Sprintf(jsonPrompt, LangNames[code]), User: user, MaxTokens: 8000}
 	var lastErr error
+	var last []byte
 	for attempt := 0; attempt <= retries; attempt++ {
 		text, _, _, err := be.Complete(ctx, rq)
 		if err != nil {
 			return nil, err
 		}
 		j := []byte(jsonBody(text))
+		last = j
 		if _, lastErr = locale.Parse(code, j); lastErr == nil {
 			var v any
 			_ = json.Unmarshal(j, &v)
 			return json.MarshalIndent(v, "", " ")
 		}
 		rq.User = user + "\n\nYour previous answer failed: " + lastErr.Error()
+	}
+	// Keep the last answer outside the embedded catalogs folder for a manual fix.
+	rej := filepath.Join("run", "catalog-"+code+".rejected.json")
+	if os.MkdirAll("run", 0o755) == nil && os.WriteFile(rej, last, 0o644) == nil {
+		return nil, fmt.Errorf("%w (last answer in %s)", lastErr, rej)
 	}
 	return nil, lastErr
 }

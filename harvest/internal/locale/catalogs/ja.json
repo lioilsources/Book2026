@@ -1,0 +1,117 @@
+{
+ "plural": "other",
+ "thousands": ",",
+ "months": [
+  "1月",
+  "2月",
+  "3月",
+  "4月",
+  "5月",
+  "6月",
+  "7月",
+  "8月",
+  "9月",
+  "10月",
+  "11月",
+  "12月"
+ ],
+ "months_gen": [
+  "1月",
+  "2月",
+  "3月",
+  "4月",
+  "5月",
+  "6月",
+  "7月",
+  "8月",
+  "9月",
+  "10月",
+  "11月",
+  "12月"
+ ],
+ "months_short": [
+  "1月",
+  "2月",
+  "3月",
+  "4月",
+  "5月",
+  "6月",
+  "7月",
+  "8月",
+  "9月",
+  "10月",
+  "11月",
+  "12月"
+ ],
+ "weekdays": [
+  "月",
+  "火",
+  "水",
+  "木",
+  "金",
+  "土",
+  "日"
+ ],
+ "forms": {
+  "commits": [
+   "{n} 件のコミット"
+  ],
+  "days": [
+   "{n} 日"
+  ],
+  "active_days": [
+   "{n} 日"
+  ],
+  "projects": [
+   "{n} 件のプロジェクト"
+  ],
+  "models": [
+   "{n} 種類のモデル"
+  ]
+ },
+ "msg": {
+  "date": "{year}年{month_num}月{day}日",
+  "date_no_year": "{month_num}月{day}日",
+  "range": "{from}〜{to}",
+  "period_month": "{year}年{month}",
+  "period_year": "{year}年{m1}〜{m2}",
+  "period_cross": "{y1}年{m1}〜{y2}年{m2}",
+  "atlas_title": "プロジェクトアトラス",
+  "atlas_intro": "1年間の全{n}件のプロジェクトを1か所にまとめました。\n各プロジェクトについて、1行の紹介、構成、コミットが発生した時期と回数が記載されています。\n特定のレベルでプロジェクトについて言及されている場合、その番号が見つかります。\n試せるアプリやゲームにはQRコードが記載されています。",
+  "atlas_level": "レベル {list}",
+  "atlas_repo": "リポジトリ `{repo}`",
+  "atlas_packs": "{list} の内容",
+  "stats_title": "数字で見る1年",
+  "stats_intro": "この章の数字は手書きではありません。\nプログラム `bookharvest` がプロジェクトの履歴から計算しました。\nカウントされるのは私のコミットのみで、{from} から {to} までです。\n複数のプロジェクトを一括で更新するコミットは、1つのイベントとしてカウントされます。",
+  "stats_diary": "1マスは1日を表します。\n色が濃いほど、コミット数が多いです。",
+  "stats_glance": "1年で見た全体像",
+  "stats_commits": "1年間で**{commits}**件のコミット。",
+  "stats_projects": "少なくとも1件のコミットがある**{projects}**件のプロジェクト。うち{new}件が新規。",
+  "stats_days": "コミットがあった日数**{days}**日（全{total}日）。",
+  "stats_streak": "最長継続日数：**{days}**日連続、{range}。",
+  "stats_break": "最長ブランク：**{days}**日、{range}。",
+  "stats_busiest": "最も忙しい日：**{date}**、{repos}件のプロジェクトで{commits}件のコミット。",
+  "stats_first": "年初の最初のコミット：{date}、プロジェクト `{repo}`。",
+  "stats_sweeps": "一括更新：**{n}**回、合計{commits}件のコミット。",
+  "stats_lines": "追加行数 {added}、削除行数 {deleted}。これらには生成されたファイルも含まれます。",
+  "stats_word": "コミットメッセージで最も頻繁に使われる最初の単語：*{word}*（{n}回）。",
+  "stats_months": "月別",
+  "stats_months_alt": "月別コミット数",
+  "stats_months_max": "最もコミットが多かったのは{year}年{month}の{n}件。",
+  "stats_when": "作業時間帯",
+  "stats_hours_lead": "時間帯別コミット数：",
+  "stats_hours_alt": "時間帯別コミット数",
+  "stats_night": "深夜0時から朝6時の間に{commits}件のコミットがあり、全体の{pct} %を占めています。",
+  "stats_week_lead": "曜日別：",
+  "stats_week_alt": "曜日別コミット数",
+  "stats_weekend": "週末のコミット率は{pct} %。",
+  "stats_claude": "共著者 Claude",
+  "stats_claude_how": "Claudeがコミットを書くと、共著者として署名されます。",
+  "stats_claude_share": "そのような署名は**{commits}**件あり、全体の{pct} %です。",
+  "stats_claude_models": "1年間で署名に使われたモデルは{models}種類でした。",
+  "stats_family_head": "| モデルファミリー | 署名数 |",
+  "stats_top": "コミット数トップ",
+  "stats_top_head": "| プロジェクト | コミット数 |",
+  "stats_top_foot": "すべてのプロジェクトは本書末尾のアトラスでご覧いただけます。"
+ }
+}

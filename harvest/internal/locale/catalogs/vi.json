@@ -1,0 +1,117 @@
+{
+ "forms": {
+  "active_days": [
+   "{n} ngày"
+  ],
+  "commits": [
+   "{n} commit"
+  ],
+  "days": [
+   "{n} ngày"
+  ],
+  "models": [
+   "{n} mô hình"
+  ],
+  "projects": [
+   "{n} dự án"
+  ]
+ },
+ "months": [
+  "tháng 1",
+  "tháng 2",
+  "tháng 3",
+  "tháng 4",
+  "tháng 5",
+  "tháng 6",
+  "tháng 7",
+  "tháng 8",
+  "tháng 9",
+  "tháng 10",
+  "tháng 11",
+  "tháng 12"
+ ],
+ "months_gen": [
+  "tháng 1",
+  "tháng 2",
+  "tháng 3",
+  "tháng 4",
+  "tháng 5",
+  "tháng 6",
+  "tháng 7",
+  "tháng 8",
+  "tháng 9",
+  "tháng 10",
+  "tháng 11",
+  "tháng 12"
+ ],
+ "months_short": [
+  "T1",
+  "T2",
+  "T3",
+  "T4",
+  "T5",
+  "T6",
+  "T7",
+  "T8",
+  "T9",
+  "T10",
+  "T11",
+  "T12"
+ ],
+ "msg": {
+  "atlas_intro": "Tất cả {n} dự án trong năm ở một nơi.\nMỗi dự án có một câu mô tả, công nghệ sử dụng, thời gian và số lượng commit.\nNếu dự án được nhắc đến ở cấp độ nào, bạn sẽ thấy mã của nó ở đây.\nNơi có ứng dụng hoặc trò chơi để thử, sẽ có mã QR.",
+  "atlas_level": "cấp độ {list}",
+  "atlas_packs": "nội dung trong {list}",
+  "atlas_repo": "repo `{repo}`",
+  "atlas_title": "Bản đồ dự án",
+  "date": "{day}/{month_num}/{year}",
+  "date_no_year": "{day}/{month_num}",
+  "period_cross": "{m1} {y1} – {m2} {y2}",
+  "period_month": "{month} {year}",
+  "period_year": "{m1}–{m2} {year}",
+  "range": "từ {from} đến {to}",
+  "stats_break": "Khoảng nghỉ dài nhất: **{days}**, {range}.",
+  "stats_busiest": "Ngày bận rộn nhất: **{date}**, {commits} trong {repos} dự án.",
+  "stats_claude": "Đồng tác giả Claude",
+  "stats_claude_how": "Khi Claude viết commit, nó ký tên là đồng tác giả.",
+  "stats_claude_models": "Trong năm, các chữ ký đã thay đổi giữa {models}.",
+  "stats_claude_share": "Loại chữ ký này có **{commits}**, chiếm {pct} % tổng số.",
+  "stats_commits": "**{commits}** trong năm.",
+  "stats_days": "**{days}** có ít nhất một commit trong tổng số {total}.",
+  "stats_diary": "Mỗi ô vuông là một ngày.\nCàng đậm, càng nhiều commit.",
+  "stats_family_head": "| Gia đình mô hình | Chữ ký |",
+  "stats_first": "Commit đầu tiên của năm: {date}, dự án `{repo}`.",
+  "stats_glance": "Năm qua một cái nhìn",
+  "stats_hours_alt": "Commit theo giờ trong ngày",
+  "stats_hours_lead": "Commit theo giờ trong ngày:",
+  "stats_intro": "Những con số trong chương này không ai viết tay.\nChương trình `bookharvest` đã tính chúng từ lịch sử dự án.\nChỉ tính các commit của tôi, từ {from} đến {to}.\nMột lần sửa nhiều dự án cùng lúc được tính là một sự kiện.",
+  "stats_lines": "Thêm {added} dòng, xóa {deleted} dòng. Bao gồm cả các file được tạo tự động.",
+  "stats_months": "Theo tháng",
+  "stats_months_alt": "Commit theo tháng",
+  "stats_months_max": "Tháng có nhiều commit nhất là {month} {year}: {n}.",
+  "stats_night": "Giữa nửa đêm và 6 giờ sáng có {commits} commit, chiếm {pct} % tổng số.",
+  "stats_projects": "**{projects}** có ít nhất một commit, trong đó {new} mới.",
+  "stats_streak": "Chuỗi dài nhất: **{days}** liên tiếp, {range}.",
+  "stats_sweeps": "Sửa hàng loạt: **{n}×**, tổng cộng {commits}.",
+  "stats_title": "Năm qua con số",
+  "stats_top": "Nhiều commit nhất",
+  "stats_top_foot": "Bạn có thể tìm tất cả dự án trong Bản đồ ở cuối sách.",
+  "stats_top_head": "| Dự án | Commit |",
+  "stats_week_alt": "Commit theo ngày trong tuần",
+  "stats_week_lead": "Và theo ngày trong tuần:",
+  "stats_weekend": "Cuối tuần có {pct} % commit.",
+  "stats_when": "Khi nào làm việc",
+  "stats_word": "Từ đầu tiên phổ biến nhất trong commit: *{word}* ({n}×)."
+ },
+ "plural": "other",
+ "thousands": ".",
+ "weekdays": [
+  "T2",
+  "T3",
+  "T4",
+  "T5",
+  "T6",
+  "T7",
+  "CN"
+ ]
+}

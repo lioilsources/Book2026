@@ -1,0 +1,122 @@
+{
+ "forms": {
+  "active_days": [
+   "{n} Tag",
+   "{n} Tage"
+  ],
+  "commits": [
+   "{n} Commit",
+   "{n} Commits"
+  ],
+  "days": [
+   "{n} Tag",
+   "{n} Tage"
+  ],
+  "models": [
+   "{n} Modell",
+   "{n} Modelle"
+  ],
+  "projects": [
+   "{n} Projekt",
+   "{n} Projekte"
+  ]
+ },
+ "months": [
+  "Januar",
+  "Februar",
+  "März",
+  "April",
+  "Mai",
+  "Juni",
+  "Juli",
+  "August",
+  "September",
+  "Oktober",
+  "November",
+  "Dezember"
+ ],
+ "months_gen": [
+  "Januar",
+  "Februar",
+  "März",
+  "April",
+  "Mai",
+  "Juni",
+  "Juli",
+  "August",
+  "September",
+  "Oktober",
+  "November",
+  "Dezember"
+ ],
+ "months_short": [
+  "Jan",
+  "Feb",
+  "Mär",
+  "Apr",
+  "Mai",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Okt",
+  "Nov",
+  "Dez"
+ ],
+ "msg": {
+  "atlas_intro": "Alle {n} Projekte des Jahres an einem Ort.\nZu jedem gibt es einen Satz, woraus es besteht, wann Commits entstanden sind und wie viele es gab.\nWenn über ein Projekt in einem Level geschrieben wird, findest du hier seine Nummer.\nWo eine App oder ein Spiel zum Ausprobieren ist, steht ein QR-Code dabei.",
+  "atlas_level": "Level {list}",
+  "atlas_packs": "Inhalt in {list}",
+  "atlas_repo": "Repo `{repo}`",
+  "atlas_title": "Atlas der Projekte",
+  "date": "{day}. {month} {year}",
+  "date_no_year": "{day}. {month}",
+  "period_cross": "{m1} {y1} – {m2} {y2}",
+  "period_month": "{month} {year}",
+  "period_year": "{m1}–{m2} {year}",
+  "range": "von {from} bis {to}",
+  "stats_break": "Längste Pause: **{days}**, {range}.",
+  "stats_busiest": "Hektischster Tag: **{date}**, {commits} in {repos} Projekten.",
+  "stats_claude": "Co-Autor Claude",
+  "stats_claude_how": "Wenn Claude einen Commit schreibt, unterzeichnet er ihn als Co-Autor.",
+  "stats_claude_models": "Im Jahr haben sich in den Unterschriften {models} abgewechselt.",
+  "stats_claude_share": "Solche Unterschriften gibt es **{commits}**, das sind {pct} % aller.",
+  "stats_commits": "**{commits}** im Jahr.",
+  "stats_days": "**{days}** mit mindestens einem Commit von {total}.",
+  "stats_diary": "Jedes Kästchen ist ein Tag.\nJe dunkler, desto mehr Commits.",
+  "stats_family_head": "| Modellfamilie | Unterschriften |",
+  "stats_first": "Erster Commit des Jahres: {date}, Projekt `{repo}`.",
+  "stats_glance": "Ein Blick auf das Jahr",
+  "stats_hours_alt": "Commits nach Tageszeit",
+  "stats_hours_lead": "Commits nach Tageszeit:",
+  "stats_intro": "Die Zahlen in diesem Kapitel hat niemand von Hand geschrieben.\nDas Programm `bookharvest` hat sie aus der Historie der Projekte gezählt.\nEs werden nur meine Commits gezählt, von {from} bis {to}.\nEine Massenänderung vieler Projekte gleichzeitig zählt als ein Ereignis.",
+  "stats_lines": "Hinzugefügte Zeilen {added}, gelöschte {deleted}. Dazu gehören auch generierte Dateien.",
+  "stats_months": "Nach Monaten",
+  "stats_months_alt": "Commits nach Monaten",
+  "stats_months_max": "Die meisten Commits hatte {month} {year}: {n}.",
+  "stats_night": "Zwischen Mitternacht und sechs Uhr morgens entstanden {commits}, das sind {pct} % aller.",
+  "stats_projects": "**{projects}** mit mindestens einem Commit, davon {new} neu.",
+  "stats_streak": "Längste Serie: **{days}** am Stück, {range}.",
+  "stats_sweeps": "Massenänderungen: **{n}×**, zusammen {commits}.",
+  "stats_title": "Das Jahr in Zahlen",
+  "stats_top": "Die meisten Commits",
+  "stats_top_foot": "Alle Projekte findest du im Atlas am Ende des Buches.",
+  "stats_top_head": "| Projekt | Commits |",
+  "stats_week_alt": "Commits nach Wochentag",
+  "stats_week_lead": "Und nach Wochentag:",
+  "stats_weekend": "Am Wochenende entstanden {pct} % der Commits.",
+  "stats_when": "Wann wurde gearbeitet",
+  "stats_word": "Häufigstes erstes Wort des Commits: *{word}* ({n}×)."
+ },
+ "plural": "one_other",
+ "thousands": ".",
+ "weekdays": [
+  "Mo",
+  "Di",
+  "Mi",
+  "Do",
+  "Fr",
+  "Sa",
+  "So"
+ ]
+}

@@ -1,0 +1,112 @@
+repo,line
+AiController,Interrupteur qui fait tourner différents modèles sur Spark selon les besoins du moment.
+AiStack,"Entrée commune pour les modèles sur Spark : texte, images et lecture de texte dans les images."
+AiSwarmBattle,Essaim d'agents IA qui s'affrontent pour écrire des effets visuels.
+Alchymio,"Jeu de chimie pour enfants : de vraies expériences, un Lexique des sorts et votre propre usine."
+AlienMatch,Tinder sans mots : vous êtes un extraterrestre et vous faites des matchs selon votre humeur.
+ApifySandbox,Terrain de jeu pour collecter des données publiques sur le web.
+Astro,"Horoscope, transits et interprétation tchèque — calculé sur le téléphone, hors ligne."
+AudioScanner,Carte acoustique d'une pièce grâce au micro du téléphone.
+AukrofySimulation,Simulateur d'enchères où des agents IA enchérissent à la place des humains.
+Automatka,L'enfant en cours appuie sur « Je suis là » et les parents le savent. Sans géolocalisation.
+Avatar,Studio qui transforme une photo de visage en avatar. Uniquement avec le consentement de la personne sur la photo.
+BabylonWars,"Jeu aérien dans le navigateur : îlots voxelisés, looping et vols dans toutes les directions."
+BestBet,Modèle de hockey qui affiche la probabilité équitable d'un match à côté des cotes.
+BiPolarMonitor,Carnet d'humeur qui aide à suivre le bien-être de la personne.
+BioDefenseRogue,Roguelite où vous jouez le système immunitaire.
+Book2026,"Ce livre. Un programme qui a parcouru une année de commits, et le texte qui en est né."
+CeskyDabing,Doublage de séries enfants de l'anglais vers le tchèque sur votre propre ordinateur.
+Chess4Princesses,"Échecs pour les cinq ans : leçons de contes, une voix qui lit tout, batailles de quatorze armées et parties célèbres de maîtres."
+ChrestysSkatepark,"Rampe en U sur une tablette au bar U Chřestýše — les figures se dessinent au doigt sur une grille 3x3, il faut choisir le bon moment pour les lancer."
+Cloudify,Expérience avec un archive de fichiers et des liens partagés.
+ComfyUI-Custom-SPARK,Modifications personnalisées de ComfyUI pour faire tourner le dessin d'images sur Spark.
+Commander,Deux panneaux bleus et tout se fait par glisser : un gestionnaire de fichiers pour ceux qui se perdent dans les dossiers.
+CuteKidFonts,Polices ludiques et effet bulle pour les applis enfants.
+DJfy,"Deck DJ avec playlist intelligente et mode fête, où les invités choisissent la musique depuis leur mobile."
+DeepFakes,"Mesure la « température » d'un article : émotions et techniques manipulatives, chacune étayée par une citation."
+Distribution,"Recette commune pour construire, signer et envoyer les applis dans les magasins."
+DoggioWars,Combat aérien voxel sur des îles flottantes (jeu autonome pour Luanti).
+DotNetComfyStudio,Studio d'images où les consignes sont ajustées étape par étape avec Claude.
+DuolingoCards,"Cartes illustrées de vocabulaire en 17 langues, fonctionne hors ligne."
+EduRAG,"Assistant d'apprentissage pour le premier cycle, qui répond en tchèque et en anglais à partir des manuels."
+FineTuneGallery,"Galerie où l'on évalue les images, et dont le modèle apprend à mieux dessiner à partir des meilleures."
+FotballSimulator,"Tir d'un seul doigt : où le cou-de-pied rencontre le ballon, avec quel effet et à quelle milliseconde."
+GTT,"Liberté de pilotage dans de vraies métropoles en hauteur — Prague, New York, Tokyo et Moscou — et entre les deux, 36 mini-jeux depuis le fil d'actualité du téléphone."
+Hajanek,"Contes du soir pour enfants — voix calme, bruit de la mer et berceuse, sans pubs ni compte."
+HandWrittenStickers,Autocollants faits de votre propre écriture.
+Kaceny,"90 secondes, 8 tirs et beaucoup de canards. Shoot'em up vertical arcade avec des centaines de skins."
+Kindlify,"Lecteur non linéaire de textes antiques — 92 œuvres, résumés en tchèque et original."
+Kiran,Shoot'em up vertical avec boucle roguelike.
+Kitchen,Dialogue calme entre la cuisine et le service : qui cuisine quoi et quand ce sera prêt.
+Kittens,Jeu de cartes rapide avec des chatons et une bombe.
+Kosmomat,Début d'une appli sur l'espace et outils pour vérifier ses données.
+LeapDoctor,Assistant avec lequel l'IA peut gérer plus sûrement un ordinateur sous Linux.
+LiveCode,Plan pour se préparer à un entretien où l'on code en direct.
+MangaPrompts,"Bot Telegram pour la manga par blocs, restyle de photo, nouvelle coiffure et animation de photo."
+MatchMatching,Terrain d'essai pour voir comment deux téléphones se trouvent et se connectent.
+MegaJob,"Rénovation sans appels : artisans, planning et supervision à distance au même endroit."
+MemeShorts,Shorts verticaux à partir de modèles de mèmes avec vos propres personnages.
+MirrorBooth,Miroir qui transforme la caméra selfie en visage parfaitement symétrique.
+MountainsSimulator,Vol au-dessus de vraies montagnes dans Roblox.
+Mutants,Jeu de cartes coopératif pour enfants — assemblez un mutant.
+Naproti,Jeux pour deux sur un seul téléphone ou tablette posé sur la table entre les joueurs.
+Ol1nDevBot,"Bot qui signale sur le serveur les nouvelles versions, numéros et jalons."
+Ol1nLLM,"Chat IA avec rôles : Bibliothécaire et Avocat, studio pour images, vidéo, contes, musique et voix."
+Ol1nSuperApp,Expérience pour une seule appli qui regroupe plusieurs services à la fois.
+Ol1nTelemetry,Comptage anonyme des parties des applis utilisées. Sans noms ni suivi.
+OrbitronTactics,Variante stratégique des échecs où la prise se décide par un combat de vaisseaux dans l'arène.
+PMTracker,Pointage pour les missions qui vérifie le lieu — mais ne sauvegarde pas la position.
+Papanek,Cuisine pour débutants — vous dit ce que vous pouvez cuisiner avec ce que vous avez chez vous.
+PartyCockpit,"Spectacle de fête sur grand écran — les invités envoient depuis leur téléphone photos, messages et danses, vous contrôlez ce qui s'affiche."
+Pass,Un seul achat qui débloque les fonctions premium dans toutes les applis.
+PoetryStream,Stream méditatif de poésie tchèque.
+Poletuska,Jeu calme sur une abeille qui collecte du pollen au fil des quatre saisons.
+Poster,Générateur d'affiches colorées pour les applis.
+ProcreationWeb,Site web avec portfolio.
+PromoClown,Robot qui conçoit des publications sur les applis. Seules celles validées par un humain sont publiées.
+PromoHub,Gardien des comptes sur les réseaux sociaux qui ne partage les publications qu'après validation.
+PspData,Enquête sur les données ouvertes de la Chambre des députés.
+Restyler,"Selfie, nouvelles moustaches, lunettes ou nouvelle coiffure, puis toute la cabine photo de vous dans différents styles."
+Ring,Jeu pour plusieurs personnes sur un seul téléphone avec un anneau qui rebondit.
+Rozhledna,"Écrans de tous les ordinateurs du réseau sur un seul mur, avec souris et clavier."
+RymoMat,Éditeur de poèmes qui propose des rimes pendant que vous écrivez — même celles déjà utilisées par les poètes tchèques.
+Sample16,"Seize pads sur le téléphone — enregistrez un son avec le micro, posez-le sur un pad et jouez."
+Shopify,"Motifs de votre propre atelier IA pour l'impression : t-shirts, mugs, affiches, toiles et papier peint."
+StoreMetrics,Collecte de chiffres depuis les magasins d'applis : combien de téléchargements et d'évaluations.
+SwypeKids,Les enfants de 5 à 9 ans apprennent à lire en glissant le doigt sur les images.
+ThePill,Pilule de calme familial — vous montre comment le dire autrement avant d'envoyer le message.
+TradingBot,"Expérience pour prédire les prix selon les actualités. Ne trade pas, calcule seulement."
+Translator,Téléphone posé sur la table entre deux personnes — chacun parle sa langue et l'appli traduit à voix haute pour l'autre.
+UGCFactory,Usine d'accessoires Roblox — du prompt au modèle 3D sans modélisation manuelle.
+UGCMarket,"Boutique d'accessoires 3D pour avatars — modèles compatibles avec Roblox Studio, une partie gratuite."
+Webtoon,"Bande dessinée verticale hors ligne — histoires gratuites, gamebooks où vous choisissez, et panneaux qui prennent vie."
+WorldLibraryProject,Bibliothèque de textes philosophiques et chatbot qui y répond.
+XProfileBooster,Appli qui montre qui suit qui sur le réseau X.
+agenttune,"Boucle où le modèle local apprend à mieux programmer : test, données, entraînement et nouveau test."
+been-here,Photos de l'endroit où vous vous trouvez.
+behanek,Appli de course qui vous dit dans vos écouteurs où vous en êtes par rapport à votre forme. Sans compte ni pubs.
+callcenter-synth,"Générateur d'appels fictifs pour centre d'appels, utiles pour s'entraîner."
+chatbridge,Pont par lequel les spectateurs du stream écrivent directement dans le jeu Luanti.
+doodlebugs-revival,Combats arcade de biplans pour un groupe dans une même pièce — via WiFi ou sur un seul ordinateur.
+factory-gate,Portail de l'usine logicielle : ne laisse passer que le travail prouvé comme fonctionnel.
+genealogy-matriky,"Outils pour lire les anciens registres d'état civil : télécharger le scan, lire l'écriture, construire l'arbre généalogique."
+go-twitter-follower,Programme sur ordinateur qui montre qui vous suit sur le réseau X.
+heliograf-demo,Démonstration de migration d'un site sur l'observation du Soleil vers GitHub Pages.
+katastr-p6,Carte des terrains du cadastre public sur le téléphone.
+linka,Panneau de contrôle pour les bots qui répondent selon des scénarios préparés.
+mornings,Vues matinales des années 2015 et 2016.
+ol1n.now,Petite boutique avec toutes les applis de ce livre.
+ol1n_liveops,"Briques partagées pour les applis : quand demander une évaluation, quand envoyer une notification."
+ol1n_platform_kit,"Briques partagées pour les grands services : comptes, enregistrements, notifications et fichiers."
+ol1n_store_kit,Boîte de briques prêtes pour les achats dans les applis.
+ol1nplay,"Lecteur bit-perfect pour DAC USB — fichier, RAM, ASIO et rien entre les deux."
+opencode-swarm,Troupe de programmeurs IA qui fonctionnent sur leurs propres modèles.
+pi-alpha-demo,Démonstration de migration d'un site vers GitHub Pages et transformation en appli mobile.
+pico8-hollow-vibe,"Plan de jeu de plateforme pour la console rétro PICO-8, conçu pour être imaginé par des enfants."
+puff,"Jeu physique néon — maintenez, tirez, relâchez."
+sneberg.cz,Site d'un photographe qui gère tout seul avec l'aide de Claude.
+status-collector,Page qui surveille si les modèles sur Spark répondent.
+storyteller,"Conte du soir que vous racontez — 2 795 contes de 98 pays, l'appli ne fait que suggérer."
+terrareality,"Location d'appartement de la recherche sur la carte au paiement du loyer — pour propriétaires, locataires et gestionnaires."
+tmobile-sandbox,Terrain de jeu sur carte graphique L40S louée avec des exemples de modèles.
+video-stack,"Production vidéo sur Spark : méthodes, modèles et mesures."

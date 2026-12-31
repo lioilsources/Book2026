@@ -1,0 +1,112 @@
+repo,line
+AiController,"Przełącznik, który na Sparku uruchamia różne modele w zależności od tego, czego akurat potrzebujesz."
+AiStack,"Wspólne wejście do modeli na Sparku: tekst, obrazy i odczyt tekstu z obrazów."
+AiSwarmBattle,"Rój agentów AI, którzy rywalizują ze sobą w tworzeniu efektów graficznych."
+Alchymio,"Gra o chemii dla dzieci: prawdziwe eksperymenty, Słownik Czarów i własna fabryka"
+AlienMatch,"Randki bez słów, gdzie jesteś kosmitą i dopasowujesz się według nastroju"
+ApifySandbox,Plac zabaw do zbierania publicznych danych z internetu.
+Astro,"Horoskop, tranzyty i czeski wykład — obliczane na telefonie, bez internetu"
+AudioScanner,Mapa akustyczna pomieszczenia z mikrofonu telefonu
+AukrofySimulation,"Symulator aukcji, w którym licytują agenci AI zamiast ludzi."
+Automatka,Dziecko na kółku wciska „Jestem tu” i rodzic o tym wie. Bez śledzenia lokalizacji
+Avatar,"Studio, które z zdjęcia twarzy robi awatara. Tylko za zgodą osoby na zdjęciu."
+BabylonWars,"Lotnicza gra w przeglądarce: woxelowe wyspy, pętle i lot we wszystkich kierunkach."
+BestBet,"Model hokejowy, który pokazuje uczciwe prawdopodobieństwo meczu obok kursu"
+BiPolarMonitor,"Dziennik nastroju, który pomaga śledzić, jak człowiekowi idzie."
+BioDefenseRogue,"Roguelite, w którym grasz jako układ odpornościowy"
+Book2026,"Ta książka. Program, który przeszedł cały rok commitów, i tekst, który z nich powstał."
+CeskyDabing,Dubbing seriali dziecięcych z angielskiego na czeski na własnym komputerze.
+Chess4Princesses,"Szachy dla pięciolatków — baśniowe lekcje, głos, który czyta wszystko, bitwy czternastu armii i sławne partie mistrzów"
+ChrestysSkatepark,"U-rampa na tablecie w barze U Chřestýše — triki rysuje się palcem w siatce 3×3, decyduje puścić w odpowiednim momencie"
+Cloudify,Eksperyment z archiwum plików i udostępnionymi linkami.
+ComfyUI-Custom-SPARK,"Własne modyfikacje ComfyUI, aby rysowanie obrazów działało na Sparku."
+Commander,"Dwa niebieskie panele i wszystko jednym ruchem — menedżer plików dla tych, którzy gubią się w plikach"
+CuteKidFonts,Zabawne literki i efekt bąbelkowy do dziecięcych aplikacji.
+DJfy,"Deck DJ-a z inteligentną playlistą i trybem imprezy, gdzie muzykę wybierają goście z telefonu"
+DeepFakes,"Mierzy „temperaturę” artykułu — emocje i techniki manipulacyjne, każdą udokumentowaną cytatem"
+Distribution,"Wspólny przepis, jak zbudować, podpisać i wysłać aplikacje do sklepów."
+DoggioWars,Woxelowy dogfight na powietrznych wyspach (samodzielna gra dla Luanti)
+DotNetComfyStudio,"Studio do obrazów, gdzie zadanie jest dopracowywane krok po kroku wraz z Claudem."
+DuolingoCards,"Karteczki z obrazkami do słówek w 17 językach, działa offline"
+EduRAG,"Pomocnik do nauki w pierwszej klasie szkoły podstawowej, który odpowiada z podręczników po czesku i angielsku."
+FineTuneGallery,"Galeria, gdzie ocenia się obrazy, a z najlepszych uczy się model, aby rysować lepiej."
+FotballSimulator,"Strzał jednym ruchem palca — gdzie stopa spotyka piłkę, z jaką faulą i w której milisekundzie"
+GTT,"Swobodna jazda po prawdziwych metropoliach na wysokość — Praga, Nowy Jork, Tokio i Moskwa — a między tym 36 mini gier z feedu w telefonie"
+Hajanek,"Usypiające bajki dla dzieci — spokojny głos, szum morza i kołysanka, bez reklam i bez konta"
+HandWrittenStickers,Naklejki z własnego pisma
+Kaceny,"90 sekund, 8 naboi i dużo kaczek. Arcade shooter w pionie ze setką skinów"
+Kindlify,"Nieliniowy czytnik starożytnych tekstów — 92 dzieł, czeskie streszczenia i oryginał"
+Kiran,Pionowy shooter arcade z pętlą roguelike
+Kitchen,Spokojna komunikacja między kuchnią a obsługą: kto co gotuje i kiedy to będzie.
+Kittens,Szybka gra karciana z kociakami i bombą
+Kosmomat,"Początek aplikacji o wszechświecie i narzędzia, które weryfikują jej dane."
+LeapDoctor,"Pomocnik, z którym sztuczna inteligencja może bezpieczniej dbać o komputer z Linuksem."
+LiveCode,"Plan, jak przygotować się na rozmowę kwalifikacyjną, gdzie programuje się na żywo."
+MangaPrompts,"Bot Telegrama do mangi z bloków, restylizacja zdjęcia, nowa fryzura i animacja zdjęcia"
+MatchMatching,"Plac zabaw do testowania, jak dwa telefony się znajdują i łączą."
+MegaJob,"Remont bez dzwonienia — rzemieślnicy, harmonogram i nadzór zdalny w jednym miejscu"
+MemeShorts,Pionowe shorty z szablonów memów z własnymi postaciami
+MirrorBooth,"Lustro, które z kamery selfie robi idealnie symetryczną twarz."
+MountainsSimulator,Latanie nad prawdziwymi górami w Robloxie.
+Mutants,Kooperacyjna gra karciana dla dzieci — złóż mutanta
+Naproti,"Gry dla dwóch osób na jednym telefonie lub tablecie, który leży na stole między graczami"
+Ol1nDevBot,"Bot, który na serwerze zgłasza nowe wersje, numery i kamienie milowe."
+Ol1nLLM,"Czat AI z rolami, Bibliotekarz i Prawnik, studio do obrazów, wideo, bajek, muzyki i głosu"
+Ol1nSuperApp,"Eksperyment z jedną aplikacją, która łączy wiele usług naraz."
+Ol1nTelemetry,"Anonimowe liczenie, które części aplikacji są używane. Bez imion i bez śledzenia."
+OrbitronTactics,"Strategiczna wariacja szachów, w której branie decyduje o walce statków na arenie"
+PMTracker,"Ewidencja czasu na zlecenia, która weryfikuje miejsce — a lokalizacji nie zapisuje"
+Papanek,"Książka kucharska dla początkujących — powie ci, co ugotujesz z tego, co masz w domu"
+PartyCockpit,"Imprezowe show na dużym ekranie — goście wysyłają z telefonu zdjęcia, wiadomości i tańce, ty zarządzasz, co się pojawi"
+Pass,"Jedno zakupy, które odblokowuje funkcje premium we wszystkich aplikacjach."
+PoetryStream,Medytacyjny strumień czeskiej poezji
+Poletuska,"Spokojna gra o pszczołce, która zbiera pyłek w czterech porach roku."
+Poster,Generator kolorowych plakatów do aplikacji.
+ProcreationWeb,Strona z portfolio.
+PromoClown,"Robot, który projektuje posty o aplikacjach. Pojawia się tylko to, co zatwierdzi człowiek."
+PromoHub,"Strażnik kont w mediach społecznościowych, który udostępnia posty dopiero po zatwierdzeniu."
+PspData,Badanie otwartych danych Izby Poselskiej.
+Restyler,"Selfie, nowe wąsy, okulary lub fryzura, a potem cała fotobudka ciebie w różnych stylach"
+Ring,"Gra dla wielu osób przy jednym telefonie z pierścieniem, który się odbija."
+Rozhledna,"Ekrany wszystkich komputerów w sieci na jednej ścianie, z myszką i klawiaturą"
+RymoMat,"Edytor wierszy, który podczas pisania podpowiada rymy — nawet te, których już użyli czescy poeci"
+Sample16,"Szesnaście padów w telefonie — nagraj dźwięk mikrofonem, połóż go na padzie i graj"
+Shopify,"Motywy z własnego studia AI do nadruku: koszulki, kubki, plakaty, płótna i tapety fototapety"
+StoreMetrics,Zbieranie liczb ze sklepów z aplikacjami: ile pobrań i ile ocen.
+SwypeKids,"Dzieci w wieku 5–9 lat uczą się czytać, przesuwanym palcem po obrazkach"
+ThePill,"Pigułka na spokój w rodzinie — pokaże ci, jak to powiedzieć inaczej, niż wyślesz wiadomość"
+TradingBot,"Eksperyment przewidujący ceny na podstawie wiadomości. Nie handluje, tylko liczy."
+Translator,"Telefon na stole między dwiema osobami — każda mówi swoim językiem, a aplikacja głośno tłumaczy drugiej"
+UGCFactory,Fabryka dodatków do Roblox — z promptu do modelu 3D bez ręcznego modelowania
+UGCMarket,"Sklep z dodatkami 3D do awatarów — modele kompatybilne z Roblox Studio, część za darmo"
+Webtoon,"Komiksy w pionie i bez internetu — historie za darmo, gamebooki, gdzie wybierasz ty, i panele, które ożywają"
+WorldLibraryProject,"Biblioteka tekstów filozoficznych i chatbot, który z nich odpowiada."
+XProfileBooster,"Aplikacja, która pokazuje, kto kogo na sieci X obserwuje."
+agenttune,"Pętla, w której lokalny model uczy się lepiej programować: test, dane, trening i znowu test."
+been-here,"Zdjęcia z miejsca, gdzie właśnie stoisz"
+behanek,"Aplikacja do biegania, która do słuchawek powie ci, jak radzisz sobie w porównaniu do swojej formy. Bez konta i bez reklam"
+callcenter-synth,"Generator wymyślonych rozmów na infolinię, na których można się uczyć."
+chatbridge,"Most, po którym widzowie streamu piszą bezpośrednio do gry Luanti."
+doodlebugs-revival,Arcadowe starcia dwupłatowców dla grupy w jednym pokoju — przez WiFi lub na jednym komputerze
+factory-gate,"Brama softwarowej fabryki: przepuszcza dalej tylko pracę, dla której jest dowód, że działa."
+genealogy-matriky,"Narzędzia do czytania starych metryk: pobierz skan, odczytaj pismo, zbuduj drzewo genealogiczne."
+go-twitter-follower,"Program na komputer, który pokaże, kto cię na sieci X obserwuje."
+heliograf-demo,"Demo, jak przenieść stronę o obserwacjach Słońca na GitHub Pages."
+katastr-p6,Mapa działek z publicznego katastru w telefonie.
+linka,"Panel sterowania dla botów, które odpowiadają według przygotowanych scenariuszy."
+mornings,Poranne widoki z lat 2015 i 2016.
+ol1n.now,Mały sklep ze wszystkimi aplikacjami z tej książki.
+ol1n_liveops,"Wspólne klocki do aplikacji: kiedy zapytać o ocenę, kiedy wysłać powiadomienie."
+ol1n_platform_kit,"Wspólne klocki do większych usług: konta, rekordy, powiadomienia i pliki."
+ol1n_store_kit,Pudełko gotowych klocków do zakupów w aplikacjach.
+ol1nplay,"Odtwarzacz bit-perfect dla USB DAC — plik, RAM, ASIO i nic między tym"
+opencode-swarm,"Grupa programistów AI, którzy działają na własnych modelach."
+pi-alpha-demo,"Demo, jak przenieść stronę na GitHub Pages i zrobić z niej mobilną aplikację."
+pico8-hollow-vibe,"Plan platformówki dla retro konsoli PICO-8, którą miały wymyślać dzieci."
+puff,"Neonowa gra fizyczna — przytrzymaj, ciągnij, puść"
+sneberg.cz,"Strona jednego fotografa, który dba o siebie sam z pomocą Clauda."
+status-collector,"Strona, która pilnuje, czy modele na Sparku odpowiadają."
+storyteller,"Bajka na dobranoc, którą opowiadasz ty — 2 795 bajek z 98 krajów, aplikacja tylko podpowiada"
+terrareality,"Wynajem mieszkania od szukania na mapie po opłacony czynsz — dla właściciela, najemcy i operatora"
+tmobile-sandbox,Plac zabaw na wypożyczoną kartę graficzną L40S z przykładami modeli.
+video-stack,"Tworzenie wideo na Sparku: procedury, modele i pomiary."
