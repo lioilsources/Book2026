@@ -1,0 +1,112 @@
+repo,line
+AiController,"A switch that runs different models on Spark, depending on what's needed right now."
+AiStack,"One shared door to the models on Spark: text, pictures and reading text from pictures."
+AiSwarmBattle,A swarm of AI agents that compete at writing graphic effects.
+Alchymio,"A chemistry game for kids: real experiments, a Lexicon of Spells and your own factory"
+AlienMatch,"A dating app without words, where you're an alien and match by mood"
+ApifySandbox,A sandbox for collecting public data from the web.
+Astro,"Horoscope, transits and readings in Czech, all worked out on your phone, no internet needed"
+AudioScanner,"A sound map of a room, made with your phone's microphone"
+AukrofySimulation,An auction simulator where AI agents bid instead of people.
+Automatka,A child at an after-school club taps “I'm here” and the parent knows. No location tracking
+Avatar,A studio that turns a photo of a face into an avatar. Only if the person in the photo agrees.
+BabylonWars,"A flying game in your browser: voxel islands, loop-the-loops and flying in every direction."
+BestBet,A hockey model that shows the fair chances for a match next to the betting odds
+BiPolarMonitor,A mood diary that helps keep track of how someone is doing.
+BioDefenseRogue,A roguelite where you play as the immune system
+Book2026,"This book. A program that went through a whole year of commits, and the text that came out of them."
+CeskyDabing,Dubbing kids' shows from English into Czech on your own computer.
+Chess4Princesses,"Chess for five-year-olds: fairy-tale lessons, a voice that reads everything aloud, battles of fourteen armies and famous games by the masters"
+ChrestysSkatepark,"A half-pipe on a tablet at the Rattlesnake bar: draw tricks with your finger on a 3×3 grid, and let go at just the right moment"
+Cloudify,An experiment with a file archive and shared links.
+ComfyUI-Custom-SPARK,"Our own changes to ComfyUI, so that drawing pictures runs on Spark."
+Commander,Two blue panels and everything by dragging: a file manager for people who get lost in their files
+CuteKidFonts,Playful letters and a bubble effect for kids' apps.
+DJfy,A DJ deck with a smart playlist and a party mode where guests pick the music on their phones
+DeepFakes,"Takes an article's “temperature”: emotions and tricks used to sway you, each one backed by a quote"
+Distribution,"A shared recipe for building apps, signing them and sending them to the app stores."
+DoggioWars,A voxel dogfight over islands in the sky (a standalone game for Luanti)
+DotNetComfyStudio,"A picture studio where you fine-tune your request step by step, together with Claude."
+DuolingoCards,"Picture flashcards for learning words in 17 languages, works offline"
+EduRAG,A study helper for primary school that answers from textbooks in Czech and English.
+FineTuneGallery,"A gallery where pictures get rated, and the model learns from the best ones to draw better."
+FotballSimulator,"A volley with one swipe of your finger: where your foot meets the ball, with what spin and at which millisecond"
+GTT,"Free driving through real big cities on an upright screen (Prague, New York, Tokyo and Moscow), with 36 minigames from the phone feed in between"
+Hajanek,"Bedtime stories for kids: a calm voice, the sound of the sea and a lullaby, with no ads and no account"
+HandWrittenStickers,Stickers made from your own handwriting
+Kaceny,"90 seconds, 8 shots and lots of ducks. An upright arcade shooter with a hundred skins"
+Kindlify,"A reader for ancient texts that you can read in any order: 92 works, summaries in Czech and the original"
+Kiran,A vertical arcade shooter with a roguelike loop
+Kitchen,Calm teamwork between the kitchen and the waiters: who's cooking what and when it'll be ready.
+Kittens,A fast card game with kittens and a bomb
+Kosmomat,"The beginning of an app about space, and tools that check its data."
+LeapDoctor,A helper that lets artificial intelligence look after a Linux computer more safely.
+LiveCode,A plan for getting ready for a job interview with live coding.
+MangaPrompts,"A Telegram bot for manga built from blocks, photo restyling, a new hairstyle and photo animation"
+MatchMatching,A playground for trying out how two phones find each other and connect.
+MegaJob,"Home renovation without endless phone calls: tradespeople, a schedule and remote supervision in one place"
+MemeShorts,"Vertical shorts from meme templates, with your own characters"
+MirrorBooth,A mirror that uses the selfie camera to make a perfectly symmetrical face.
+MountainsSimulator,Flying over real mountains in Roblox.
+Mutants,A co-op card game for kids: put together a mutant
+Naproti,Games for two on one phone or tablet lying on the table between the players
+Ol1nDevBot,"A bot that announces new versions, numbers and milestones on the server."
+Ol1nLLM,"AI chat with roles, Librarian and Lawyer, and a studio for pictures, video, stories, music and voice"
+Ol1nSuperApp,A try at one app that brings several services together.
+Ol1nTelemetry,Anonymous counting of which parts of the apps get used. No names and no tracking.
+OrbitronTactics,A strategy version of chess where a battle of ships in an arena decides each capture
+PMTracker,"Work attendance that checks you're at the job site, without saving your location"
+Papanek,A cookbook for beginners that tells you what you can cook from what you have at home
+PartyCockpit,"A party show on a big screen: guests send photos, messages and dances from their phones, and you choose what appears"
+Pass,One purchase that unlocks premium features in all the apps.
+PoetryStream,"A calm, dreamy stream of Czech poetry"
+Poletuska,A peaceful game about a little bee that collects pollen through the four seasons.
+Poster,A maker of colourful posters for apps.
+ProcreationWeb,A portfolio website.
+PromoClown,A robot that suggests posts about the apps. Only what a person approves gets published.
+PromoHub,A watcher for social media accounts that shares posts only after they're approved.
+PspData,Exploring open data from the Czech Chamber of Deputies.
+Restyler,"A selfie, a new beard, glasses or hairstyle, and then a whole photo booth of you in different styles"
+Ring,"A game for several people on one phone, with a bouncing ring."
+Rozhledna,"The screens of all the computers on your network on one wall, with mouse and keyboard"
+RymoMat,"A poem editor that suggests rhymes as you write, including ones Czech poets have used"
+Sample16,"Sixteen pads on your phone: record a sound with the mic, put it on a pad and play"
+Shopify,"Designs from our own AI art studio for printing: T-shirts, mugs, posters, canvases and photo wallpapers"
+StoreMetrics,Collecting numbers from app stores: how many downloads and how many ratings.
+SwypeKids,Kids aged 5–9 learn to read by swiping their finger across pictures
+ThePill,A pill for peace in the family: it shows you how to say it differently before you send the message
+TradingBot,"An experiment in predicting prices from the news. It doesn't trade, it just calculates."
+Translator,A phone on the table between two people: each speaks their own language and the app says it aloud to the other in theirs
+UGCFactory,A factory for Roblox accessories: from a prompt to a 3D model with no modelling by hand
+UGCMarket,"A shop with 3D accessories for avatars: models that work with Roblox Studio, some of them free"
+Webtoon,"Scroll-down comics, even without the internet: free stories, gamebooks where you choose, and panels that come to life"
+WorldLibraryProject,A library of philosophy texts and a chatbot that answers from them.
+XProfileBooster,An app that shows who follows whom on X.
+agenttune,"A loop where a local model learns to code better: test, data, training and test again."
+been-here,Photos of the very spot where you're standing
+behanek,A running app that tells you in your headphones how you're doing compared with your usual form. No account and no ads
+callcenter-synth,A maker of made-up customer service calls that can be used for learning.
+chatbridge,A bridge that lets stream viewers write straight into the game Luanti.
+doodlebugs-revival,"Arcade biplane battles for friends in one room, over WiFi or on one computer"
+factory-gate,The gatehouse of a software factory: it only lets through work that comes with proof it works.
+genealogy-matriky,"Tools for reading old parish registers: download the scan, read the handwriting, build the family tree."
+go-twitter-follower,A computer program that shows who follows you on X.
+heliograf-demo,An example of how to move a website about watching the Sun to GitHub Pages.
+katastr-p6,"A map of land plots from the public land registry, on your phone."
+linka,A control panel for bots that answer by following prepared scripts.
+mornings,Morning views from 2015 and 2016.
+ol1n.now,A little shop with all the apps from this book.
+ol1n_liveops,"Shared building blocks for apps: when to ask for a rating, when to send a notification."
+ol1n_platform_kit,"Shared building blocks for bigger services: accounts, records, notifications and files."
+ol1n_store_kit,A box of ready-made building blocks for in-app purchases.
+ol1nplay,"A bit-perfect player for USB DACs: file, RAM, ASIO and nothing in between"
+opencode-swarm,A team of AI programmers running on our own models.
+pi-alpha-demo,An example of how to move a website to GitHub Pages and turn it into a mobile app.
+pico8-hollow-vibe,"A plan for a platform game for the retro PICO-8 console, which kids were meant to dream up."
+puff,"A neon physics game: hold, drag, let go"
+sneberg.cz,One photographer's website that takes care of itself with help from Claude.
+status-collector,A page that keeps an eye on whether the models on Spark are answering.
+storyteller,"A bedtime story that you tell: 2,795 tales from 98 countries, and the app just gives you hints"
+terrareality,"Renting a flat, from searching on the map to paying the rent: for owners, tenants and the people who run the service"
+tmobile-sandbox,"A sandbox on a rented L40S graphics card, with model demos."
+video-stack,"Making video on Spark: methods, models and measurements."

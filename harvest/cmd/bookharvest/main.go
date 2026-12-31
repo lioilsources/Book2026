@@ -231,7 +231,7 @@ func runStats(args []string) error {
 //	i18n profile   -lang en   write book/_quarto-en.yml from the chapters translated so far
 //	i18n check     -lang en   compare every translation with its Czech source (structure, facts, code, links, staleness)
 //	i18n status               one line per language: translated, stale, missing
-//	i18n translate -lang en -what chapters|catalog|atlas [-only 01-ctyri-na-klavesnici.qmd] [-backend litellm -model qwen36]
+//	i18n translate -lang en -what chapters|catalog|atlas [-only 01-ctyri-na-klavesnici.qmd] [-backend litellm -model qwen36] [-out dir]
 func runI18n(args []string) error {
 	if len(args) == 0 {
 		return fmt.Errorf("i18n: want profile, check, status or translate")
@@ -245,6 +245,7 @@ func runI18n(args []string) error {
 	model := fs.String("model", "qwen36", "translate: model")
 	retries := fs.Int("retries", 1, "translate: extra attempts after a failed check")
 	force := fs.Bool("force", false, "translate: redo chapters that are already current")
+	outDir := fs.String("out", "", "translate chapters: output folder (default book/chapters-<lang>), e.g. for comparing models")
 	fs.Parse(args[1:])
 	langs, err := i18n.Langs("editorial/i18n/langs.csv")
 	if err != nil {
@@ -373,7 +374,11 @@ func runI18n(args []string) error {
 				if generated(base) {
 					continue
 				}
-				out := filepath.Join("book", i18n.Dir(l.Code), base)
+				dir := filepath.Join("book", i18n.Dir(l.Code))
+				if *outDir != "" {
+					dir = *outDir
+				}
+				out := filepath.Join(dir, base)
 				if !*force {
 					if ps, err := i18n.CheckFile(filepath.Join("book", c), out); err == nil && len(ps) == 0 {
 						continue
