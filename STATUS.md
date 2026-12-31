@@ -6,7 +6,8 @@
 - Hotovo: jazykové profily Quarta (generuje `bookharvest i18n profile`), popisky bloků v 10 jazycích (Lua), Atlas a Rok v číslech s `-lang` z katalogů (`cs`, `en`), termbase 29 pojmů v 10 jazycích, `i18n check` (bloky, nadpisy, fakta, kód, odkazy, zastaralost), `i18n translate` (kapitoly, katalog, Atlas) přes `claude-cli` nebo `litellm`.
 - Brána L0 splněna: `make lang L=en` sestaví prázdnou anglickou knihu (HTML, PDF, EPUB bez chyb) vedle české.
 - Rozhodnuto 2026-12-17: překládá Qwen na L40S (`bin/l40s-translate.sh`), písmo Noto Serif JP (`make fonts`), anglický pilot hned, názvy podle langs.csv.
-- Otevřené: GPU okno na L40S pro Qwen (fronta plná), katalogy 8 jazyků (vzniknou `i18n translate -what catalog`), zmrazení češtiny před plným překladem.
+- 2026-12-31 (Olin „pilot přelož přes Sonnet, zbytek na L40S; pak mě nech porovnat překlady“): anglická L1 a atlas od Sonnetu v knize, L1 od Qwenu v `editorial/i18n/compare/en-qwen/` pro porovnání (`bin/i18n-compare.py`). Katalogy a atlas pro 8 jazyků od Qwenu (ja katalog ručně opraven).
+- Otevřené: volba modelu pro zbytek kapitol (Sonnet / Qwen / kombinace), zmrazení češtiny před plným překladem, rodilá revize katalogů (např. mezery v ja „… から …“).
 
 ## F5 — pilotní kapitola L1 (návrh 2026-12-12)
 
